@@ -1,5 +1,8 @@
 # careermaxxr
 
+> **Installing with an agent?** Tell Claude Code: *"install careermaxxr from vicnaum's GitHub"*. It should follow
+> [INSTALL.md](INSTALL.md). If you have the books zip, add: *"and install the books from <path>/careermaxxr-books.zip"*.
+
 A Claude Code skill (`/careermaxxr`) that coaches a Staff Engineer (or any senior IC) on the human side of the job:
 meetings, politics, influence, hard conversations, negotiation, exec communication, visibility and promotion,
 managing up, leading without authority, presence and self-management.
