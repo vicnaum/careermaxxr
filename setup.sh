@@ -30,5 +30,12 @@ fi
 
 echo "4/4 linking the skill..."
 mkdir -p ~/.claude/skills
-[ -e ~/.claude/skills/careermaxxr ] || ln -s "$(pwd)" ~/.claude/skills/careermaxxr
+LINK=~/.claude/skills/careermaxxr
+if [ -L "$LINK" ] || [ -e "$LINK" ]; then
+  target="$(readlink "$LINK" 2>/dev/null || echo "$LINK (not a symlink)")"
+  if [ "$target" = "$(pwd)" ]; then echo "    skill link OK -> $target"
+  else echo "    NOTE: $LINK already exists -> $target (left alone; /careermaxxr uses THAT copy). To use this one: ln -sfn \"$(pwd)\" $LINK"; fi
+else
+  ln -s "$(pwd)" "$LINK" && echo "    linked $LINK -> $(pwd)"
+fi
 echo "Done. Optional: export CAREERMAXXR_HOME=~/path/to/private/folder (default ~/.careermaxxr). Then run /careermaxxr in Claude Code."

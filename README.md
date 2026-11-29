@@ -87,8 +87,9 @@ The skill works without the books, because the canon already distils every one o
 searchable passages from the original text, for when the exact wording or the author's full argument matters. Books
 are never committed. Install them on each machine in one of two ways:
 
-1. **Converted text (easiest, no tools needed).** Copy `data/books/*.md` from a machine that already has them into
-   `data/books/`, then run `bash setup.sh`.
+1. **The books zip (easiest, no tools needed).** On a machine that has the books, zip `data/books/*.md`
+   (for example as `careermaxxr-books.zip`). On the new machine run
+   `bash scripts/install_books.sh careermaxxr-books.zip`. It copies the books into `data/books/` and indexes them.
 2. **Your own ebooks.** Put the files in `books-src/`, named as in `build/books.tsv` (column `source`), then run
    `bash setup.sh`. It converts each book with pandoc (epub), calibre (mobi) or tesseract (the scanned Minto). Books it
    can't convert, or can't find, are skipped with a message. On macOS:
