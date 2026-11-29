@@ -1,0 +1,1580 @@
+{
+ "batch": "D8-05",
+ "domain": "D8",
+ "entries": [
+  {
+   "tid": "D8-05-001",
+   "title": "Debrief to make wins repeatable",
+   "claim": "After every project or lucky success, run a short structured debrief so what worked becomes deliberate practice.",
+   "mechanism": "Spontaneous brilliance happens often; turning the intuition behind it into an intentional practice is what sets good teams apart, and a regular look back converts each outcome into concrete improvements.",
+   "how": "When something goes unexpectedly well, stop and work out why. After every project or engagement, debrief with three simple questions and turn the answers into tactical changes.",
+   "limits": null,
+   "staff_eng": "After a launch or an incident that went surprisingly smoothly, run the retro anyway and write down what made it work so the next team can copy it.",
+   "terms": [
+    "debrief",
+    "retrospective"
+   ],
+   "situations": [
+    "incident-postmortem",
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P07519",
+    "P11635"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07519"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-002",
+   "title": "Go to the frontline when you don't know why",
+   "claim": "When an initiative is failing for unclear reasons, do the frontline work yourself to see the causes.",
+   "mechanism": "First-hand exposure reveals causes that reports and dashboards miss.",
+   "how": "Instead of asking for another report, sit in the on-call rotation, use the tool, or do the task the initiative was meant to change.",
+   "limits": null,
+   "staff_eng": "If a platform migration stalls, migrate one service yourself or pair with a team doing it to find the real blockers instead of reading status dashboards.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P07526"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07526"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-003",
+   "title": "Seek people who think differently",
+   "claim": "Deliberately bring specialists and people from different fields or backgrounds into your decisions and plans.",
+   "mechanism": "A room of people who think like you cannot beat your own answer; new perspectives meeting is where innovation comes from, outsiders bring patterns from other domains that reveal high-leverage moves, and constant agreement breeds an echo chamber.",
+   "how": "Invite people better than you in their discipline or from different backgrounds to review plans; for something new, put diverse people together under focused time pressure; actively look for dissent when everyone defers to you.",
+   "limits": "Diversity pursued for appearances rather than better ideas does not help.",
+   "staff_eng": "Before finalising a technical strategy, have a staff engineer from another org, an SRE and a product lead poke holes in it; seniority makes people defer to you, so ask for disagreement explicitly.",
+   "terms": [
+    "echo chamber"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P07876",
+    "P11470",
+    "P11474",
+    "P12378"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07876",
+    "P12378"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-004",
+   "title": "Push back on fake urgency and out-of-scope asks",
+   "claim": "Hold priorities unless there is a real emergency, define what counts as one, and decline requests that aren't yours.",
+   "mechanism": "Constant reprioritization destroys finishing; a clear emergency test makes it possible to push back. Saying you're not the right person is direct but framed around the requester's benefit, and asking what solution they have so far checks they are not just offloading.",
+   "how": "Agree a test for emergencies (losing a client is one, an upcoming demo is not). For out-of-scope asks, say 'I'm not the person you want' or ask what solution they have so far.",
+   "limits": null,
+   "staff_eng": "When a team pings you to urgently review their design for tomorrow's demo, use the agreed emergency test and redirect or ask what they've already tried, protecting your committed priorities.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "deadline-pressure",
+    "scope-negotiation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13159",
+    "P08614"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13159"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-005",
+   "title": "Design process from the definition of done",
+   "claim": "Build a process from zero: start from what done looks like and add only the minimum steps to get there.",
+   "mechanism": "Inherited processes accumulate unnecessary steps; the cheapest step is the one you never take.",
+   "how": "Write the definition of done, then list the minimum steps required; challenge every inherited step that doesn't serve it.",
+   "limits": null,
+   "staff_eng": "When redesigning a release or RFC process, start from the outcome it must guarantee instead of patching the existing checklist.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P08901"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08901"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-006",
+   "title": "Write it down once instead of repeating it",
+   "claim": "Turn knowledge and fixes you keep repeating into documents and shared playbooks that keep paying off.",
+   "mechanism": "Linear effort pays only for the hours you put in, while residual assets compound. Repeated questions, knowledge silos and 3 a.m. calls are symptoms of missing docs; a playbook with named roles prevents repeated mistakes and lets each role focus on its job.",
+   "how": "Notice what you explain repeatedly (onboarding, where code lives, how to build and deploy) and document it; turn recurring reactive fixes into a playbook with named roles; present it as strategic, not reactive.",
+   "limits": "Teams under about five people often don't need it; docs cost time and go stale where things change fast; some situations (an angry customer) stay case-by-case.",
+   "staff_eng": "If you are the walking FAQ for a system, the doc or runbook you write is leverage that scales across every team that touches it.",
+   "terms": [
+    "residual vs linear work",
+    "runbook"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P08904",
+    "P12786",
+    "P13166"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12786"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-007",
+   "title": "Make the work solvable without you",
+   "claim": "Aim to make yourself unnecessary in routine work by building systems, clear handoffs and other people's capability.",
+   "mechanism": "If only you can run something, it owns your time and makes you a bottleneck and unpromotable; capacity the org can access without you is senior impact, and being replaceable is what lets you move up.",
+   "how": "Ask 'what would make this solvable without me next time?'; systematize and document; mentor; write and design clearly for maintainers rather than cleverly.",
+   "limits": "Real production incidents and some migrations genuinely need the person who understands the whole stack.",
+   "staff_eng": "When you're the only one who can debug the billing pipeline, the staff-level move is a runbook, a pairing rotation and a simpler design \u2014 not another heroic fix.",
+   "terms": [
+    "hero engineer",
+    "bus factor"
+   ],
+   "situations": [
+    "promo-case",
+    "incident-postmortem"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11498",
+    "P12893",
+    "P13067",
+    "P12886"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13067",
+    "P12893"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-008",
+   "title": "State a vision people can join",
+   "claim": "Express a vision as a concrete, ambitious but possible future state that others benefit from, not a tagline or a fight.",
+   "mechanism": "Vague, self-centred statements inspire no one; a specific, seemingly impossible-but-possible goal mobilizes people. Followers ask why it matters, whether they belong and why they should believe it will succeed.",
+   "how": "Describe an affirmative, inclusive future state 5-10 years out; answer the three follower questions (why it matters, do I belong, why we'll succeed) consistently.",
+   "limits": "You cannot manufacture devotion; if people don't respond, the vision isn't working regardless of behaviour.",
+   "staff_eng": "A technical vision doc should describe the world teams will live in (e.g. any service deploys safely in minutes) rather than 'migrate to X'.",
+   "terms": [
+    "just cause"
+   ],
+   "situations": [
+    "written-proposal",
+    "presenting"
+   ],
+   "domain": "D8",
+   "members": [
+    "P08990",
+    "P10364",
+    "P11186"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10364"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-009",
+   "title": "A vision needs the path, not just the target",
+   "claim": "Pair the vision with the route: prerequisites, migration steps, goals, structures and measures.",
+   "mechanism": "Inspiration without administration never ships, and administration without vision has nothing to align around; a target diagram without migration steps leaves teams stranded.",
+   "how": "After rallying people around the target, translate it into concrete goals, structures, metrics and a step-by-step path from today's state.",
+   "limits": null,
+   "staff_eng": "A target-architecture diagram is half a technical strategy; the migration sequence and its prerequisites are what teams actually execute.",
+   "terms": [
+    "technical vision"
+   ],
+   "situations": [
+    "written-proposal",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10577",
+    "P13059"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13059"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-010",
+   "title": "Speak one level above your function",
+   "claim": "Talk about how work moves the organization's goals across teams, in plain language, and respect other functions.",
+   "mechanism": "Turf-war jokes peg you as a narrow contributor; framing work at the enterprise level and translating out of jargon is what makes someone sound like a leader and lets non-experts work with you.",
+   "how": "Drop jargon; describe coordination across teams and concrete goals; speak knowledgeably and appreciatively about what other functions contribute.",
+   "limits": "Tying work to an overworked vision statement instead of concrete goals falls flat.",
+   "staff_eng": "In exec updates, explain a platform project in terms of the product and sales outcomes it unblocks; never join 'PMs don't get it' jokes.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P09800",
+    "P09801",
+    "P10322"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09801"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-011",
+   "title": "Map stakeholders and what they need",
+   "claim": "List everyone your work touches, what each needs and how you exchange value, rather than serving only your boss.",
+   "mechanism": "Success depends on many groups beyond the reporting chain; making them explicit shows who can help or block you, and neglecting interest groups carries real cost.",
+   "how": "Write the stakeholder list; for each, note what they need from you and what you can trade; review it when relationships feel strained.",
+   "limits": null,
+   "staff_eng": "Before a cross-org migration, map the owning teams, security, finance and support and what each wants, so blockers surface early.",
+   "terms": [
+    "stakeholder map"
+   ],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P10033",
+    "P10036"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10033"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-012",
+   "title": "Know what the business worries about",
+   "claim": "Feed yourself company goals, customer complaints and other functions' concerns, and attach that context to your work.",
+   "mechanism": "You can't connect tech to business without knowing its worries; asking why a piece exists and what depends on it shows judgment and turns tickets into remembered influence.",
+   "how": "Read company goals, support tickets and other teams' updates, not just tech blogs; when delivering work, state the business context and system dependencies.",
+   "limits": null,
+   "staff_eng": "In your promo packet and design docs, frame work by the business problem it addressed \u2014 that is what calibration committees remember.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12896",
+    "P13018"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12896"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-013",
+   "title": "Land technical strategy with the whole business",
+   "claim": "Drive org-wide technical change by integrating with sales, ops and marketing and winning buy-in at every level.",
+   "mechanism": "Technology chosen in isolation fails to land; departments acting alone produce disconnected efforts and blame; change sticks only when execs, managers and staff believe it's essential.",
+   "how": "Co-design implementation with the non-engineering functions it touches, present one unified strategy, and actively sell it at each level while expecting resistance.",
+   "limits": null,
+   "staff_eng": "For an observability or data-platform overhaul, involve support and sales ops early so the rollout fits how they work rather than surprising them.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12826",
+    "P12827"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12827"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-014",
+   "title": "Emergent leadership blends task and care",
+   "claim": "Lead without a title by balancing getting the task done with visible respect, and by embodying what the group stands for.",
+   "mechanism": "Emergent leaders are chosen for a blend of task efficiency and consideration; under uncertainty groups pick someone representing their core values over a unique outsider; leadership is mostly persuading and casting direction rather than controlling.",
+   "how": "Move the work forward while listening well and bringing others' points in; align visibly with the team's identity and values; persuade rather than command.",
+   "limits": null,
+   "staff_eng": "When leading a cross-team working group, be the person who drives decisions and also the one who makes sure the quiet team's concern gets airtime.",
+   "terms": [
+    "emergent leadership"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10236",
+    "P10237",
+    "P09863"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10236"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-015",
+   "title": "Judgment over cleverness",
+   "claim": "Define senior value by judgment and risk-adjusted outcomes, and ask 'should we?' as well as 'can we?'.",
+   "mechanism": "Intelligence can serve unwise decisions; AI shortens idea-to-draft but not draft-to-safe-production, and that gap is where senior value lies.",
+   "how": "For big decisions weigh long-term outcomes; measure yourself on risk-adjusted results rather than code volume or framework recall.",
+   "limits": null,
+   "staff_eng": "In design reviews, the staff contribution is often 'should we build this at all?', not a faster implementation.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13026",
+    "P10031"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13026"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-016",
+   "title": "Use stories to carry values",
+   "claim": "Shape culture by retelling stories of people who embodied caring about others.",
+   "mechanism": "Repeated reminders of what admired figures stood for become norms people follow.",
+   "how": "Pick real stories of people who showed the value you want, and retell them in onboarding and team moments.",
+   "limits": "Only works if those figures actually lived the value.",
+   "staff_eng": "Retell the story of the engineer who stayed to help another team through an outage when onboarding new staff.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10099"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10099"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-017",
+   "title": "Co-create alignment in the room",
+   "claim": "Do early alignment and co-creation live, with every affected role present, before moving to async.",
+   "mechanism": "Face-to-face carries tone, expression and real-time back-and-forth so people build shared meaning; conversation produces joint understanding rather than delivering pre-formed ideas; people commit to timelines they helped set and disagreements surface while fixable.",
+   "how": "Hold one kickoff with every role touching delivery and set expectations together; meet live in early stages, then move routine work async.",
+   "limits": "Face-to-face is costly for routine transmission; issuing directives and disappearing ('seagull management') gets ignored.",
+   "staff_eng": "Kick off a cross-team project with a live session including PM, QA, SRE and consumers rather than circulating a finished doc for sign-off.",
+   "terms": [
+    "constitutive view of communication",
+    "seagull manager"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10105",
+    "P10161",
+    "P12772"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12772"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-018",
+   "title": "Match the decision method to the stakes",
+   "claim": "Use consensus for important decisions, private rankings to narrow options, and a coin flip for things that don't matter.",
+   "mechanism": "Consensus forces people to voice views and combine alternatives, and heard holdouts usually go along; averaged rankings quickly show unpopular and favoured options; for low stakes, deliberating costs more than choosing well.",
+   "how": "Aim for consensus or a heard two-thirds supermajority on big calls; use private ratings to shortlist but not decide; flip a coin on trivia.",
+   "limits": "Consensus takes time and can tip into groupthink; rankings shouldn't be the final method; random choice is not for important decisions.",
+   "staff_eng": "In an architecture forum, use a quick private vote to drop weak options, then work toward consensus on the final two; don't bikeshed naming.",
+   "terms": [
+    "supermajority"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10242",
+    "P10243",
+    "P10246"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10246"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-019",
+   "title": "Run group problem-solving as a process",
+   "claim": "Guide groups through explicit steps: understand the problem with data, agree acceptance criteria, then examine each option's downsides.",
+   "mechanism": "Effective groups follow a clear process while ineffective ones wing it; understanding the problem, setting criteria and examining downsides best predict quality; pre-agreed criteria make evaluation objective and devil's advocates stop attractive bad options.",
+   "how": "Build a shared problem picture (root causes, history, is/is-not, data); agree criteria before evaluating; assess every option's downsides, assigning devil's advocates if needed.",
+   "limits": null,
+   "staff_eng": "In a design review, agree the requirements and non-negotiables before comparing proposals, and assign someone to argue against the favourite.",
+   "terms": [
+    "Hirokawa functional theory",
+    "is/is-not analysis",
+    "devil's advocate"
+   ],
+   "situations": [
+    "design-review",
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10248",
+    "P10249",
+    "P10250",
+    "P10254"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10248"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-020",
+   "title": "Ask what problem you are solving",
+   "claim": "Before building, anchor on the underlying problem: who is affected, what is unacceptable now, and what signal will show it helped.",
+   "mechanism": "Most coding problems are not coding problems; building verbatim locks in the requester's guess; stakeholders can agree on a feature while disagreeing about why; questioning is a senior skill that earns influence.",
+   "how": "Question tickets: what business problem, is this the highest-leverage fix, what if we don't build it; write a lightweight problem statement; use artifacts like use cases framed as user goals to provoke alignment.",
+   "limits": null,
+   "staff_eng": "When a PM brings a solution spec, ask for the problem statement first; over time PMs come to you earlier because you shape the right thing.",
+   "terms": [
+    "need vs want",
+    "use case diagram"
+   ],
+   "situations": [
+    "scope-negotiation",
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12873",
+    "P13037",
+    "P13176",
+    "P12899",
+    "P12884"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12873",
+    "P13176"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-021",
+   "title": "Invest in a few relationships deliberately",
+   "claim": "Show up to group settings and pick about three people to build closer relationships with on purpose.",
+   "mechanism": "Relationships need repeated exposure; declining invitations removes you from the pool, and a concrete shortlist turns goodwill into repeated specific invitations.",
+   "how": "Accept reasonable invitations or start a group; name three people and invite them regularly; notice who meets you halfway.",
+   "limits": "Many will be busy or decline; it is slow and can feel mechanical.",
+   "staff_eng": "Pick three peer leads in adjacent orgs and set recurring coffees; it pays off when you need their buy-in for a cross-team change.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P10471",
+    "P10476"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10476"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-022",
+   "title": "Give others the spotlight",
+   "claim": "Let a colleague take the spotlight when it makes the overall result better.",
+   "mechanism": "Elevating others improves the shared outcome and builds goodwill and a reputation as a generous senior.",
+   "how": "Have the engineer who built it present it; publicly name others' contributions.",
+   "limits": null,
+   "staff_eng": "Let the senior engineer who did the migration present it at the all-hands while you frame the context.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11143"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11143"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-023",
+   "title": "Build strategic foresight",
+   "claim": "Train strategy by repetition and pattern recognition, watching weak signals to predict problems before they arrive.",
+   "mechanism": "Strategy comes from accumulated patterns, like chess masters seeing moves ahead; small scattered signals often precede big shifts; anticipating where things will be lets you avoid firefighting, which reads as strategic.",
+   "how": "Study people whose results show strategy; ask whether small data points indicate a larger shift; track market timing, recurring friction and technology convergence; regularly predict problems five weeks or months out.",
+   "limits": "The best craft practitioner is not necessarily a good strategist; pick models by strategic results.",
+   "staff_eng": "Flag that three teams independently hit the same scaling wall as an early signal for a platform investment, before it becomes an incident.",
+   "terms": [
+    "weak signals"
+   ],
+   "situations": [
+    "exec-update",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11473",
+    "P11371",
+    "P12917",
+    "P13155"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13155"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-024",
+   "title": "Let purpose emerge from doing",
+   "claim": "Alternate doing the work with scheduled step-backs to check it still serves your purpose, instead of defining purpose fully up front.",
+   "mechanism": "Purpose becomes clear only with evidence from doing and deep skill; without reflection you get stuck in execution. A purpose is credible only if delivery is consistent, which needs systems.",
+   "how": "Schedule reflection points; check clarity of purpose, consistency of delivery and discipline of systems separately and invest in the weakest.",
+   "limits": "Getting all three strong at once is hard; partial progress still helps.",
+   "staff_eng": "Quarterly, step back from your projects and ask whether they still add up to the technical direction you're meant to drive.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P11552",
+    "P11532",
+    "P11562"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11552"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-025",
+   "title": "Own a problem with context, not just apology",
+   "claim": "When taking ownership of a failure, bring the data, history, a proposed plan and an invitation for input.",
+   "mechanism": "A bare admission invites pile-on; a documented picture lets others see their part and moves the group into planning.",
+   "how": "Present what went wrong over time with data, your proposed plan, and ask for input.",
+   "limits": "In blame-focused orgs, a context-free 'it's my fault' got the response 'yes, it is'.",
+   "staff_eng": "In an incident review for your system, open with the timeline, contributing factors and remediation plan rather than just apologising.",
+   "terms": [],
+   "situations": [
+    "being-blamed",
+    "incident-postmortem"
+   ],
+   "domain": "D3",
+   "members": [
+    "P11621"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11621"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-026",
+   "title": "Focus on the few things that matter",
+   "claim": "Keep the plan simple: two or three things tied to the core, and improve the biggest constraint first.",
+   "mechanism": "Complex plans break under pressure and spread teams thin; throughput is set by the bottleneck, so effort elsewhere raises cost without output.",
+   "how": "Identify the single biggest constraint and align effort to it; limit priorities to two or three that everyone understands.",
+   "limits": null,
+   "staff_eng": "If deploy time is what limits every team, a staff engineer's roadmap should attack that first rather than five smaller wins.",
+   "terms": [
+    "theory of constraints",
+    "bottleneck"
+   ],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11628",
+    "P12824"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12824"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-027",
+   "title": "Plan for resistance with clear objectives",
+   "claim": "Assume your plan will meet resistance, and set clear objectives so you can judge when and where to re-plan.",
+   "mechanism": "Every plan meets opposing forces; teams expecting this adapt faster; objectives provide the benchmark to judge whether a change is needed.",
+   "how": "Write objectives explicitly; anticipate pushback from customers, suppliers or regulators; re-plan quickly and keep the new plan simple.",
+   "limits": null,
+   "staff_eng": "When a migration hits an unexpected dependency, the stated objectives tell you whether to pivot scope or push through.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11630",
+    "P12797"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12797"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-028",
+   "title": "Build cross-cutting quality in from the start",
+   "claim": "Make resilience and security built-in, resourced and everyone's responsibility rather than bolted on.",
+   "mechanism": "Feature pressure pushes resilience aside while stakeholders still expect reliability; specialist-only concerns bolted on late leave costly gaps.",
+   "how": "Argue for resourcing error handling and security up front; shift culture so every role knows its part and 'not my responsibility' stops working.",
+   "limits": null,
+   "staff_eng": "When planning a new service, get error handling and threat modelling into the estimate and acceptance criteria, not into a later hardening sprint.",
+   "terms": [
+    "shift left"
+   ],
+   "situations": [
+    "scope-negotiation",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12815",
+    "P12822"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12815"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-029",
+   "title": "Treat handoffs as products",
+   "claim": "Make what you hand to other teams curated, documented and easy to use.",
+   "mechanism": "Raw handoffs push cleanup onto consumers and erode trust; outputs designed for users let other teams move without waiting on you.",
+   "how": "Document interfaces, ensure quality and design outputs with the consumer team in mind.",
+   "limits": null,
+   "staff_eng": "An internal API or dataset your team publishes should have docs, guarantees and onboarding like a product.",
+   "terms": [
+    "platform as product"
+   ],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12829"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12829"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-030",
+   "title": "Put a number on value",
+   "claim": "Prioritize by attaching money, ROI and usage data to features, requests and meetings.",
+   "mechanism": "Once items carry values, precedence is obvious and switching has a visible cost; adoption data shows whether you solve the right problem; estimated-versus-actual cost makes ROI conversations concrete.",
+   "how": "Estimate dollar value per item; compare logged cost to estimate; use usage metrics to decide what to build, fix or scrap; tie tech initiatives to strategic performance, balancing running costs and innovation.",
+   "limits": null,
+   "staff_eng": "Argue for a reliability investment with the revenue at risk per hour of downtime rather than 'it's cleaner'.",
+   "terms": [
+    "ROI"
+   ],
+   "situations": [
+    "decision-request",
+    "scope-negotiation",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12832",
+    "P13144",
+    "P13173",
+    "P13113"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13144"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-031",
+   "title": "Change systems in small reversible steps",
+   "claim": "Prefer understanding and incremental, reversible changes over blind fixes or big-bang rewrites.",
+   "mechanism": "Rewrites are underestimated by an order of magnitude; ad-hoc cleanups become a hydra; blind changes cause fix-break loops, while small verified steps never lose ground.",
+   "how": "Build understanding first with safety nets; map dependencies, work outside-in, keep the system shippable throughout.",
+   "limits": null,
+   "staff_eng": "When someone proposes a rewrite in a design review, ask for an incremental strangler plan and its cost comparison.",
+   "terms": [
+    "strangler",
+    "rewrite trap"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12817",
+    "P12987",
+    "P12792"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12817"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-032",
+   "title": "Make tech debt planned work",
+   "claim": "Treat technical debt and legacy retirement as scheduled items with measurable goals and hard deadlines.",
+   "mechanism": "Acknowledged debt without a plan paralyses teams; without deadlines temporary compatibility becomes permanent.",
+   "how": "Reserve time every sprint with measurable targets; set firm retirement milestones for legacy systems and reassess value versus cost regularly.",
+   "limits": null,
+   "staff_eng": "Get a sunset date for the legacy API onto the roadmap and track debt reduction as a metric rather than a perennial discussion.",
+   "terms": [
+    "technical debt"
+   ],
+   "situations": [
+    "scope-negotiation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12844",
+    "P12843"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12844"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-033",
+   "title": "Make trade-offs explicit and recorded",
+   "claim": "Name and record the chosen trade-off so debt and compromises are deliberate decisions.",
+   "mechanism": "Stakeholders silently optimize for different trade-offs; unacknowledged ones lead to over-engineering or debt nobody chose, mislabelled as technical decisions.",
+   "how": "Write down the trade-off (speed vs flexibility, quality vs short-term revenue) and who chose it.",
+   "limits": null,
+   "staff_eng": "Put a 'trade-offs chosen' section in every design doc so the business owns the speed-over-flexibility call with you.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12864",
+    "P13038"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13038"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-034",
+   "title": "Build for today's problem",
+   "claim": "Add abstraction and scale only for current needs; test proposals with 'a problem we have today or one we fear?'.",
+   "mechanism": "Speculative future-proofing serves ego or anxiety and burdens future readers; resume-driven development burns money; the question exposes vanity complexity without attacking the proposer.",
+   "how": "Ask the today/tomorrow question in reviews; rely on refactoring and tests for future change.",
+   "limits": "Where reliability is the product (fintech, healthcare, telecom), upfront investment can be justified.",
+   "staff_eng": "Use 'what problem do we have today?' to defuse an over-engineered proposal in design review without making it personal.",
+   "terms": [
+    "YAGNI",
+    "resume-driven development"
+   ],
+   "situations": [
+    "design-review",
+    "pushback-from-senior"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12847",
+    "P12966"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12966"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-035",
+   "title": "Value the work you prevent",
+   "claim": "Much senior value is in killing features, simplifying, deleting code and saying no to bad trade-offs.",
+   "mechanism": "Unbuilt features never become debt; software is a liability; silent compliance makes engineers ticket-checkers instead of partners, and people only delete if it's recognized.",
+   "how": "Push back on features whose debt outweighs value; celebrate decommissioning as much as shipping.",
+   "limits": null,
+   "staff_eng": "Include deleted systems and features you talked the org out of in your promo case, and praise deletions in team reviews.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12872",
+    "P12955",
+    "P12967"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12872"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-036",
+   "title": "Review assumptions, scaled to risk",
+   "claim": "Set the review bar by the change's risk and review its assumptions, voicing your gut unease as something to investigate.",
+   "mechanism": "Production failures come from broken invariants and missing rollbacks, not style; confident output is not evidence; intuition is pattern-matching worth checking; quality signals only count against a stated risk.",
+   "how": "Scale scrutiny to risk; examine invariants, data contracts and rollback; investigate and voice discomfort; ask 'covered against what?'.",
+   "limits": "Intuition can be wrong, so investigate before acting; the answer is better-targeted tests, not fewer.",
+   "staff_eng": "In code review, skip bracket nits and ask about the rollback path and data contract; say 'something feels off here, let me dig' rather than staying silent.",
+   "terms": [],
+   "situations": [
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13027",
+    "P13028",
+    "P12885",
+    "P13021"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13028"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-037",
+   "title": "Stay accountable for AI and automated work",
+   "claim": "Ship only what you can explain, keep specs as the primary artifact, and keep named humans accountable.",
+   "mechanism": "Unexplained code builds comprehension debt; AI doesn't know architectural intent; 'the tool suggested it' is not accountability; delegating to automation erodes anticipation of consequences.",
+   "how": "Write the spec first; check output against intent; record who approved under what standard with what rollback; stay actively in control of automated systems.",
+   "limits": "Don't turn it into a bureaucratic prompt diary nobody reads.",
+   "staff_eng": "Set the team norm that AI-generated changes need a spec and an approver who can explain them in a postmortem.",
+   "terms": [
+    "comprehension debt"
+   ],
+   "situations": [
+    "incident-postmortem",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12982",
+    "P12983",
+    "P13029",
+    "P13178"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12982"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-038",
+   "title": "One owner and a default for every decision",
+   "claim": "Give each decision one accountable owner, a due date and the default that happens if nobody decides.",
+   "mechanism": "Shared ownership means nobody decides; naming the default exposes the risk of not deciding; routing everything through a manager accumulates waiting and duplication.",
+   "how": "Track open decisions with owner, date and default; give recurring decisions an owner, response time and escalation path; kill meetings and reports that change no decision.",
+   "limits": null,
+   "staff_eng": "Keep a decision log for your cross-team initiative; 'owner: X, due Friday, default: we keep the old schema' gets stalled calls made.",
+   "terms": [
+    "decision log",
+    "DRI"
+   ],
+   "situations": [
+    "decision-request",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13039",
+    "P13036",
+    "P13047"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13036"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-039",
+   "title": "Decentralize architecture decisions with advice and records",
+   "claim": "Let anyone make an architecture decision if they consult those affected and record it with reasons.",
+   "mechanism": "A single architect is a bottleneck and total freedom is chaos; the advice process keeps speed with accountability; recorded reasons survive people leaving.",
+   "how": "Consult the people who will live with it; write an ADR with the reasoning.",
+   "limits": null,
+   "staff_eng": "Staff engineers can scale by coaching teams through the advice process and ADRs instead of approving every design themselves.",
+   "terms": [
+    "advice process",
+    "ADR"
+   ],
+   "situations": [
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12960",
+    "P12956"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12960"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-040",
+   "title": "Invite a veto with a deadline",
+   "claim": "Instead of asking permission, announce a reversible plan and invite objections by a date.",
+   "mechanism": "Open-ended feedback rounds invite bikeshedding; a time-boxed 'object by X or I proceed' moves things forward while giving people a voice.",
+   "how": "State the plan, the reversibility, the deadline for objections; then decide, measure and adapt openly.",
+   "limits": "Looks arrogant if you guess and hide; works only when done transparently.",
+   "staff_eng": "Post an RFC: 'Proceeding with option B on Monday unless someone raises a blocking concern' for a reversible change.",
+   "terms": [
+    "lazy consensus"
+   ],
+   "situations": [
+    "decision-request",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13095"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13095"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-041",
+   "title": "Build influence by owning one metric",
+   "claim": "Before the title, pick one costly metric, set a small dated target and own it end to end with reversible slices.",
+   "mechanism": "A measured, undeniable win creates receipts that substitute for authority; small reversible changes avoid committees; diffuse effort leaves no story.",
+   "how": "Choose one expensive metric, set a ~30-day target, ship reversible improvements and report the result.",
+   "limits": null,
+   "staff_eng": "Cut CI time by 40% in a month and show the graph; it buys credibility for the bigger platform proposal.",
+   "terms": [
+    "receipts"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12901",
+    "P13092"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13092"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-042",
+   "title": "Change ownership to change architecture",
+   "claim": "To change system coupling, change team ownership first.",
+   "mechanism": "Architecture mirrors communication structure; a restructure without an org change snaps back.",
+   "how": "Propose the team boundary change alongside or before the code restructure.",
+   "limits": null,
+   "staff_eng": "If three teams must coordinate every release, advocate an ownership reorg with your director before investing in a decoupling refactor.",
+   "terms": [
+    "Conway's law"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12991"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12991"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-043",
+   "title": "Hard questions before a new system of record",
+   "claim": "Before adopting a new system of record, require written answers to hard operational questions.",
+   "mechanism": "Technology choices are used to postpone domain decisions, dressing ambiguity up as flexibility; written questions expose it early.",
+   "how": "Keep a short list of operational questions teams must answer in writing before adoption.",
+   "limits": null,
+   "staff_eng": "Use a standing question list when a team proposes a new database, so reviews stop being opinion fights.",
+   "terms": [],
+   "situations": [
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12992"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12992"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D8-05-044",
+   "title": "Time-box discovery",
+   "claim": "Bound discovery with a question, an output artifact and an end date.",
+   "mechanism": "Unbounded discovery becomes procrastination and none is gambling; bounding it turns it into learning.",
+   "how": "Define the question, the deliverable (doc, prototype) and the date before starting.",
+   "limits": null,
+   "staff_eng": "Frame a spike as 'by Friday, a one-page answer to whether X can hit our latency target'.",
+   "terms": [
+    "spike"
+   ],
+   "situations": [
+    "scope-negotiation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13040"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13040"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "notes": ""
+}

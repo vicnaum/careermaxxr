@@ -1,0 +1,214 @@
+{
+ "unit": "yt-JeffSu-L24",
+ "source": {
+  "type": "youtube",
+  "title": "Jeff Su",
+  "author": "Jeff Su",
+  "year": 2024
+ },
+ "principles": [
+  {
+   "claim": "Instead of time-blocking your whole day, pick one most important task each morning and block time for just that task between your other commitments.",
+   "mechanism": "Making room for one thing takes so little effort that you keep doing it, while a strict full-day time-blocking habit is costly to maintain and usually gets dropped after a few weeks.",
+   "how": "At the start of the day write down the one task you definitely want done and put a block for it on your calendar. To choose it, ask: what is most pressing, what will give me the most satisfaction by end of day, and what will I be most glad about when I look back on today.",
+   "backfires_when": null,
+   "term": "Highlight method (from the book Make Time)",
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [],
+   "situations": [
+    "deadline-pressure"
+   ],
+   "quote": "at the start of my day I write down the one task I definitely want to complete",
+   "where": "cwT7k5oBqBs [00:00]"
+  },
+  {
+   "claim": "Audit your recurring meetings regularly: list every one, add up the hours, and decide for each whether to keep it and whether its frequency still makes sense.",
+   "mechanism": "Recurring meetings pile up and stay on the calendar out of habit. Seeing the total hours written down makes the cost obvious and turns cutting them into a concrete decision.",
+   "how": "Once a quarter (or at least once a year), take 30 minutes to go through every meeting from the past 3 months. Record its name, length, how often it happens and how many times per quarter, then add up the hours. For each meeting decide keep or drop, and if keep, whether to change how often it happens.",
+   "backfires_when": null,
+   "term": "recurring meeting audit",
+   "evidence": "anecdote",
+   "domain": "D12",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "saying-no"
+   ],
+   "quote": "minutes and go through all the meetings you attended in the past 3 months",
+   "where": "cwT7k5oBqBs [07:03]"
+  },
+  {
+   "claim": "When you want to cancel or cut back a meeting someone else owns, present it as a standard best-practice review that saves time for both of you, not as a judgment of their meeting.",
+   "mechanism": "Pointing to a neutral practice takes the personal sting out of the request, and calling it shared time savings makes it something the other person gains from. The source says most people are relieved to get time back.",
+   "how": "Say you're doing a recurring-meeting audit and suggest dropping the meeting or making it less frequent as a way to free up time for both of you.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D2",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "saying-no",
+    "cross-team-alignment"
+   ],
+   "quote": "use this meeting audit best practice as an excuse and position it as a timesaver",
+   "where": "cwT7k5oBqBs [08:03]"
+  },
+  {
+   "claim": "Don't rely on memory for routines you repeat. Put the checklist in a recurring calendar event and make the reminder show up as an action item.",
+   "mechanism": "Even after years of doing a routine, people forget steps if they work from memory. A reminder that lands as a flagged email or task, with the needed document linked, gets acted on.",
+   "how": "Create a recurring event (for example Monday morning) that holds the checklist and links to the documents you need. Turn on email notifications for it and add a mail filter that labels those emails for follow-up.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [],
+   "situations": [],
+   "quote": "your brain is for having ideas not holding them",
+   "where": "cwT7k5oBqBs [06:03]"
+  },
+  {
+   "claim": "Answer behavioral interview questions with context, action, results and what you learned. The learning is the step most candidates skip.",
+   "mechanism": "Behavioral questions exist so the interviewer can estimate how you will perform in the new role. Saying what you learned shows you can repeat the good result, not just that you got lucky once.",
+   "how": "For each 'tell me about a time...' question, pick one specific example and cover: Context, Action you took, Results, and Learning you would apply again. Keep it concise (the source's prompt caps answers at 260 words).",
+   "backfires_when": null,
+   "term": "CARL (vs STAR)",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D5"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "achieved positive results in the past but also you know how to replicate those",
+   "where": "QrmDmQ7ZivM [01:02]"
+  },
+  {
+   "claim": "For hypothetical 'what would you do if...' questions, rephrase the question, ask clarifying questions, then ask for a moment to structure your thoughts before answering.",
+   "mechanism": "Interviewers know a smart person needs time to think about a scenario they haven't faced. This buys that time without awkwardness and shows you don't blurt out the first thing that comes to mind.",
+   "how": "Rephrase: 'To make sure I got it right, you're asking...? Correct?' Clarify: ask about the cause of the constraint and whether it has come up before. Structure: 'Can I please get one minute to structure my thoughts?' Then answer. The same sequence works for any hard question asked on the spot.",
+   "backfires_when": null,
+   "term": "RCS (Rephrase, Clarify, Structure)",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D5"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "a natural non awkward way and it shows the interviewer you won't blurt out the",
+   "where": "QrmDmQ7ZivM [04:05]"
+  },
+  {
+   "claim": "Prepare for interviews from the job description: have an AI play the hiring manager to list the likely behavioral and situational questions, then draft your answers from your own resume.",
+   "mechanism": "Questions taken from the actual job description match the role far better than generic lists from the internet, and answers built from your real experience in a fixed structure are faster to prepare and easier to remember.",
+   "how": "Prompt: 'You are a seasoned hiring manager with over 20 years of experience responsible for this job posting; based on this JD what are the 10 most common behavioral interview questions...' Repeat with 'situational'. Then for each question have the AI draft a CARL or RCS answer from one specific example in your resume (CARL answers under 260 words), and edit it.",
+   "backfires_when": "The AI is not given the framework; the source says answers come out much worse without it.",
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "on this job description what are the 10 most common behavioral interview",
+   "where": "QrmDmQ7ZivM [05:06]"
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Jeff acts out a situational interview question: 'Imagine an irritated customer demands an impossible request, what would you do?'",
+   "roles": [
+    "Jeff: candidate",
+    "interviewer"
+   ],
+   "what_happened": "Instead of answering right away, Jeff rephrases ('you're asking how I would handle an upset customer who's asking for something we can't realistically provide, correct?'), then asks whether the request is impossible because of company policy, resource limits or something else, and whether similar requests have come up and how they were handled. Then he asks, 'Can I please get one minute to structure my thoughts?' He admits viewers may think he never answered, but argues the answer isn't the point.",
+   "lesson": "For hypothetical questions, how you think counts more than how fast you answer. Rephrasing and clarifying buys thinking time naturally and shows you won't blurt out an answer.",
+   "mistake": "Blurting out the first answer that comes to mind for a scenario you haven't faced.",
+   "better_move": "Rephrase, clarify the constraint and any history, then ask for a minute to structure your answer.",
+   "workplace_analog": null,
+   "principle_refs": [
+    5
+   ],
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "QrmDmQ7ZivM [03:04]"
+  },
+  {
+   "situation": "Jeff, working full-time in tech while running a YouTube channel, found full-calendar time-blocking systems impossible to keep up.",
+   "roles": [
+    "narrator: tech employee with a side channel"
+   ],
+   "what_happened": "Instead of time-blocking many calendars, he blocks time each day only for one chosen 'highlight' task. Because it takes so little effort, he has kept the habit going for three years.",
+   "lesson": "A small planning habit you keep up beats an elaborate system you abandon after a couple of weeks.",
+   "mistake": "Starting a strict full time-blocking habit and giving up after a couple of weeks.",
+   "better_move": "Block time for just one highlight task per day.",
+   "workplace_analog": null,
+   "principle_refs": [
+    0
+   ],
+   "domain": "D12",
+   "situations": [],
+   "where": "cwT7k5oBqBs [00:00]"
+  }
+ ],
+ "phrasings": [
+  {
+   "use_when": "asked a hypothetical or tricky question and you need to confirm it and buy a moment",
+   "line": "to make sure I got it right you're asking how I would handle an upset customer who's asking for something we can't realistically provide correct",
+   "avoid": false,
+   "instead": null,
+   "why": "Restating the question confirms you understood it and gives you thinking time without awkwardness.",
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "QrmDmQ7ZivM [03:04]"
+  },
+  {
+   "use_when": "a scenario question is missing key details about the constraint",
+   "line": "is a request impossible due to company policy resource constraints or some other reason have we faced similar requests before if so how were they handled",
+   "avoid": false,
+   "instead": null,
+   "why": "Asking about the cause of the constraint and what happened before shows judgment and narrows the problem.",
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "QrmDmQ7ZivM [03:04]"
+  },
+  {
+   "use_when": "you need a moment before answering a hard question on the spot",
+   "line": "can I please get one minute to structure my thoughts",
+   "avoid": false,
+   "instead": null,
+   "why": "Interviewers expect smart candidates to need thinking time, and asking for it shows you think before you speak.",
+   "domain": "D11",
+   "situations": [
+    "interview",
+    "presenting"
+   ],
+   "where": "QrmDmQ7ZivM [04:05]"
+  },
+  {
+   "use_when": "declining a meeting invite you think is a waste of your time",
+   "line": "I'm not accepting that meeting because it's a waste of my time",
+   "avoid": true,
+   "instead": "declining this invite as I don't feel my participation in in this discussion is required",
+   "why": "The rewritten version says no without insulting the meeting or the person who organized it.",
+   "domain": "D12",
+   "situations": [
+    "saying-no"
+   ],
+   "where": "cTYRwJSOP8U [07:05]"
+  }
+ ],
+ "notes": ""
+}

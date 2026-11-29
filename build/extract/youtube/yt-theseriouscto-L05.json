@@ -1,0 +1,838 @@
+{
+  "unit": "yt-theseriouscto-L05",
+  "source": {
+    "type": "youtube",
+    "title": "The Serious CTO",
+    "author": "The Serious CTO",
+    "year": 2025
+  },
+  "principles": [
+    {
+      "claim": "Treat burnout as a structural design flaw in your role, not a stamina problem: diagnose and refactor the job instead of grinding harder or just taking a break.",
+      "mechanism": "Exhaustion usually comes from repeated firefighting, constant interruption and unclear ownership; rest does not change the structure that produces it, so it returns.",
+      "how": "Look for 'infinite loops' (the same fires recurring, rework from quick fixes); cut cognitive load by limiting open tasks and batching similar work; check whether your role is defined or you are a dumping ground for every task, crisis and email.",
+      "backfires_when": "The source warns that if the system is designed to fail, no amount of personal effort will save it; some environments reward over-commitment by design.",
+      "term": "burnout code smell",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "deadline-pressure"
+      ],
+      "quote": "a reboot doesn't reset bad architecture if your job has a burnout coat smell you can't just patch it you have to refactor",
+      "where": "t_z-Y8sAI6M [01:01]"
+    },
+    {
+      "claim": "Say no to unsustainable demands early, before you are already broken, rather than absorbing them until you crash.",
+      "mechanism": "Habitual overload normalizes itself: late nights become the baseline and normal hours start to feel lazy, so the later you object the harder it is.",
+      "how": "As soon as a commitment looks unsustainable, raise it ('throw exceptions early'); treat your energy as a rate-limited resource, not an infinite one.",
+      "backfires_when": null,
+      "term": "throw exceptions early / rate limiting",
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "saying-no",
+        "deadline-pressure"
+      ],
+      "quote": "throw exceptions early if something isn't sustainable say no now not when you're already broken",
+      "where": "t_z-Y8sAI6M [04:05]"
+    },
+    {
+      "claim": "Reduce how much the organization depends on you personally by documenting and delegating, so you are not trapped as a single point of failure.",
+      "mechanism": "The more the job relies on you alone, the less you can step back, set boundaries or move on.",
+      "how": "Document what only you know, delegate recurring work, and deliberately decouple yourself from the system.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "reduce dependencies the more your job relies on you the more trapped you are document delegate decouple yourself from the system",
+      "where": "t_z-Y8sAI6M [04:05]"
+    },
+    {
+      "claim": "Filter criticism before acting on it: ask whether the person knows the subject, whether they are trying to help or just venting, and whether the feedback is specific and actionable.",
+      "mechanism": "Not all feedback deserves your limited attention; expertise, intent and specificity separate signal from noise.",
+      "how": "Run three checks: expertise (a senior engineer saying it won't scale vs a random rager), intent (helping vs venting), specificity ('your design is confusing' vs 'this sucks'). Keep what passes; put the rest in a mental spam folder, especially if it contradicts people who know what they're doing.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "receiving-criticism"
+      ],
+      "quote": "does this person know what they're talking about if it's a senior engineer telling you your system won't scale listen if it's some random internet rager yelling about how this is trash maybe not so much",
+      "where": "T-wi2EzL5js [04:02]"
+    },
+    {
+      "claim": "When feedback feels like an attack, pause and let the emotion cool before responding; you usually should not respond right away.",
+      "mechanism": "An instant defensive reaction can reward someone seeking a reaction and lets you sabotage yourself; what sounds harsh in the moment often turns out to be solid advice.",
+      "how": "Count to five or ten, ask yourself whether you are upset because they are wrong or because they might be right, and only then decide whether and how to respond.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "receiving-criticism"
+      ],
+      "quote": "separate emotions from Facts are you upset because they're wrong or because they might be right",
+      "where": "T-wi2EzL5js [05:02]"
+    },
+    {
+      "claim": "Translate badly delivered criticism into what the person actually means instead of fixating on their wording.",
+      "mechanism": "Many people are poor at giving constructive feedback, so the real message is often buried under harsh phrasing; arguing about the words derails the conversation.",
+      "how": "Map the remark to its underlying need: 'this feature is useless' = I don't see how it solves my problem; 'your code is unreadable' = make it clearer or document it; 'no one's going to use this' = the UX may need work.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "receiving-criticism",
+        "design-review"
+      ],
+      "quote": "don't get hung up on their choice of words focus on what they're actually trying to say",
+      "where": "T-wi2EzL5js [06:04]"
+    },
+    {
+      "claim": "Act on feedback by its type: apply valid feedback without ego, ask for an example when it is unclear, and move on when it is wrong.",
+      "mechanism": "Asking for a concrete example converts vague criticism into something usable; fighting battles that don't matter wastes energy.",
+      "how": "Valid -> apply it. Unclear -> 'Can you give me an example?' Wrong -> drop it without arguing.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "receiving-criticism"
+      ],
+      "quote": "apply it no ego just Improvement if it's unclear ask for clarification can you give me an example that's a great way to turn vague criticism into something you can actually use if it's wrong move on",
+      "where": "T-wi2EzL5js [08:05]"
+    },
+    {
+      "claim": "Build tolerance for blunt, direct criticism if you want to rise, because feedback gets harsher the higher you go.",
+      "mechanism": "Senior and C-level forums involve people calling each other out with no sugar-coating; those who cannot take it or cannot admit being wrong stall.",
+      "how": "Practice not taking hits personally: step back, filter out noise, take what's useful, admit when you are wrong.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "receiving-criticism",
+        "exec-update"
+      ],
+      "quote": "sea level meetings they're brutal no sugar coating no handholding just people calling each other out sometimes very harshly if you can't take that kind of direct feedback you won't ever even get close to that level",
+      "where": "T-wi2EzL5js [08:05]"
+    },
+    {
+      "claim": "When pushing back to an executive, bring evidence, numbers and risk rather than a gut feeling.",
+      "mechanism": "Executives decide on numbers, strategy and deadlines; a concern framed as 'we have a bad feeling' is easily overruled even when it is right.",
+      "how": "Before escalating a concern, find something concrete (a failing test, a reproduction, a risk estimate); if you cannot, change the process so the concern can be tested (e.g. test with sanitized production data).",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D7",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "pushback-from-senior",
+        "exec-update",
+        "deadline-pressure"
+      ],
+      "quote": "the last thing the president wants to hear is something based on feelings he deals with numbers strategy deadlines gut instincts not so much",
+      "where": "T-wi2EzL5js [01:01]"
+    },
+    {
+      "claim": "Before building something, ask whether it is worth building at all and what real pain it solves, not just how to build it efficiently.",
+      "mechanism": "Engineers default to the most efficient implementation; business value comes from choosing the right problem, ideally one painful enough that people would pay to fix it.",
+      "how": "Ask: what pain point am I fixing, who feels it, are they in enough pain to pay? Validate with real users (get 10, watch what they do) before writing code; keep the MVP focused on one pain.",
+      "backfires_when": null,
+      "term": "product-minded dev",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "written-proposal",
+        "decision-request"
+      ],
+      "quote": "Most developers think like, \"What's the most efficient way to build this?\" Sounds smart, right? But business thinkers, they ask, \"Is this even worth building?\"",
+      "where": "ZuEghwv5glw [02:03]"
+    },
+    {
+      "claim": "Learn the vocabulary of the business (CAC, LTV, churn, retention, margins, ROI, product-market fit) so you can talk to business people in their terms.",
+      "mechanism": "Business stakeholders do not talk about state management or architecture; without their vocabulary you may be smart but no one understands what you are saying.",
+      "how": "Read startup case studies, listen to business podcasts, shadow your product managers, learn how pricing models work, and frame your work in terms of measurable outcomes.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D8",
+        "D2"
+      ],
+      "situations": [
+        "exec-update",
+        "cross-team-alignment"
+      ],
+      "quote": "Business folks don't talk about state management or clean architecture. They talk about CAC, customer acquisition cost, LTV, lifetime value, churn, retention, margins, moes.",
+      "where": "ZuEghwv5glw [04:03]"
+    },
+    {
+      "claim": "Own outcomes, not just tasks: treat failures in your area (bugs, confused users) as yours to fix rather than someone else's fault.",
+      "mechanism": "Accountability for results is what makes people trust you with larger scope; it signals leadership regardless of title.",
+      "how": "Frame it as: if it fails it's on me, if there's a bug it's my bug, if users are confused it's my communication failure. Develop it by mentoring others, collaborating across teams and owning outcomes.",
+      "backfires_when": null,
+      "term": "ownership",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "incident-postmortem",
+        "cross-team-alignment"
+      ],
+      "quote": "Start mentoring others. Start collaborating across teams. Start owning outcomes, not just tasks.",
+      "where": "ZuEghwv5glw [07:06]"
+    },
+    {
+      "claim": "Invest in communication and leadership, not only raw technical skill, because promotions often go to the person who communicates and moves things.",
+      "mechanism": "Skill gets you in the door; visible communication and the ability to make things move are what decision-makers reward with advancement.",
+      "how": "If someone less skilled got promoted over you, study how they communicate and drive things forward, and build those habits deliberately.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "promo-case"
+      ],
+      "quote": "If you've ever been frustrated watching someone with less skill get the promotion, it's probably because they're better at communication. Leadership and making things move.",
+      "where": "ZuEghwv5glw [07:06]"
+    },
+    {
+      "claim": "Translate technical issues into business impact for stakeholders, and never throw jargon around to look smart.",
+      "mechanism": "Jargon kills the conversation with non-technical stakeholders; translation turns engineering detail into decisions they can act on.",
+      "how": "Restate each technical problem as its effect on users or the business (a null pointer exception becomes 'let's improve the user experience').",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "technical terms to look smarter and just watch the whole conversation die? Yeah, we've all been there. And that's exactly what you can't do.",
+      "where": "VKUpMDKqAdc [01:01]"
+    },
+    {
+      "claim": "Build authority through trust and by lifting others, not by knowing everything; publicly recognize the people who make the wins.",
+      "mechanism": "At senior levels your success rides on others; recognition creates momentum (a 'trampoline effect') and makes you the go-to person.",
+      "how": "When someone, especially a junior, finds the fix or shows initiative, acknowledge their spark visibly, not just the task completed.",
+      "backfires_when": null,
+      "term": "trampoline effect",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback",
+        "team-crisis"
+      ],
+      "quote": "Authorities built on trust. Be the go-to. Not by knowing it all, but by lifting your team higher.",
+      "where": "VKUpMDKqAdc [03:02]"
+    },
+    {
+      "claim": "Make engineering trade-offs explicit, especially speed versus future flexibility, so tech debt is a deliberate choice rather than an accident.",
+      "mechanism": "Unacknowledged trade-offs lead to over-engineering for imagined futures or debt nobody chose; explicit trade-offs let the team and business decide consciously.",
+      "how": "Watch for signs: weeks spent on future flexibility, abstraction layers for just-in-case needs, people afraid to touch an 'elegant' system. Name the trade-off and who chose it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "design-review",
+        "decision-request"
+      ],
+      "quote": "battle you chose or one you stumbled into because no one made the trade-offs explicit?",
+      "where": "AaEeS9JflWI [05:06]"
+    },
+    {
+      "claim": "Pre-review your own work critically (including with a blunt AI reviewer) so code reviews are short and you can defend your choices.",
+      "mechanism": "Catching the obvious issues in one pass avoids review ping-pong and makes you look better; the goal is defendable work, not perfect work.",
+      "how": "Tell AI tools to be blunt and critical, iterate on the findings before submitting, and aim for code that stands up even when you are tired or distracted.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "you can use this GPT to iterate yourself to grade code and when that code review comes it'll be a lot shorter conversation and you'll look a lot better",
+      "where": "OSZzsVWqQCg [04:10]"
+    },
+    {
+      "claim": "Prove your value by building and publishing things that solve real pain points, then documenting and talking about them.",
+      "mechanism": "Visible, shipped proof of value beats a resume; it also generates experience and feedback.",
+      "how": "Find a real pain point, publish the fix, document it like you care, talk about it like it matters; ship even if it is ugly, learn, repeat.",
+      "backfires_when": "Building something nobody needs; the source warns to be careful what you spend time on.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [],
+      "quote": "you solve a real painoint you publish the fix document it like you care and talk about it like it matters because it does you don't need a resume if you're already shown the value",
+      "where": "gL7dmZDEIXo [01:00]"
+    },
+    {
+      "claim": "Lead without a title: when there is a fire, take ownership of fixing it instead of defending yourself or waiting for permission.",
+      "mechanism": "People start to see you as a leader the moment you act like one; titles do not make blame-focused people fix outages faster.",
+      "how": "On an incident call, stop arguing about fault, grab the problem and drive it to resolution; if you inherit someone else's mess as a leader, treat it as yours.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "incident-postmortem",
+        "team-crisis",
+        "being-blamed"
+      ],
+      "quote": "leaders don't wait for permission they don't wait to be promoted they see a fire they grab the hose they own the outcome",
+      "where": "gL7dmZDEIXo [02:03]"
+    },
+    {
+      "claim": "Do not just agree with everyone or just complain: challenge the room, ask the 'dumb' questions, and pair every criticism with a proposed fix.",
+      "mechanism": "Agreeing with everyone signals you are auditioning, not leading; complaints without solutions are noise, while problem-plus-fix gets noticed.",
+      "how": "In meetings, voice disagreement and naive questions; replace 'this sucks' with 'this sucks and here's the fix'.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D2",
+        "D9"
+      ],
+      "situations": [
+        "design-review",
+        "meeting-facilitation"
+      ],
+      "quote": "if you agree with everyone you're not leading you're auditioning for a group hug",
+      "where": "gL7dmZDEIXo [02:03]"
+    },
+    {
+      "claim": "Build a public point of view: identify problems, publish your proposed solutions with proof, and share opinions boldly.",
+      "mechanism": "A visible, opinionated point of view backed by code makes people see you as a leader before you have the title.",
+      "how": "Write on LinkedIn, post on Twitter, record videos; share the code that proves you're right and challenge what others accept blindly.",
+      "backfires_when": "The author notes he has been called arrogant, wrong and a cowboy for it.",
+      "term": "personal brand",
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "networking"
+      ],
+      "quote": "you need a point of view and the guts to share that's why people start to see you as a leader even before you have any title",
+      "where": "gL7dmZDEIXo [04:05]"
+    },
+    {
+      "claim": "Demonstrate the qualities of the role you want before you get it, and choose environments that value builders and results over resumes and titles.",
+      "mechanism": "Nobody trusts you with a role until they've seen you act in it; fast-moving places that value results give room to do so.",
+      "how": "Join early, take ownership, act like the next role now; do the hard thing before someone asks; don't wait to be noticed.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "promo-case",
+        "new-role"
+      ],
+      "quote": "join early take ownership and act like the CTO before you become one",
+      "where": "gL7dmZDEIXo [05:06]"
+    },
+    {
+      "claim": "Do not say 'I'm fine' or let things slide when they are not fine; raise small problems while they are small.",
+      "mechanism": "Ignored small pains (untested code, standards let slide) accumulate like technical debt and resurface as big failures; pretending to be strong hides the signal.",
+      "how": "Say plainly when something is wrong, for yourself and for the team; do not let devs or QA slide on unfinished work thinking it helps them.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [
+        "D10",
+        "D12"
+      ],
+      "situations": [
+        "giving-feedback"
+      ],
+      "quote": "Stop lying to people just to look strong. I did it at work all the time. I let devs slides when things weren't right. I let QA slide when tests weren't done. I thought I was helping.",
+      "where": "FWE2PNai-tU [09:08]"
+    },
+    {
+      "claim": "Much of senior value lies in the work you prevent: killing features, simplifying systems, and saying no at the right time.",
+      "mechanism": "Avoided complexity and unbuilt features never become debt; tools and people who say yes to everything create foundations that crack.",
+      "how": "Keep asking whether something should be built and when it is good enough to ship; be willing to say no to unnecessary architecture or features.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "saying-no",
+        "scope-negotiation"
+      ],
+      "quote": "Every experienced developer has some graveyard of features they killed before they were born. Systems they simplified before they became monsters. And technical debt they avoided just by saying no at the right time.",
+      "where": "tz7NwvDQqGE [04:04]"
+    },
+    {
+      "claim": "Before solving, ask what problem you are actually solving; asking questions is a senior skill, not a sign of weakness.",
+      "mechanism": "Most 'coding problems' are not coding problems; the costly mistake is building a perfect solution to the wrong problem.",
+      "how": "Clarify what success means to the user (e.g. what does 'faster' mean?), ask how often something actually runs, and question your own assumptions before coding.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "design-review"
+      ],
+      "quote": "Most developers thinks questions are a sign of weakness or incompetence Like admitting you don't understand the requirements makes you look stupid But here's what actually makes you look stupid spending three days building a perfect solution to the wrong problem",
+      "where": "vv8dJU-yMZM [00:00]"
+    },
+    {
+      "claim": "Ask better questions, not more: what happens if we don't do this, why does it need to exist, and could we remove it instead of fixing it.",
+      "mechanism": "Questioning existence and necessity can replace weeks of work with a tiny change; teams copy the habit, improving the product.",
+      "how": "Before work starts ask: What am I actually trying to achieve? What could go wrong? How will I know it's working? Also: what happens if we don't implement this; what makes our situation different.",
+      "backfires_when": "Questioning everything into analysis paralysis, interrogating requirements like a criminal investigation, or using questions to show off or corner people.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "design-review",
+        "decision-request"
+      ],
+      "quote": "how smart you are and definitely not to corner people The goal here is to get the real info and get the job done",
+      "where": "vv8dJU-yMZM [07:21]"
+    },
+    {
+      "claim": "Treat inability to answer 'what are we actually trying to achieve?' as a red flag in a request.",
+      "mechanism": "A requester who cannot state the goal instantly usually hasn't thought it through; surfacing this early prevents wasted work.",
+      "how": "Ask the goal question first; if the answer is slow, vague or emotional, dig into the goal before committing to any solution.",
+      "backfires_when": "The author notes people have become emotional when asked this, so it needs care.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D4",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "decision-request"
+      ],
+      "quote": "What am I actually trying to achieve You could be surprised how other people can't answer that question instantly For me that's a red flag True story I've had people become emotional when I ask this one",
+      "where": "vv8dJU-yMZM [05:15]"
+    },
+    {
+      "claim": "When stakeholders request customizations, first explain how the system actually works; the request often dissolves into a better solution.",
+      "mechanism": "Requests are often built on a wrong model of the tool; correcting the model reframes the problem.",
+      "how": "Before scoping a custom request, walk the requester through the actual behavior of the system, then revisit what they need.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D4",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "cross-team-alignment"
+      ],
+      "quote": "when I start to explain how the tool actually works not how it seems to work not only the custom request gets thrown out",
+      "where": "vv8dJU-yMZM [01:04]"
+    },
+    {
+      "claim": "Feeling like an impostor is a normal cost of working at a new level, not evidence that you don't belong.",
+      "mechanism": "Learning at a higher level feels like faking it; recognizing this as normal keeps the anxiety from driving decisions.",
+      "how": "When the 'you don't belong' voice shows up, read it as a signal to stay sharp; remember everyone has scars and many hide it.",
+      "backfires_when": null,
+      "term": "impostor syndrome",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "new-role"
+      ],
+      "quote": "That panic, that voice whispering you don't belong, it's not failure. That's the cost to enter this circus of a career.",
+      "where": "w3DQ8JxzOg4 [00:00]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "The narrator, a CTO, sided with his QA lead who had a bad feeling about a release and had not approved it. The company president stormed into his office with the QA lead and yelled because the release hadn't gone to production.",
+      "roles": [
+        "narrator: CTO",
+        "company president, engineering background",
+        "QA lead"
+      ],
+      "what_happened": "The CTO said QA had a bad feeling and he backed them; the president, who decides on numbers and deadlines, ordered the push. It caused a multi-hour customer-specific outage because the bug only appeared with real customer data. Afterwards they agreed to test with sanitized customer data, and the president granted the QA lead absolute veto authority over releases.",
+      "lesson": "A concern framed as a feeling loses to an executive deadline; turning the lesson into process (realistic test data, explicit veto authority) made everyone better.",
+      "mistake": "Escalating a release concern to an executive based only on a gut feeling with no evidence.",
+      "better_move": "Find concrete evidence or a test that could expose the risk, and push for explicit authority for QA to block releases.",
+      "workplace_analog": null,
+      "principle_refs": [
+        8,
+        3
+      ],
+      "domain": "D7",
+      "situations": [
+        "pushback-from-senior",
+        "incident-postmortem",
+        "deadline-pressure"
+      ],
+      "where": "T-wi2EzL5js [00:00]"
+    },
+    {
+      "situation": "During a production outage conference call, developers focused on whose fault it was rather than fixing it.",
+      "roles": [
+        "narrator: tech leader",
+        "developers on the call"
+      ],
+      "what_happened": "One developer kept pasting log lines into chat to prove his innocence like it was a courtroom. The outage dragged on while people defended themselves.",
+      "lesson": "Leaders grab the hose and own the outcome instead of litigating blame; titles would not have changed the behavior.",
+      "mistake": "Spending incident time proving innocence.",
+      "better_move": "Take ownership of resolving the outage and leave blame for later, if at all.",
+      "workplace_analog": null,
+      "principle_refs": [
+        18
+      ],
+      "domain": "D8",
+      "situations": [
+        "incident-postmortem",
+        "being-blamed",
+        "team-crisis"
+      ],
+      "where": "gL7dmZDEIXo [01:00]"
+    },
+    {
+      "situation": "When Azure containers launched, the narrator's logging library did not work with them.",
+      "roles": [
+        "narrator: developer/CTO"
+      ],
+      "what_happened": "He wrote his own and published it on NuGet; it reached almost a million downloads, and he followed with integrations for AWS, Zendesk and others.",
+      "lesson": "Solving a real pain point, publishing it, and documenting it proves value better than a resume.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        17
+      ],
+      "domain": "D9",
+      "situations": [],
+      "where": "gL7dmZDEIXo [01:00]"
+    },
+    {
+      "situation": "During a late deployment, a major bug stalled the whole team and tension was high.",
+      "roles": [
+        "junior developer",
+        "CTO"
+      ],
+      "what_happened": "A junior developer found the issue, a missing semicolon in a regex string. The CTO recognized the junior's spark, not just the fixed task.",
+      "lesson": "Recognition creates momentum; at senior levels success rides on others' shoulders.",
+      "mistake": null,
+      "better_move": "Publicly recognize the person and the initiative behind a fix.",
+      "workplace_analog": null,
+      "principle_refs": [
+        14
+      ],
+      "domain": "D10",
+      "situations": [
+        "team-crisis",
+        "giving-feedback"
+      ],
+      "where": "VKUpMDKqAdc [03:02]"
+    },
+    {
+      "situation": "A leader rolled out a new process expecting it to help everyone.",
+      "roles": [
+        "narrator: leader",
+        "team"
+      ],
+      "what_happened": "Everyone hated it because it buried important emails under a flood of noise.",
+      "lesson": "Processes need to be adaptable; well-meant process can create noise that hides signal.",
+      "mistake": "Rolling out a process without checking its effect on people's signal-to-noise.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [],
+      "domain": "D10",
+      "situations": [],
+      "where": "VKUpMDKqAdc [04:04]"
+    },
+    {
+      "situation": "A startup architected its product for future flexibility while competitors shipped for the present.",
+      "roles": [
+        "startup engineering team",
+        "competitors"
+      ],
+      "what_happened": "By the time they launched it was too late: perfect architecture, zero users. The startup died.",
+      "lesson": "Over-engineering for the future without explicit trade-offs can cost the business.",
+      "mistake": "Choosing perfection now over speed without making the trade-off explicit.",
+      "better_move": "Ship for present needs and consciously choose which debt to take.",
+      "workplace_analog": null,
+      "principle_refs": [
+        15
+      ],
+      "domain": "D8",
+      "situations": [
+        "decision-request"
+      ],
+      "where": "AaEeS9JflWI [04:06]"
+    },
+    {
+      "situation": "A developer spent two weeks optimizing a database query.",
+      "roles": [
+        "developer",
+        "narrator: observer"
+      ],
+      "what_happened": "The work was beautiful but the query ran once per day, so it was pointless.",
+      "lesson": "One question, 'how often does this actually run?', would have saved two weeks.",
+      "mistake": "Optimizing without asking about real usage.",
+      "better_move": "Ask about frequency and impact before investing effort.",
+      "workplace_analog": null,
+      "principle_refs": [
+        24
+      ],
+      "domain": "D8",
+      "situations": [
+        "scope-negotiation"
+      ],
+      "where": "vv8dJU-yMZM [00:00]"
+    },
+    {
+      "situation": "A feature needed fixing and would have taken significant development time.",
+      "roles": [
+        "narrator: CTO"
+      ],
+      "what_happened": "He asked, 'What if we just removed this button instead of fixing it?' Nobody actually used the feature; people only assumed users did because it was there. It saved the company months of development.",
+      "lesson": "Questioning whether something needs to exist can be the most valuable move.",
+      "mistake": null,
+      "better_move": "Ask whether the thing is used before fixing it.",
+      "workplace_analog": null,
+      "principle_refs": [
+        25,
+        23
+      ],
+      "domain": "D8",
+      "situations": [
+        "scope-negotiation",
+        "decision-request"
+      ],
+      "where": "vv8dJU-yMZM [04:10]"
+    },
+    {
+      "situation": "For years the narrator, a long-time CTO later moved to CIO, absorbed constant fire drills, shifting requirements and estimates cut short, until burnout, stress and depression set in.",
+      "roles": [
+        "narrator: CTO/CIO",
+        "boss (friend and 'executioner')",
+        "dev teams"
+      ],
+      "what_happened": "He would estimate 5 days, be told he had 4, grind 50 hours, then learn of a simpler solution based on information nobody had shared. He stopped planning to avoid disappointment. After being moved to CIO he was seen as a dinosaur by dev teams; the team that built a new product later all left and nobody knew the code. A motorcycle crash and 12 days in hospital forced a reset, and he pivoted to mentoring.",
+      "lesson": "Recognize when your engine is overheating before a crash forces the issue; don't hide pain to look strong.",
+      "mistake": "Pushing through exhaustion and pretending to be fine for years.",
+      "better_move": "Name the problems early and refactor the role or pivot deliberately.",
+      "workplace_analog": null,
+      "principle_refs": [
+        0,
+        22
+      ],
+      "domain": "D12",
+      "situations": [
+        "deadline-pressure"
+      ],
+      "where": "FWE2PNai-tU [03:02]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "Feedback is vague or unclear and you want to make it usable",
+      "line": "Can you give me an example?",
+      "avoid": false,
+      "instead": null,
+      "why": "Turns vague criticism into something concrete you can act on.",
+      "domain": "D3",
+      "situations": [
+        "receiving-criticism"
+      ],
+      "where": "T-wi2EzL5js [08:05]"
+    },
+    {
+      "use_when": "A harsh criticism has made you defensive and you need to check yourself",
+      "line": "Am I upset because they're wrong, or because they might be right?",
+      "avoid": false,
+      "instead": null,
+      "why": "Separates emotion from facts before you respond.",
+      "domain": "D12",
+      "situations": [
+        "receiving-criticism"
+      ],
+      "where": "T-wi2EzL5js [05:02]"
+    },
+    {
+      "use_when": "Pointing out a problem in a meeting or review",
+      "line": "This sucks and here's the fix.",
+      "avoid": false,
+      "instead": null,
+      "why": "Pairing criticism with a solution is how you stand out as a leader rather than a complainer.",
+      "domain": "D8",
+      "situations": [
+        "design-review",
+        "meeting-facilitation"
+      ],
+      "where": "gL7dmZDEIXo [02:03]"
+    },
+    {
+      "use_when": "Pointing out a problem without a proposal",
+      "line": "This sucks.",
+      "avoid": true,
+      "instead": "This sucks and here's the fix.",
+      "why": "Complaints without solutions don't show leadership.",
+      "domain": "D8",
+      "situations": [
+        "design-review"
+      ],
+      "where": "gL7dmZDEIXo [02:03]"
+    },
+    {
+      "use_when": "Evaluating a product or feature idea",
+      "line": "Is this even worth building? What pain point am I actually fixing? Who's feeling this pain? Are they in enough pain to pay to fix it?",
+      "avoid": false,
+      "instead": null,
+      "why": "Shifts the conversation from how to build to whether and why.",
+      "domain": "D8",
+      "situations": [
+        "written-proposal",
+        "decision-request"
+      ],
+      "where": "ZuEghwv5glw [03:03]"
+    },
+    {
+      "use_when": "Starting any task or reviewing a request before committing",
+      "line": "What am I actually trying to achieve? What could go wrong? How will I know if it's working?",
+      "avoid": false,
+      "instead": null,
+      "why": "Clarifies the goal, surfaces risks, and defines done (which doubles as a test case).",
+      "domain": "D8",
+      "situations": [
+        "scope-negotiation",
+        "design-review"
+      ],
+      "where": "vv8dJU-yMZM [05:15]"
+    },
+    {
+      "use_when": "A team is about to invest in fixing or improving a feature",
+      "line": "What if we just removed this button instead of fixing it?",
+      "avoid": false,
+      "instead": null,
+      "why": "Challenges whether the feature needs to exist at all; can save months.",
+      "domain": "D8",
+      "situations": [
+        "scope-negotiation"
+      ],
+      "where": "vv8dJU-yMZM [04:10]"
+    },
+    {
+      "use_when": "Someone asks for something 'faster' or 'better' without specifics",
+      "line": "What does faster actually mean to the user?",
+      "avoid": false,
+      "instead": null,
+      "why": "Reframes a vague requirement around the actual user experience instead of the obvious technical fix.",
+      "domain": "D8",
+      "situations": [
+        "scope-negotiation"
+      ],
+      "where": "vv8dJU-yMZM [02:05]"
+    },
+    {
+      "use_when": "Deciding whether to build or implement something",
+      "line": "What happens if I don't implement this?",
+      "avoid": false,
+      "instead": null,
+      "why": "Better than asking how to implement it; exposes whether the work is needed.",
+      "domain": "D8",
+      "situations": [
+        "scope-negotiation",
+        "saying-no"
+      ],
+      "where": "vv8dJU-yMZM [04:10]"
+    },
+    {
+      "use_when": "Stuck on a problem or debugging",
+      "line": "What if this isn't actually broken?",
+      "avoid": false,
+      "instead": "Instead of: How do I fix this?",
+      "why": "Checks whether you are solving the right problem before going deeper.",
+      "domain": "D8",
+      "situations": [],
+      "where": "vv8dJU-yMZM [07:21]"
+    },
+    {
+      "use_when": "Someone asks how you are doing when something is actually wrong",
+      "line": "I'm fine.",
+      "avoid": true,
+      "instead": "Say what is actually wrong.",
+      "why": "Hiding small problems to look strong lets them grow into big ones.",
+      "domain": "D12",
+      "situations": [],
+      "where": "FWE2PNai-tU [09:08]"
+    }
+  ],
+  "notes": ""
+}

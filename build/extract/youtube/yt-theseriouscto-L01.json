@@ -1,0 +1,646 @@
+{
+  "unit": "yt-theseriouscto-L01",
+  "source": {
+    "type": "youtube",
+    "title": "The Serious CTO",
+    "author": "Carrell (The Serious CTO)",
+    "year": 2024
+  },
+  "principles": [
+    {
+      "claim": "Schedule a needed meeting immediately for the earliest realistic slot (with a small buffer), instead of waiting until prerequisite work is finished.",
+      "mechanism": "Calendars fill up, so waiting to book adds the calendar lead time on top of the task time; booking now overlaps the two and also removes the risk of forgetting to book after an interruption.",
+      "how": "Look at attendees' calendars now, pick the first slot that leaves about one business day of margin after the prep work, and send the invite. If the day before you are clearly not ready, flag it and agree to move the meeting a couple of days.",
+      "backfires_when": "Padding too generously defeats the purpose; the source warns against a week of margin on a three-day task.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "meeting-facilitation",
+        "deadline-pressure"
+      ],
+      "quote": "meetings should always be scheduled immediately don't wait it's a task it takes what 15 seconds with today's technology",
+      "where": "SEjRBRtDu-c [04:02]"
+    },
+    {
+      "claim": "Judge your contribution by whether your work ends up in the customer's hands, not by volume of code, features touched, or looking busy.",
+      "mechanism": "Customers pay the company for solved problems, and the company pays you out of that; work that never reaches the customer is overhead in the eyes of the business.",
+      "how": "When describing or choosing work, trace it to something the customer uses or pays for; a failed feature is acceptable only if the organization learns something from it.",
+      "backfires_when": null,
+      "term": "overhead",
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "promo-case"
+      ],
+      "quote": "as a developer the only time that you create value for the organization that pays you is when what you do ends up in the customer's hands",
+      "where": "2vTXk3xyoQ8 [05:07]"
+    },
+    {
+      "claim": "Agree explicitly with the team on what 'done' means (code complete, tested, QA signed off, packaged, deployed, client notified) before anyone uses the word.",
+      "mechanism": "Each role silently means a different stage by 'done'; when that word leaks to someone who assumes 'in production', they make promises to clients that cannot be kept.",
+      "how": "In the project kickoff, list the stages from code written to client notified and agree which one counts as done; then hold people to that vocabulary, especially when they talk to people outside the team.",
+      "backfires_when": null,
+      "term": "definition of done",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "exec-update"
+      ],
+      "quote": "you haven't agreed on a clear language you haven't agreed on what does the word done means",
+      "where": "whC4Vjn7uUw [03:05]"
+    },
+    {
+      "claim": "Run one kickoff meeting per project with every role that touches delivery in the room (PM or client rep, dev, QA, DevOps) and set expectations together rather than issuing orders.",
+      "mechanism": "Getting everyone in one room surfaces disagreements while they can be resolved, and people commit to timelines they helped set; 'seagull' directives get ignored or misunderstood.",
+      "how": "Steps: make sure an agreed spec exists; schedule the kickoff with all delivery roles; discuss what needs doing, when it can be done and who does it; then get short daily updates to track progress as distractions hit.",
+      "backfires_when": "Done as a bully or 'seagull manager' who tells people what to do and disappears.",
+      "term": "project kickoff meeting / morning ritual",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "meeting-facilitation"
+      ],
+      "quote": "you don't want to be going around like a bully or a seagull manager and just telling people what to do and then disappearing you need to sit down with these folks and really understand discuss what needs to be done",
+      "where": "whC4Vjn7uUw [05:05]"
+    },
+    {
+      "claim": "Hitting a date you committed to does not give you room to absorb new features; push back on scope creep instead of silently trading away quality.",
+      "mechanism": "Stakeholders read your confidence as spare capacity; if you never say no, feature creep forces hidden cuts (usually testing) and the resulting failure is blamed on you, not on the creep.",
+      "how": "When changes arrive after a date is fixed, give explicit feedback that the date is the priority and new items push it or displace others; say no rather than absorbing them.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "saying-no",
+        "deadline-pressure"
+      ],
+      "quote": "because you're confident about making a date doesn't instantly mean that you'll have wiggle room and can start adding more people need to understand that and you need to provide feedback accordingly",
+      "where": "iE3qnbU9_BM [03:02]"
+    },
+    {
+      "claim": "Do not cut testing to make a date; an under-tested release only looks on time.",
+      "mechanism": "Skipping verification moves the failure to the most visible moment, and blaming circumstances afterwards does not restore credibility.",
+      "how": "Protect testing time in the plan; if something must give, negotiate scope or date openly instead.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "deadline-pressure",
+        "scope-negotiation"
+      ],
+      "quote": "cutting testing because you need to make a date is not a recipe for Success an insufficiently tested product may look like it makes a date but that's only an illusion",
+      "where": "iE3qnbU9_BM [03:02]"
+    },
+    {
+      "claim": "When pressed for a quick fix, question the urgency and offer alternatives or workarounds that buy time for a proper fix done once.",
+      "mechanism": "Most requests framed as emergencies are not; as the expert you can buy time, and a solution done once avoids paying twice.",
+      "how": "Ask whether it truly is an emergency, propose a workaround for the customer, and use the time gained to ship the real fix in one pass.",
+      "backfires_when": "In a genuine outage, restoring service comes first; then revisit the fix.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "pushback-from-senior",
+        "saying-no",
+        "deadline-pressure"
+      ],
+      "quote": "amazingly not everything is an emergency as the expert it's up to you to push back as much as possible and avoid creating a solution that needs to be implemented twice",
+      "where": "Ko4PLxbqBCY [07:08]"
+    },
+    {
+      "claim": "After shipping a quick fix, go back and turn it into a proper fix, and be willing to delay new features to pay down debt before it compounds.",
+      "mechanism": "Each hack accrues interest like credit card debt; left alone, simple changes grow to take weeks and new feature work stalls.",
+      "how": "Once the customer is unblocked, schedule the replacement fix; argue for slipping features when debt-driven issues start to accumulate.",
+      "backfires_when": null,
+      "term": "technical debt",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D4"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "deadline-pressure"
+      ],
+      "quote": "been known to support the delay of new features to resolve debt based issues so they don't get out of control",
+      "where": "Ko4PLxbqBCY [07:08]"
+    },
+    {
+      "claim": "With risk or compliance reviewers, never claim zero risk; name the realistic risks and your simple plan for each.",
+      "mechanism": "Experienced risk people see 'no risk' as a lie and discount everything after it; transparency with a plan marks you as seasoned.",
+      "how": "List likely risks (e.g. denial of service, data breach) and the concrete response for each, even a simple one like cutting off access or who to contact; follow identify, assess, mitigate, monitor and review.",
+      "backfires_when": null,
+      "term": "risk management",
+      "evidence": "first-hand",
+      "domain": "D2",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "exec-update",
+        "design-review"
+      ],
+      "quote": "if you're transparent with risks folks in risk management will understand that you are more seasoned person and not an ostrich or a clown wasting their time",
+      "where": "l3YF2hexVMk [03:02]"
+    },
+    {
+      "claim": "Have your system's limits (max users, transactions, load) ready before talking to enterprise customers.",
+      "mechanism": "Enterprise buyers always ask; not knowing signals a prototype and gets noted as a risk against you.",
+      "how": "Run boundary/load tests in advance and keep the numbers at hand for customer and risk conversations.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "exec-update"
+      ],
+      "quote": "someone on the customer side will always ask what those numbers are. So, make sure you have them ready. If you don't have them ready, then the risk management person will scribble a couple of notes there.",
+      "where": "TekK-RIBPAU [05:04]"
+    },
+    {
+      "claim": "When your priorities are unclear, ask your manager to rank them; clarifying priorities is one of their core jobs.",
+      "mechanism": "Without explicit ranking everything becomes urgent, which drives stress, rushed quality, decision paralysis and missed deadlines.",
+      "how": "Sort tasks by urgency and importance; where unsure, take the list to your manager and ask them to revise the order.",
+      "backfires_when": "Some managers answer 'everything' (the source notes this happens).",
+      "term": "Eisenhower Matrix",
+      "evidence": "assertion",
+      "domain": "D7",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "1on1-manager",
+        "deadline-pressure"
+      ],
+      "quote": "you're not sure ask your manager this is essentially one of their core purposes and anytime you aren't clear they should drop everything and revise your priorities when needed",
+      "where": "DyxnUppG2aM [04:02]"
+    },
+    {
+      "claim": "Filter tasks by whether they directly advance your stated goals; a task that doesn't is probably not a priority.",
+      "mechanism": "Explicit objectives give a test for every request, and this filtering matters more the higher you go.",
+      "how": "Make sure you know the goals for your work, then check each task against them before committing time.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "if a task does not directly contribute to one of your objectives it is probably not a priority this will become more and more fundamental As you move up in an organization",
+      "where": "DyxnUppG2aM [04:02]"
+    },
+    {
+      "claim": "Only agree to a deadline after accounting for your existing day-to-day load.",
+      "mechanism": "Deadlines quoted as if you had nothing else to do are unrealistic and get missed.",
+      "how": "Before saying yes to a date, add your routine work and current commitments to the estimate.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D4",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "deadline-pressure",
+        "scope-negotiation"
+      ],
+      "quote": "a realistic deadlines mean you believe this can be accomplished within the time allocated under the current load don't ever forget your day-to-day tasks when you consider and agree to a deadline",
+      "where": "DyxnUppG2aM [05:03]"
+    },
+    {
+      "claim": "Keep stakeholders updated regularly so priorities and expectations stay aligned; don't leave people in a vacuum.",
+      "mechanism": "Regular updates and discussion surface priority shifts early; silence breeds misalignment and pressure.",
+      "how": "Maintain open channels with your team and stakeholders and give updates at a regular cadence.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "cross-team-alignment"
+      ],
+      "quote": "and discussions will occur which in turn will help align priorities and expectations the opposite of this is to keep people in a vacuum",
+      "where": "DyxnUppG2aM [06:04]"
+    },
+    {
+      "claim": "Protect focus time actively and make people respect it.",
+      "mechanism": "Multitasking lowers quality and lengthens timelines; finishing one thing before switching gets the next started sooner.",
+      "how": "Close the door, block your calendar, set chat to busy, and when someone walks up ask whether it is an emergency.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "if you have a door close it you can also block your calendar make yourself busy in the office chat if someone physically comes to you ask them if this is an emergency make people respect your focus",
+      "where": "DyxnUppG2aM [06:04]"
+    },
+    {
+      "claim": "Say no to requests that don't advance your current priorities or exceed your capacity; question them and look for alternatives.",
+      "mechanism": "Every yes invites more requests; a request doesn't mean it must be done, done by you, or done now.",
+      "how": "Push back, ask questions, and propose alternatives, especially when the request doesn't serve current priorities or is beyond capacity.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [
+        "D4"
+      ],
+      "situations": [
+        "saying-no",
+        "scope-negotiation"
+      ],
+      "quote": "just because someone asks you to do something doesn't necessarily mean it needs to get done and especially not necessarily by you most likely not right now push back question see if there's Alternatives",
+      "where": "DyxnUppG2aM [07:05]"
+    },
+    {
+      "claim": "When you have a team, delegate by skill and workload and don't be shy about keeping people busy, so you can focus on strategic work.",
+      "mechanism": "Holding work yourself keeps you stuck as a firefighter instead of doing long-term planning.",
+      "how": "Assign tasks matching each person's skills and load; free your own time for strategic work.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [],
+      "quote": "from my experience don't be shy about loading up your team members it's perfectly okay for them to be busy easy because you can focus on strategic things",
+      "where": "DyxnUppG2aM [05:03]"
+    },
+    {
+      "claim": "Write down knowledge you keep repeating (onboarding, where code lives, how to build, deploy and maintain) instead of being a walking FAQ.",
+      "mechanism": "Repeated questions, knowledge silos and 3 a.m. calls are symptoms of missing docs; a document scales where one-on-one coaching does not.",
+      "how": "Watch for signals: repeated questions, slow onboarding, only some people know things, repeated mistakes, team churn. Before hiring several people, document the basics rather than coaching each one; handle exceptions in person.",
+      "backfires_when": "Teams under about five people often don't need it; docs cost developer time and go stale where things change fast.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "new-role",
+        "hiring"
+      ],
+      "quote": "you need to reduce the pressure on existing team members and avoid turning them into full-time coaches or teachers or walking FAQs",
+      "where": "zQwdt6YQVnA [02:02]"
+    },
+    {
+      "claim": "Answer documentation questions by fixing the document, not by replying to the person.",
+      "mechanism": "If people must ask where things are or what the doc means, the doc has failed; updating it means the next reader doesn't ask, so docs grow from real need.",
+      "how": "Let readers comment in the doc; review comments daily, edit the doc to answer, and mark the comment complete; repeat if still unclear, and only then call a meeting.",
+      "backfires_when": "Organically grown docs get harder to keep organized.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "written-proposal"
+      ],
+      "quote": "they should not answer the question has a reply to the comment they should modify the documentation and mark the comment has completed",
+      "where": "zQwdt6YQVnA [07:05]"
+    },
+    {
+      "claim": "Code reviews only work on top of a feedback culture where people can speak without fear and assume good faith.",
+      "mechanism": "Reviews are structured feedback; if opinions aren't valued or feedback feels like criticism, reviews feel alien and become unproductive.",
+      "how": "Build trust that feedback is in good faith and that both reviewer and author can be wrong; keep comments on the code, not the coder; leave ego at the door.",
+      "backfires_when": "Feedback that doesn't help someone improve is not constructive and has no place.",
+      "term": "feedback culture",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "giving-feedback",
+        "receiving-criticism",
+        "design-review"
+      ],
+      "quote": "feedback culture means that team members can say anything without fear otherwise you don't have a feedback culture",
+      "where": "b-fCAq1b89c [03:03]"
+    },
+    {
+      "claim": "Give every review a clear objective (bugs, standards, architecture, performance) so reviewers don't go hunting for faults.",
+      "mechanism": "Without a goal everyone looks for what they think matters, and digging long enough always finds a 'skeleton', which frustrates authors.",
+      "how": "State what the review is for when you request it; skip reviews for trivial changes; in outages, ship the fix first and review after.",
+      "backfires_when": "Overreliance on reviews makes authors complacent about checking their own work.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "design-review",
+        "giving-feedback"
+      ],
+      "quote": "it's important to know whether the review is for bug detection coding standards architectural decisions or performance improvements",
+      "where": "b-fCAq1b89c [05:04]"
+    },
+    {
+      "claim": "Assign new or junior developers a coach who gates their review requests, and include juniors and mid-levels as reviewers.",
+      "mechanism": "Juniors otherwise use reviews as a way to be told what to do after minimal effort; involving them as reviewers signals their feedback is wanted and grows them.",
+      "how": "A new developer can't request a review until their coach has checked readiness; let mid-levels review and juniors observe at first, then participate.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "giving-feedback",
+        "new-role"
+      ],
+      "quote": "what better way to send a message to Junior resources that you want their feedback than to include them in Ren reviews",
+      "where": "b-fCAq1b89c [09:05]"
+    },
+    {
+      "claim": "Don't try to keep up with all new technology alone; timebox self-improvement and split learning with a peer group.",
+      "mechanism": "Learning everything is impossible and leads to burnout or shallow knowledge; a group with diverse skills divides the field and shares what to learn next.",
+      "how": "Set aside fixed learning time (no less, no more), join or form a community that meets regularly to exchange knowledge, and focus on your core skills.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "networking"
+      ],
+      "quote": "you should set time aside to improve yourself and use that time only no less no more why don't you join us and we can divide and conquer",
+      "where": "FqHRUvRWrDw [04:00]"
+    },
+    {
+      "claim": "Before changing a system you don't understand, first build understanding with small steps and safety nets rather than quick blind changes.",
+      "mechanism": "Blind changes in unfamiliar territory cause a fix-break loop; small verified steps never lose ground and accumulate understanding.",
+      "how": "Pick a small piece, understand and annotate it, add checks for expected results, fix, commit, repeat; patterns emerge as you go.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "new-role"
+      ],
+      "quote": "you cannot improve what you don't understand also does it work in the first place write some tests and make sure they pass",
+      "where": "71eid9kclbY [02:02]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "The CTO asks someone to schedule a meeting; no invite arrives for a day or more because the person was waiting to finish a three-day prerequisite task first.",
+      "roles": [
+        "narrator: CTO/executive",
+        "team member, often junior"
+      ],
+      "what_happened": "Waiting meant the task (3 days) plus the calendar lead time (3 days) stacked, pushing the meeting to the following week. Booking immediately four days out would have held it two days earlier and removed the risk of forgetting.",
+      "lesson": "Book meetings now for the earliest slot with a small buffer; reschedule if you truly won't be ready.",
+      "mistake": "Waiting until prerequisites are complete before sending the invite.",
+      "better_move": "Send the invite immediately for the first slot with ~one day margin; flag the day before if not ready.",
+      "workplace_analog": null,
+      "principle_refs": [
+        0
+      ],
+      "domain": "D8",
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "where": "SEjRBRtDu-c [01:02]"
+    },
+    {
+      "situation": "A developer says project 123 is 'done', but it isn't in production, the client hasn't seen it, and parts are incomplete.",
+      "roles": [
+        "developer",
+        "manager asking",
+        "colleague unaware of the pattern",
+        "client"
+      ],
+      "what_happened": "Someone who didn't know the dev's private meaning of 'done' heard 'we're done' and told the client it was done. It wasn't, leaving an angry client.",
+      "lesson": "Agree on a shared definition of done and use it carefully, especially with people who relay to clients.",
+      "mistake": "Saying 'done' when meaning code complete.",
+      "better_move": "Agree at kickoff which stage counts as done and report status against those stages.",
+      "workplace_analog": null,
+      "principle_refs": [
+        2,
+        3
+      ],
+      "domain": "D5",
+      "situations": [
+        "cross-team-alignment",
+        "exec-update"
+      ],
+      "where": "whC4Vjn7uUw [01:01]"
+    },
+    {
+      "situation": "A confident developer gave marketing and leadership a firm demo date for a hyped launch; feature creep grew during the project.",
+      "roles": [
+        "narrator: lead developer and presenter",
+        "marketing and higher-ups",
+        "investors/testers"
+      ],
+      "what_happened": "To make the date, the team cut testing and reallocated people to unplanned features. The app blue-screened mid-demo before live and virtual audiences, spawning memes; blaming feature creep 'falls on deaf ears' and some backers pulled out. After rigorous testing with peers, the relaunch worked.",
+      "lesson": "Say no to creep once a date is set and never trade away testing; you own the outcome regardless of why.",
+      "mistake": "Absorbing feature creep silently and cutting testing.",
+      "better_move": "Put your foot down: date first, push back on added features, keep testing time.",
+      "workplace_analog": null,
+      "principle_refs": [
+        4,
+        5
+      ],
+      "domain": "D4",
+      "situations": [
+        "scope-negotiation",
+        "saying-no",
+        "presenting"
+      ],
+      "where": "iE3qnbU9_BM [01:01]"
+    },
+    {
+      "situation": "Years ago the CTO was on a call with a senior technical person from a well-known global client, walking them through their cloud instance and answering security questions.",
+      "roles": [
+        "narrator: CTO",
+        "client: senior technical person"
+      ],
+      "what_happened": "The client hit a bare HTTP 500 with no code or context and asked what caused it. The CTO couldn't answer; it turned out to be a benign unvalidated field.",
+      "lesson": "Gaps in your system's diagnosability become embarrassing credibility moments in front of customers; invest in being able to answer 'what happened?'.",
+      "mistake": "No descriptive error reporting, so no answer on a high-stakes call.",
+      "better_move": "Descriptive, logged errors that let you explain the cause on the spot.",
+      "workplace_analog": null,
+      "principle_refs": [
+        9
+      ],
+      "domain": "D5",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "xqq0iZGHnkk [00:00]"
+    },
+    {
+      "situation": "A developer is handed an undocumented legacy component no current employee understands, with higher-ups confident they'll fix it.",
+      "roles": [
+        "developer",
+        "supervisor",
+        "mentor"
+      ],
+      "what_happened": "Day one of quick guesses and refactoring tools broke everything. A mentor replied: 'you cannot improve what you don't understand... write some tests.' Small understand-annotate-test-fix steps then made steady progress and the project finished, fixing unknown bugs too.",
+      "lesson": "In unfamiliar territory, slow verified steps beat fast blind changes; asking a mentor even outside their domain can unlock the approach.",
+      "mistake": "Taking shortcuts based on surface assumptions (method names).",
+      "better_move": "Understand piece by piece with safety checks before changing.",
+      "workplace_analog": null,
+      "principle_refs": [
+        23
+      ],
+      "domain": "D8",
+      "situations": [
+        "new-role"
+      ],
+      "where": "71eid9kclbY [01:02]"
+    },
+    {
+      "situation": "A developer overwhelmed at a tech conference, unsure how to keep up with every new technology.",
+      "roles": [
+        "developer",
+        "stranger from a peer group"
+      ],
+      "what_happened": "A stranger said: 'well you can't that's just not possible' and invited them to join their team for a hackathon. The diverse team won a special mention while lone wolves completed only some objectives; the developer joined the group to meet regularly.",
+      "lesson": "A peer community that divides learning beats trying to know everything alone.",
+      "mistake": "Trying to learn everything solo.",
+      "better_move": "Timebox learning and join a group to divide and conquer.",
+      "workplace_analog": null,
+      "principle_refs": [
+        22
+      ],
+      "domain": "D12",
+      "situations": [
+        "networking"
+      ],
+      "where": "FqHRUvRWrDw [04:00]"
+    },
+    {
+      "situation": "The CTO admits his own failure mode when overloaded.",
+      "roles": [
+        "narrator: CTO",
+        "his manager"
+      ],
+      "what_happened": "Under constant urgency he would skip or forget to read emails for days until a deadline rolled past and his manager had to catch it.",
+      "lesson": "Without prioritization, communication breaks down and deadlines slip.",
+      "mistake": "Letting everything be urgent so important messages get missed.",
+      "better_move": "Prioritize and keep communication channels reviewed regularly.",
+      "workplace_analog": null,
+      "principle_refs": [
+        10,
+        13
+      ],
+      "domain": "D12",
+      "situations": [
+        "deadline-pressure"
+      ],
+      "where": "DyxnUppG2aM [03:01]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "Someone says they can't schedule the meeting yet because the date is uncertain",
+      "line": "schedule the meeting if let's say the day previous to the meeting you're far from done you're confident there's no way you can do this come to me let me know and will agree to reschedule",
+      "avoid": false,
+      "instead": null,
+      "why": "Removes the excuse for delay while giving a safe exit.",
+      "domain": "D8",
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "where": "SEjRBRtDu-c [04:02]"
+    },
+    {
+      "use_when": "Reporting status on a project that is code complete but not shipped",
+      "line": "i'm done",
+      "avoid": true,
+      "instead": "State the exact stage reached (coded, tested, QA signed off, packaged, deployed, client notified).",
+      "why": "'Done' gets relayed to clients as shipped.",
+      "domain": "D5",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "whC4Vjn7uUw [01:01]"
+    },
+    {
+      "use_when": "A risk or compliance reviewer asks about risks in your system",
+      "line": "there's absolutely zero risk",
+      "avoid": true,
+      "instead": "Share the realistic risks and your mitigation plan for each.",
+      "why": "Experienced risk people see it as a lie.",
+      "domain": "D2",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "l3YF2hexVMk [02:01]"
+    },
+    {
+      "use_when": "Someone walks up and interrupts your focus time",
+      "line": "ask them if this is an emergency",
+      "avoid": false,
+      "instead": null,
+      "why": "Makes the interrupter weigh urgency and trains people to respect focus.",
+      "domain": "D12",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "DyxnUppG2aM [06:04]"
+    },
+    {
+      "use_when": "Under pressure to rush a fix: phrases that signal you're about to take on debt",
+      "line": "can we patch it up just for now do whatever it takes to get it done by the deadline let's just make it work for the launch we'll sort out the details later",
+      "avoid": true,
+      "instead": "Question whether it's really an emergency and offer a workaround that buys time for a proper fix.",
+      "why": "These framings create recurring quick fixes that compound into debt.",
+      "domain": "D3",
+      "situations": [
+        "deadline-pressure",
+        "pushback-from-senior"
+      ],
+      "where": "Ko4PLxbqBCY [00:00]"
+    }
+  ],
+  "notes": ""
+}

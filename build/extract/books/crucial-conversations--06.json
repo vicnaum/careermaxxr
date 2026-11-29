@@ -1,0 +1,654 @@
+{
+ "unit": "crucial-conversations--06",
+ "source": {
+  "type": "book",
+  "title": "Crucial Accountability (excerpt, ch.1, bundled in Crucial Conversations ebook)",
+  "author": "Patterson, Grenny, McMillan, Switzler",
+  "year": 2021
+ },
+ "principles": [
+  {
+   "claim": "Before a hard conversation, break the tangled problem into its separate issues, pick the one that bothers you most, and boil it down to a single sentence.",
+   "mechanism": "Emotion pushes people to act fast and grab the obvious or convenient issue. If you skip the sorting, you go after the wrong target or too many at once, and a vague issue does not get clearer once the talk starts.",
+   "how": "1) Take time to list every possible version of the problem. 2) Decide which one bothers you most. 3) Write it as one clear sentence before you speak. If you can't, you are not ready.",
+   "backfires_when": "You rush because of time pressure or strong feelings. The source says most people then miss the real issue.",
+   "term": "Choose What (unbundling)",
+   "evidence": "anecdote",
+   "domain": "D3",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "quote": "Third, you have to be concise. You have to distill the issue to a single sentence. Lengthy descriptions of violated expectations only obscure the real issue.",
+   "where": "Confronting the Right Issue"
+  },
+  {
+   "claim": "If fixing the issue you raised would still not get you what you actually want, you are probably working on the wrong problem.",
+   "mechanism": "Solving a side issue well can feel like the right move while the underlying goal (e.g., a working partnership) goes unmet, so frustration continues.",
+   "how": "Name the result you really want, such as cooperation, trust or reliable delivery. For each possible issue, ask whether solving it would get you that result. Raise the one that does.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D3",
+   "domains2": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "quote": "if the solution you’re applying doesn’t get you the results you really want, it’s likely you’re dealing with the wrong problem entirely.",
+   "where": "Your Solution Doesn’t Get You What You Really Want"
+  },
+  {
+   "claim": "When the same problem keeps coming back, stop treating each repeat as a new event. Name the bigger issue, such as a broken commitment.",
+   "mechanism": "Talking about each repeat as if it were the first only covers that one event. The person learns the cycle carries no extra weight, so nothing changes.",
+   "how": "Change how you describe the problem each time it happens. First time: it happened. Second time: you broke your promise. Third time: this is heading toward formal consequences.",
+   "backfires_when": null,
+   "term": "Groundhog Day",
+   "evidence": "anecdote",
+   "domain": "D10",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "quote": "if you find yourself having the same accountability discussion over and over again, it’s likely there’s another, more important violation you need to address.",
+   "where": "You’re Constantly Discussing the Same Issue"
+  },
+  {
+   "claim": "If you keep getting angrier about a small repeated behavior, look for the deeper issue by noticing how you describe it when you complain to friends.",
+   "mechanism": "Growing anger means the issue that really bothers you has not been raised. How you vent tends to expose it, such as feeling your friendship is being exploited.",
+   "how": "Ask yourself how you would describe this to your partner, a colleague or a friend while venting. Raise that version of the problem, not the visible behavior.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D3",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback"
+   ],
+   "quote": "When you’re angry enough to complain to your wife, coworkers, or best friend about this repeated infraction, how do you describe it?",
+   "where": "You’re Getting Increasingly Upset"
+  },
+  {
+   "claim": "Match the level of the conversation to the history: the incident itself the first time, the pattern on repeats, and the working relationship when trust is wearing down.",
+   "mechanism": "Repeated violations damage predictability, respect and trust. If the real damage is to the relationship and you only talk about the incident or the pattern, it stays unaddressed and the conversation comes back.",
+   "how": "Content: describe what just happened. Pattern: point out that it has happened before and you can't count on promises. Relationship: say how it is straining the way you work together and your trust.",
+   "backfires_when": "Discussing only the pattern when the real concern is the relationship leaves you dissatisfied and stuck repeating the conversation.",
+   "term": "CPR (Content, Pattern, Relationship)",
+   "evidence": "assertion",
+   "domain": "D3",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer",
+    "1on1-manager"
+   ],
+   "quote": "Pattern issues acknowledge that problems have histories and that histories make a difference. Frequent and continued violations affect the other person’s predictability and eventually harm respect and trust.",
+   "where": "Think CPR"
+  },
+  {
+   "claim": "When you raise a recurring problem, don't let a reasonable excuse for today's case pull you into debating that one instance.",
+   "mechanism": "Each single instance usually has a plausible excuse, so arguing about it lets the long-running pattern go unchallenged. New patterns, such as the other person ranting or sulking when issues come up, can also creep in and need naming.",
+   "how": "If the other person explains today's incident, acknowledge it and bring the talk back to the pattern across many incidents. If a pattern in how they react appears, deal with that first, then return to the original topic.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "1on1-manager",
+    "pushback-from-senior",
+    "meeting-facilitation"
+   ],
+   "quote": "If you give in to that explanation, you’ve missed the point. Your concern is not today’s meeting (the content issue); it’s the long-standing pattern.",
+   "where": "Think CPR"
+  },
+  {
+   "claim": "To find what matters, look past the behavior to its consequences for you, the relationship, the work and other stakeholders.",
+   "mechanism": "The behavior itself, such as being late, is rarely the real problem. What follows from it is: a client at risk, eroding confidence, or the extra cost of closer supervision.",
+   "how": "Ask: What are the consequences to me? To our relationship? To the task? To other stakeholders? Use the answers to pick the issue to raise.",
+   "backfires_when": null,
+   "term": "Unbundling by consequences",
+   "evidence": "assertion",
+   "domain": "D3",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "giving-feedback",
+    "deadline-pressure"
+   ],
+   "quote": "Accountability issues are almost never contained in the behavior of the offender. They’re much more likely to be a function of what happens afterward. The problem lies in the consequences.",
+   "where": "Consequences"
+  },
+  {
+   "claim": "When you have mounting evidence that someone acted with bad intent, the real issue is that suspected intent. Treat it as a theory to share and test, not a fact.",
+   "mechanism": "What upsets people is often the motive they attribute to someone, such as taking credit or exploiting a friendship, more than the act itself. Motives are invisible, so they stay unconfirmed until discussed.",
+   "how": "Separate the act from the motive you suspect. If the suspected intent is what bothers you, plan to bring it up tentatively as your conclusion so far and ask whether it is accurate.",
+   "backfires_when": "The conclusion is a knee-jerk reaction rather than based on accumulated evidence. These are guesses about unseen motives.",
+   "term": "Unbundling by intentions",
+   "evidence": "assertion",
+   "domain": "D3",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "credit-stolen",
+    "conflict-with-peer"
+   ],
+   "quote": "When this happens, the behavior isn’t the problem, at least not the big one. What came before the person acted is the challenge here, at least in your mind.",
+   "where": "Intentions"
+  },
+  {
+   "claim": "Pick which issue to raise by asking what you do and don't want for yourself, for the other person and for the relationship.",
+   "mechanism": "Looking at all three angles stops one of them, usually the relationship, from getting lost. It also turns a pile of grievances into a single issue focused on shared goals.",
+   "how": "For each of you, the other person and the relationship, list what you want and what you don't want to happen. Then write the one sentence that serves all of them, often framed around a shared goal.",
+   "backfires_when": "If you skip one of the three angles, it gets neglected and the most important issue stays unsolved.",
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D3",
+   "domains2": [
+    "D2"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "quote": "The best tool for choosing from the host of possible infractions is to ask what you really want and don’t want.",
+   "where": "Ask What You Do and Don’t Want"
+  },
+  {
+   "claim": "Decide consciously what you will tolerate. Widen that range for things that are only matters of taste, and narrow it when a line is crossed.",
+   "mechanism": "Not every violated expectation is worth a conversation. Pushing back on matters of taste can damage relationships, while letting real crossings slide normalizes them.",
+   "how": "Before raising an issue, ask whether it is a real violation or just a difference in preference. Let preferences go, and speak up when behavior escalates, such as a public insult to your loyalty.",
+   "backfires_when": null,
+   "term": "Zone of acceptance",
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "toxic-boss",
+    "saying-no"
+   ],
+   "quote": "Maybe you shouldn’t say anything. Maybe you should expand your zone of acceptance.",
+   "where": "DECIDE IF"
+  },
+  {
+   "claim": "Assume your more likely mistake is staying silent, not speaking up.",
+   "mechanism": "Research shows people usually fail to speak up when they should. Raising something at the wrong time or in the wrong way is the less common error in families and companies.",
+   "how": "When unsure, lean toward raising the issue. Run the four silence checks (acting it out, a nagging conscience, choosing certainty over risk, feeling helpless) before deciding to stay quiet.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "research",
+   "domain": "D12",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [],
+   "quote": "Going to silence is the prominent issue in these situations.",
+   "where": "Not Speaking When You Should"
+  },
+  {
+   "claim": "If a problem keeps bothering you, raise it, because hidden resentment will show anyway through tone, facial expressions, sarcasm and pointed jokes.",
+   "mechanism": "Research on facial expressions finds that faked or suppressed emotion uses different muscles than real emotion, and others can tell. Unspoken grievances also come out as biting remarks and odd digs.",
+   "how": "Notice hostile body language, hints, sarcasm or cutting humor in yourself, or others getting defensive around you. Treat these as signs to have the conversation openly.",
+   "backfires_when": null,
+   "term": "If you don’t talk it out, you’ll act it out",
+   "evidence": "research",
+   "domain": "D6",
+   "domains2": [
+    "D3",
+    "D12"
+   ],
+   "situations": [
+    "conflict-with-peer"
+   ],
+   "quote": "If you don’t talk it out, you’ll act it out.",
+   "where": "Am I Acting Out My Concerns?"
+  },
+  {
+   "claim": "Treat a nagging conscience as a signal to speak up, even when no one else seems concerned.",
+   "mechanism": "Peer pressure and authority can push people to lie or act against their judgment (Asch, Milgram), so their silence is not evidence that you are wrong.",
+   "how": "When you see a problem others ignore and it keeps bothering you, don't take the group's silence as permission to stay quiet. Prepare to raise it.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "research",
+   "domain": "D12",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "incident-postmortem"
+   ],
+   "quote": "Pay attention to a nagging conscience—it may be indicating a conversation that you need to step up to.",
+   "where": "Is My Conscience Nagging Me?"
+  },
+  {
+   "claim": "First decide whether a conversation should happen. Only then ask how to do it well, never 'can I succeed?' first.",
+   "mechanism": "Starting with 'can I succeed?' brings up images of failure, leads to silence, and invites you to justify it afterward. Starting with 'should' keeps difficulty from making the decision.",
+   "how": "Ask: Should this be raised? If yes, ask: How can I do this, and do it well? Don't confuse how hard the conversation will be with whether it should happen.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "saying-no"
+   ],
+   "quote": "Only after they’ve decided that the conversation should be held do they ask the question, “How can I do this? Better still, how can I do this well?”",
+   "where": "Am I Choosing the Certainty of Silence over the Risk of Speaking Up?"
+  },
+  {
+   "claim": "Check whether you are underestimating the cost of staying silent.",
+   "mechanism": "People look only at their own short-term pain instead of the total effect, get used to bad conditions until they seem normal, and miss how their own behavior has worsened, such as becoming passive-aggressive with a micromanager.",
+   "how": "Add up the total long-term cost of the status quo across everyone affected. Ask whether you have just gotten used to it. Look honestly at whether your own behavior has already become hostile.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "toxic-boss",
+    "1on1-manager"
+   ],
+   "quote": "First, we look exclusively at what’s happening to us in the moment rather than at the total effect.",
+   "where": "Downplaying the Cost of Not Speaking"
+  },
+  {
+   "claim": "Check whether you are inflating the risk of speaking up by stringing unlikely disasters together.",
+   "mechanism": "How bad an outcome would be distorts how likely it seems. A chain of worst cases (I lose, the boss despises me, I get fired...) starts to feel certain.",
+   "how": "Write out the feared chain of events and estimate the realistic probability of each link. Ask whether you started out wanting to stay silent and worked backward to a reason.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [],
+   "situations": [
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "quote": "The severity of the possible outcomes distorts our view of the probabilities. If an unlikely outcome is bad enough, we often describe it as a certainty rather than a possibility.",
+   "where": "Exaggerating the Cost of Expressing Our Views"
+  },
+  {
+   "claim": "When you think a topic or person can't be challenged, look for someone in the organization who raises it frankly and gets away with it.",
+   "mechanism": "There is almost always such a person without positional power, which proves the risk comes from how it is raised, not the topic itself.",
+   "how": "Ask yourself or the group: is there anyone here who could talk about this and not get in trouble? Then study how that person does it.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D1",
+   "domains2": [
+    "D8",
+    "D12"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "quote": "someone would name an individual who didn’t have the position power that granted him or her the right to speak but somehow found ways to talk quite frankly and not get into trouble.",
+   "where": "Exaggerating the Cost of Expressing Our Views"
+  },
+  {
+   "claim": "Don't stay quiet because you feel helpless. Hard conversations usually fail because of how they are raised, and that skill can be learned.",
+   "mechanism": "People blame the impossible other person and miss how a subtle attack in their opening escalated things. They also assume their skills can't improve.",
+   "how": "If you are tempted toward silence because you think you can't handle it, see whether you are copping out. Work on your approach, since even small skill gains make silence less necessary.",
+   "backfires_when": "Your skill gap is real. Then build the skill first rather than suffering indefinitely.",
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "conflict-with-peer"
+   ],
+   "quote": "The truth is that many accountability discussions fail not because others are bad and wrong but because we handle them poorly.",
+   "where": "Am I Telling Myself That I’m Helpless?"
+  },
+  {
+   "claim": "Let an issue go when weighing the consequences shows speaking up isn't worth it, for example a one-off frustration with a vendor you won't work with again.",
+   "mechanism": "Going over a problem that won't come up again costs effort and goodwill and produces no future benefit.",
+   "how": "Before raising an issue, ask whether it will come up again and whether you have an ongoing relationship. If neither is true, consider dropping it.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D3",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "saying-no"
+   ],
+   "quote": "In this case, it may be better to avoid rehashing an issue that will never come up again.",
+   "where": "Speaking Up When You Shouldn’t"
+  },
+  {
+   "claim": "Before enforcing a rule, check whether the local culture actually treats it as binding. Formal authority doesn't guarantee support.",
+   "mechanism": "Every organization has unwritten norms about which rules are real. Suddenly enforcing a long-ignored rule feels unfair, and the community turns against the enforcer.",
+   "how": "Ask old-timers how the rule has been applied in practice and get advice from your manager before you act. Ask whether the social system will back your effort.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D1",
+   "domains2": [
+    "D11",
+    "D10"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "Every company and family has an unwritten history that indicates which infractions are appropriate to deal with and which ones a person should let slide.",
+   "where": "Speaking Up When You Shouldn’t"
+  },
+  {
+   "claim": "If you plan to hold a stricter standard than others around you, announce it ahead of time and spread the word through opinion leaders, so nobody is blindsided.",
+   "mechanism": "A fair warning resets expectations so later enforcement feels legitimate rather than an ambush. Opinion leaders carry the message through the informal network.",
+   "how": "Acknowledge that others see it differently, state your standard and how you will check it, then tell key opinion leaders and ask them to pass it on. This is especially useful in a new leadership role.",
+   "backfires_when": "You do it smugly. See the next principle.",
+   "term": "Differentiate yourself",
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D10",
+    "D11"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "If you’re going to speak up when others remain silent, if you’re going to hold people to a standard that differs from that of the masses, get the word out. Send out a warning.",
+   "where": "Differentiate Yourself"
+  },
+  {
+   "claim": "When you hold a higher standard than your peers, don't brag or put down those who are less strict.",
+   "mechanism": "Upholding one value (quality, safety) by belittling peers undermines another (teamwork), and inconsistency between leaders breeds insecurity.",
+   "how": "Present the standard as your own request ('I'm going to ask you to do this even if others don't'), not as a judgment of colleagues. Treat people with different standards as different, not spineless.",
+   "backfires_when": null,
+   "term": "No Nanner-Nanner",
+   "evidence": "first-hand",
+   "domain": "D1",
+   "domains2": [
+    "D8",
+    "D10"
+   ],
+   "situations": [
+    "new-role",
+    "cross-team-alignment"
+   ],
+   "quote": "If you’re going to differentiate yourself from your spouse or coworkers by holding people to a more rigid standard, don’t be smug about it.",
+   "where": "No “Nanner-Nanner”"
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Two second-grade girls trade insults, one racial. The school disciplines both. Sarah's mother demands to know the other child's punishment, then confronts the principal in the hallway and announces she will take Sarah to a private lunch instead of the lunchtime separation.",
+   "roles": [
+    "grade school principal",
+    "Sarah's mother, aggressive",
+    "principals in a training session discussing the case"
+   ],
+   "what_happened": "Principals first wanted to punish the mother: send it to the district committee, call it meddling or rudeness. After 20+ minutes an assistant principal named the real issue, the lack of partnership between parent and school. Framing it around shared goals produced the line: 'I'm afraid we're sending Sarah the wrong message when we argue over the form the discipline should take.'",
+   "lesson": "Solving the obvious problems (meddling, rudeness, defiance) would not get what you really want, a working partnership. Pick the issue that serves your real goals for yourself, the other person and the relationship.",
+   "mistake": "Reacting emotionally and going after the mother's rudeness or interference.",
+   "better_move": "Name the shared-goal problem: arguing over the discipline sends the child mixed messages, and invite her to work out a plan together.",
+   "workplace_analog": "A partner team's lead pushes back on how an incident is being handled. Instead of fighting over process rights, frame the issue as the two teams sending engineers conflicting signals.",
+   "principle_refs": [
+    1,
+    8
+   ],
+   "domain": "D3",
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "where": "Your Solution Doesn’t Get You What You Really Want"
+  },
+  {
+   "situation": "A rural real estate firm owner keeps talking to his front desk clerk about coming in late. She improves for a few days, then slips again.",
+   "roles": [
+    "owner/broker",
+    "front desk clerk, also his neighbor and friend",
+    "consultant asking questions"
+   ],
+   "what_happened": "Each time he told her 'that she's late and that I don't like it,' with no lasting change, and he grew more upset. Asked how he describes it when complaining to his wife or friends, he realized the real issue: 'she's taking advantage of our relationship... she knows that I won't discipline her since we're good friends.'",
+   "lesson": "Lateness was the tip of the iceberg. Repeated conversations and growing anger signal an unaddressed deeper violation, here a perceived exploitation of the friendship.",
+   "mistake": "Discussing each late arrival as if it were the first (Groundhog Day).",
+   "better_move": "Move to the pattern and the relationship: the broken commitments and his sense that the friendship is being used.",
+   "workplace_analog": null,
+   "principle_refs": [
+    2,
+    3,
+    7
+   ],
+   "domain": "D10",
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "where": "You’re Constantly Discussing the Same Issue"
+  },
+  {
+   "situation": "A coworker cheerfully promised to format a report you wrote, then handed it straight to your boss instead of back to you.",
+   "roles": [
+    "narrator: report author",
+    "coworker"
+   ],
+   "what_happened": "After weighing the evidence over time, you conclude his intent was selfish, to take credit. The source says that at this point the behavior isn't the main problem. The suspected intent is, and it is what you will eventually have to discuss.",
+   "lesson": "When accumulated evidence points to bad intent, the conversation needs to address the suspected motive, raised as a conclusion to test.",
+   "mistake": null,
+   "better_move": "Raise the suspected intent tentatively instead of only complaining about the handoff.",
+   "workplace_analog": null,
+   "principle_refs": [
+    7
+   ],
+   "domain": "D1",
+   "situations": [
+    "credit-stolen",
+    "conflict-with-peer"
+   ],
+   "where": "Intentions"
+  },
+  {
+   "situation": "Neighbors arrive to take your preteens to a drive-in with all the kids in the back of a pickup, breaking a strict family safety rule. When you object, the neighbor mocks you and your spouse cuts you off to smooth things over.",
+   "roles": [
+    "narrator: parent",
+    "spouse",
+    "neighbor/driver"
+   ],
+   "what_happened": "Your first impulse is to talk about the danger, but the truck has already left. You consider the pattern (the second time your spouse backed off a family value) and your spouse's intent (wanting to look cool). Listing what you want for yourself, your spouse and the relationship shows the real issue: your spouse publicly announcing decisions without your agreement, which takes away your vote.",
+   "lesson": "Working through content, pattern, intent and wants turns a heated moment into one precise issue: making commitments without each other's buy-in, and standing together under outside pressure.",
+   "mistake": "Arguing about the content (the danger) after the fact.",
+   "better_move": "Raise the pattern of committing publicly without first making sure you agree.",
+   "workplace_analog": "A co-lead agrees to another team's risky shortcut in a meeting while you are objecting. Raise the pattern of making joint commitments without each other's buy-in, not the specific shortcut.",
+   "principle_refs": [
+    0,
+    4,
+    7,
+    8
+   ],
+   "domain": "D3",
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "where": "An Application"
+  },
+  {
+   "situation": "Your boss is combative in meetings: raises her voice, calls ideas stupid, cuts people off. You had tolerated it because at least her positions were clear.",
+   "roles": [
+    "narrator: direct report",
+    "combative boss"
+   ],
+   "what_happened": "You stayed silent until she questioned your loyalty and insulted you in front of your peers. The source suggests this is the point to narrow your zone of acceptance and say something.",
+   "lesson": "There is no fixed rule for what to raise. Tolerating a style is fine, but you can decide a line has been crossed when behavior escalates.",
+   "mistake": null,
+   "better_move": "Speak up once the behavior moves from style to a public personal attack.",
+   "workplace_analog": null,
+   "principle_refs": [
+    9
+   ],
+   "domain": "D7",
+   "situations": [
+    "toxic-boss",
+    "pushback-from-senior"
+   ],
+   "where": "DECIDE IF"
+  },
+  {
+   "situation": "While filming a training video, actor John LaMotta played a manager. He kept turning a harmless opening line into an attack.",
+   "roles": [
+    "actor playing manager",
+    "director",
+    "the authors"
+   ],
+   "what_happened": "Directions to soften his delivery didn't help, because he assumed the other character was a 'dipstick' who hadn't done his job. His tone, a smirk and a raised fist gave it away even though he stuck to the script. Once the director told him the other character was a well-liked hard worker, he delivered the lines spot-on.",
+   "lesson": "Unspoken judgments leak through nonverbal behavior. You can't change your actions until you change your mind, and suppressed feelings get acted out.",
+   "mistake": "Trying to control delivery while holding a negative story about the other person.",
+   "better_move": "Change the underlying assumption, or have the conversation openly.",
+   "workplace_analog": "An engineer who privately thinks a peer is lazy will sound contemptuous in design reviews however carefully they word things.",
+   "principle_refs": [
+    11
+   ],
+   "domain": "D6",
+   "situations": [
+    "conflict-with-peer"
+   ],
+   "where": "Am I Acting Out My Concerns?"
+  },
+  {
+   "situation": "Kerry Patterson, newly assigned officer of the day at a Coast Guard training center, learned several men on watch had left their posts for the club, which was technically a chargeable offense.",
+   "roles": [
+    "Kerry: new officer of the day",
+    "senior enlisted man",
+    "Kerry's boss",
+    "fellow officers who turned a blind eye",
+    "opinion leaders"
+   ],
+   "what_happened": "Before he could storm down and charge them, a senior enlisted man explained that everyone did it and other officers ignored it, so a crackdown would get no support. After getting advice from his boss, Kerry acknowledged that others saw it differently and announced that on his watches he would check posts. He asked a dozen opinion leaders to spread the word so there would be no surprises. Nobody left his post on Kerry's watch.",
+   "lesson": "Legal authority doesn't mean community support. If you will enforce a standard others ignore, give fair warning and spread it through opinion leaders, without smugness.",
+   "mistake": "Almost blindsiding people with charges for a rule that had been ignored for a long time.",
+   "better_move": "Announce the standard ahead of time, respectfully, through opinion leaders.",
+   "workplace_analog": "A new Staff Engineer who wants to enforce a neglected code-review or on-call rule announces how they will apply it, and enlists respected senior engineers to spread it, before blocking anyone.",
+   "principle_refs": [
+    19,
+    20,
+    21
+   ],
+   "domain": "D8",
+   "situations": [
+    "new-role"
+   ],
+   "where": "Differentiate Yourself"
+  }
+ ],
+ "phrasings": [
+  {
+   "use_when": "Raising a repeat of a problem you already discussed (pattern level)",
+   "line": "This is the second time this has occurred. You agreed it wouldn’t happen again, and I’m concerned that I can’t count on you to keep a promise.",
+   "avoid": false,
+   "instead": null,
+   "why": "It shifts from the single incident to the broken commitment and the reliability concern, ending the Groundhog Day cycle.",
+   "domain": "D10",
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "where": "Think CPR"
+  },
+  {
+   "use_when": "Repeated letdowns are eroding trust and the way you work together (relationship level)",
+   "line": "This is starting to put a strain on how we work together. I feel as if I have to nag you to keep you in line, and I don’t like doing that. I guess my fear is that I can’t trust you to keep the agreements you make.",
+   "avoid": false,
+   "instead": null,
+   "why": "It names the real relationship damage tentatively and personally, without attacking.",
+   "domain": "D3",
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback"
+   ],
+   "where": "Think CPR"
+  },
+  {
+   "use_when": "Disagreeing with a stakeholder over how to handle a shared problem, when you want partnership rather than a power struggle",
+   "line": "I’m afraid we’re sending Sarah the wrong message when we argue over the form the discipline should take.",
+   "avoid": false,
+   "instead": null,
+   "why": "It frames the issue around a shared goal and the cost of fighting, not around who has the right to decide.",
+   "domain": "D3",
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "where": "Ask What You Do and Don’t Want"
+  },
+  {
+   "use_when": "Preparing for an accountability conversation and unsure which issue to raise (question to ask yourself)",
+   "line": "What are the consequences to me? To our relationship? To the task? To other stakeholders?",
+   "avoid": false,
+   "instead": null,
+   "why": "It moves the focus from the visible behavior to what actually matters.",
+   "domain": "D3",
+   "situations": [
+    "giving-feedback"
+   ],
+   "where": "Consequences"
+  },
+  {
+   "use_when": "Someone (or you) claims an issue or a powerful person simply can't be challenged",
+   "line": "Are you saying that there is nobody in your company who could talk about this particular issue or person and get away with it?",
+   "avoid": false,
+   "instead": null,
+   "why": "It usually turns up someone who does it successfully, which shows the barrier is skill, not impossibility.",
+   "domain": "D1",
+   "situations": [
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "where": "Exaggerating the Cost of Expressing Our Views"
+  },
+  {
+   "use_when": "Deciding whether you are wrongly staying silent (self-check)",
+   "line": "Am I choosing the certainty of silence over the risk of speaking up?",
+   "avoid": false,
+   "instead": null,
+   "why": "It exposes the bias toward the familiar bad situation over an uncertain but possibly better outcome.",
+   "domain": "D12",
+   "situations": [],
+   "where": "Not Speaking When You Should"
+  },
+  {
+   "use_when": "Holding people to a stricter standard than your peers do",
+   "line": "I don’t care what the other lily-livered losers are doing.",
+   "avoid": true,
+   "instead": "I’m going to ask you to do something even if others don’t",
+   "why": "Mocking less-strict peers trades away teamwork and respect, while the alternative states your standard without judging anyone.",
+   "domain": "D1",
+   "situations": [
+    "new-role"
+   ],
+   "where": "No “Nanner-Nanner”"
+  }
+ ],
+ "notes": "This unit is not Crucial Conversations content. It is the authors' bio page plus a promotional excerpt from a companion book (Chapter 1 'Choose What and If' of Crucial Accountability, by the same authors) appended at the end of the ebook. The items were extracted from that excerpt, so source attribution may need adjusting."
+}

@@ -1,0 +1,1397 @@
+{
+  "unit": "hard-thing--02",
+  "source": {
+    "type": "book",
+    "title": "The Hard Thing About Hard Things",
+    "author": "Ben Horowitz",
+    "year": 2014
+  },
+  "principles": [
+    {
+      "claim": "Share hard problems, even existential ones, with your team instead of carrying them alone; get as many brains as possible on them.",
+      "mechanism": "The person most responsible feels losses hardest, so others handle bad news better than leaders expect; and nobody can solve a problem they don't know about.",
+      "how": "When things are going badly, say so plainly to the people who can help fix it (e.g. an all-hands: 'we are losing deals and if we don't fix it we're in trouble'), then hand specific problems to the people who own the fix.",
+      "backfires_when": "You won’t be able to share every burden; some burdens cannot be shared.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8",
+        "D12"
+      ],
+      "situations": [
+        "team-crisis"
+      ],
+      "quote": "Nobody takes the losses harder than the person most responsible. Nobody feels it more than you. You won’t be able to share every burden, but share every burden that you can.",
+      "where": "THE STRUGGLE / SOME STUFF THAT MAY OR MAY NOT HELP"
+    },
+    {
+      "claim": "When you feel cornered, assume there is still a move available and keep playing long enough for conditions to change.",
+      "mechanism": "In complex, fast-moving environments the technology, competition, market and people all shift, so options that look impossible today often appear tomorrow.",
+      "how": "Before concluding you have no options, list every moving part (people, market, tech, competitors) and look for an unconventional play; buy time to survive until the situation shifts.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "team-crisis"
+      ],
+      "quote": "As a result, like playing three-dimensional chess on Star Trek, there is always a move.",
+      "where": "THE STRUGGLE / SOME STUFF THAT MAY OR MAY NOT HELP"
+    },
+    {
+      "claim": "Own your mistakes but don't grade yourself an F; self-condemnation doesn't help you recover.",
+      "mechanism": "Everyone in a hard job makes thousands of mistakes; harsh self-evaluation consumes energy that is needed to find a way out.",
+      "how": "Acknowledge that the predicament may be your fault, accept that the job was known to be dangerous, then redirect attention to the next move.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "receiving-criticism"
+      ],
+      "quote": "Everybody makes mistakes. Every CEO makes thousands of mistakes. Evaluating yourself and giving yourself an F doesn’t help.",
+      "where": "THE STRUGGLE / SOME STUFF THAT MAY OR MAY NOT HELP"
+    },
+    {
+      "claim": "Don't spin things to sound rosier than they are; people can see reality and relentless positivity destroys your credibility.",
+      "mechanism": "Your audience already knows reality is more nuanced; sunny messaging tells them you are either out of touch or not leveling with them.",
+      "how": "In updates and meetings, state the problems as plainly as the wins. Resist the pressure to be overly positive and 'tell it like it is'.",
+      "backfires_when": null,
+      "term": "Tell it like it is (the positivity delusion)",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D10",
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "In my mind, I was keeping everyone in high spirits by accentuating the positive and ignoring the negative. But my team knew that reality was more nuanced than I was describing it.",
+      "where": "CEOS SHOULD TELL IT LIKE IT IS"
+    },
+    {
+      "claim": "Invest in trust, because the amount of communication a relationship needs is inversely proportional to the trust in it.",
+      "mechanism": "With full trust people need no explanation of your actions; with no trust, no amount of explaining works because they don't believe you. Telling the truth consistently builds that trust.",
+      "how": "Be candid about problems over time so that later, when you need people to accept a decision quickly, they don't require lengthy justification.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": [
+        "D10",
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "In any human interaction, the required amount of communication is inversely proportional to the level of trust.",
+      "where": "CEOS SHOULD TELL IT LIKE IT IS / WHY IT’S IMPERATIVE TO TELL IT LIKE IT IS"
+    },
+    {
+      "claim": "Build a culture where bad news travels fast by rewarding, not punishing, people who surface problems.",
+      "mechanism": "In failed companies employees usually knew about the fatal issues long before; the culture discouraged spreading bad news so it lay dormant until too late.",
+      "how": "Visibly thank and reward people who raise problems early; discuss problems openly so they can be solved quickly.",
+      "backfires_when": null,
+      "term": "Bad news travels fast; good news travels slow (RIP routing analogy)",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "incident-postmortem",
+        "team-crisis"
+      ],
+      "quote": "Build a culture that rewards—not punishes—people for getting problems into the open where they can be solved.",
+      "where": "CEOS SHOULD TELL IT LIKE IT IS / WHY IT’S IMPERATIVE TO TELL IT LIKE IT IS"
+    },
+    {
+      "claim": "Don't require people to bring a solution with every problem; that rule makes them bury important problems they can't solve.",
+      "mechanism": "Some critical issues are spotted by people who lack the scope to fix them (e.g. an engineer seeing a marketing flaw); the maxim makes them stay silent.",
+      "how": "Treat 'bring a solution' as an aspiration, not a gate; explicitly invite people to raise problems even without a fix.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "1on1-manager"
+      ],
+      "quote": "For example, consider the old management standard: “Don’t bring me a problem without bringing me a solution.” What if the employee cannot solve an important problem?",
+      "where": "CEOS SHOULD TELL IT LIKE IT IS / WHY IT’S IMPERATIVE TO TELL IT LIKE IT IS"
+    },
+    {
+      "claim": "Once a painful decision like a layoff is made, execute it as fast as possible.",
+      "mechanism": "Delay causes leaks; then managers are asked about it and must either look uninformed, lie, leak further, or stay silent, all of which agitate people.",
+      "how": "Minimize the gap between deciding and executing; keep the circle small until announcement.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "layoffs"
+      ],
+      "quote": "Once you decide that you will have to lay people off, the time elapsed between making that decision and executing that decision should be as short as possible.",
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 2: DON’T DELAY"
+    },
+    {
+      "claim": "Be honest about the real cause of bad news: own the failure instead of dressing it up as a positive opportunity.",
+      "mechanism": "Leaders constantly ask people to 'trust me'; a layoff breaks that trust and only coming clean about the failure can rebuild it. Spinning it as performance cleanup insults those leaving and those staying.",
+      "how": "Frame it as 'we failed and to move forward we will lose some excellent people', not 'this is a chance to clean up performance', even when board members offer the positive spin.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "layoffs"
+      ],
+      "quote": "The message must be “The company failed and in order to move forward, we will have to lose some excellent people.” Admitting to the failure may not seem like a big deal, but trust me, it is.",
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 3"
+    },
+    {
+      "claim": "Deliver bad news to your own people yourself; never pass it to HR or a tougher peer, and prepare thoroughly.",
+      "mechanism": "People remember every detail of the day they were let go; facing them yourself protects your reputation and honours their effort.",
+      "how": "Managers lay off their own reports: explain briefly what happened and that it is a company not personal failure, be clear the decision is final and nonnegotiable, and have all benefits and support details ready.",
+      "backfires_when": "Untrained managers sent into the conversation mostly fail; training is required.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "layoffs",
+        "firing"
+      ],
+      "quote": "people won’t remember every day they worked for your company, but they will surely remember the day you laid them off.",
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 4: TRAIN YOUR MANAGERS"
+    },
+    {
+      "claim": "When announcing cuts or departures, speak primarily to the people who are staying.",
+      "mechanism": "Those who stay care deeply about how their colleagues are treated and judge the organization by it.",
+      "how": "Give the overall context and air cover before managers act, treat departing people with respect, but don't over-apologize because the group must move forward.",
+      "backfires_when": "Apologizing too much undermines moving forward.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D10",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "layoffs",
+        "presenting"
+      ],
+      "quote": "The message is for the people who are staying. The people who stay will care deeply about how you treat their colleagues.",
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 5: ADDRESS THE ENTIRE COMPANY"
+    },
+    {
+      "claim": "After delivering painful news, stay visible and engaged instead of withdrawing.",
+      "mechanism": "People watch to see whether you care; absence reads as indifference.",
+      "how": "Talk to people, help them carry their things to their cars, tell them you appreciate their work.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "layoffs",
+        "team-crisis"
+      ],
+      "quote": "Be present. Be visible. Be engaging. People want to see you. They want to see whether you care.",
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 6: BE VISIBLE, BE PRESENT"
+    },
+    {
+      "claim": "Treat a failed senior hire as a failure of your hiring and integration process and root-cause it before acting.",
+      "mechanism": "Screening already filters for skill and motivation, so failures usually come from a poorly defined role, hiring for lack of weakness, hiring for scale too soon, a generic profile, wrong ambition, or poor integration.",
+      "how": "Before firing, list which of these errors you made and fix the role definition and integration plan so you don't repeat it.",
+      "backfires_when": "When a company multiplies in size the role itself becomes new; that is neither an executive nor a system failure.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "firing",
+        "hiring"
+      ],
+      "quote": "the correct way to view an executive firing is as an interview/integration process system failure.",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 1: ROOT CAUSE ANALYSIS"
+    },
+    {
+      "claim": "Hire (and judge people) for world-class strength where you need it, not for absence of weakness.",
+      "mechanism": "Group and consensus processes are good at finding weaknesses but undervalue critical strengths, producing hires with no sharp flaws who are mediocre where greatness is needed.",
+      "how": "Write down the strengths you need and the weaknesses you will tolerate; when a candidate is exceptional at the critical strength, be willing to overlook weaknesses.",
+      "backfires_when": null,
+      "term": "Hire for strength rather than lack of weakness",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "hiring"
+      ],
+      "quote": "The group will often find the candidate’s weaknesses, but they won’t place a high enough value on the areas where you need the executive to be a world-class performer.",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 1: ROOT CAUSE ANALYSIS"
+    },
+    {
+      "claim": "Hire for your specific context over the next 12–24 months, not for a generic role or a scale you haven't reached.",
+      "mechanism": "Someone great in 18 months but poor now gets rejected by the org before they can show value, and 'great head of X' only exists relative to a company and moment.",
+      "how": "Define what the role must deliver in the next 12–24 months at your company; ignore 'think about the next three to five years' advice and central-casting stereotypes.",
+      "backfires_when": "If you are genuinely ready to grow very fast and will fund it, hiring an experienced fast-growth executive is the right call.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "hiring"
+      ],
+      "quote": "There is only a great head of sales for your company for the next twelve to twenty-four months.",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 1: ROOT CAUSE ANALYSIS"
+    },
+    {
+      "claim": "When an organization grows several-fold, treat every leadership role as a new job that the incumbent must requalify for.",
+      "mechanism": "Running a 200-person global org is a different job from running a 25-person local team; pretending otherwise makes things worse.",
+      "how": "As scope multiplies, explicitly evaluate whether each leader (including yourself) has learned the new job; if not, bring in the right person rather than avoiding the change.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D11",
+        "D8"
+      ],
+      "situations": [
+        "new-role"
+      ],
+      "quote": "The reason is that when a company multiplies in size, the management jobs become brand-new jobs. As a result, everybody needs to requalify for the new job, because the new job and the old job are not the same.",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / The special case of scaling"
+    },
+    {
+      "claim": "Bring alarming news to senior stakeholders one by one before the group meeting, and raise it rather than let a problem rot.",
+      "mechanism": "Individual conversations let each person absorb the news, ask questions and save face (especially whoever sponsored the failing choice); group meetings turn it into drama. Alarming them is far better than leaving a failing situation in place.",
+      "how": "Call each stakeholder individually, explain the root cause and your remedy plan, get their input on details, and only then finalize in the group meeting once everyone has agreed.",
+      "backfires_when": "It takes longer.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D1",
+      "domains2": [
+        "D7",
+        "D8"
+      ],
+      "situations": [
+        "exec-update",
+        "decision-request"
+      ],
+      "quote": "firing an executive turns out to be a piece of news that’s handled better with individual phone calls than in dramatic fashion during a board meeting.",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 2: INFORMING THE BOARD"
+    },
+    {
+      "claim": "Never trash someone who has left or failed; portray it as a shared failure.",
+      "mechanism": "Trashing makes you look worse, not better, and signals to that person's allies (often the best people near them) that they are next.",
+      "how": "When explaining a departure to leaders or the team, keep it positive and describe the failure as a team effort.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "firing"
+      ],
+      "quote": "If you trash her, you will put all her best employees on notice that they are next. Is that a message you want to send?",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 4: PREPARING THE COMPANY COMMUNICATION"
+    },
+    {
+      "claim": "Walk into a hard conversation with the decision already made, script it, and use decisive language.",
+      "mechanism": "An open-ended conversation invites lobbying and leaves the other person unsure whether to fight; a closed decision delivered clearly is kinder and avoids a messy outcome.",
+      "how": "Script or rehearse; review prior written feedback for inconsistencies; be clear on the reasons without sugarcoating; say 'I have decided' not 'I think'; have the concrete details (e.g. severance) ready.",
+      "backfires_when": "If you walk in with an open decision you walk out with a mess.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "firing",
+        "giving-feedback"
+      ],
+      "quote": "Do not leave the discussion open-ended. This is not a performance review; it’s a firing. Use words and phrases like “I have decided” rather than “I think.”",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 3: PREPARING FOR THE CONVERSATION"
+    },
+    {
+      "claim": "When you take something away from someone, let them keep their dignity, including control over how the news is told.",
+      "mechanism": "People care intensely about how the news will be communicated to colleagues and outsiders; giving them that choice preserves respect even when the outcome is fixed.",
+      "how": "Let the departing person decide how their exit is communicated internally and externally.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "firing"
+      ],
+      "quote": "He said, “Ben, you cannot let him keep his job, but you absolutely can let him keep his respect.”",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 3: PREPARING FOR THE CONVERSATION"
+    },
+    {
+      "claim": "Sequence the announcement of a major change by impact: most affected first, then those who will field questions, then everyone, all on the same day, and don't spin it.",
+      "mechanism": "People hearing it secondhand feel slighted; the people who must answer questions need to know first; treating people as adults gets adult reactions.",
+      "how": "Tell the directly affected team first with a plan for interim reporting and next steps, then peers/staff, then everyone, within a couple of hours. State the news plainly instead of maneuvering around feared misinterpretation.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "firing",
+        "presenting"
+      ],
+      "quote": "The correct order for informing the company is (1) the executive’s direct reports—because they will be most impacted; (2) the other members of your staff—because they will need to answer questions about it; and (3) the rest of the company.",
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 4: PREPARING THE COMPANY COMMUNICATION"
+    },
+    {
+      "claim": "When demoting or displacing a loyal colleague, anticipate embarrassment and betrayal, remove emotion by being completely decided, and offer a real path forward.",
+      "mechanism": "The person will feel humiliated in front of friends and betrayed by you; clarity prevents lobbying, while honesty and appreciation preserve the relationship over time.",
+      "how": "Decide firmly and accept they may quit; consider a role elsewhere rather than reporting to the replacement (risk of a 'sabotage cocktail'); say 'I have decided'; admit you are also learning; acknowledge contributions and frame it as forward-looking, ideally with a comp increase.",
+      "backfires_when": "If you cannot afford to lose him, you cannot make this change; and the person may refuse any alternative role.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "giving-feedback",
+        "hiring"
+      ],
+      "quote": "Ironically, the key to an emotional discussion is to take the emotion out of it. To do that, you must be very clear in your mind about what you’ve decided and what you want to do.",
+      "where": "DEMOTING A LOYAL FRIEND / HOW DO YOU BREAK THE NEWS?"
+    },
+    {
+      "claim": "Guard against your own bias of acting on good-news signals while explaining away bad-news signals.",
+      "mechanism": "Builders listen only to positive leading indicators; people who seem to be lying to you are usually lying to themselves, and if you believe them you are too.",
+      "how": "Apply the same scrutiny to positive and negative indicators; when a team offers a comforting narrative for a miss (attrition 'we'd have fired her anyway', missed milestones 'won't affect ship date'), treat it as a red flag.",
+      "backfires_when": null,
+      "term": "Lies that losers tell",
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [
+        "D8",
+        "D5"
+      ],
+      "situations": [
+        "deadline-pressure",
+        "exec-update"
+      ],
+      "quote": "Andy explained that humans, particularly those who build things, only listen to leading indicators of good news.",
+      "where": "LIES THAT LOSERS TELL / Where do lies come from?"
+    },
+    {
+      "claim": "Verify convenient explanations for losses directly with the primary source.",
+      "mechanism": "People blame external factors (e.g. 'the competitor gave it away') to avoid scrutiny, and leaders believe them to avoid admitting deeper problems.",
+      "how": "When you hear a face-saving story, check with the actual customer or data source before accepting it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "incident-postmortem"
+      ],
+      "quote": "If you hear this lie, try to validate the claim with the actual customer. I’ll bet you can’t.",
+      "where": "LIES THAT LOSERS TELL / SOME FAMILIAR LIES"
+    },
+    {
+      "claim": "When the core problem is that your product or work is worse, stop hunting for clever shortcuts and do the hard direct work.",
+      "mechanism": "Under existential threat people seek any escape hatch (pivots, acquisitions, niches) to avoid a head-on fight; if customers are buying, just not from you, only fixing the product works.",
+      "how": "Diagnose whether it is a market problem or a product problem; if product, focus the team on fixing it and keep alternatives in the background. Say: 'There are no silver bullets for this, only lead bullets.'",
+      "backfires_when": "When it really is a market problem (customers aren't buying from anyone), a pivot may be appropriate.",
+      "term": "Lead bullets (vs. silver bullets)",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "team-crisis",
+        "design-review"
+      ],
+      "quote": "All these approaches reinforced to me was that we weren’t facing a market problem. The customers were buying; they just weren’t buying our product. This was not a time to pivot.",
+      "where": "LEAD BULLETS"
+    },
+    {
+      "claim": "Don't spend energy on reasons for failure; nobody cares, so spend it all on what you can still do.",
+      "mechanism": "A great reason for failing saves no money, jobs or customers; dwelling on misery drains energy needed to find the way out.",
+      "how": "When you catch yourself building a case for why it isn't your fault, redirect to finding the one improbable way out.",
+      "backfires_when": null,
+      "term": "Nobody cares",
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "team-crisis",
+        "deadline-pressure"
+      ],
+      "quote": "Spend zero time on what you could have done, and devote all of your time on what you might do.",
+      "where": "NOBODY CARES"
+    },
+    {
+      "claim": "Explain why something matters, not just what to do; authority alone won't get it done.",
+      "mechanism": "People juggling many priorities set their own; without understanding the purpose, they drop what you asked for. Repeated yelling or authority stops working.",
+      "how": "Articulate the core reason in terms of what you personally care about and connect the ask to it, then make the stakes and consequences explicit.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D2",
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback",
+        "cross-team-alignment"
+      ],
+      "quote": "while I had told the team “what” to do, I had not been clear about “why” I wanted them to do it. Clearly, my authority alone was not enough to get them to do what I wanted.",
+      "where": "A GOOD PLACE TO WORK"
+    },
+    {
+      "claim": "Make your team a genuinely good place to work, because that is what keeps people when things go wrong.",
+      "mechanism": "In good times growth, prestige, résumé and money keep people; in bad times those all become reasons to leave, and only liking the job holds them, which prevents the death spiral of best people leaving.",
+      "how": "Let people focus on work with clear jobs and confidence that delivering leads to good outcomes; remove infighting and broken processes; when people raise problems, don't deny or defend the status quo.",
+      "backfires_when": null,
+      "term": "A good place to work",
+      "evidence": "anecdote",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "team-crisis"
+      ],
+      "quote": "the only thing that keeps an employee at a company when things go horribly wrong—other than needing a job—is that she likes her job.",
+      "where": "A GOOD PLACE TO WORK / THE DIFFERENCE BETWEEN LIFE AND DEATH"
+    },
+    {
+      "claim": "Train your people yourself; it is one of the highest-leverage things a leader can do.",
+      "mechanism": "A few hours of teaching multiplied across many people's working year yields outsized gains; training also sets the expectations that make performance management fair, preserves architecture quality, and improves retention.",
+      "how": "Start with functional training on the job and your expectations, then management training; enlist top experts; make it mandatory (e.g. withhold headcount until a manager has a training plan for the new hire).",
+      "backfires_when": "Generic courses by outside firms who don't understand your business are underwhelming.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "new-role",
+        "hiring"
+      ],
+      "quote": "Training is, quite simply, one of the highest-leverage activities a manager can perform.",
+      "where": "WHY STARTUPS SHOULD TRAIN THEIR PEOPLE"
+    },
+    {
+      "claim": "Write down what good and bad look like in a role; a short expectations document can transform a team.",
+      "mechanism": "When everyone has their own interpretation of the job, performance varies wildly; an explicit written standard aligns people instantly and gives a basis for feedback.",
+      "how": "Draft a 'Good X / Bad X' document contrasting concrete behaviours, and use it to train the team on your basic expectations.",
+      "backfires_when": null,
+      "term": "Good Product Manager/Bad Product Manager",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10",
+        "D5"
+      ],
+      "situations": [
+        "written-proposal",
+        "giving-feedback"
+      ],
+      "quote": "Based on Andy’s guidance, I wrote a short document called “Good Product Manager/Bad Product Manager,” which I used to train the team on my basic expectations.",
+      "where": "WHY STARTUPS SHOULD TRAIN THEIR PEOPLE"
+    },
+    {
+      "claim": "Take written positions on important contested issues instead of voicing opinions verbally and lamenting that leadership won't listen.",
+      "mechanism": "A written position is concrete, reviewable and attributable; verbal complaining followed by 'I told you so' earns no influence.",
+      "how": "For tough architectural, product or strategic choices, write a clear position document and circulate it; own outcomes with no excuses.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D5",
+        "D9"
+      ],
+      "situations": [
+        "written-proposal",
+        "design-review"
+      ],
+      "quote": "Good product managers take written positions on important issues (competitive silver bullets, tough architectural choices, tough product decisions, and markets to attack or yield).",
+      "where": "GOOD PRODUCT MANAGER/BAD PRODUCT MANAGER"
+    },
+    {
+      "claim": "Give direction formally and in writing, but gather information informally.",
+      "mechanism": "Informal direction is ambiguous and gets misremembered; informal conversations surface information people won't put in formal channels.",
+      "how": "Put decisions and asks in crisp written form; use hallway chats and casual conversations to learn, not to direct.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "Good product managers communicate crisply to engineering in writing as well as verbally. Good product managers don’t give direction informally. Good product managers gather information informally.",
+      "where": "GOOD PRODUCT MANAGER/BAD PRODUCT MANAGER"
+    },
+    {
+      "claim": "Define your own job and your own measure of success instead of waiting to be told what to do; define the 'what' rather than the 'how', and err toward clarity.",
+      "mechanism": "People who own outcomes and define success are seen as leaders; those who need direction and make excuses are not.",
+      "how": "Write down what success means for your role, focus on the target and outcomes, decompose problems, explain even the obvious, and send status updates on time.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "new-role",
+        "promo-case"
+      ],
+      "quote": "Good product managers err on the side of clarity. Bad product managers never even explain the obvious. Good product managers define their job and their success. Bad product managers constantly want to be told what to do.",
+      "where": "GOOD PRODUCT MANAGER/BAD PRODUCT MANAGER"
+    },
+    {
+      "claim": "Before taking talent or resources from a partner or friend, apply the reciprocity test and raise it openly with them first.",
+      "mechanism": "Logic ('they were leaving anyway') loses to emotion and social pressure; one hire starts a chain that embarrasses the other leader in front of their team.",
+      "how": "Ask: would I be shocked if they took several of mine? If so, don't. If a conflict arises, tell the candidate you must talk to their current leader before an offer, and let them stop the process confidentially if they prefer.",
+      "backfires_when": "Even with an explanation, the friend will forgive but not forget, and follow-on departures can still end the relationship.",
+      "term": "Reflexive Principle of Employee Raiding",
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "hiring",
+        "cross-team-alignment"
+      ],
+      "quote": "“If you would be shocked and horrified if Company X hired several of your employees, then you should not hire any of theirs.”",
+      "where": "IS IT OKAY TO HIRE PEOPLE FROM YOUR FRIEND’S COMPANY? / SO WHAT SHOULD YOU DO?"
+    },
+    {
+      "claim": "In a role where nothing happens unless you start it, don't wait for incoming requests; launch initiatives immediately.",
+      "mechanism": "Big-company leaders are conditioned to be interrupt-driven; in a small org the interrupts never come, and waiting makes colleagues ask 'what does that person do all day?'",
+      "how": "Arrive with more initiatives than seem possible; set your own pace; recognize that skills like prioritization and org design may matter less than hiring, domain expertise and creating process from scratch.",
+      "backfires_when": "Overemphasizing learning in the first month signals you think the org is more complex than it is.",
+      "term": "Rhythm mismatch / skill set mismatch",
+      "evidence": "first-hand",
+      "domain": "D11",
+      "domains2": [
+        "D8",
+        "D9"
+      ],
+      "situations": [
+        "new-role",
+        "interview"
+      ],
+      "quote": "In contrast, when you are a startup executive, nothing happens unless you make it happen.",
+      "where": "WHY IT’S HARD TO BRING BIG COMPANY EXECS INTO LITTLE COMPANIES"
+    },
+    {
+      "claim": "Integrate new senior people aggressively: force early output, daily question sessions, and structured relationship-building.",
+      "mechanism": "The rest of the organization judges a newcomer by early visible contribution; context-free leaders have no value until they understand product, tech, customers and market.",
+      "how": "Set monthly/weekly/daily objectives; hold a daily meeting where they bring every question about what they didn't fully understand; give them a list of people to meet and require a report on what they learned. (Also apply to your own first 90 days.)",
+      "backfires_when": "If they have no questions, or aren't up to speed in thirty days, the hire is likely wrong.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D11",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "new-role",
+        "hiring"
+      ],
+      "quote": "Give them a list of people they need to know and learn from. Once they’ve done that, require a report from them on what they learned from each person.",
+      "where": "WHY IT’S HARD TO BRING BIG COMPANY EXECS INTO LITTLE COMPANIES / AGGRESSIVELY INTEGRATE THE CANDIDATE ONCE ON BOARD"
+    },
+    {
+      "claim": "Before hiring for a job you've never done, learn what you need by doing the job yourself temporarily and consulting experts, then write explicit criteria.",
+      "mechanism": "Without knowing what you want you default to look-and-feel or a central-casting ideal; acting in the role gives company-specific knowledge interviews can't.",
+      "how": "Act in the role in real action, interview great practitioners about what made them great, write strengths wanted and weaknesses tolerated, write questions testing each criterion, and check both backdoor and front-door references against the same criteria.",
+      "backfires_when": "Domain experts lack knowledge of your company, so you cannot defer the decision to them.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "hiring",
+        "interview"
+      ],
+      "quote": "The very best way to know what you want is to act in the role. Not just in title, but in real action.",
+      "where": "HIRING EXECUTIVES / STEP 1: KNOW WHAT YOU WANT"
+    },
+    {
+      "claim": "Involve not only the people who can evaluate a decision but also the people whose support you'll need after it.",
+      "mechanism": "Even a great choice fails if the people around it sabotage it; surfacing their concerns before deciding prevents that.",
+      "how": "Build two groups: evaluators (who judge fit against criteria) and future supporters (who must work with the result); bring the second group in at the finalist stage and debrief each interviewer to align on criteria.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D1",
+        "D10"
+      ],
+      "situations": [
+        "hiring",
+        "cross-team-alignment",
+        "decision-request"
+      ],
+      "quote": "Who do you need to support the decision once the executive is on board? This group is just as important as the first.",
+      "where": "HIRING EXECUTIVES / STEP 2. RUN A PROCESS THAT FIGURES OUT THE RIGHT MATCH"
+    },
+    {
+      "claim": "Gather broad input, but have one fully informed owner make the final call rather than a consensus vote.",
+      "mechanism": "Only the owner has the full criteria, rationale and all feedback; consensus drifts toward the safe, weakness-free option over the strong one.",
+      "how": "Run an inclusive process, then decide alone and own it.",
+      "backfires_when": null,
+      "term": "Make a lonely decision",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "hiring",
+        "decision-request"
+      ],
+      "quote": "Consensus decisions about executives almost always sway the process away from strength and toward lack of weakness. It’s a lonely job, but somebody has to do it.",
+      "where": "HIRING EXECUTIVES / STEP 3: MAKE A LONELY DECISION"
+    },
+    {
+      "claim": "Value being effective with your peers over being liked by them.",
+      "mechanism": "Likeability and team effectiveness are different; someone can be well liked and useless, or despised yet highly influential, and the latter is worth more.",
+      "how": "When evaluating yourself or others as a team member, ask whether they move outcomes, not whether people enjoy them.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "hiring"
+      ],
+      "quote": "It’s also possible for an executive to be highly effective and profoundly influential while being totally despised. The latter is far better.",
+      "where": "HIRING EXECUTIVES / STEP 2. RUN A PROCESS THAT FIGURES OUT THE RIGHT MATCH"
+    },
+    {
+      "claim": "Treat every metric or goal you set as an incentive, and test it against the behaviors it will create before rolling it out; include qualitative goals.",
+      "mechanism": "People optimize what is measured and discussed, so incomplete metrics produce what you asked for but not what you wanted (e.g. shifted deals, mediocre features, starved R&D).",
+      "how": "Decide the real priority up front; for each proposed metric ask what behavior it will drive and what it ignores; add qualitative 'white box' checks on how results were produced (win rate, customer satisfaction, what engineers think of the product).",
+      "backfires_when": "If you substitute metrics for product vision, you will not get what you want.",
+      "term": "Managing by numbers is like painting by numbers / white box",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "design-review",
+        "written-proposal"
+      ],
+      "quote": "To get things right, you must recognize that anything you measure automatically creates a set of employee behaviors.",
+      "where": "WHEN EMPLOYEES MISINTERPRET MANAGERS / CLOSING THOUGHT"
+    },
+    {
+      "claim": "Recognize expedient people decisions as debt with interest, and account for the long-term cost before taking it on.",
+      "mechanism": "Like technical debt, short-term management shortcuts accrue costs that grow over time until you pay a lump sum or go 'management bankrupt'.",
+      "how": "When tempted by a quick fix (shared roles, counteroffers, skipping feedback processes), name the long-term consequence explicitly and decide consciously.",
+      "backfires_when": "Sometimes the trade-off makes sense.",
+      "term": "Management debt",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.",
+      "where": "MANAGEMENT DEBT"
+    },
+    {
+      "claim": "Avoid putting two people jointly in one leadership role; pick one owner.",
+      "mechanism": "Shared ownership confuses who decides, slows direction setting, and removes accountability; the lines blur further over time.",
+      "how": "When two strong people fit one box, make the hard call and choose one, finding another role for the other.",
+      "backfires_when": "Extra meetings or carving up the job can mitigate it only in the very short term.",
+      "term": "Two in the box",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "In addition, you have removed all accountability. If schedules slip, who is accountable?",
+      "where": "MANAGEMENT DEBT / PUTTING TWO IN THE BOX"
+    },
+    {
+      "claim": "Assume counteroffers leak; matching an outside offer teaches everyone that threatening to quit is the way to get a raise.",
+      "mechanism": "The employee confides in friends to justify staying, and the story spreads anonymously, resetting norms across the team.",
+      "how": "Fix under-compensation proactively rather than reactively; when considering a counteroffer, weigh the org-wide signal it sends. (From the employee side: understand why leaders resist counteroffers.)",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D4"
+      ],
+      "situations": [
+        "comp-negotiation"
+      ],
+      "quote": "And now everyone in engineering knows that the best way to get a raise is to generate an offer from another company and then threaten to quit.",
+      "where": "MANAGEMENT DEBT / OVERCOMPENSATING A KEY EMPLOYEE BECAUSE SHE GETS ANOTHER JOB OFFER"
+    },
+    {
+      "claim": "To win over a key skeptic, let them speak first, agree with their valid concerns, then reframe why the decision is still right.",
+      "mechanism": "People who feel ignored resist; being heard and having concerns validated lowers defenses, and reframing the weaknesses as the reason the opportunity exists persuades.",
+      "how": "Let the skeptic open and list every issue; listen carefully; say 'I agree with every single one of those issues. However...' and present the overriding strength and how the weaknesses connect to it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D2",
+      "domains2": [
+        "D7",
+        "D1"
+      ],
+      "situations": [
+        "pushback-from-senior",
+        "decision-request"
+      ],
+      "quote": "I listened very carefully and replied, “I agree with every single one of those issues. However, Mark Cranney is a sales savant.",
+      "where": "TAKE CARE OF THE PEOPLE, THE PRODUCTS, AND THE PROFITS—IN THAT ORDER"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "At Opsware, the company was losing too many competitive deals, an existential threat.",
+      "roles": [
+        "narrator: CEO Ben Horowitz",
+        "employees"
+      ],
+      "what_happened": "Horowitz called an all-hands and told the whole company they were 'getting our asses kicked' and would die if they didn't stop the bleeding. Nobody blinked; the team rallied and built a winning product.",
+      "lesson": "Sharing even existential problems openly mobilizes the people who can fix them.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        0,
+        3
+      ],
+      "domain": "D10",
+      "situations": [
+        "team-crisis",
+        "presenting"
+      ],
+      "where": "THE STRUGGLE / SOME STUFF THAT MAY OR MAY NOT HELP"
+    },
+    {
+      "situation": "In 2001, Loudcloud had six weeks of cash left, at the worst time ever for a tech IPO.",
+      "roles": [
+        "narrator: CEO"
+      ],
+      "what_happened": "Horowitz took the company public with $2 million in trailing revenue and 340 employees, planning $75 million the next year.",
+      "lesson": "Even when it seems there are no options, there is always a move.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        1
+      ],
+      "domain": "D12",
+      "situations": [
+        "team-crisis"
+      ],
+      "where": "THE STRUGGLE / SOME STUFF THAT MAY OR MAY NOT HELP"
+    },
+    {
+      "situation": "As a young CEO, Horowitz projected a sunny demeanor to protect employees from bad news. He met an AT&T senior executive, 'Fred', and asked his brother-in-law Cartheu, an AT&T lineman, if he knew him.",
+      "roles": [
+        "narrator: CEO",
+        "Cartheu: telephone lineman",
+        "Fred: senior AT&T executive"
+      ],
+      "what_happened": "Cartheu said: 'Yeah, I know Fred. He comes by about once a quarter to blow a little sunshine up my ass.' Horowitz realized his own staff saw him the same way.",
+      "lesson": "Front-line people see through leadership positivity; it costs credibility rather than raising morale.",
+      "mistake": "Accentuating positives and ignoring negatives at every company meeting.",
+      "better_move": "Tell it like it is and give problems to the people who can fix them.",
+      "workplace_analog": null,
+      "principle_refs": [
+        3,
+        4
+      ],
+      "domain": "D5",
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "where": "CEOS SHOULD TELL IT LIKE IT IS"
+    },
+    {
+      "situation": "Opsware went through three layoffs (400 people lost), a $0.35 stock price and hostile press, yet sold for $1.6B. VC Doug Leone said he'd never seen a company recover from consecutive layoffs.",
+      "roles": [
+        "narrator: CEO",
+        "Doug Leone: Sequoia VC",
+        "employees"
+      ],
+      "what_happened": "During the first layoff, an employee email said 'Ben is either lying or stupid or both', and the company badly mismanaged leaks by delaying. On the next two, they moved fast, framed it as company failure, had managers lay off their own people, addressed the whole company, and stayed visible. Culture and top talent held.",
+      "lesson": "How you lay people off determines whether culture survives it.",
+      "mistake": "Delaying execution of the first layoff so word leaked.",
+      "better_move": "Execute quickly with honest framing, trained managers, a company-wide address and visible presence.",
+      "workplace_analog": null,
+      "principle_refs": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "domain": "D10",
+      "situations": [
+        "layoffs"
+      ],
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF"
+    },
+    {
+      "situation": "At Netscape, Microsoft released a web server with all the same features, five times faster, and free. Horowitz and Mike Homer planned partnerships and acquisitions to surround the product.",
+      "roles": [
+        "narrator: product leader",
+        "Bill Turpin: engineering counterpart, Microsoft veteran",
+        "Mike Homer"
+      ],
+      "what_happened": "Turpin said: 'Ben, those silver bullets that you and Mike are looking for are fine and good, but our Web server is five times slower. There is no silver bullet that’s going to fix that. No, we are going to have to use a lot of lead bullets.' They focused engineering on performance, beat Microsoft, and grew it to a $400M business. Years later at Opsware, losing deals to BladeLogic, Horowitz rejected down-market and acquisition ideas with the same line and regained product lead in nine months.",
+      "lesson": "When customers are buying but not from you, fix the core product rather than searching for a clever escape.",
+      "mistake": "Seeking strategic silver bullets around a fundamental product weakness.",
+      "better_move": "Diagnose product vs market problem and put the team on the hard fix.",
+      "workplace_analog": null,
+      "principle_refs": [
+        24
+      ],
+      "domain": "D8",
+      "situations": [
+        "team-crisis",
+        "design-review"
+      ],
+      "where": "LEAD BULLETS"
+    },
+    {
+      "situation": "In his first season, Giants coach Bill Parcells' team was hit by injuries and he worried incessantly. His mentor Al Davis called.",
+      "roles": [
+        "Bill Parcells: new head coach",
+        "Al Davis: mentor, Raiders owner"
+      ],
+      "what_happened": "Parcells: 'Al, I am just not sure how we can win without so many of our best players. What should I do?' Davis: 'Bill, nobody cares, just coach your team.' Horowitz, feeling sorry for himself during Loudcloud's collapse, took it as the best CEO advice ever.",
+      "lesson": "Excuses don't change outcomes; put energy into what you can do.",
+      "mistake": "Dwelling on circumstances outside your control.",
+      "better_move": "Focus entirely on finding a way forward with what you have.",
+      "workplace_analog": "Your team lost two senior engineers before a deadline; instead of building the case for why it will slip, replan with who you have.",
+      "principle_refs": [
+        25
+      ],
+      "domain": "D12",
+      "situations": [
+        "deadline-pressure",
+        "team-crisis"
+      ],
+      "where": "NOBODY CARES"
+    },
+    {
+      "situation": "After a failed internal promotion and three prior sales heads, Horowitz needed a VP of sales for Opsware and ran sales himself to learn what strengths mattered. Candidate Mark Cranney was square, intensely serious, from an unknown school, and made people uncomfortable.",
+      "roles": [
+        "narrator: CEO",
+        "Mark Cranney: sales exec candidate",
+        "executive staff and board: opposed",
+        "Joe: negative backdoor reference",
+        "Marc Andreessen: chairman, skeptical"
+      ],
+      "what_happened": "Asked how he trains reps, Cranney pulled out a giant training manual he had designed. Nearly all execs and the board voted no for reasons of weakness, not lack of strength. Cranney supplied 75 references who all called back within an hour; the one negative reference admitted he was ethical, great at hiring, deals and managing, but a 'terrible cultural fit' because he told new hires he'd 'put a bullet in your head' if they didn't hit quota. Horowitz let Andreessen list his concerns first, replied 'I agree with every single one of those issues. However, Mark Cranney is a sales savant... he’d be CEO of IBM', and Andreessen said 'Got it. Let’s hire him!' Cranney proved a genius.",
+      "lesson": "Hire for the critical strength, make the lonely call, and win the key skeptic by validating concerns and reframing them.",
+      "mistake": "The board and staff judged on look, school and comfort (lack of weakness).",
+      "better_move": "Know the strengths you need from doing the job, probe deeply on them, and decide solo.",
+      "workplace_analog": null,
+      "principle_refs": [
+        13,
+        36,
+        38,
+        44
+      ],
+      "domain": "D10",
+      "situations": [
+        "hiring",
+        "pushback-from-senior",
+        "decision-request"
+      ],
+      "where": "TAKE CARE OF THE PEOPLE, THE PRODUCTS, AND THE PROFITS—IN THAT ORDER"
+    },
+    {
+      "situation": "Horowitz trained Opsware managers and required regular one-on-ones, then learned that a manager, Tim, hadn't held one with any employee in over six months.",
+      "roles": [
+        "narrator: CEO",
+        "Steve: Tim's boss",
+        "Tim: manager"
+      ],
+      "what_happened": "Horowitz realized he had told managers 'what' but not 'why'. He called Steve in: 'Steve, do you know why I came to work today?' He explained his one goal was that Opsware be a good company, contrasted good and bad organizations, and noted Tim couldn't know whether his org was good without one-on-ones. He ended: if Tim doesn't meet each employee in 24 hours, 'I will have no choice but to fire him and to fire you. Are we clear?' Steve: 'Crystal.'",
+      "lesson": "Authority alone doesn't drive behavior; explain the purpose, then make stakes explicit.",
+      "mistake": "Issuing an expectation without explaining why it mattered.",
+      "better_move": "Articulate the core reason and tie the ask to it.",
+      "workplace_analog": null,
+      "principle_refs": [
+        26,
+        27
+      ],
+      "domain": "D10",
+      "situations": [
+        "giving-feedback",
+        "1on1-manager"
+      ],
+      "where": "A GOOD PLACE TO WORK"
+    },
+    {
+      "situation": "Bill Campbell ran GO Corporation, which raised huge sums and lost nearly all of it before selling for almost nothing.",
+      "roles": [
+        "Bill Campbell: CEO of GO",
+        "GO employees",
+        "John Doerr: investor"
+      ],
+      "what_happened": "Every former GO employee Horowitz met called it one of the best work experiences of their lives despite no money and public failure. Doerr later recommended Campbell as Intuit CEO despite losing money with him.",
+      "lesson": "Building a good place to work is an end in itself and builds a lasting reputation, even through failure.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        27
+      ],
+      "domain": "D10",
+      "situations": [],
+      "where": "A GOOD PLACE TO WORK / BEING A GOOD COMPANY IS AN END IN ITSELF"
+    },
+    {
+      "situation": "As director of product management at Netscape, Horowitz was frustrated that product managers added little value and each interpreted the job differently.",
+      "roles": [
+        "narrator: director of product management",
+        "product managers"
+      ],
+      "what_happened": "Following Andy Grove's advice that training is the boss's job, he wrote a short 'Good Product Manager/Bad Product Manager' document and trained the team on it. Performance improved instantly, written-off PMs became effective, and his team became the highest-performing in the company.",
+      "lesson": "A simple written statement of expectations plus personal training can transform a team.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        28,
+        29
+      ],
+      "domain": "D8",
+      "situations": [
+        "written-proposal"
+      ],
+      "where": "WHY STARTUPS SHOULD TRAIN THEIR PEOPLE"
+    },
+    {
+      "situation": "During high attrition at Netscape, Horowitz read every exit interview in the company.",
+      "roles": [
+        "narrator"
+      ],
+      "what_happened": "Setting economics aside, people quit for two reasons: they hated their manager (no guidance, career development or feedback) or they weren't learning anything.",
+      "lesson": "Training and engaged management address the main non-economic causes of attrition.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        28
+      ],
+      "domain": "D10",
+      "situations": [],
+      "where": "WHY STARTUPS SHOULD TRAIN THEIR PEOPLE / 4. Employee retention"
+    },
+    {
+      "situation": "Your engineer brings in Mitchell, a great engineer from your friend Cathy's company, who sails through interviews and is 'already looking'.",
+      "roles": [
+        "CEO (you)",
+        "Cathy: friend and CEO",
+        "Mitchell: candidate"
+      ],
+      "what_happened": "Cathy forgives the first hire but doesn't forget; her other strong employees call Mitchell, follow him, and her managers pressure her. Social pressure trumps logic and the friendship ends.",
+      "lesson": "Logic ('he was leaving anyway') loses to emotion; raise the conflict openly before hiring.",
+      "mistake": "Hiring first and explaining afterward.",
+      "better_move": "Tell the candidate you'll need to speak with his CEO before an offer, and talk to Cathy first.",
+      "workplace_analog": "Recruiting a strong engineer from a partner team you depend on: talk to their manager before making the move.",
+      "principle_refs": [
+        33
+      ],
+      "domain": "D1",
+      "situations": [
+        "hiring",
+        "cross-team-alignment"
+      ],
+      "where": "IS IT OKAY TO HIRE PEOPLE FROM YOUR FRIEND’S COMPANY?"
+    },
+    {
+      "situation": "A startup hires a super-accomplished big-company head of sales with a stellar résumé on the VC's urging.",
+      "roles": [
+        "CEO",
+        "VC board member",
+        "big-company executive"
+      ],
+      "what_happened": "Six months later he has produced nothing while waiting for incoming emails and meetings; employees ask why he got so many options and the company misses its numbers.",
+      "lesson": "Big-company leaders are interrupt-driven; in small orgs nothing happens unless you initiate. Screen for this and integrate aggressively.",
+      "mistake": "Hiring on résumé and scale without screening for rhythm and skill mismatch.",
+      "better_move": "Ask about the first month, how the job will differ, and why a small company; force early output.",
+      "workplace_analog": null,
+      "principle_refs": [
+        14,
+        34,
+        35
+      ],
+      "domain": "D11",
+      "situations": [
+        "hiring",
+        "new-role"
+      ],
+      "where": "WHY IT’S HARD TO BRING BIG COMPANY EXECS INTO LITTLE COMPANIES"
+    },
+    {
+      "situation": "Opsware booked 90 percent of new bookings on the last day of a quarter (the hockey stick).",
+      "roles": [
+        "narrator: CEO",
+        "sales team"
+      ],
+      "what_happened": "Horowitz paid bonuses for deals in the first two months. The next quarter was slightly more linear and slightly smaller, because deals just shifted into the next quarter's early months.",
+      "lesson": "Decide the real priority before setting an incentive; the team gave what was asked, not what was wanted.",
+      "mistake": "Asking for linearity while actually preferring maximum revenue.",
+      "better_move": "Make the hard call up front between maximizing quarters and predictability.",
+      "workplace_analog": null,
+      "principle_refs": [
+        40
+      ],
+      "domain": "D8",
+      "situations": [],
+      "where": "WHEN EMPLOYEES MISINTERPRET MANAGERS"
+    },
+    {
+      "situation": "At Netscape, Horowitz measured an engineering product on schedule, quality and features; at HP, divisions were run on strict revenue and margin targets.",
+      "roles": [
+        "narrator",
+        "engineering team",
+        "HP division managers"
+      ],
+      "what_happened": "The Netscape team shipped on time, few bugs, all features, but the product was mediocre. Some HP divisions hit numbers by underfunding R&D, weakening their future position.",
+      "lesson": "Metrics that don't capture the real goal distract the team; add qualitative checks on how results are produced.",
+      "mistake": "Managing purely by incomplete quantitative metrics.",
+      "better_move": "Supplement metrics with product vision and 'white box' qualitative measures.",
+      "workplace_analog": null,
+      "principle_refs": [
+        40
+      ],
+      "domain": "D8",
+      "situations": [
+        "design-review"
+      ],
+      "where": "WHEN EMPLOYEES MISINTERPRET MANAGERS"
+    },
+    {
+      "situation": "In 2001, big tech CEOs (Cisco, Siebel, HP) reiterated strong guidance despite the dot-com crash, then badly missed. Horowitz asked Andy Grove why they lied.",
+      "roles": [
+        "narrator",
+        "Andy Grove"
+      ],
+      "what_happened": "Grove said they weren't lying to investors but to themselves: builders act on positive leading indicators and explain away negative ones ('the site was slow, there were four holidays...').",
+      "lesson": "Apply equal scrutiny to good and bad signals; comforting narratives are self-deception.",
+      "mistake": "Acting on good-news indicators and rationalizing bad ones.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        22
+      ],
+      "domain": "D12",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "LIES THAT LOSERS TELL / Where do lies come from?"
+    },
+    {
+      "situation": "An excellent but not top engineer, undercompensated, gets a higher offer while on a critical project; the company matches it and swears her to secrecy.",
+      "roles": [
+        "manager/CEO",
+        "engineer",
+        "her friend"
+      ],
+      "what_happened": "She explains to a friend who'd advised her to leave; he's incensed and tells others without her name. Soon all of engineering knows the way to a raise is to get an outside offer and threaten to quit.",
+      "lesson": "Counteroffers are management debt; they leak and reset norms.",
+      "mistake": "Reactively overcompensating after a threat instead of paying fairly upfront.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        41,
+        43
+      ],
+      "domain": "D10",
+      "situations": [
+        "comp-negotiation"
+      ],
+      "where": "MANAGEMENT DEBT"
+    },
+    {
+      "situation": "At Loudcloud, Horowitz had hired loyal friends into roles beyond their experience, then needed to hire someone more experienced above one of them.",
+      "roles": [
+        "narrator: founder-CEO",
+        "loyal friend/early employee"
+      ],
+      "what_happened": "Horowitz advises deciding firmly, accepting they may quit, considering a move to another area rather than reporting to the new boss, saying 'I have decided', admitting he too was underskilled, acknowledging contributions, and ideally pairing the demotion with a raise.",
+      "lesson": "The goal is not to take the sting out but to be honest, clear and effective; the friend appreciates it over time.",
+      "mistake": "Walking into the conversation with an open decision.",
+      "better_move": "Decide first, then deliver with clarity, honesty and appreciation.",
+      "workplace_analog": null,
+      "principle_refs": [
+        18,
+        21
+      ],
+      "domain": "D10",
+      "situations": [
+        "giving-feedback"
+      ],
+      "where": "DEMOTING A LOYAL FRIEND"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "delivering a decision you will not reopen (firing, demotion, reorg)",
+      "line": "I have decided",
+      "avoid": false,
+      "instead": null,
+      "why": "Decisive language prevents the other person from lobbying or wondering whether the decision is open.",
+      "domain": "D3",
+      "situations": [
+        "firing",
+        "giving-feedback"
+      ],
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 3"
+    },
+    {
+      "use_when": "delivering a decision you will not reopen",
+      "line": "I think / I'd like",
+      "avoid": true,
+      "instead": "I have decided",
+      "why": "Tentative phrasing signals the decision is negotiable.",
+      "domain": "D3",
+      "situations": [
+        "firing",
+        "giving-feedback"
+      ],
+      "where": "DEMOTING A LOYAL FRIEND / HOW DO YOU BREAK THE NEWS?"
+    },
+    {
+      "use_when": "the team proposes clever workarounds to avoid fixing a core product or quality problem",
+      "line": "There are no silver bullets for this, only lead bullets.",
+      "avoid": false,
+      "instead": null,
+      "why": "Makes clear there is no escape hatch; the hard work must be done.",
+      "domain": "D8",
+      "situations": [
+        "team-crisis",
+        "design-review"
+      ],
+      "where": "LEAD BULLETS"
+    },
+    {
+      "use_when": "announcing a layoff or cuts caused by missing the plan",
+      "line": "The company failed and in order to move forward, we will have to lose some excellent people.",
+      "avoid": false,
+      "instead": null,
+      "why": "Owning the failure honestly rebuilds trust broken by the layoff.",
+      "domain": "D10",
+      "situations": [
+        "layoffs"
+      ],
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 3"
+    },
+    {
+      "use_when": "tempted to frame a layoff positively",
+      "line": "This is great, we are cleaning up performance.",
+      "avoid": true,
+      "instead": "The company failed and in order to move forward, we will have to lose some excellent people.",
+      "why": "It misstates the cause and insults those leaving and staying.",
+      "domain": "D10",
+      "situations": [
+        "layoffs"
+      ],
+      "where": "THE RIGHT WAY TO LAY PEOPLE OFF / STEP 3"
+    },
+    {
+      "use_when": "setting expectations for how your team raises issues",
+      "line": "Don’t bring me a problem without bringing me a solution.",
+      "avoid": true,
+      "instead": null,
+      "why": "It makes people bury important problems they can't solve themselves.",
+      "domain": "D10",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "CEOS SHOULD TELL IT LIKE IT IS"
+    },
+    {
+      "use_when": "preparing to remove someone from a role and deciding how to treat them",
+      "line": "You cannot let him keep his job, but you absolutely can let him keep his respect.",
+      "avoid": false,
+      "instead": null,
+      "why": "Guides you to give the person dignity and control over how the news is told.",
+      "domain": "D3",
+      "situations": [
+        "firing"
+      ],
+      "where": "PREPARING TO FIRE AN EXECUTIVE / STEP 3"
+    },
+    {
+      "use_when": "a senior skeptic has listed objections to your proposal",
+      "line": "I agree with every single one of those issues. However, [the overriding strength]...",
+      "avoid": false,
+      "instead": null,
+      "why": "Validating concerns lowers defenses before you reframe.",
+      "domain": "D2",
+      "situations": [
+        "pushback-from-senior",
+        "decision-request"
+      ],
+      "where": "TAKE CARE OF THE PEOPLE, THE PRODUCTS, AND THE PROFITS—IN THAT ORDER"
+    },
+    {
+      "use_when": "a candidate claims what they look for in people; probing for real depth",
+      "line": "How do you test for those things in an interview?",
+      "avoid": false,
+      "instead": null,
+      "why": "Separates candidates with real method from those who hire from their network.",
+      "domain": "D10",
+      "situations": [
+        "hiring",
+        "interview"
+      ],
+      "where": "TAKE CARE OF THE PEOPLE, THE PRODUCTS, AND THE PROFITS—IN THAT ORDER"
+    },
+    {
+      "use_when": "a candidate states expectations of their team; probing for real depth",
+      "line": "Tell me about the training program that you designed to achieve this.",
+      "avoid": false,
+      "instead": null,
+      "why": "Most candidates improvise; strong ones have built the system.",
+      "domain": "D10",
+      "situations": [
+        "hiring",
+        "interview"
+      ],
+      "where": "TAKE CARE OF THE PEOPLE, THE PRODUCTS, AND THE PROFITS—IN THAT ORDER"
+    },
+    {
+      "use_when": "interviewing a big-company candidate for a smaller org (or preparing your own answer when interviewing)",
+      "line": "What will you do in your first month on the job?",
+      "avoid": false,
+      "instead": null,
+      "why": "Reveals whether they will initiate or wait; overemphasis on learning is a warning sign.",
+      "domain": "D11",
+      "situations": [
+        "interview",
+        "hiring"
+      ],
+      "where": "WHY IT’S HARD TO BRING BIG COMPANY EXECS INTO LITTLE COMPANIES / SCREEN FOR MISMATCHES"
+    },
+    {
+      "use_when": "interviewing a candidate moving between very different environments",
+      "line": "How will your new job differ from your current job?",
+      "avoid": false,
+      "instead": null,
+      "why": "Tests self-awareness; beware those who think all experience transfers immediately.",
+      "domain": "D11",
+      "situations": [
+        "interview",
+        "hiring"
+      ],
+      "where": "WHY IT’S HARD TO BRING BIG COMPANY EXECS INTO LITTLE COMPANIES / SCREEN FOR MISMATCHES"
+    },
+    {
+      "use_when": "interviewing a big-company candidate for a startup",
+      "line": "Why do you want to join a small company?",
+      "avoid": false,
+      "instead": null,
+      "why": "Equity as primary motive is a red flag; wanting to create more is the right answer.",
+      "domain": "D11",
+      "situations": [
+        "interview",
+        "hiring"
+      ],
+      "where": "WHY IT’S HARD TO BRING BIG COMPANY EXECS INTO LITTLE COMPANIES / SCREEN FOR MISMATCHES"
+    },
+    {
+      "use_when": "explaining to a manager why an expectation you set really matters",
+      "line": "Do you know why I came to work today?",
+      "avoid": false,
+      "instead": null,
+      "why": "Opens a conversation about core purpose so the ask is tied to a 'why', not just authority.",
+      "domain": "D10",
+      "situations": [
+        "giving-feedback"
+      ],
+      "where": "A GOOD PLACE TO WORK"
+    },
+    {
+      "use_when": "a team is running from a head-on competitive fight",
+      "line": "If our company isn’t good enough to win, then do we need to exist at all?",
+      "avoid": false,
+      "instead": null,
+      "why": "Forces the team to confront the core problem rather than look for escape routes.",
+      "domain": "D8",
+      "situations": [
+        "team-crisis"
+      ],
+      "where": "LEAD BULLETS"
+    },
+    {
+      "use_when": "you are drowning in self-pity about circumstances",
+      "line": "Nobody cares, just coach your team.",
+      "avoid": false,
+      "instead": null,
+      "why": "Redirects energy from excuses to action.",
+      "domain": "D12",
+      "situations": [
+        "team-crisis"
+      ],
+      "where": "NOBODY CARES"
+    }
+  ],
+  "notes": "Unit ends mid-chapter (MANAGEMENT DEBT): the third debt type 'No performance management or employee feedback process' is not covered in this slice; presumably continues in part 3. Epigraph from The Game contains racial slurs (skipped)."
+}

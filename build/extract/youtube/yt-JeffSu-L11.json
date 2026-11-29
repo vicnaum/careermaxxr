@@ -1,0 +1,311 @@
+{
+  "unit": "yt-JeffSu-L11",
+  "source": {
+    "type": "youtube",
+    "title": "Jeff Su",
+    "author": "Jeff Su",
+    "year": 2021
+  },
+  "principles": [
+    {
+      "claim": "Send a written recap to a broad group when a project finishes, because it spreads what you learned, holds the project to its original goals, and gives your work visibility without looking like self-promotion.",
+      "mechanism": "A recap framed as useful to others lets you broadcast results in a socially acceptable way, and stating the original targets prevents goals from quietly drifting over a long project.",
+      "how": "After the project closes, write a recap aimed at other teams and leaders: results against the original metrics, what was learned, links to reusable artifacts, and thanks to contributors.",
+      "backfires_when": "Nobody reads it if it is overly formal and stuffed with every detail; information is irrelevant if readers stop after the first sentence.",
+      "term": "project recap",
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "exec-update",
+        "written-proposal"
+      ],
+      "quote": "sending out a summary that will benefit others after an entire project is",
+      "where": "SfXntQxI98w [01:01]"
+    },
+    {
+      "claim": "Draft a recap email in a shared document rather than directly in the email client.",
+      "mechanism": "A shared doc makes it easy for your manager to review and for teammates to add input on what was a team effort, and it becomes a reusable template for the next recap.",
+      "how": "Put the subject line and To/CC/BCC lists on page one and the body from page two; collect comments from the manager and team, then copy the formatted body into the email. Reuse the doc next time.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "written-proposal",
+        "exec-update"
+      ],
+      "quote": "your entire recap on a shared work document as opposed to just composing an",
+      "where": "SfXntQxI98w [01:01]"
+    },
+    {
+      "claim": "Open a recap with a two-to-three sentence TL;DR containing quantified results so each reader can decide whether to read further.",
+      "mechanism": "Senior leaders and cross-functional partners only need the outcome and will stop after the summary; peers who want to copy the approach see the size of the impact and read on for the how.",
+      "how": "Lead with 2-3 sentences of measurable results, then a short context section on the original pain point the project addressed. Break up the rest with headers, subheaders, graphs and images, and bold the key phrases.",
+      "backfires_when": null,
+      "term": "TL;DR",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "exec-update",
+        "written-proposal"
+      ],
+      "quote": "information to help the reader decide whether or not they need to read the",
+      "where": "SfXntQxI98w [03:02]"
+    },
+    {
+      "claim": "Report results against the objectives set at the start, numbers first and commentary second, with a historical or industry benchmark for comparison.",
+      "mechanism": "Measured results against pre-agreed targets read as an unbiased view of performance; a benchmark shows whether a number is actually good (1.2M in sales is terrible if you were at 1.5M before).",
+      "how": "Restate what the working group set out to achieve, list the measured outcome for each objective, add brief subjective commentary on why results exceeded or missed expectations, and include prior-period or industry figures.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "exec-update",
+        "promo-case"
+      ],
+      "quote": "historical or industry numbers for benchmark purposes",
+      "where": "SfXntQxI98w [04:02]"
+    },
+    {
+      "claim": "End the results section with explicit next steps: whether the project continues, why or why not, and the benefits and risks.",
+      "mechanism": "Readers, especially leaders, want to know what the results imply for decisions, not just what happened.",
+      "how": "Add a short next-steps subsection after business impact: continue or stop, the reasoning, and the benefits and risks of that choice.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "exec-update",
+        "decision-request"
+      ],
+      "quote": "project why are we not what are the benefits and risks to doing that",
+      "where": "SfXntQxI98w [04:02]"
+    },
+    {
+      "claim": "In takeaways, include only the activities that addressed the original user pain point, and cap it at three highlights and three lowlights.",
+      "mechanism": "Owners are so invested in their project that everything feels important, so recaps bloat; filtering against the original pain point keeps only what mattered.",
+      "how": "For each candidate highlight, ask whether it contributed to solving the initial pain point; drop it if not. Limit to a maximum of three highlights and three lowlights.",
+      "backfires_when": null,
+      "term": "highlights and lowlights",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "exec-update",
+        "incident-postmortem"
+      ],
+      "quote": "to address and only include key activities that contributed towards that",
+      "where": "SfXntQxI98w [05:03]"
+    },
+    {
+      "claim": "To surface honest lessons, ask collaborators what they would want you to do differently if they worked with you again.",
+      "mechanism": "The future-facing framing makes candor feel constructive rather than critical, so people give honest answers instead of polite praise, and their answers usually include the fix.",
+      "how": "Ask colleagues and cross-functional partners on the project: 'If you were to work with me again, what do you wish I had done differently?' Use the answers as the lowlights in the recap.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D3",
+        "D5"
+      ],
+      "situations": [
+        "receiving-criticism",
+        "incident-postmortem",
+        "cross-team-alignment"
+      ],
+      "quote": "project if they were to work with you again what they wish you would have done",
+      "where": "SfXntQxI98w [05:03]"
+    },
+    {
+      "claim": "Close a recap by publicly thanking executive sponsors, then key contributors, then the core team, putting yourself last, and have the working group add names so no one is missed.",
+      "mechanism": "Public credit to sponsors and helpers builds goodwill and makes you pleasant to work with; leaving someone out hurts feelings, and you will not remember everyone on your own.",
+      "how": "Thank-you section order: executive sponsors (the leaders who asked for and guided the project), key contributors (ask the working group to add people), core team with yourself last; link relevant documents at the bottom.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D1",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "exec-update",
+        "cross-team-alignment"
+      ],
+      "quote": "your working group to add people here because you will definitely not remember",
+      "where": "SfXntQxI98w [06:03]"
+    },
+    {
+      "claim": "Put named individuals in the To field and CC the teams of key contributors so their colleagues see their contributions; use BCC for people who should be spared reply-all noise.",
+      "mechanism": "CCing contributors' teams extends their visibility to the people who evaluate them, which builds goodwill toward you; BCC recipients don't get the congratulatory reply-all flood.",
+      "how": "To: named individuals. CC: the teams of the key contributors. BCC: wider audiences who only need to be informed.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D1",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "exec-update",
+        "cross-team-alignment"
+      ],
+      "quote": "contributors so that their teammates and colleagues are aware of their",
+      "where": "SfXntQxI98w [07:03]"
+    },
+    {
+      "claim": "When sending the same message to many recipients, personalize each one with details specific to them instead of a generic BCC blast, and send a test to yourself first.",
+      "mechanism": "Recipient-specific details (their name, industry, customer ID) make the message feel legitimate and relevant rather than spam, and a self-test catches merge errors before they reach everyone.",
+      "how": "Use a mail-merge setup (spreadsheet columns as placeholders) to insert each recipient's specifics; send a test email to yourself and check every field before the real send.",
+      "backfires_when": "Personalized mass greetings to managers and directors purely to curry favor come across as sucking up (the presenter jokes about this use).",
+      "term": "mail merge",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "networking"
+      ],
+      "quote": "is a legit email from their account manager and not spam or something right",
+      "where": "LJV-Uuj3RwU [02:00]"
+    },
+    {
+      "claim": "After a networking chat or informational interview, include a digital business card or portfolio QR code in your follow-up message.",
+      "mechanism": "A polished visual card in the follow-up helps a student or job seeker stand out from peers at no printing cost.",
+      "how": "Design the card, download it as a PNG/JPEG, and attach it to the follow-up email; add a QR code pointing to your website or portfolio.",
+      "backfires_when": "Working professionals usually already have company business cards and don't need their own.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": [],
+      "situations": [
+        "networking",
+        "interview"
+      ],
+      "quote": "message or email after a networking chat or informational interview",
+      "where": "2XqSMu9KVY0 [06:03]"
+    },
+    {
+      "claim": "Small visual polish on slides, such as framing screenshots in a mockup, matters more to an audience than you expect.",
+      "mechanism": "Audiences judge the quality of the content partly by its presentation, so incremental visual improvements raise perceived quality.",
+      "how": "Before presenting, place screenshots or product images in device mockups or frames rather than pasting them raw.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "make a larger difference than you think in the eyes of your audience",
+      "where": "2XqSMu9KVY0 [04:01]"
+    },
+    {
+      "claim": "Schedule your downtime and message replies in fixed calendar blocks, and stop when the block ends.",
+      "mechanism": "Being intentional about when you procrastinate or reply keeps breaks and messaging from eating into focused work.",
+      "how": "Block, for example, 45 minutes for a TV episode, and reply to messages in three set windows a day (morning, after lunch, evening); leave social events at the end of the blocked time even when they are going well.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "i'm very intentional about when i procrastinate",
+      "where": "kPbaFI-_dN4 [08:08]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Jeff Su's teammate Oscar Wong sent a project recap email for an event that included a hyperlink to the spreadsheet he had used.",
+      "roles": [
+        "narrator: Jeff, Google marketing",
+        "Oscar Wong: teammate who wrote the recap"
+      ],
+      "what_happened": "Jeff opened the linked spreadsheet and adopted its structure for his own event-management work; he says he could only do so because Oscar linked it in the recap.",
+      "lesson": "Recaps let other teams reuse your work, and linking the actual artifacts makes that reuse possible.",
+      "mistake": null,
+      "better_move": "Link the relevant documents and templates in the recap.",
+      "workplace_analog": null,
+      "principle_refs": [
+        0
+      ],
+      "domain": "D9",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "SfXntQxI98w [00:00]"
+    },
+    {
+      "situation": "When writing the thank-you section of past project recaps, Jeff listed key contributors from memory.",
+      "roles": [
+        "narrator: Jeff, recap author",
+        "colleagues left off the list"
+      ],
+      "what_happened": "He forgot some people and admits he has hurt other people's feelings this way.",
+      "lesson": "Have the working group add contributor names to the recap draft, because you won't remember everyone.",
+      "mistake": "Compiling the credit list alone from memory.",
+      "better_move": "Draft in a shared doc and ask the working group to add contributors.",
+      "workplace_analog": null,
+      "principle_refs": [
+        7,
+        1
+      ],
+      "domain": "D1",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "SfXntQxI98w [06:03]"
+    },
+    {
+      "situation": "As an account manager covering more than 200 clients per quarter, Jeff regularly had to send mass communications to all of them.",
+      "roles": [
+        "narrator: Jeff, sales account manager",
+        "clients across industry verticals"
+      ],
+      "what_happened": "He first used the generic BCC method, then switched to a mail merge that inserted each client's name, industry vertical and customer ID (to show the email was legitimately from their account manager). He credits this with getting him some extra recognition at work.",
+      "lesson": "Finding a more personal and more efficient way to do routine communication can be a visible way to stand out.",
+      "mistake": "Generic BCC blasts to all clients.",
+      "better_move": "Personalized bulk email with recipient-specific details, tested on yourself first.",
+      "workplace_analog": null,
+      "principle_refs": [
+        9
+      ],
+      "domain": "D5",
+      "situations": [],
+      "where": "LJV-Uuj3RwU [00:00]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "Collecting honest feedback from collaborators at the end of a project (e.g. for a recap's lowlights or a retro)",
+      "line": "If you were to work with me again, what do you wish I would have done differently?",
+      "avoid": false,
+      "instead": null,
+      "why": "The future-facing framing draws honest answers instead of 'it's the best project ever', and answers usually include the fix.",
+      "domain": "D12",
+      "situations": [
+        "receiving-criticism",
+        "incident-postmortem"
+      ],
+      "where": "SfXntQxI98w [05:03]"
+    }
+  ],
+  "notes": ""
+}

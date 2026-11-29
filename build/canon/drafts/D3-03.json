@@ -1,0 +1,2049 @@
+{
+ "batch": "D3-03",
+ "domain": "D3",
+ "entries": [
+  {
+   "tid": "D3-03-001",
+   "title": "Say less when someone rewrites the facts",
+   "claim": "When someone denies or rewrites what happened, state your view in one short, calm line ('I remember it differently', 'That's what I heard') and repeat it instead of rebutting each claim.",
+   "mechanism": "People who rewrite events drop small falsehoods and get you to chase them; every explanation or rebuttal gives them new material to twist and shifts the topic from their behaviour to your reaction. A short, closed statement of your perception cannot be flipped, leaves them nothing to work with and keeps you anchored. Long disputes also make the false version seem more real.",
+   "how": "Pick one short phrase ('I remember things differently', 'That's what I heard', 'I see it differently') and say it slowly and calmly. Stop there: no 'because you said X and I said Y'. Don't call them a liar and don't ask 'then what did I say?'. Repeat the same line as new claims come; don't rehash the past.",
+   "limits": "Save this for genuine denial of facts; the 'gaslighting' label is overused for ordinary disagreement and hurt feelings. Adding justification turns it into over-explaining and reopens the argument.",
+   "staff_eng": "When a peer later insists a decision in a design review went their way, don't relitigate the meeting point by point; say once 'I remember it differently', then move to the written record or the next step.",
+   "terms": [
+    "gaslighting",
+    "put down the shovel"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "being-blamed",
+    "toxic-boss"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06291",
+    "P06519",
+    "P06668",
+    "P06929",
+    "P06976",
+    "P07020",
+    "P07037",
+    "P07120",
+    "P07175",
+    "P07307",
+    "P07310",
+    "P07676",
+    "P08129",
+    "P08308",
+    "P08644",
+    "P08805",
+    "P06290",
+    "P06518",
+    "P06410"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 12
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 7
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07175",
+    "P06518"
+   ]
+  },
+  {
+   "tid": "D3-03-002",
+   "title": "When your words land wrong, ask what they heard",
+   "claim": "If someone says you said something hurtful or wrong, ask 'What did you hear?' instead of insisting 'That's not what I said', then clarify your meaning in one sentence.",
+   "mechanism": "What is said is often not what is received, especially through emotion and stress. Arguing about your intended words dismisses their experience and sounds defensive; asking what landed surfaces the gap, lowers their aggression and lets you clarify intent. Contrasting the impression you didn't want to create with what you meant acknowledges how they felt.",
+   "how": "Ask 'What did you hear?' and listen. Validate what you can ('I can see how that sounded'). Then name the impression you didn't intend ('I didn't want you to think I was dismissing your work') and state what you meant in one sentence, and stop. If they reframe your word, calmly reclaim it and turn it toward what you mean rather than denying. If accused of gaslighting, don't argue the label; ask what they remember.",
+   "limits": null,
+   "staff_eng": "When a teammate reads your code-review comment as a personal dig, ask what they took from it before defending your wording, then restate the point in one plain sentence.",
+   "terms": [
+    "conversation check"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06505",
+    "P06599",
+    "P07245",
+    "P07389",
+    "P08721",
+    "P08570",
+    "P08554",
+    "P06293"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 8
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07245",
+    "P08570"
+   ]
+  },
+  {
+   "tid": "D3-03-003",
+   "title": "Check that an important message landed",
+   "claim": "Don't assume an important point was received; ask the listener to play it back, framed as checking your own clarity.",
+   "mechanism": "What you think you said and what was received often differ; a replay catches misunderstandings early. Framing it as a check on your own clarity removes the bossy, testing feel that triggers defensiveness.",
+   "how": "After a key point, say something like 'I want to make sure I explained that clearly. What are you taking away?' and correct any gap.",
+   "limits": "Without the preface it can feel bossy or like a test.",
+   "staff_eng": "After agreeing an approach in a cross-team sync, ask the other tech lead to summarise what each team is now doing before you leave the room.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation",
+    "giving-feedback"
+   ],
+   "domain": "D5",
+   "members": [
+    "P07570",
+    "P09358"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09358"
+   ]
+  },
+  {
+   "tid": "D3-03-004",
+   "title": "Let jabs pass, validate first, then make your point",
+   "claim": "In an argument, let the exaggerations and statements you object to pass, acknowledge their frustration first, and raise your own point only once they have calmed down.",
+   "mechanism": "An argument usually starts with your defensive response, not their complaint: they are fighting to be understood. Grabbing an 'always/never' to rebut sends the talk off on a tangent and blocks their need to feel heard. Validating first slows things down, makes them open to hearing you, and they often take back the exaggeration themselves. An immediate counterpoint shows you were rehearsing, not listening.",
+   "how": "Don't stockpile objections as ammunition. Invite more ('Tell me more', 'Okay, I'm listening'), acknowledge their frustration, then state calmly where your perspective differs instead of just apologising to make it go away.",
+   "limits": "For everyday conflict, not verbal abuse or gaslighting. Timing matters: raising your view while they are still offloading intensely backfires.",
+   "staff_eng": "When a peer team lead complains 'your team never reviews our PRs', let 'never' go, acknowledge the frustration about the delays, and only then bring your data and constraints.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "receiving-criticism",
+    "pushback-from-senior"
+   ],
+   "domain": "D3",
+   "members": [
+    "P07771",
+    "P07918",
+    "P07938",
+    "P08027",
+    "P08313",
+    "P08467",
+    "P08654",
+    "P07610",
+    "P09283"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 7
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08027",
+    "P07610"
+   ]
+  },
+  {
+   "tid": "D3-03-005",
+   "title": "Describe behaviour and impact, not character",
+   "claim": "When you are upset or raising a criticism, describe the specific behaviour and its effect on you in 'I' language; avoid 'you always/never', guessing their motives, and labels.",
+   "mechanism": "'You' statements read as blame and accusation and make people defend instead of listen. 'Always/never' starts a side argument about frequency; speaking for their state of mind provokes them; insults signal you have no other point and shift the fight to identity. 'I feel annoyed when...' is an honest report that is hard to dispute and keeps the conversation open. People under challenge first ask for evidence.",
+   "how": "Bring specific examples. Start with 'I noticed...' or 'I feel ... when ...'. Attack what was said, not who said it. Before sending a written reply, scan for a string of 'you' statements and rewrite it.",
+   "limits": "Asking someone to 'help me understand' can be exploited as weaponised incompetence ('I'm not smart enough, you do it').",
+   "staff_eng": "In a tense Slack thread about an outage, rewrite 'you pushed without testing again' to 'the deploy at 14:00 skipped staging and I lost the afternoon to the rollback'.",
+   "terms": [
+    "I-statements"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback",
+    "incident-postmortem"
+   ],
+   "domain": "D3",
+   "members": [
+    "P08673",
+    "P08280",
+    "P08134",
+    "P06537",
+    "P09217"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08673",
+    "P09217"
+   ]
+  },
+  {
+   "tid": "D3-03-006",
+   "title": "Ask for a hard conversation by naming the topic",
+   "claim": "Don't send 'we need to talk'; name the specific topic, give a sense of its size, and ask when they can meet.",
+   "mechanism": "A vague summons triggers fear of the unknown: the person imagines the worst, can't focus on anything else, and arrives defensive, so you must wait for them to recover. Naming the topic lets them prepare and think it over. Pleasantry buffers and 'I hate to bother you' lose them and signal low confidence.",
+   "how": "Lead with the topic and a request for time: 'I'd like to talk about my compensation; when works this week?' Have a goal for where the conversation should end and tell them. For serious topics, schedule a few days out with a preview of what it's about and how big it is.",
+   "limits": "If a decision is truly urgent, don't wait; anxious people may prefer sooner. Unnecessary in casual settings.",
+   "staff_eng": "Message your manager 'I'd like 30 minutes to discuss my promo timeline. Does Thursday work?' rather than 'Got a minute to chat?'.",
+   "terms": [
+    "we need to talk"
+   ],
+   "situations": [
+    "1on1-manager",
+    "comp-negotiation",
+    "promo-case",
+    "giving-feedback"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06476",
+    "P06679",
+    "P06713",
+    "P06991",
+    "P07418",
+    "P07561",
+    "P07857",
+    "P07901",
+    "P08074",
+    "P08343",
+    "P08242",
+    "P06894"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 11
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06679",
+    "P07901"
+   ]
+  },
+  {
+   "tid": "D3-03-007",
+   "title": "Open a hard conversation with reassurance and a frame",
+   "claim": "Start a hard conversation by saying the relationship is safe, labelling it as hard, and naming the specific topics, instead of small talk or a long run-up.",
+   "mechanism": "Open loops and buried leads create a vacuum the listener fills with anxious speculation, defensiveness or fixing. Saying how it will end and narrowing the topics removes the fear of losing the relationship and keeps the talk from drifting forever.",
+   "how": "Open with something like: 'We're fine. This is a hard one, and I'm confident we can work it out. I want to talk about two things: X and Y.' Then get to the point.",
+   "limits": null,
+   "staff_eng": "In a 1:1 with a report whose design was rejected, start with 'Your standing here isn't in question; I want to talk about how the review went and what to change for v2.'",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager",
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06524",
+    "P08458",
+    "P08033"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08458"
+   ]
+  },
+  {
+   "tid": "D3-03-008",
+   "title": "Admit a little of your nerves",
+   "claim": "Open a hard conversation with a small, honest admission that you've been dreading it or what you fear will happen.",
+   "mechanism": "Naming the struggle breaks the ice, makes you relatable, gets the unspoken fear into the open and signals that the topic is serious.",
+   "how": "One sentence: 'I've been dreading this conversation' or 'I'm worried that if I say this, X will happen.' Then move on to the topic.",
+   "limits": "Reveal a little, not a lot.",
+   "staff_eng": "Before raising a peer's repeated scope creep, say 'Honestly, I've been putting this off because I value working with you.'",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D3",
+   "members": [
+    "P07003",
+    "P07851"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07851"
+   ]
+  },
+  {
+   "tid": "D3-03-009",
+   "title": "Turn vague criticism into specifics",
+   "claim": "When feedback is vague or harshly worded, get curious and ask for a concrete example, the impact and what they'd suggest, instead of arguing with the wording or filling the gap with a bad story about yourself.",
+   "mechanism": "Most bad feedback is bad because it is vague: many people care but don't know how to give actionable feedback, so the real message is buried under poor phrasing. Vague criticism gives enough to feel bad but not enough to improve, so people invent a worst case ('it's not good' becomes 'I'm not good'). Curiosity interrupts personalising, and probing turns it into something actionable.",
+   "how": "Act like a reporter: preface with 'I want to understand', ask for a specific example, the impact, and what would better look like; check the proposed action would address it. Translate the harsh words into what they mean. Then sort it: apply valid feedback without ego, explain your view if you disagree (it may supply missing context), and move on when it is wrong.",
+   "limits": "Framed like a lawyer's cross-examination it reads as an attack.",
+   "staff_eng": "When a director says your RFC 'lacks strategic thinking', ask which section felt weakest and what a strong version would include, then decide whether to revise or explain the context they missed.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "1on1-manager",
+    "calibration",
+    "design-review"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00686",
+    "P03256",
+    "P03367",
+    "P09276",
+    "P12145",
+    "P12855",
+    "P12854"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03256",
+    "P12145"
+   ]
+  },
+  {
+   "tid": "D3-03-010",
+   "title": "Don't accept anonymous, unspecific criticism",
+   "claim": "When told 'people say you're X' with no situation or source, ask for the specific incident; without one, decline to act on it and offer a proper forum.",
+   "mechanism": "You can't fix behaviour you can't identify, and feedback with no who and no what can't be checked or answered; it may come from a grudge. Asking for specifics either makes it usable or shows it is gossip.",
+   "how": "Ask calmly for the concrete situation. If none can be given, say you can't act on it, and suggest resolving it with everyone present or through HR if it is serious.",
+   "limits": "Pushing for the accuser's identity or 'my right to face my accuser' can look defensive and confirm a 'combative' label; often the incident is enough without the name.",
+   "staff_eng": "If your manager relays 'some folks find you abrasive in reviews', ask for one review and moment so you can look at it, rather than accepting a label you can't act on in your promo packet.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "1on1-manager",
+    "calibration",
+    "toxic-boss"
+   ],
+   "domain": "D3",
+   "members": [
+    "P05370",
+    "P05434",
+    "P05516",
+    "P05566",
+    "P05621"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05434",
+    "P05516"
+   ]
+  },
+  {
+   "tid": "D3-03-011",
+   "title": "Commit to a visible change after criticism",
+   "claim": "After receiving criticism, publicly commit to one or two small, concrete, visible changes and check back, rather than a vague resolution.",
+   "mechanism": "Vague goals can't be checked and change nothing; a specific, announced change is observable, and checking back shows the feedback mattered.",
+   "how": "Name the one or two changes, tell the people who gave the feedback, and later ask whether they've noticed a difference.",
+   "limits": null,
+   "staff_eng": "After a skip-level says your design reviews run long, announce you'll circulate a one-page summary 24h ahead and timebox reviews to 45 minutes, then ask in a month if it helped.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "skip-level",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P03178"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03178"
+   ]
+  },
+  {
+   "tid": "D3-03-012",
+   "title": "Make critical feedback specific, with why and an example",
+   "claim": "When giving criticism, be specific, say why, and show a concrete example of better; phrase it as 'I noticed...' rather than 'you did...'.",
+   "mechanism": "A bare instruction fixes one instance but the person won't know what to do next time; vague requests like 'make this clearer' give nothing to act on. 'You' statements feel like an attack and trigger defensiveness.",
+   "how": "Point to the specific thing, explain the reason, and offer a concrete rewrite or example. Open with 'I noticed...'.",
+   "limits": null,
+   "staff_eng": "In a design-doc review, instead of 'unclear', write 'I noticed the failure modes section skips retries; because on-call will need it, something like this table would help'.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "design-review"
+   ],
+   "domain": "D10",
+   "members": [
+    "P04156",
+    "P11702"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04156"
+   ]
+  },
+  {
+   "tid": "D3-03-013",
+   "title": "Join with 'and', not 'but'",
+   "claim": "Don't link praise or acknowledgement to a hard point with 'but' or 'however'; use 'and', or pause and start the next thought fresh.",
+   "mechanism": "Listeners treat everything before 'but' as setup to be discounted, so the praise or acknowledgement sounds hollow, only the negative lands, and they put up a wall. 'And' keeps both statements true, sounds confident and collaborative, and lets the positive survive.",
+   "how": "Say 'You did X well, and I also want us to fix Y', or acknowledge, pause, and start the next sentence cleanly. Apply it to boundaries and apologies too.",
+   "limits": "Removing 'but' doesn't automatically fix the rest of the message.",
+   "staff_eng": "In a review, 'The migration plan is solid, and the rollback section needs a dry run' lands better than '...solid, but...'.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "design-review",
+    "saying-no"
+   ],
+   "domain": "D3",
+   "members": [
+    "P01994",
+    "P06400",
+    "P06593",
+    "P06810",
+    "P07281",
+    "P07420",
+    "P07447",
+    "P07581",
+    "P07587",
+    "P08133",
+    "P08363",
+    "P08659",
+    "P08765",
+    "P09701",
+    "P10912",
+    "P10942"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 8
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P09701 (YT NewelOfKnowledge) instead recommends ordering: say the negative first and end on the positive, because of recency and negativity bias.",
+   "quote_ids": [
+    "P07447",
+    "P10942"
+   ]
+  },
+  {
+   "tid": "D3-03-014",
+   "title": "Read hostility as information about them",
+   "claim": "When someone lashes out, treat it as a sign of what is going on with them, get curious, and respond to the intent behind the words rather than defending against their content.",
+   "mechanism": "People carry pain, insecurity and a morning of frustrations you can't see; an attack is often insecurity or something that happened earlier. Taking it as a verdict on you triggers defence and escalates the surface fight; seeing it as their state replaces retaliation with empathy and finds the real issue. Asking about intent turns the spotlight back on the speaker so they reconsider what they said.",
+   "how": "Ask a caring question ('Rough day?') or ask what they meant, instead of contesting the 'always'. Be patient enough to find the underlying issue.",
+   "limits": null,
+   "staff_eng": "When a usually calm peer snaps at you in an incident channel, ask privately how the on-call week is going before addressing the jab.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "incident-postmortem",
+    "team-crisis"
+   ],
+   "domain": "D3",
+   "members": [
+    "P07112",
+    "P07908",
+    "P08501",
+    "P09026",
+    "P11403",
+    "P11613",
+    "P08283"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07908",
+    "P09026"
+   ]
+  },
+  {
+   "tid": "D3-03-015",
+   "title": "Question the story you're telling yourself",
+   "claim": "When someone's behaviour makes you furious, ask 'What story am I telling myself?' and 'Why would a reasonable, decent person act this way?' before reacting.",
+   "mechanism": "We constantly read meaning into others' behaviour, often in black-and-white terms that repeat old insecurities, and anger fills missing context with the worst villain story. The questions force you to consider information you don't have and take the heat out.",
+   "how": "Pause, name your assumption to yourself, and list reasons a reasonable person might have done it.",
+   "limits": "Some people really are behaving badly; the question only opens the possibility of missing context.",
+   "staff_eng": "When another team ships a breaking API change without warning, ask what pressure they might have been under before writing the escalation.",
+   "terms": [
+    "fundamental attribution"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D3",
+   "members": [
+    "P08006",
+    "P12173",
+    "P12730"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12730"
+   ]
+  },
+  {
+   "tid": "D3-03-016",
+   "title": "Lean into hard conversations; they deepen relationships",
+   "claim": "Don't put off difficult conversations: working relationships only go as deep as the hard conversations you're willing to have, so treat them as chances to build trust.",
+   "mechanism": "Surface-level conversations produce surface-level relationships. Avoidance leads to backpedalling and walking on eggshells. Getting through a hard moment builds a track record that the relationship survives difficulty, so people trust each other more. A structured approach lowers the emotional cost of starting.",
+   "how": "Go after the conversation rather than postponing it. Use a structure to get past conflict aversion. Instead of trying to fix the whole relationship, aim to improve just the next conversation and approach it to learn rather than prove.",
+   "limits": null,
+   "staff_eng": "Raise the friction with the peer architect who keeps overriding your team's choices now, in a 1:1, rather than routing around them for another quarter.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "1on1-manager",
+    "cross-team-alignment"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00766",
+    "P06213",
+    "P06575",
+    "P06618",
+    "P06700",
+    "P06925",
+    "P07305",
+    "P07397",
+    "P07742",
+    "P08333",
+    "P08772",
+    "P01171",
+    "P06366"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 11
+    },
+    {
+     "source": "Difficult Conversations: How to Discuss",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06618",
+    "P00766"
+   ]
+  },
+  {
+   "tid": "D3-03-017",
+   "title": "See the three layers of a hard conversation",
+   "claim": "Break a difficult conversation into what happened, the feelings involved, and what it threatens about each person's self-image, and don't pretend to keep it 'strictly business' when feelings are the real issue.",
+   "mechanism": "Every difficult conversation contains all three layers and people make predictable errors in each; seeing the structure shows where it is stuck. Unaddressed feelings leak in anyway and outlast the conversation, leaving the core issue unresolved.",
+   "how": "Before and during the talk, ask: what is the factual dispute, what are we each feeling, and what does this say about who we are? Address the layer that is actually stuck.",
+   "limits": "Sometimes discussing feelings is more than you want to take on or doesn't feel safe; it can be right to let some go.",
+   "staff_eng": "A dispute over whose service caused an outage may really be about a senior engineer feeling their competence is questioned; address that, not just the timeline.",
+   "terms": [
+    "what happened / feelings / identity conversation"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "incident-postmortem",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00747",
+    "P00753"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations: How to Discuss",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations: How to Discuss",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00747"
+   ]
+  },
+  {
+   "tid": "D3-03-018",
+   "title": "Answer pushing with a question",
+   "claim": "When someone pushes against you or presses their opinion, answer with a question instead of a counter-statement.",
+   "mechanism": "A statement gives the other person something to resist and defend; a question gives no target, obliges them to stop and produce an answer, and works like a mirror so they hear themselves pushing. Open 'how/what' questions lead them to confront the problem themselves and feel in control; logical questions also cool an emotionally flooded person. Almost nobody admits they are arguing, so asking flips them toward conversation.",
+   "how": "Ask 'Is this something we have to agree on?' and, if yes, 'right now?'. Use open 'how' or 'what' questions instead of advice. Answer debate bait with a reflection. In a heated exchange, ask 'Is this an argument?' and invite a conversation.",
+   "limits": null,
+   "staff_eng": "When a principal insists in a design review that your team must adopt their framework, ask 'What problem would that solve for us?' and 'Do we need to settle this today?'.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P01456",
+    "P08180",
+    "P08432",
+    "P09394",
+    "P06268",
+    "P07669",
+    "P08262",
+    "P09142",
+    "P06608"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 5
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08180",
+    "P07669"
+   ]
+  },
+  {
+   "tid": "D3-03-019",
+   "title": "Make yourself uninteresting to argue with",
+   "claim": "To avoid an unwanted debate (politics, gossip, hot takes, someone arguing a position at you), give neutral, noncommittal replies instead of pushing back.",
+   "mechanism": "People pushing hot topics often want the contest or to know whose team you're on; any pushback turns it into a conversation you've chosen. Noncommittal replies take the oxygen out, while a little acknowledgement satisfies their need to feel heard. Arguments you skip cost you nothing.",
+   "how": "Acknowledge without siding ('I agree that's an issue'), stay vague, redirect to them; if they persist, state a policy ('I don't do politics at work'), and only at the end refuse flatly or exit.",
+   "limits": "Agreeing with everything also rewards them and they'll keep coming. If the person is open-minded and you enjoy the discussion, there's nothing to avoid.",
+   "staff_eng": "When a colleague tries to pull you into trashing another team's reorg at lunch, respond with 'Hm, could be' and ask about their project.",
+   "terms": [
+    "wet blanket"
+   ],
+   "situations": [
+    "small-talk",
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06261",
+    "P06798",
+    "P06889",
+    "P07271",
+    "P08066",
+    "P08498",
+    "P08674",
+    "P07655"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 8
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06798",
+    "P08674"
+   ]
+  },
+  {
+   "tid": "D3-03-020",
+   "title": "Defuse jabs with 'maybe so'",
+   "claim": "Answer an insult, provocation or unwanted strong opinion with a calm, noncommittal 'Maybe so' or 'Maybe you're right' instead of fighting it.",
+   "mechanism": "'Maybe' neither agrees nor resists, so there is nothing to push against; people mostly hear 'you're right' and calm down. It shows the remark has no hold on you, keeps the moment from being about you, and they often keep talking and make your point for you.",
+   "how": "Say it lightly and let it sit. Optionally redirect to the other person. Agreeing humorously ('yes, and...') works the same way.",
+   "limits": "Only works with your ego set aside; if you feel you're letting them win, it won't come across convincingly.",
+   "staff_eng": "When a senior engineer sneers 'microservices are just resume padding' at your proposal, a calm 'Maybe so' keeps the review on the actual trade-offs.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "conflict-with-peer",
+    "small-talk"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06448",
+    "P06471",
+    "P06864",
+    "P06911",
+    "P07501",
+    "P07596",
+    "P07732",
+    "P07751",
+    "P07803",
+    "P07865",
+    "P08121",
+    "P08423",
+    "P12652"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 12
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07732",
+    "P07865"
+   ]
+  },
+  {
+   "tid": "D3-03-021",
+   "title": "Be assertive: direct and respectful",
+   "claim": "State what you think, need and won't accept directly, without forcing your way; assertiveness sits between passive and aggressive.",
+   "mechanism": "Aggression signals disrespect for the other person, treats them as something to control, often signals insecurity and provokes aggression back. Passivity signals disrespect for yourself and goes unheard because others can't read minds. Passive-aggression adds noise. Assertiveness respects both and treats them as an equal.",
+   "how": "Say your view plainly, give the reason you're telling them ('because...') so attention moves from tone to reasons, then invite their view as an equal. Drop power moves. Disagree diplomatically, give criticism supportively, take criticism calmly. Let others own their own reactions.",
+   "limits": "Women are often labelled aggressive for the same behaviour. Passivity is not always wrong; sometimes it is right to let someone else lead.",
+   "staff_eng": "In a design review with a VP present, say 'I don't think we should ship without load tests, because last quarter's launch failed on exactly this. What's your view?'",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "saying-no",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P02482",
+    "P06682",
+    "P06831",
+    "P07078",
+    "P07921",
+    "P08224",
+    "P08351",
+    "P08530",
+    "P09151",
+    "P09674",
+    "P09725",
+    "P10321",
+    "P10424",
+    "P10902",
+    "P10931"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 7
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": "P02482 (Never Split the Difference) says to avoid the direct, assertive voice except in rare cases, because it signals dominance and invites pushback.",
+   "quote_ids": [
+    "P08224",
+    "P10931"
+   ]
+  },
+  {
+   "tid": "D3-03-022",
+   "title": "Call a timeout, out loud, with a return time",
+   "claim": "When an exchange is heating up, running in circles, or you're losing it, pause it explicitly, say you're stepping away from the conversation (not the person), and name when you'll come back.",
+   "mechanism": "Silence and a break lower the intensity, let nerves settle, stop momentum and keep you from saying things you don't mean; choosing when you will and won't talk shows you are in control. Silent withdrawal reads as punishment or stonewalling; a stated return time and commitment keeps it from feeling like abandonment or sweeping the issue under the rug.",
+   "how": "Say 'I need a break; I want to finish this, let's pick it up at 3pm. We're fine.' Use silence to break rapid back-and-forth, or give a heated counterpart a set pause. If they push past your pause, leave without over-explaining.",
+   "limits": "Escalating, justifying or apologising as you leave ('I'm sorry, I just can't') hands control back.",
+   "staff_eng": "When a post-incident call turns into finger-pointing, say 'Let's pause and reconvene tomorrow at 10 with the timeline; I want to get this right', instead of trading jabs.",
+   "terms": [
+    "flooding",
+    "timeout"
+   ],
+   "situations": [
+    "incident-postmortem",
+    "conflict-with-peer",
+    "meeting-facilitation",
+    "team-crisis"
+   ],
+   "domain": "D3",
+   "members": [
+    "P02649",
+    "P03122",
+    "P05504",
+    "P06419",
+    "P06806",
+    "P07229",
+    "P07383",
+    "P07574",
+    "P07722",
+    "P07762",
+    "P07906",
+    "P08137",
+    "P08258",
+    "P08323",
+    "P08688"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 11
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07383",
+    "P08137"
+   ]
+  },
+  {
+   "tid": "D3-03-023",
+   "title": "Own being understood and apologise fast",
+   "claim": "Keep conflicts short by owning the miscommunication quickly and explaining what you meant, instead of judging how they reacted.",
+   "mechanism": "Responsibility for communication lies with the sender; 'why would you react like that?' keeps an argument circling, while 'I could have said that better' removes the fuel before friction combusts. Long arguments do the damage; naming your own offence first disarms the accusation, and delayed apologies make things worse.",
+   "how": "When friction starts, say what you intended and own the gap. If you said something hurtful, name it yourself immediately ('That was harsh of me').",
+   "limits": "Not apologising just to apologise, especially in toxic relationships or with narcissistic people where it feeds a cycle.",
+   "staff_eng": "If your terse review comment upset a junior engineer, say 'I wrote that badly; what I meant was...' rather than explaining why they shouldn't have taken it that way.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06614",
+    "P06765",
+    "P06962",
+    "P07388",
+    "P07913",
+    "P08710",
+    "P06544"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 5
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07388",
+    "P08710"
+   ]
+  },
+  {
+   "tid": "D3-03-024",
+   "title": "Keep reframing toward a useful track",
+   "claim": "Restate the core of what the other person says in more useful terms, and keep doing it: 'the truth' into different stories, accusations into intent versus impact, blame into contribution.",
+   "mechanism": "Reframing quietly moves the conversation to a better track without arguing over their framing. One reframe rarely sticks, so it has to be repeated.",
+   "how": "Listen for the core, then restate it: 'So the impact on you was...' or 'It sounds like we both contributed to...'. Repeat throughout.",
+   "limits": "A single reframe, or one in stilted textbook wording, is unlikely to work.",
+   "staff_eng": "When a peer says 'your service is the problem', restate it as 'so the latency spikes have hit your SLOs; let's look at what each side is contributing'.",
+   "terms": [
+    "reframing"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "incident-postmortem",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00918"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00918"
+   ]
+  },
+  {
+   "tid": "D3-03-025",
+   "title": "Debrief how the argument went, not what it was about",
+   "claim": "After a conversation goes badly or a fight keeps recurring, hold a separate, calm conversation about how you argue, and invite what they held back.",
+   "mechanism": "A recurring fight means the deeper issue hasn't been heard; each side's filter makes them miss the other. Reviewing where it broke down and what each needed then teaches both how to handle it next time, while rearguing content restarts the fight. Conflict-averse people often don't say everything the first time, and unspoken expectations turn into resentment.",
+   "how": "Later, when calm, 'watch the film' together: where did it go wrong, what did each of us need? Reopen past critical conversations yourself and ask if there's anything they didn't say.",
+   "limits": "Doing it in the middle of the argument rather than separately defeats it.",
+   "staff_eng": "After a heated architecture debate with a peer, grab a coffee and ask what made the meeting go sideways and whether anything was left unsaid.",
+   "terms": [
+    "watch the film"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "incident-postmortem",
+    "1on1-manager"
+   ],
+   "domain": "D3",
+   "members": [
+    "P08011",
+    "P07778",
+    "P09280"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08011"
+   ]
+  },
+  {
+   "tid": "D3-03-026",
+   "title": "Exit circular arguments that bring nothing new",
+   "claim": "When an argument keeps repeating without new information, or someone keeps reopening settled issues and demanding apologies, say plainly you're done going in circles and step back.",
+   "mechanism": "Circular arguments never resolve while you stay in them and wear you down; chronic 'victims' can use apology demands as control. Endless argument without new facts just asks you to endorse a decision you think is wrong; a bounded attempt gives fair persuasion and then respects their autonomy. Touchy, wounded pride can trigger retaliation out of proportion, and reasoning with it is futile.",
+   "how": "Make your case a bounded number of times (up to three passes, firmer each time), then stop debating unless they bring new information. Say 'We've been around this; I'm not going to keep reopening it.'",
+   "limits": "You can't always judge that what you did was nothing; if you did something, own it, since some people are more sensitive. Raising firmness one-on-one can feel mean.",
+   "staff_eng": "If a stakeholder reopens a decided architecture decision every planning cycle with no new data, point to the decision record and decline to reargue it.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "saying-no",
+    "pushback-from-senior"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06629",
+    "P06772",
+    "P07881",
+    "P00115"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06772",
+    "P07881"
+   ]
+  },
+  {
+   "tid": "D3-03-027",
+   "title": "Label your venting",
+   "claim": "If you need to vent, say so up front and keep it separate from problem-solving; don't vent to third parties instead of talking to the person.",
+   "mechanism": "Complaining about something the other person already knows resolves nothing and reads as an attack; labelling it tells them they just need to hear you out without defending. Venting to a third party puts them in the middle with a partisan, outdated story.",
+   "how": "Say 'I just need to vent for a minute, no need to fix it' or ask permission to be messy. If you vent to someone else, use it to plan the real conversation and report back.",
+   "limits": "The other person may not want to be vented at.",
+   "staff_eng": "Tell your manager 'I want to vent about the reorg for two minutes before we problem-solve' rather than letting it sound like a complaint about them.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06588",
+    "P06623",
+    "P06759",
+    "P07384",
+    "P07821",
+    "P00798"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06759",
+    "P00798"
+   ]
+  },
+  {
+   "tid": "D3-03-028",
+   "title": "Let complainers empty out, then ask for their solution",
+   "claim": "When someone complains, keep them going ('What else?', 'Tell me more') until they've emptied it, then ask what the main problem is and what they propose or how you can help.",
+   "mechanism": "The first complaint is usually a symptom of a bigger issue; people won't listen until it's all out, and cutting venting off makes them feel you don't care. Complaining feels like action without being action; naming the core problem moves them into thinking, and asking for their solution builds self-reliance and appeals to their constructive side.",
+   "how": "Three stages: let them vent fully, ask 'What's the main problem?', then 'What would you suggest?' or 'How can I help?'. If the same complaint repeats, name it after a few times and ask how you can help.",
+   "limits": "Jumping to action steps before they've vented leaves their worries and makes them feel dismissed.",
+   "staff_eng": "When a mentee repeatedly complains about on-call load, let them list everything, then ask which part hurts most and what change they'd propose to the team.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "giving-feedback",
+    "team-crisis"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07159",
+    "P07160",
+    "P07781",
+    "P08517",
+    "P08615",
+    "P11756",
+    "P12422",
+    "P12543"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07159",
+    "P12543"
+   ]
+  },
+  {
+   "tid": "D3-03-029",
+   "title": "Move conflict off text to voice",
+   "claim": "When a written exchange turns tense or the topic is emotional, switch to a call or face-to-face.",
+   "mechanism": "Text strips tone and facial cues, so neutral or short replies ('K') get read as cold or hostile and people hear the worst; empathy drops without a person present. Studies show written negotiations produce more lying and worse outcomes. Text invites rapid escalation and leaves a record people reread. Voice restores nuance and is more persuasive than the perfect email.",
+   "how": "Reply 'Let's hop on a call' or 'I'd rather talk about this in person later' rather than sending another message. Prefer face-to-face, then video, then phone.",
+   "limits": "Text can work between mature people who know each other well and give each other the benefit of the doubt.",
+   "staff_eng": "When a PR review thread with another team's lead hits its fifth terse reply, stop typing and propose a 15-minute call.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment",
+    "giving-feedback"
+   ],
+   "domain": "D3",
+   "members": [
+    "P01509",
+    "P02623",
+    "P06475",
+    "P06528",
+    "P06677",
+    "P06711",
+    "P06993",
+    "P07147",
+    "P08072",
+    "P08278",
+    "P08319",
+    "P08373",
+    "P08514",
+    "P10140"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 8
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The Next Conversation: Argue Less, Talk",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01509",
+    "P07147"
+   ]
+  },
+  {
+   "tid": "D3-03-030",
+   "title": "Say their accusations before they do",
+   "claim": "Before a hard message, list the negative things the other side might think about you or your request and say them first, as predictions, not denials.",
+   "mechanism": "Spoken aloud, the accusations sound exaggerated, so the other side tends to contradict them and look for common ground. Naming a negative defuses it; denying it ('I don't mean to offend you') primes it.",
+   "how": "Write the list beforehand. Say 'You probably think I'm overreacting / just want an apology' and let them respond.",
+   "limits": "Phrased as a denial ('I don't want to sound disrespectful') it backfires and almost guarantees the offence.",
+   "staff_eng": "Before asking a peer team to take over a service, say 'This is going to sound like we're dumping our tech debt on you.'",
+   "terms": [
+    "accusation audit"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "scope-negotiation",
+    "giving-feedback"
+   ],
+   "domain": "D3",
+   "members": [
+    "P02502",
+    "P06358",
+    "P09382",
+    "P07895"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P07895 (YT JeffersonFisher) advises stating what you are NOT trying to do, while P06358 and P09382 warn that denial-style phrasing primes the negative.",
+   "quote_ids": [
+    "P06358",
+    "P02502"
+   ]
+  },
+  {
+   "tid": "D3-03-031",
+   "title": "You decide how a remark landed",
+   "claim": "When someone brushes off a hurtful remark ('just joking', 'don't take it personally', 'don't be so sensitive', 'you're overreacting'), calmly reclaim the right to decide its impact, ideally by playing off their own words.",
+   "mechanism": "Brush-offs try to control the outcome and erase accountability, like hitting someone and saying 'that didn't hurt'. Getting defensive makes you look like what they accuse you of; a calm reply refuses the dismissal and holds the boundary. Minimising is often their shame turning into blame.",
+   "how": "Stay calm and short: 'I get to decide that'; turn their word back (joke: 'then be funnier'; sensitive: 'I'm sensing something'). Then disengage. Their later calm behaviour tells you about them.",
+   "limits": "Delivered indignantly or defensively it confirms their framing. With a close coworker it can feel too direct; a softer 'I'm surprised you'd say that' may fit.",
+   "staff_eng": "If a peer says in a meeting 'relax, it was a joke' after mocking your proposal, a calm 'I'll decide how it landed' keeps the boundary without a scene.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "toxic-boss",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06306",
+    "P06465",
+    "P06491",
+    "P06492",
+    "P06666",
+    "P06791",
+    "P07113",
+    "P07759",
+    "P08188",
+    "P08430",
+    "P07576"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 11
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07113",
+    "P06492"
+   ]
+  },
+  {
+   "tid": "D3-03-032",
+   "title": "Ask no-oriented questions",
+   "claim": "Phrase requests and de-escalating questions so the cooperative answer is 'no' ('Are you against...?', 'Is it unreasonable...?').",
+   "mechanism": "People feel safer saying no than yes; yes-seeking reads as a trap. A no-oriented question lets them agree while feeling in control, and working out the double negative forces a pause that breaks their momentum. A one-line no-question to someone who's gone silent triggers loss aversion and gets a reply. Deliberately mislabelling their position forces them to engage and correct you.",
+   "how": "Instead of 'Can you calm down?', ask 'Is it unreasonable to talk about this without raised voices?'. Use 'Are you against trying X?'. For ghosting, send 'Have you given up on this project?'. If you're losing the conversation, ask where it is going.",
+   "limits": "Positive versions ('Is it reasonable to ask you to stop yelling?') invite a 'no' that works against you. Institutions may resist adopting it even when it performs better.",
+   "staff_eng": "To unstick a stalled cross-team request, message the other lead 'Is it a bad idea to put this on next sprint?' rather than 'Can you do this next sprint?'.",
+   "terms": [
+    "no-oriented questions"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment",
+    "decision-request",
+    "team-crisis"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02508",
+    "P02511",
+    "P02513",
+    "P06356",
+    "P06417",
+    "P06480",
+    "P06804",
+    "P07226",
+    "P07378",
+    "P07650",
+    "P07719",
+    "P08254",
+    "P08759"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 6
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07378",
+    "P02513"
+   ]
+  },
+  {
+   "tid": "D3-03-033",
+   "title": "Don't commit to a trap question on the spot",
+   "claim": "When a question feels like a trap, delay it, turn it back on the asker, or refuse its framing instead of answering immediately.",
+   "mechanism": "Turning the question back quickly shows whether the asker had an agenda or was just making conversation; refusing the frame, as lawyers train witnesses to do, avoids being boxed in.",
+   "how": "Say 'Why do you ask?' or 'Let me think about that', or answer the question you'd accept rather than the loaded version.",
+   "limits": "Treating ordinary friendly questions as traps is projection; most are invitations or small talk.",
+   "staff_eng": "When asked in a big meeting 'So you're saying the platform team failed?', reframe: 'I'm saying we lacked a load test; here's the fix.'",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "exec-update",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P07693"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07693"
+   ]
+  },
+  {
+   "tid": "D3-03-034",
+   "title": "Refuse the bait",
+   "claim": "When someone attacks you, provokes you or is petty, don't give them the reaction they want; stay flat, decline to engage, and state what you will and won't accept.",
+   "mechanism": "A deliberately hurtful remark seeks an emotional payoff; visible hurt rewards it, and reacting hands them the remote control to your emotions. A rise out of you shifts the fight from their lie to you, and they recast themselves as the victim. Harsh replies leave damage that lasts far longer than the moment.",
+   "how": "Give a flat, uninteresting response; don't argue the attack. State your standards ('I'm not going there'), grant their right to think differently, or appeal to their better self ('I believe you're bigger than that'). Say the kind thing rather than fire back. Tolerate an initial outburst, but draw a clear line if insults continue.",
+   "limits": "With someone close who spoke carelessly, saying 'that hurt me' is appropriate.",
+   "staff_eng": "When a peer needles you in a planning meeting about 'yet another rewrite', don't flinch or retort; restate the decision criteria and continue.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "toxic-boss",
+    "pushback-from-senior"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06287",
+    "P07086",
+    "P08221",
+    "P06687",
+    "P08680",
+    "P09281"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07086",
+    "P06287"
+   ]
+  },
+  {
+   "tid": "D3-03-035",
+   "title": "Discard the snark, answer the real issue",
+   "claim": "When attacked, mentally throw away the insulting part and respond only to the substantive point underneath.",
+   "mechanism": "The instinct is to grab the snark and send it back, which starts a retort cycle; the jab is rarely the real issue. Watching as a third party and binning the remark keeps you logical and makes the attack crumble.",
+   "how": "Listen for the one word or point that reveals the real concern and answer that.",
+   "limits": null,
+   "staff_eng": "If someone writes 'Great, another over-engineered design from your team; when will auth actually work?', answer the auth timeline and ignore the rest.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "pushback-from-senior",
+    "design-review"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06849",
+    "P07024",
+    "P07042",
+    "P07379",
+    "P07463",
+    "P07685"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 6
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07042"
+   ]
+  },
+  {
+   "tid": "D3-03-036",
+   "title": "Look for your own contribution",
+   "claim": "In any recurring problem, find and acknowledge your own contribution, early, without accepting all the blame, and change it.",
+   "mechanism": "Blame demands you be sure they're at fault and you aren't, so you never raise issues; contribution asks what made the outcome likely and shows where you have leverage, because your own behaviour is the only part you control. Owning your part up front removes it as a weapon and signals you're not there to assign blame. Many conflicts are loops both sides keep going.",
+   "how": "Use role reversal or an outside observer's view to see your part. Acknowledge it early. Raise their part as joint contribution aimed at what you'll both do next time. Owning yours doesn't negate theirs, and shares needn't be equal. Change your behaviour, invite them to improve, watch for small shifts.",
+   "limits": "Never imply a victim deserved it. The other person may seize on your admission and deny their part, especially in abusive dynamics. You can't change others; you may give up on a relationship that keeps doing damage.",
+   "staff_eng": "In a postmortem with a partner team, open with 'We didn't flag the schema change early enough' before discussing their missing validation.",
+   "terms": [
+    "contribution system",
+    "joint contribution"
+   ],
+   "situations": [
+    "incident-postmortem",
+    "conflict-with-peer",
+    "being-blamed",
+    "cross-team-alignment"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00792",
+    "P00793",
+    "P00795",
+    "P00802",
+    "P00805",
+    "P00853",
+    "P00945",
+    "P01025",
+    "P06431"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 4
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00795",
+    "P00805"
+   ]
+  },
+  {
+   "tid": "D3-03-037",
+   "title": "Ask for terms when you carry risk others won't",
+   "claim": "When you are the one taking on risk others refuse, make your contribution depend on fair terms instead of accepting their old ones.",
+   "mechanism": "People who put nothing in but keep protective rights can capture the upside of your risk; conditioning your contribution shows what it is worth.",
+   "how": "Name the terms you need before committing; be ready to decline if they refuse.",
+   "limits": "In the source the others refused, he didn't invest, and the company wound down.",
+   "staff_eng": "If you're asked to rescue a failing project other leads won't touch, ask for scope authority and promo-visible credit before signing on.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P04864"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04864"
+   ]
+  },
+  {
+   "tid": "D3-03-038",
+   "title": "Pick the one issue that matters",
+   "claim": "Before a hard conversation, untangle the separate issues and choose the one that stands between you and what you really want, boiled down to one sentence.",
+   "mechanism": "Emotion pushes you to grab the obvious or most charged issue, so you go after the wrong target and end up having the same conversation repeatedly. Rising emotion, skepticism despite agreement and repeated conversations signal you're on the wrong topic. Mixed issues cross-contaminate the discussion.",
+   "how": "List the issues, ask what you want for yourself, the other person and the relationship, and pick the issue blocking that. When several compete, agree which to discuss first; letting them choose shows you care.",
+   "limits": "Rushing under time pressure or strong feelings is when people miss the real issue.",
+   "staff_eng": "Before confronting a peer about missed commitments, decide whether the real issue is the misses or that they keep promising your team's capacity to execs.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "1on1-manager",
+    "giving-feedback"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00583",
+    "P00588",
+    "P00719",
+    "P00723",
+    "P00731",
+    "P00585"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Crucial Accountability (excerpt, ch.1, b",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00723",
+    "P00585"
+   ]
+  },
+  {
+   "tid": "D3-03-039",
+   "title": "One issue per conversation",
+   "claim": "Keep each hard conversation, meeting or message to one issue and go deep, parking others explicitly.",
+   "mechanism": "Piling on issues dilutes all of them, wears the other person down, and they retain none of it; a single focus allows depth and a sense of progress. Swatting away an old grievance someone raises signals you haven't heard them.",
+   "how": "State the one topic up front. If they bring up the past, acknowledge it and park it for a named later time.",
+   "limits": null,
+   "staff_eng": "In a 1:1 about a report's code quality, don't also fold in punctuality and meeting behaviour; schedule those separately.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager",
+    "meeting-facilitation"
+   ],
+   "domain": "D3",
+   "members": [
+    "P02687",
+    "P06915",
+    "P07126",
+    "P07559",
+    "P08296",
+    "P08426",
+    "P08042"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 6
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07126",
+    "P08042"
+   ]
+  },
+  {
+   "tid": "D3-03-040",
+   "title": "Treat their intent as a guess; speak to impact",
+   "claim": "You know the impact on you but not their intentions; raise the impact and share any assumption about motive as a hypothesis to check, not an accusation.",
+   "mechanism": "The mind automatically turns behaviour into a story with motives that feels like fact on little evidence. Accusing someone of bad intent makes them feel falsely accused and defend or attack; you can't win a debate about their mind, and the impact remains. A statement of impact is hard to dispute and gets heard; a flagged hypothesis invites their view.",
+   "how": "Before the talk, separate: what did they do, what was the impact on me, what am I assuming they intended. In the talk, say 'When X happened, the impact on me was Y. The story I'm telling myself is Z; is that right?'",
+   "limits": "Don't pretend you have no assumptions. Voicing the story as a complaint hoping they'll fix it adds fuel; it works best with someone you trust. With accumulated evidence of bad intent, that suspected intent becomes the issue, still to be tested.",
+   "staff_eng": "When a peer presented your design at staff sync without credit, say 'I felt invisible in that meeting; my guess was you wanted to own it. Was that it?'",
+   "terms": [
+    "intent vs impact"
+   ],
+   "situations": [
+    "credit-stolen",
+    "conflict-with-peer",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00730",
+    "P00769",
+    "P00774",
+    "P00779",
+    "P00784",
+    "P00785",
+    "P01391",
+    "P08007"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Crucial Accountability (excerpt, ch.1, b",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00769",
+    "P00785"
+   ]
+  },
+  {
+   "tid": "D3-03-041",
+   "title": "When accused of bad intent, acknowledge the impact first",
+   "claim": "If someone wrongly accuses you of meaning harm, don't defend immediately; acknowledge the impact on them, then explain what you actually intended.",
+   "mechanism": "An accusation bundles 'you meant it' with 'I'm hurt'; answering the first ignores what they came to discuss and starts a pointless argument. Acknowledging impact first lets them feel heard so they can take in your explanation. Admitting to yourself that your motives were mixed keeps a challenge from knocking you off balance.",
+   "how": "Listen past the accusation to the feelings, reflect the impact, then say what you intended. Be honest that your intentions weren't purely good.",
+   "limits": null,
+   "staff_eng": "When accused in a retro of 'deliberately blocking' a team's launch, first acknowledge the cost of the delay to them, then explain the security finding behind it.",
+   "terms": [],
+   "situations": [
+    "being-blamed",
+    "conflict-with-peer",
+    "incident-postmortem"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00787",
+    "P00840",
+    "P00943"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00943"
+   ]
+  },
+  {
+   "tid": "D3-03-042",
+   "title": "Deliver a no that saves face",
+   "claim": "When turning someone down, name their disappointment and point to an objective criterion or their importance, so the no doesn't read as personal.",
+   "mechanism": "People take rejection as a personal slight and a status threat; acknowledging the feeling and pointing to an impersonal standard lets them accept the outcome without losing face. Saying 'I know this will disappoint you' up front often draws a contrarian 'it's fine'.",
+   "how": "Say 'I know this is disappointing', give the objective criterion, and where true frame the decision around their value.",
+   "limits": null,
+   "staff_eng": "Declining a team's request to join your architecture council: 'I know this is disappointing; the charter caps it at one rep per org, and yours is already your director's pick.'",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation"
+   ],
+   "domain": "D3",
+   "members": [
+    "P01987",
+    "P02005",
+    "P08080"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01987",
+    "P08080"
+   ]
+  },
+  {
+   "tid": "D3-03-043",
+   "title": "Their disappointment is theirs to handle",
+   "claim": "Accept in advance that a no or a hard truth will disappoint people, say it quickly, and trust they're resilient.",
+   "mechanism": "Fear of disappointing others is feeling their feelings for them and assuming you are essential and they are fragile; they usually just ask the next person. Treating disappointment as certain removes the unknown. Avoiding a hard truth drains you and enables the behaviour.",
+   "how": "Give a quick no rather than a maybe. Separate the no from their reaction. Care more about their outcome than their momentary feelings.",
+   "limits": "Caring only about their feelings means you'll never say the hard thing.",
+   "staff_eng": "Tell a team lead promptly that you won't sponsor their pet migration this half instead of stringing them along through planning.",
+   "terms": [
+    "people-pleasing"
+   ],
+   "situations": [
+    "saying-no",
+    "giving-feedback",
+    "scope-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02677",
+    "P07328",
+    "P07887",
+    "P08078",
+    "P08362",
+    "P08702"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07328",
+    "P08078"
+   ]
+  },
+  {
+   "tid": "D3-03-044",
+   "title": "Acknowledge feelings without conceding",
+   "claim": "Validate that someone's feelings are real while still holding your position or decision; understanding is not agreement.",
+   "mechanism": "The fear that acknowledging anger obligates you to concede is what makes people avoid feelings. When people don't feel believed they escalate; being believed lets them self-regulate and accept disagreement. Both people's emotions can be valid at once, which takes the contest out and keeps you steady. Ignoring feelings and letting them dictate decisions are equally damaging.",
+   "how": "Say 'I can see this is really frustrating, and the decision stands.' Remind yourself two feelings can coexist. If they blame stress in an apology, acknowledge the stress without debating it and still ask for an apology for what was said. Empathise without absorbing their turmoil.",
+   "limits": "If there's no room in the conversation for both people's feelings, rethink the conversation. Challenging whether their stress was real spirals. Self-differentiation is not not caring.",
+   "staff_eng": "When a team is upset that their project got cut in planning, acknowledge how demoralising it is without reopening the prioritisation.",
+   "terms": [
+    "validation",
+    "self-differentiation"
+   ],
+   "situations": [
+    "saying-no",
+    "giving-feedback",
+    "conflict-with-peer",
+    "layoffs"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00897",
+    "P01013",
+    "P06633",
+    "P06736",
+    "P06738",
+    "P07068",
+    "P07444",
+    "P07622",
+    "P09216",
+    "P11097",
+    "P06655"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 6
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11097",
+    "P06736"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P06527",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00069",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00286",
+   "reason": "dubious"
+  }
+ ],
+ "notes": ""
+}

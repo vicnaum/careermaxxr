@@ -1,0 +1,2115 @@
+{
+ "batch": "D1-02",
+ "domain": "D1",
+ "entries": [
+  {
+   "tid": "D1-02-001",
+   "title": "Earn a seat in the room on org value, keep it by serving the room",
+   "claim": "Ask to join a decision-making group by showing what it gains the organization, and stay in it by respecting what the room is for.",
+   "mechanism": "Adding a person costs a group speed, candour and its working dynamics, so only a clear organizational benefit outweighs that; rooms with limited time and sensitive topics push out people who create friction or use the room against its purpose.",
+   "how": "Frame the request around the org's goals, not your career. Once in, avoid dogmatism, withholding consent, dominating discussion, embarrassing your sponsor or missing meetings.",
+   "limits": "Arguing that exclusion hurts your career rarely changes minds. Worrying too much about staying in a room can stop you asking whether it is worth your time at all.",
+   "staff_eng": "When asking to join an architecture council or a staff-plus leadership sync, pitch what the group gains (context, faster decisions); once in, behave in a way that makes your sponsor glad they brought you.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "1on1-manager",
+    "skip-level"
+   ],
+   "domain": "D1",
+   "members": [
+    "P03917",
+    "P03698"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03917",
+    "P03698"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Management Track",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-002",
+   "title": "Only invest in initiatives the org actually backs",
+   "claim": "Before putting serious time into a working group or cross-team initiative, check that leadership treats it as a real priority.",
+   "mechanism": "Groups without buy-in, time commitments, exit criteria and a decision process become talking shops; organizations optimize against visible misses and short horizons, so unbacked long-term fixes and 'glue' wins erode through indifference.",
+   "how": "Join a working group only if it has organizational buy-in, a clear time commitment, exit criteria and a way to decide. Test priority by trying to get the initiative onto quarterly goals; if leadership won't, reconsider. Do ignored work (glue, tooling) when it matters, as little as you can and no less.",
+   "limits": "Teaching a company to value something it doesn't care about often fails.",
+   "staff_eng": "Before volunteering for a migration guild or a reliability working group, ask whether it is on the org's OKRs and who decides; if not, keep your investment small or push to get it prioritized first.",
+   "terms": [
+    "glue work"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "saying-no",
+    "scope-negotiation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03995",
+    "P04081",
+    "P03607",
+    "P04914"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03995",
+    "P04081"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Management Track",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-003",
+   "title": "Keep news about the org flowing to you",
+   "claim": "Build habits and sources that keep your picture of the organization current, mixing insiders, coordinators, old-timers and people on the ground with outside advisers.",
+   "mechanism": "Facts on the ground change fast and stale knowledge leads to bad moves. Integrators and long-tenured people know where real power and conflicts lie; whoever reaches you first shapes your view; insiders know the politics but have their own stakes, outsiders are disinterested.",
+   "how": "Set up regular channels for org news. Seek out PMs, program managers and long-tenured 'natural historians' early. Get reality checks from people doing the work, not just those who manage up well. Balance insiders with loyal outside advisers. Don't let technical learning crowd out interpersonal, cultural and political learning.",
+   "limits": "Insiders cannot be expected to give dispassionate views.",
+   "staff_eng": "In a new staff role, spend early 1:1s with TPMs, long-tenured engineers and ICs on the affected teams, not just the leads who brief you first.",
+   "terms": [
+    "natural historians",
+    "integrators"
+   ],
+   "situations": [
+    "new-role",
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D1",
+   "members": [
+    "P03923",
+    "P01197",
+    "P01194",
+    "P02359",
+    "P01350"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03923",
+    "P01197"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-004",
+   "title": "Map how decisions are really made",
+   "claim": "If decisions keep surprising you, find out where and by whom they are actually made, using several signals rather than the org chart.",
+   "mechanism": "Decisions emerge from conversations and rooms you are not in; the process behind a past decision or an inherited strategy exposes who really exerted influence and predicts weaknesses; people with the most accurate view of the power distribution hold more power.",
+   "how": "Reconstruct how one important recent decision was made. Watch meetings for deference, alliances and silent disagreement. Ask how an inherited strategy was made (rushed vs. politically fought). Cross-check several indicators of power rather than trusting one.",
+   "limits": "There may be no 'room' at all: decisions can happen in one-on-ones with the most senior leader or nominally bottom-up.",
+   "staff_eng": "If a platform decision lands that you never saw coming, trace back who talked to whom before it was announced, and get yourself into that path next time.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D1",
+   "members": [
+    "P03916",
+    "P04390",
+    "P01291",
+    "P02745",
+    "P01270"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03916",
+    "P04390"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-005",
+   "title": "Read your org's culture before choosing a route",
+   "claim": "Diagnose how your organization works (top-down or bottom-up, front doors or back channels, power-, rule- or mission-oriented) and route ideas the way it considers normal.",
+   "mechanism": "Using the wrong route wastes effort and can offend: skipping the queue is rude in formal cultures, while filing a ticket in a back-channel culture means waiting a month. Leaders' rewards shape information flow, and deep centralized hierarchies distort feedback on its way up.",
+   "how": "Decide whether to build grassroots support first or go to your director first. Learn both the official paved roads and the unofficial shortcuts. Adjust risk-taking to whether the culture is generative, bureaucratic or pathological. In centralized hierarchies, assume bottom-up messages won't reach the top intact.",
+   "limits": "Moving from a permission-seeking culture to a bottom-up one and waiting to be handed work stalls you. Teams may ask you not to document legacy shortcuts.",
+   "staff_eng": "Before pitching a new build system, check whether such changes usually start from a director mandate or from a coalition of teams already using it, and whether a DM or an RFC is the expected first step.",
+   "terms": [
+    "Westrum culture"
+   ],
+   "situations": [
+    "new-role",
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D1",
+   "members": [
+    "P03907",
+    "P03909",
+    "P03915",
+    "P03912",
+    "P09969"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03907",
+    "P03909"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-006",
+   "title": "Escalate jointly and as a last resort",
+   "claim": "Escalate a conflict only after sharing your data with the other party, and frame it as a joint request for leadership to adjudicate.",
+   "mechanism": "Reflexive escalation signals you can't resolve things yourself and doing homework only to win reads as combative; escalation framed as joint problem-solving with someone empowered resolves conflicts without burning relationships, and crediting the person who unblocks you turns it into a win-win.",
+   "how": "Consult your manager or sponsor first, share your evidence with the person who disagrees, present unemotional facts, ask leadership to decide. Afterwards thank the person who unblocked you and credit them to their manager.",
+   "limits": "If the org considers your work less important, leave the other team alone; raising a ruckus damages you.",
+   "staff_eng": "When another team won't prioritize an API you depend on, write a shared one-pager of the trade-off with their lead and take it to both directors together; then publicly thank whoever moves it.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer",
+    "decision-request"
+   ],
+   "domain": "D1",
+   "members": [
+    "P04060",
+    "P05017",
+    "P03335"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05017",
+    "P03335"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-007",
+   "title": "Settle who decides before the fight",
+   "claim": "Agree on the decision-maker before a contentious discussion, and keep a clear decision owner even while treating everyone as equals.",
+   "mechanism": "A decider introduced mid-conflict is suspected of bias; without a clear owner, consensus-seeking and conflict avoidance mean nothing gets decided.",
+   "how": "At the start of a contentious design discussion, name who makes the final call. Don't pull in your own manager mid-argument. Keep people equal in treatment but hierarchical in decision rights.",
+   "limits": "Appointing the decider during the conflict, especially your own manager, creates friction.",
+   "staff_eng": "In an RFC with competing proposals, write the decider and deadline at the top before comments start.",
+   "terms": [
+    "DACI"
+   ],
+   "situations": [
+    "design-review",
+    "decision-request",
+    "conflict-with-peer",
+    "meeting-facilitation"
+   ],
+   "domain": "D1",
+   "members": [
+    "P03422",
+    "P06202"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03422"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-008",
+   "title": "Be a giver and keep the exchange going",
+   "claim": "Add value to the people around you and repay those who help you, so help keeps flowing in both directions.",
+   "mechanism": "Reciprocity means help you give returns; a running history of favours binds people into a unit rather than a ledger; takers and opportunists get noticed, and reputation travels through networks.",
+   "how": "Look for ways to help colleagues; repay mentors and sponsors with visible gratitude and concrete favours; back cross-functional peers' nos and let them back yours. Never exploit people for short-term gain.",
+   "limits": "Overused good cop/bad cop between allies becomes dishonest. One opportunistic move can cost months or years of credibility.",
+   "staff_eng": "Review other teams' designs, unblock their oncall questions and lend your voice when a peer PM says no; that bank of goodwill is what you draw on when you need their roadmap slot.",
+   "terms": [
+    "reciprocity",
+    "social capital"
+   ],
+   "situations": [
+    "networking",
+    "saying-no",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P10009",
+    "P04495",
+    "P02179",
+    "P02349",
+    "P10012"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10009",
+    "P10012"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-009",
+   "title": "Share credit widely",
+   "claim": "Treat credit as non-zero-sum: let contributors, including leaders, share the win, and make their contributions visible to those who evaluate them.",
+   "mechanism": "Many roles are necessary to a result; zero-sum glory breeds resentment, while showing contributors' work to their own teams and managers builds goodwill toward you.",
+   "how": "In launch emails put named people in To, CC their teams so colleagues see their contribution, BCC people who don't need reply-all noise. Acknowledge PMs and managers who helped.",
+   "limits": null,
+   "staff_eng": "When your cross-team project ships, send the announcement with contributing engineers named and their managers CC'd.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "cross-team-alignment",
+    "credit-stolen"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05006",
+    "P05836"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05006",
+    "P05836"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-010",
+   "title": "Keep an escape hatch",
+   "claim": "Maintain savings and a strong network so you can walk away from a bad boss or toxic org.",
+   "mechanism": "Needing the job makes you tolerate warning signs and makes boundaries empty threats; a cushion gives real freedom to say 'this isn't the place for me'.",
+   "how": "Keep financial margin and low fixed costs; keep your network warm outside your company.",
+   "limits": "Leaving can hurt your finances for a while.",
+   "staff_eng": "Being able to leave is what makes it credible to refuse an unethical launch date or push back on an abusive director.",
+   "terms": [],
+   "situations": [
+    "toxic-boss",
+    "layoffs",
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04782",
+    "P06649"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04782",
+    "P06649"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-011",
+   "title": "Spot the go-between who controls your access",
+   "claim": "Watch for someone who inserts themselves between you and another person as the channel for all communication.",
+   "mechanism": "The go-between controls the message, keeps you outside and dependent, and builds an obligation they can cash in later.",
+   "how": "Notice when one person always relays; open a direct line to the other party.",
+   "limits": null,
+   "staff_eng": "If a peer insists all your questions to a VP go through them, set up your own skip or direct conversation.",
+   "terms": [
+    "triangulation"
+   ],
+   "situations": [
+    "toxic-boss",
+    "conflict-with-peer",
+    "skip-level"
+   ],
+   "domain": "D1",
+   "members": [
+    "P08125",
+    "P08440"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08125"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-012",
+   "title": "Don't feed drama-seekers",
+   "claim": "With toxic or drama-seeking people, delay your reactions, stay noncommittal, add distance, and step away if you don't have to stay tied to them.",
+   "mechanism": "They want an immediate emotional reaction and a sense of control; delay and neutrality remove the payoff. Passive-aggressive tactics are designed to exhaust you, and past behaviour predicts future behaviour.",
+   "how": "Doubt their stories, respond later and neutrally, reduce contact. Before investing in handling a passive-aggressive person, decide whether you actually must keep working with them.",
+   "limits": null,
+   "staff_eng": "When a peer keeps stirring Slack threads about your team, answer factually hours later or not at all, and reduce shared surface area if possible.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "toxic-boss"
+   ],
+   "domain": "D3",
+   "members": [
+    "P08526",
+    "P08602",
+    "P06360"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08526",
+    "P06360"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-013",
+   "title": "Share information; don't hoard it as currency",
+   "claim": "Treat information you hold because of your role as the team's, not as personal leverage, while respecting your culture's norms on confidences.",
+   "mechanism": "Trading information to build position is secrecy that hurts decisions and makes you look political; but the same behaviour reads oppositely by culture: resharing breaks trust in closed orgs, withholding looks political in open ones.",
+   "how": "Share useful information widely by default; protect confidences where the culture is closed.",
+   "limits": "Open cultures bring decision fatigue, unclear which docs are official, and more drama.",
+   "staff_eng": "Post the context you learn in staff meetings to your team's channel rather than doling it out selectively, unless it was given in confidence.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "1on1-manager"
+   ],
+   "domain": "D1",
+   "members": [
+    "P09950",
+    "P11141",
+    "P03905"
+   ],
+   "tensions": "P03905 (The Staff Engineer's Path) says to protect confidences and not reshare in closed cultures.",
+   "quote_ids": [
+    "P11141"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-014",
+   "title": "Assume you are always overheard; say the same thing everywhere",
+   "claim": "Never say privately what you couldn't defend publicly, and give every audience the same message on a topic.",
+   "mechanism": "Private remarks get overheard and poison relationships; contradictory messages to different audiences make people infer a hidden agenda; others gather information on you and use it.",
+   "how": "Assume every mic is live. If an audience overheard something embarrassing, address it and apologize at the start. Keep your message consistent across audiences. Be deliberate about what you let out.",
+   "limits": null,
+   "staff_eng": "Don't tell your team a deadline is impossible and tell the director it's fine; and treat hallway comments about another team's design as if their lead will hear them.",
+   "terms": [
+    "hot mic"
+   ],
+   "situations": [
+    "presenting",
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D1",
+   "members": [
+    "P12252",
+    "P12765",
+    "P03519",
+    "P00096"
+   ],
+   "tensions": "P00096 (48 Laws) frames this as controlling what you leak to opponents rather than consistency.",
+   "quote_ids": [
+    "P12252",
+    "P03519"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-015",
+   "title": "Never trash or show contempt for the absent",
+   "claim": "Don't gossip about, trash, or show contempt for people who are absent, departed, failed or seemingly unimportant.",
+   "mechanism": "Trashing makes you look worse and signals to that person's allies they are next; contempt is remembered and fortunes change; gossip erodes your own integrity.",
+   "how": "Discuss an absent colleague only to plan how to raise an issue with them. Describe someone's departure or failure as a shared failure.",
+   "limits": null,
+   "staff_eng": "When a former tech lead's system fails, talk about 'our' design gaps in the postmortem, not about them.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "conflict-with-peer",
+    "small-talk"
+   ],
+   "domain": "D1",
+   "members": [
+    "P08848",
+    "P01601",
+    "P00120"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01601",
+    "P08848"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-016",
+   "title": "Run a small, consistent visibility routine",
+   "claim": "Keep a light weekly routine: a short update, one sharp question per leadership meeting, and one relationship with someone senior per month.",
+   "mechanism": "Small consistent visibility and relationship habits compound into sponsorship and change how leaders perceive you without any change in technical skill.",
+   "how": "Send a short weekly update framed in business metrics, ask one sharp question per leadership meeting, have one monthly coffee with someone senior where you mostly listen.",
+   "limits": null,
+   "staff_eng": "A staff engineer who sends a crisp weekly note and asks one good question in the eng leadership review becomes known to directors before promo calibration.",
+   "terms": [
+    "positioning stack"
+   ],
+   "situations": [
+    "promo-case",
+    "exec-update",
+    "networking"
+   ],
+   "domain": "D9",
+   "members": [
+    "P12913",
+    "P13110"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13110"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-017",
+   "title": "Write the recap so your version is the record",
+   "claim": "Own the meeting recap and send it fast.",
+   "mechanism": "A quick, authoritative summary becomes the single source of truth; whoever writes it frames the decision and the owners.",
+   "how": "Send decisions, owners and next steps right after the meeting.",
+   "limits": null,
+   "staff_eng": "After a contentious design review, post the decision summary within the hour so it, not hallway versions, is what people cite.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D1",
+   "members": [
+    "P13104"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13104"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-018",
+   "title": "Size up the person and their real stakes",
+   "claim": "Before any move, read the specific person: their hidden motives, what their reputation rests on, and what worries them.",
+   "mechanism": "Different people react very differently to the same approach; real motivations sit behind stated reasons and are revealed obliquely; misreading people means offending or targeting the wrong one.",
+   "how": "Study the person's motives, audience, status signals and fears before choosing your approach.",
+   "limits": null,
+   "staff_eng": "Before pitching a deprecation to a peer team lead, find out what they are measured on and which exec they are trying to impress.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "pushback-from-senior",
+    "1on1-manager"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00114",
+    "P00030",
+    "P02599"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02599",
+    "P00114"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-019",
+   "title": "Recognize envy and insecurity as retaliation risks",
+   "claim": "Notice insecure, envious or cold-calculating people, especially superiors, because they retaliate quietly and later.",
+   "mechanism": "Fragile egos let hurt simmer into persistent small attacks; envy hides behind inflated praise or hypercriticism; calm people who show no anger may wait for a chance to retaliate; an entrenched insecure superior may punish being outshone.",
+   "how": "Gauge how secure your boss is before shining loudly. Treat excessive praise or persistent hypercriticism as possible envy and don't trade mud. If you have hurt an insecure person, keep your distance.",
+   "limits": "Do not risk outshining a very feeble superior either; it may look cruel.",
+   "staff_eng": "If a manager reacts to your exec visibility with sudden nitpicking of your docs, consider insecurity and route credit through them.",
+   "terms": [
+    "envy"
+   ],
+   "situations": [
+    "toxic-boss",
+    "1on1-manager",
+    "receiving-criticism"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00008",
+    "P00116",
+    "P00117",
+    "P00372"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00372",
+    "P00116"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-020",
+   "title": "Extend trust, then check words against actions",
+   "claim": "Start by trusting people, then track whether their actions match their words and whether decisions stay in the open; distance yourself when they diverge.",
+   "mechanism": "Toxic players eventually get caught; agreements reversed after private conversations show a process being steered; very fast alliances and habitual 'storytelling' by leaders signal manipulation or willingness to retaliate.",
+   "how": "Trust first, compare actions to words. Watch for decisions quietly changed behind closed doors. Be wary of people who become close allies unusually fast. Treat a leader who habitually tells stories as a red flag.",
+   "limits": "You may get burned the first time.",
+   "staff_eng": "If a design decision agreed in review gets reversed after a private chat with a director, note the pattern and keep written records next time.",
+   "terms": [
+    "dark triad"
+   ],
+   "situations": [
+    "toxic-boss",
+    "conflict-with-peer",
+    "new-role"
+   ],
+   "domain": "D1",
+   "members": [
+    "P05094",
+    "P05093",
+    "P08828",
+    "P04783"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05094",
+    "P05093"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-021",
+   "title": "Wait for your moment, then close decisively",
+   "claim": "Resist pressure to act rashly, ask whether time is on your side, and once the moment comes, move fast and finish.",
+   "mechanism": "Pressure to 'do something' is often emotional and those who rush create messes; people fear present danger too much and remote danger too little; speed at the end paralyzes opposition and projects authority.",
+   "how": "Ask whether delay drains your opponents or strengthens them. Don't trade a small present danger for a bigger later one. When ready, close quickly.",
+   "limits": "Posing as patient while actually afraid to close is not patience.",
+   "staff_eng": "Don't push a contentious migration RFC during reorg chaos; wait for planning season, then drive the decision to closure in one meeting.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "deadline-pressure",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00278",
+    "P00070",
+    "P00282",
+    "P00222"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00278",
+    "P00282"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-022",
+   "title": "Don't react in the moment to threats or betrayal",
+   "claim": "When you discover disloyalty or a brewing problem, slow down, look beneath the surface and keep monitoring before acting.",
+   "mechanism": "An angry public reaction cuts off options and advertises the problem; situations are muddied and can't be read in a rush; some ignored problems vanish while others grow.",
+   "how": "Weigh consequences before responding; look at what's hidden; publicly ignore a nuisance while privately monitoring whether it grows.",
+   "limits": null,
+   "staff_eng": "If you learn a peer lobbied against your proposal, don't confront them in the meeting; find out why and decide calmly.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "being-blamed",
+    "credit-stolen"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00311",
+    "P08957",
+    "P00292"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00311"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-023",
+   "title": "Build relationships before you need them",
+   "claim": "Invest in relationships early, including with peers outside your group, because they decide how disagreements and mistakes play out.",
+   "mechanism": "Most internal problems trace back to missing or poor relationships; people rarely escalate against someone they like; goodwill built in advance lets hard truths land without a fight.",
+   "how": "When debugging an internal problem, start with the relationship angle. Cultivate goodwill with other staff engineers and non-engineers so you can exchange hard truths.",
+   "limits": "Some problems are real regardless of relationships (budgets, products customers don't love).",
+   "staff_eng": "Coffee with the staff engineer on the team you depend on, months before you need them, means a later outage gets handled as a shared problem not an escalation.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "conflict-with-peer",
+    "incident-postmortem"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01099",
+    "P02044",
+    "P03893"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01099",
+    "P02044"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-024",
+   "title": "Build a wide network across levels",
+   "claim": "Keep a broad, mapped network across circles and levels, including managers, and reach out more, not less, when under threat.",
+   "mechanism": "A broad base gives counterweights, early warning and support; withdrawing narrows information and makes you an easy target; inner circles open only to people trusted over time; managers usually make the decisions you are trying to influence.",
+   "how": "Map who is connected to whom. Network with engineering managers, not just ICs. Cultivate support below you as you rise. Expect access to inner circles to take time.",
+   "limits": null,
+   "staff_eng": "Include EMs and directors of neighbouring orgs in your network, and when your project is under fire, talk to more people, not fewer.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "layoffs",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00109",
+    "P00108",
+    "P00344",
+    "P03761",
+    "P10013"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03761",
+    "P00108"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Management Track",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-025",
+   "title": "Under attack, stay composed: neither combative nor caving",
+   "claim": "Respond to public attacks and hostile scrutiny calmly, without defensive rebuttal or hasty concessions.",
+   "mechanism": "Belligerence makes you a target and defensive rebuttal lowers your standing, while visible caving signals you can be pushed and invites more pressure.",
+   "how": "Use dignified restraint rather than rebuttal. Under hostile review, make small visible concessions while preserving the core of your work. Don't concede just to placate.",
+   "limits": "When pressure reflects a genuine shift, accommodate it.",
+   "staff_eng": "If a senior engineer tears into your design in a big forum, acknowledge the valid points and keep the core design rather than arguing line by line or rewriting it on the spot.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "receiving-criticism",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00305",
+    "P00203",
+    "P00268"
+   ],
+   "tensions": "P00305 advises small visible concessions to hostile examiners, while P00268 warns that hasty concessions invite more pressure.",
+   "quote_ids": [
+    "P00268",
+    "P00305"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-026",
+   "title": "Get close to where consequential decisions are made",
+   "claim": "Seek positions and counterparts that put you inside the organization's key decisions and near its top decision makers.",
+   "mechanism": "Being central gives early access to information and people; a unit whose data drives decisions accumulates influence; engaging senior counterparts places you on their plane.",
+   "how": "Take roles touching consequential decisions; in a dignified way engage the most senior person relevant to your goal.",
+   "limits": "Looming too high above others makes you a target.",
+   "staff_eng": "Volunteer to own the capacity model that drives headcount planning, or the metric the exec team reviews weekly.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "exec-update",
+    "new-role"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02742",
+    "P00270"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02742"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-027",
+   "title": "Align with what the org needs most right now",
+   "claim": "Tie yourself and your agenda to whoever solves the organization's most pressing problem and to established coalitions whose goals yours serve.",
+   "mechanism": "Power flows to units that bring critical resources or fix the critical problems of the moment, and shifts as challenges change; coalitions can carry an agenda that serves theirs.",
+   "how": "Identify the current critical problem and its owners; link your agenda to their goals without diluting it or getting entangled in their politics; re-check as priorities shift.",
+   "limits": "Don't link up when it waters down your goal or enmeshes you in machinations.",
+   "staff_eng": "Frame your platform work as the fix for this year's cost or reliability crisis, and partner with the team leading it.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal",
+    "promo-case"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02744",
+    "P01314"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02744"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-028",
+   "title": "Map who can approve and who can block",
+   "claim": "For each initiative, identify everyone who together can approve it and who could block it, including people not in the conversation, and verify their buy-in yourself.",
+   "mechanism": "Deal killers often matter more than deal makers; a champion's view is partial and an unconsulted peer can quietly block; an org's 'no' may reflect only the people you've reached; excluded dissenters derail adoption.",
+   "how": "List the winning and blocking coalitions. Don't trust a champion's 'it's done'; check each decision-maker. If the org seems uninterested, redraw its chart to find another decision-maker. Bring likely opponents in early, or secure enough support to counter them.",
+   "limits": null,
+   "staff_eng": "Before an RFC review, talk to the security lead and the sister team's staff engineer who could veto it, even if your director says it's approved.",
+   "terms": [
+    "winning coalition",
+    "blocking coalition",
+    "behind the table"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request",
+    "design-review"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01311",
+    "P01574",
+    "P01559",
+    "P02560",
+    "P03947",
+    "P00339"
+   ],
+   "tensions": "P00339 (48 Laws) frames keeping opponents inside as watching them; P03947 frames it as understanding their objections.",
+   "quote_ids": [
+    "P01574",
+    "P01311"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-029",
+   "title": "Find and sort all stakeholders",
+   "claim": "Discover hidden stakeholders and sort them into upstream dependencies, downstream dependents and strategic stakeholders.",
+   "mechanism": "Nobody has the full map in a large company; each stakeholder type needs different communication.",
+   "how": "Ask known stakeholders who else cares, read which code and services you'll touch, check a list of usual suspects. Notify dependents of changes, confirm plans with providers, use strategic people to unblock.",
+   "limits": null,
+   "staff_eng": "For a schema change, check service ownership files to find downstream consumers and tell them before the design review.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03467",
+    "P03466"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03467"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-030",
+   "title": "Remember your counterpart answers to people you can't see",
+   "claim": "Treat the person representing another team as a human with personal stakes who is constrained by bosses and constituents, and negotiate important things privately.",
+   "mechanism": "A stance that looks unreasonable is often an instruction from above; representatives' careers and pride shape what they can accept; with an audience, people play to the gallery.",
+   "how": "Ask about and account for their constraints; avoid big audiences for real negotiation.",
+   "limits": null,
+   "staff_eng": "When a partner team's TL refuses a timeline, ask what their director needs, and move the real discussion from the big sync to a 1:1.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01401",
+    "P01380",
+    "P01387"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01401"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-031",
+   "title": "Listen to pronouns",
+   "claim": "Notice who says 'we' and who says 'I' or 'they' as a signal of identification and authority.",
+   "mechanism": "People say 'we' about wins and 'they' about losses to manage their association; savvy decision makers defer to absent others with 'we/they' to avoid being cornered, while heavy 'I/me' suggests less power.",
+   "how": "Track pronoun shifts to see who identifies with success or failure and who really decides.",
+   "limits": null,
+   "staff_eng": "If a team lead says 'they decided' about a failed launch but 'we' about the successful one, read the distance; if a counterpart keeps saying 'we'll need to check', look for the real decider.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "scope-negotiation",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02066",
+    "P02567"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02567"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-032",
+   "title": "Treat structural change as a power shift",
+   "claim": "Avoid org or reporting changes unless clearly needed, spell out what would actually differ, and secure peer and leadership buy-in first.",
+   "mechanism": "Structure defines authority, so changing it creates winners and losers who resist; org changes are hard to roll back; authority is less useful than it looks and pushing for it has political costs.",
+   "how": "Before proposing a reorg or reporting change, write down concretely what would change; get collective commitment before acting.",
+   "limits": "Those who benefit most from extra authority (women and minorities) often have the least supportive managers.",
+   "staff_eng": "Before asking to report to the director instead of an EM, list the decisions you'd make differently; often the answer is better sponsorship, not a new line.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01274",
+    "P01063",
+    "P03845"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01274",
+    "P03845"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Management Track",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-033",
+   "title": "Fix Staff reporting changes fast; distrust org workarounds",
+   "claim": "When changing how Staff roles report, make the change immediately or on a firm timeline, and treat an early 'Office of the CTO' as a possible workaround for a trust problem.",
+   "mechanism": "Delayed changes force two transitions and bland reviews; such offices are often created to bypass distrust between Staff engineers and management or a CTO who can't delegate.",
+   "how": "Push for immediate reporting changes or set a firm timeline; treat Staff org infrastructure as a multi-year fix.",
+   "limits": "Expecting an immediate permanent fix causes turbulence.",
+   "staff_eng": "If you're moved into a new staff group, ask for the manager switch now, not after the next review cycle.",
+   "terms": [
+    "Office of the CTO"
+   ],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03846",
+    "P03843"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03846"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Management Track",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-034",
+   "title": "Avoid dominance contests",
+   "claim": "Don't fight to 'win' technical direction or join factions; argue on merits, stay flexible, and never pull rank.",
+   "mechanism": "Promotion pressure turns direction-setting into toxic politicking; deliberate one-up moves escalate into dominance contests; locking to one camp makes you a target; appeals to title signal a personal agenda.",
+   "how": "Ask whether the other path is wrong or merely different; back trustworthy leaders quickly; default to equal back-and-forth; stay uncommitted in factional fights.",
+   "limits": "Don't endorse ideas you believe are dangerous. Flexible people are often criticized.",
+   "staff_eng": "If another staff engineer's architecture is merely different from yours, support it publicly and save your capital for the one that's actually unsafe.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03942",
+    "P10380",
+    "P00393",
+    "P03518"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03942",
+    "P03518"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-035",
+   "title": "Recognize status signals in setting and access",
+   "claim": "Notice how room layout, order of appearance and scarcity of access are used to signal and build status.",
+   "mechanism": "Position and sequence are symbols of importance; layouts cast roles (teacher vs students); scarce access makes each meeting feel high-stakes.",
+   "how": "Be aware of who sits where, who speaks first and who rations their time; use format deliberately when you run a meeting.",
+   "limits": null,
+   "staff_eng": "When presenting to an exec staff meeting, notice who controls the agenda order and seating, and choose a format that makes it a discussion rather than a lecture.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00296",
+    "P02792",
+    "P02809"
+   ],
+   "tensions": "Sources present these as tactics to use; framed here mainly as recognition.",
+   "quote_ids": [
+    "P02792"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-036",
+   "title": "Make covert pressure visible",
+   "claim": "Surface hidden manoeuvres: point out a stirrer's behaviour and ask who exactly 'we' is when someone claims unnamed consensus.",
+   "mechanism": "Stirrers and invisible 'we' claims hide inside group reactions; naming them turns them back into individual opinions others can judge.",
+   "how": "Ask 'who is we?'; describe the troublemaking behaviour to the group factually.",
+   "limits": null,
+   "staff_eng": "When someone in review says 'we all prefer option B', ask which teams, and the claim usually shrinks to one person's view.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "meeting-facilitation",
+    "pushback-from-senior"
+   ],
+   "domain": "D3",
+   "members": [
+    "P10316",
+    "P00334"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10316"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-037",
+   "title": "Authority is powerful and grows by acceptance",
+   "claim": "Expect people to defer to authority far more than predicted, and watch for colleagues who expand their role simply by acting as if they have authority.",
+   "mechanism": "Lifelong training makes deference automatic; legitimate power depends on acceptance, so if others go along, a role's scope gets rewritten.",
+   "how": "Notice when someone behaves like the boss and others comply; check authority claims rather than deferring automatically.",
+   "limits": null,
+   "staff_eng": "If a new EM starts assigning work to your team's engineers outside their scope, address it early before it becomes the accepted norm.",
+   "terms": [
+    "Milgram"
+   ],
+   "situations": [
+    "new-role",
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02093",
+    "P10071"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10071",
+    "P02093"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-038",
+   "title": "Politics is part of the system, not a fairness failure",
+   "claim": "Drop the belief that the world is fair and treat organizational navigation as engineering, learning from how success actually happens.",
+   "mechanism": "The just-world belief makes people assume good work is rewarded and dismiss successful rule-benders; successful leaders' accounts gloss over their power plays; organizations are systems that include humans.",
+   "how": "Learn from everyone who succeeds, including people you dislike; trust research and observation over leaders' self-accounts; analyze people and priorities with the same rigour as technical problems.",
+   "limits": "Leaders' advice may still be accurate, and behaviour at the top can differ from the road there.",
+   "staff_eng": "Treat getting a design adopted as a systems problem with human components, not as 'politics' beneath you.",
+   "terms": [
+    "just-world belief"
+   ],
+   "situations": [
+    "promo-case",
+    "new-role",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P03903",
+    "P02719",
+    "P02720"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03903",
+    "P02719"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "research",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-039",
+   "title": "When weaker, don't fight on the stronger party's terms",
+   "claim": "Without power, don't default to conventional rules or direct confrontation; concede the surface fight and influence gradually.",
+   "mechanism": "Rules favour those already winning, and underdogs who refuse them win more often; rigid strong people are braced for direct blows but not gradual influence.",
+   "how": "Choose unconventional or indirect approaches; avoid head-on fights with stronger, rigid opponents.",
+   "limits": "If you already have power, following and enforcing the rules serves you better.",
+   "staff_eng": "Rather than fighting a VP's pet architecture in review, build a small prototype that shows the alternative and let evidence work.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02755",
+    "P00395"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02755"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-040",
+   "title": "Persist; staying in the game wins",
+   "claim": "Persist through opposition rather than giving up.",
+   "mechanism": "Repeated pressure erodes resistance; over time opponents leave or err and circumstances shift in your favour.",
+   "how": "Keep showing up and pushing your case across cycles.",
+   "limits": "Persistence is easier from a secure position than a precarious one.",
+   "staff_eng": "A proposal rejected this planning cycle can win the next one if you keep refining it and keep it visible.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "pushback-from-senior"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02822"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02822"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-041",
+   "title": "Expect more politics when resources are scarce",
+   "claim": "Be especially alert to political manoeuvring under budget cuts or economic stress.",
+   "mechanism": "Power determines allocations more strongly when there's less to go around, and tolerance for difficult colleagues drops.",
+   "how": "In lean periods, track headcount and budget decisions closely and strengthen alliances.",
+   "limits": null,
+   "staff_eng": "During a hiring freeze or layoffs, expect teams to fight over ownership of systems; secure clear charters.",
+   "terms": [],
+   "situations": [
+    "layoffs",
+    "team-crisis"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02847"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02847"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Others Don't",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-042",
+   "title": "Know unilateral versus persuasive power",
+   "claim": "Distinguish what you can do without anyone's agreement from your influence over others' thinking, and plan to use both.",
+   "mechanism": "Unilateral power comes from resources, role and a strong walkaway alternative; it is context-specific and shifts within an interaction.",
+   "how": "Before a hard conversation, list what you can do alone and what needs persuasion.",
+   "limits": null,
+   "staff_eng": "You can decline to approve a PR unilaterally, but changing a team's architecture needs persuasion; know which lever you hold.",
+   "terms": [
+    "BATNA"
+   ],
+   "situations": [
+    "scope-negotiation",
+    "conflict-with-peer"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00973"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00973"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-043",
+   "title": "Ask before taking a peer's people",
+   "claim": "Before taking talent or resources from a partner team, apply the reciprocity test and raise it openly first.",
+   "mechanism": "Logic loses to emotion; one hire triggers a chain that embarrasses the other leader in front of their team.",
+   "how": "Ask how you'd feel if they did it to you; talk to the other leader before acting.",
+   "limits": "The other leader may forgive but not forget, and follow-on departures can still damage the relationship.",
+   "staff_eng": "Before recruiting a strong engineer from a sister team onto your initiative, talk to their manager first.",
+   "terms": [],
+   "situations": [
+    "hiring",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01617"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01617"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-044",
+   "title": "Keep commitments, even unwritten and costly ones",
+   "claim": "Treat recurring expectations as binding, and earn trust by keeping your word when it costs you.",
+   "mechanism": "When others rely on a regular service, failing it feels like a broken contract; seeing that keeping your word cost you builds trust faster.",
+   "how": "Honour implicit commitments; follow through visibly when it's inconvenient.",
+   "limits": "Working longer hours is an overused signal.",
+   "staff_eng": "If you've always reviewed a team's designs, keep doing it or announce clearly that you're stopping.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "saying-no"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01820",
+    "P05118"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05118"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-045",
+   "title": "Vouch sparingly",
+   "claim": "Vouching for people or borrowing an executive's reputation spends your capital, so use it only when worth it.",
+   "mechanism": "If the person or project you backed fails, it reflects on your judgment and makes others less willing to back you.",
+   "how": "Back strong candidates and sound projects; decline to attach your name to weak ones.",
+   "limits": "Attaching your reputation to a shady project or weak candidate damages your standing.",
+   "staff_eng": "Only write a strong promo endorsement or invoke your VP's support for a proposal when you'd stake your judgment on it.",
+   "terms": [
+    "political capital"
+   ],
+   "situations": [
+    "promo-case",
+    "hiring",
+    "calibration"
+   ],
+   "domain": "D1",
+   "members": [
+    "P04003"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04003"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-046",
+   "title": "Your title hides how others are treated",
+   "claim": "Assume anything borderline you see is worse for less senior people, because difficult people adjust to your status.",
+   "mechanism": "Senior people see a milder version of bad behaviour.",
+   "how": "Act on borderline behaviour you witness; ask junior colleagues what they experience.",
+   "limits": null,
+   "staff_eng": "If a peer is curt with you in reviews, they are probably harsher with juniors; raise it with their manager.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "domain": "D10",
+   "members": [
+    "P03650"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03650"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Management Track",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-047",
+   "title": "Chronic attrition is a manager problem",
+   "claim": "Treat ongoing attrition on a team as a management problem, not a hard-technology problem.",
+   "mechanism": "The manager controls the team; 'the team is hard' is usually a cover story, and problems resolve fast once the manager changes.",
+   "how": "Look at the manager when a team keeps losing people; be skeptical of technical explanations.",
+   "limits": null,
+   "staff_eng": "Before joining a team with high turnover, ask about the manager, not just the codebase.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "toxic-boss"
+   ],
+   "domain": "D1",
+   "members": [
+    "P04734"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04734"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-048",
+   "title": "Notice polite fictions",
+   "claim": "Small untruths at work often slide once, but managers notice patterns.",
+   "mechanism": "People prefer smoothing to confrontation, so a single cover story passes, but repeats trigger backfill planning or retention talks.",
+   "how": "Don't rely on repeated cover stories; be aware what patterns signal to your manager.",
+   "limits": "Can shade into justification for manipulation.",
+   "staff_eng": "Repeated 'doctor's appointments' during interview season tell your manager you're leaving.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "interview"
+   ],
+   "domain": "D1",
+   "members": [
+    "P05114"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05114"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-049",
+   "title": "Protect yourself in HR and anonymous channels",
+   "claim": "When vaguely warned, ask for the source and the specific policy; don't assume anonymous channels protect you.",
+   "mechanism": "Vague second-hand warnings rely on intimidation; concerns already raised with your manager identify you.",
+   "how": "Ask who raised it and which policy; state specifically why you comply. Assume traceable 'anonymous' feedback is attributable.",
+   "limits": null,
+   "staff_eng": "If told 'some people are concerned' about your side project, ask which policy it violates and who raised it.",
+   "terms": [],
+   "situations": [
+    "toxic-boss",
+    "being-blamed"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05399",
+    "P05422"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05399"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-050",
+   "title": "Document everything with reality-rewriters",
+   "claim": "With someone who twists events to look good, document every interaction and let them know it is on record.",
+   "mechanism": "They probe for gaps to rewrite events later; visible documentation tells them they can't.",
+   "how": "Recap conversations in writing and keep records.",
+   "limits": "Once they have a foothold over you, it's very hard to shake them.",
+   "staff_eng": "Follow every verbal agreement with a manager like this with a written summary.",
+   "terms": [
+    "narcissist"
+   ],
+   "situations": [
+    "toxic-boss",
+    "being-blamed"
+   ],
+   "domain": "D1",
+   "members": [
+    "P13135"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13135"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-051",
+   "title": "Revisit strategy openly on a schedule",
+   "claim": "Review your technical strategy regularly and update it openly when circumstances change.",
+   "mechanism": "Context shifts and a stale strategy loses credibility; explaining the change keeps trust.",
+   "how": "Set a review cadence and publish what changed and why.",
+   "limits": null,
+   "staff_eng": "Revisit your multi-year platform strategy each planning cycle and post a changelog.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03980"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03980"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-052",
+   "title": "Build team identity on shared purpose, not us-versus-them",
+   "claim": "Anchor team identity in the company's purpose and treat peers across the company as your first team.",
+   "mechanism": "Superiority-based cliques are fragile, resist outside ideas and empire-build; purpose-driven teams are resilient and collaborate.",
+   "how": "Talk about company goals, not rival teams; prioritize peer relationships.",
+   "limits": null,
+   "staff_eng": "Don't rally your team against 'the infra team'; frame the work around shared outcomes.",
+   "terms": [
+    "first team"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "team-crisis"
+   ],
+   "domain": "D10",
+   "members": [
+    "P02353"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02353"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-053",
+   "title": "Choose how to govern a relationship",
+   "claim": "Pick market, contract or shared-values coordination based on self- vs group-interest and how ambiguous the work is.",
+   "mechanism": "Market pricing fits clear self-interested exchanges; monitored contracts fit hard-to-price value; shared values work only when group interest dominates.",
+   "how": "Diagnose interests and ambiguity before choosing how to coordinate.",
+   "limits": "Culture is not an efficient control mode everywhere.",
+   "staff_eng": "For a vendor integration use explicit SLAs; for a cross-team platform effort lean on shared goals.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01818"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01818"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D1-02-054",
+   "title": "Know the trade-off in promoting a deputy vs a deep leader",
+   "claim": "Promoting the obvious second-in-command may install a steady deputy rather than a leader, while jumping a strong leader from deeper creates turnover.",
+   "mechanism": "Natural leaders often sit below the exec team; promoting the number two can slow decisions and push them out.",
+   "how": "Weigh leadership ability vs disruption when filling top roles.",
+   "limits": "In fast-moving tech companies the high-turnover route is especially dangerous; no easy answer.",
+   "staff_eng": "When advising on who should lead a new staff group, weigh real leadership over seniority.",
+   "terms": [],
+   "situations": [
+    "hiring"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01705"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01705"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00092",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00033",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00041",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00097",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00124",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00179",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00188",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00194",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00196",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00227",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00234",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00241",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00275",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00331",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00351",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00383",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00392",
+   "reason": "dubious"
+  },
+  {
+   "id": "P13167",
+   "reason": "context-bound"
+  }
+ ],
+ "notes": "Many 48 Laws singletons dropped as dubious (deceit/manipulation tactics without a defensive reading)."
+}

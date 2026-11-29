@@ -1,0 +1,870 @@
+{
+  "unit": "influence--03",
+  "source": {
+    "type": "book",
+    "title": "Influence: The Psychology of Persuasion (New and Expanded)",
+    "author": "Robert Cialdini",
+    "year": 2021
+  },
+  "principles": [
+    {
+      "claim": "People dislike whoever delivers bad news, even when that person did not cause it, so be deliberate about how closely you tie yourself to unwelcome information.",
+      "mechanism": "Simple association transfers the negative feeling to the messenger, creating a 'horns effect': the bearer of bad news is also judged as less competent and as having bad motives.",
+      "how": "When delivering bad news, present it as information you are relaying rather than something you own, and pair it with a path forward; make sure you are also visibly associated with good news and wins, not only with problems.",
+      "backfires_when": null,
+      "term": "horns effect",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D5",
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "incident-postmortem",
+        "1on1-manager"
+      ],
+      "quote": "There is a natural human tendency to dislike a person who brings us unpleasant information, even when that person did not cause the bad news.",
+      "where": "Conditioning and Association"
+    },
+    {
+      "claim": "Link yourself and your proposals to things your audience already likes, because mere association, even an illogical one, shapes how people feel about you.",
+      "mechanism": "Feelings toward one thing spill over onto whatever is repeatedly paired with it (conditioning), mostly without people noticing; the link need not be logical, only positive.",
+      "how": "Connect your idea to successes, respected people, current priorities or popular initiatives the audience values; avoid letting your name become paired with failures, outages or disliked efforts.",
+      "backfires_when": "The association only works for people whose own history with the linked thing is positive; people with a negative history with it react against it (credit-card logos made people with interest-charge histories spend less).",
+      "term": "principle of association",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "written-proposal",
+        "presenting"
+      ],
+      "quote": "An innocent association with either bad things or good things will influence how people feel about us.",
+      "where": "Conditioning and Association"
+    },
+    {
+      "claim": "Others assume you share the traits of the people you are seen with, so choose your visible allies and affiliations with care.",
+      "mechanism": "Guilt (and credit) by association: observers use your company as a shortcut for judging your character and competence.",
+      "how": "Be thoughtful about whose projects, factions or reputations you visibly align with; seek visible association with well-regarded people and work.",
+      "backfires_when": null,
+      "term": "guilt by association",
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "networking"
+      ],
+      "quote": "People do assume that we have the same personality traits as our friends’.",
+      "where": "Conditioning and Association"
+    },
+    {
+      "claim": "Make important asks during or after a shared meal rather than before it, because people grow fonder of ideas and people they encounter while eating.",
+      "mechanism": "The good feeling produced by food becomes attached to whatever is closely associated with it, unconsciously; unpleasant surroundings (bad odors) attach negative feelings to messages the same way.",
+      "how": "Bring up a proposal or a hard ask over lunch or coffee, after the food arrives; avoid pitching ideas in unpleasant, stressful or uncomfortable settings.",
+      "backfires_when": "Unpleasant surroundings reverse the effect: political slogans shown while putrid odors were piped in lost approval.",
+      "term": "luncheon technique",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D4"
+      ],
+      "situations": [
+        "decision-request",
+        "cross-team-alignment"
+      ],
+      "quote": "he found that his subjects become fonder of the people and things they experienced while they were eating.",
+      "where": "Conditioning and Association"
+    },
+    {
+      "claim": "People instinctively say 'we' about wins and 'they' about losses, so listen to pronouns as a signal of who identifies with success or failure.",
+      "mechanism": "People manage the visibility of their connections to winners and losers to raise their standing in observers' eyes, showcasing positive links and burying negative ones.",
+      "how": "In retros and status talk, notice who shifts from 'we' to 'they' when things go badly; owning failures with 'we' stands out against the natural tendency to distance.",
+      "backfires_when": null,
+      "term": "basking in reflected glory",
+      "evidence": "research",
+      "domain": "D1",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "incident-postmortem",
+        "being-blamed"
+      ],
+      "quote": "The pronoun is we , designed to imply the closest possible identity with the team.",
+      "where": "From the News and Weather to the Sports"
+    },
+    {
+      "claim": "Build standing on your own accomplishments rather than name-dropping, because heavy reliance on borrowed glory signals low self-worth.",
+      "mechanism": "Fair-weather association and persistent name-dropping read as seeking prestige from others' attainments because one lacks one's own.",
+      "how": "Use associations sparingly and accurately; lead with what you yourself did.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "promo-case",
+        "networking"
+      ],
+      "quote": "Deep inside is a sense of low personal worth that directs them to seek prestige not from their own attainments but from their associations with others’ attainments.",
+      "where": "From the News and Weather to the Sports"
+    },
+    {
+      "claim": "When you notice you like a counterpart more than the situation warrants, take it as a warning sign and judge the offer separately from the person.",
+      "mechanism": "Liking can be produced by many unconscious routes (attractiveness, similarity, compliments, association) that cannot be blocked one by one, but their combined effect, unusual liking, is detectable.",
+      "how": "Before committing, ask yourself whether you have come to like this person more quickly or deeply than expected; if yes, you need not work out why, just mentally separate the requester from the request and decide only on the merits of the deal.",
+      "backfires_when": "Overcorrecting by actively disliking the person is unfair and against your own interest, since some people are simply likable and may be offering a good deal.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D4",
+      "domains2": [
+        "D2",
+        "D12"
+      ],
+      "situations": [
+        "comp-negotiation",
+        "scope-negotiation",
+        "interview"
+      ],
+      "quote": "The time to call up the defense is when we feel ourselves liking the practitioner more than we should under the circumstances.",
+      "where": "Defense"
+    },
+    {
+      "claim": "Show people that others are already doing what you propose, because people judge the right action by what they see others doing.",
+      "mechanism": "Following others is usually a reliable shortcut to correct behavior, so evidence of what many others do or prefer often persuades more than direct arguments for merit.",
+      "how": "Truthfully label options as most popular or most adopted, cite how many teams already use an approach, or state that most peers already comply.",
+      "backfires_when": "People can be fooled by partial or fake evidence when they respond mindlessly; manufactured social proof (salted tip jars, fake reviews) is exploitation.",
+      "term": "social proof",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "written-proposal",
+        "cross-team-alignment"
+      ],
+      "quote": "We view an action as correct in a given situation to the degree that we see others performing it.",
+      "where": "Social Proof"
+    },
+    {
+      "claim": "Share genuine adoption and popularity data instead of keeping it secret, because true popularity helps people choose and drives further adoption.",
+      "mechanism": "Popularity precipitates popularity; suppressing honest usage information hurts both immediate uptake and people's ability to make good choices.",
+      "how": "Publish real usage numbers, adoption counts or 'most used' indicators for the tools, docs or practices you want spread.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "written-proposal"
+      ],
+      "quote": "We don’t want to suppress it if it’s helpful to members.",
+      "where": "EBOX 4.1"
+    },
+    {
+      "claim": "Information persuades more when people do not think it is meant to persuade them, so let evidence of demand appear incidentally rather than as a direct pitch.",
+      "mechanism": "Overt persuasion attempts trigger resistance; information encountered in a non-persuasive context is taken at face value.",
+      "how": "Mention adoption or demand as context in another message (e.g. a hiring post noting high demand) rather than as a hard sell.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [],
+      "situations": [],
+      "quote": "people are more likely to be persuaded by information, including social-proof information, when they think it is not intended to persuade them",
+      "where": "People Power"
+    },
+    {
+      "claim": "A sudden surge in someone's push to win converts can signal growing doubt, not confidence, because people seek others' agreement to prop up beliefs reality has undercut.",
+      "mechanism": "When heavily committed people see physical evidence fail, the only remaining way to keep the belief true is social proof: the more people agree, the more correct it feels.",
+      "how": "When a team or leader whose plan just failed suddenly evangelizes harder, treat it as a sign of uncertainty; check the evidence, not the volume of support.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D1",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "Oddly, it was not their prior certainty that drove the members to propagate the faith, it was an encroaching sense of uncertainty.",
+      "where": "After the Deluge"
+    },
+    {
+      "claim": "Social proof works most strongly when people are uncertain or unfamiliar with a situation, so to get something new adopted, make visible others use it first.",
+      "mechanism": "Uncertainty (unfamiliarity, lack of objective cues) makes people look to others' actions to decide what is correct; newcomers and infrequent participants rely on it most.",
+      "how": "When introducing an unfamiliar tool or process, recruit a few people to visibly use it so others follow; target newcomers and the uncertain with popularity cues.",
+      "backfires_when": "Without objective cues, crowds can follow each other into absurd behavior (passengers switching trains back and forth with no announcement).",
+      "term": null,
+      "evidence": "research",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "new-role",
+        "cross-team-alignment"
+      ],
+      "quote": "In general, when we are unsure of ourselves, when the situation is unclear or ambiguous, when uncertainty reigns, we are most likely to accept the actions of others",
+      "where": "Uncertainty: In Its Throes, Conformity Grows"
+    },
+    {
+      "claim": "Do not conclude a situation is fine just because nobody else is reacting; in ambiguous moments everyone is watching everyone else and all look calm.",
+      "mechanism": "Pluralistic ignorance: each person looks to others for cues while trying to appear unflustered, so everyone sees everyone else unruffled and the group defines a real problem as a non-problem.",
+      "how": "When you think you see a problem that others seem to ignore, go check or speak up yourself; once someone acts, others often join in.",
+      "backfires_when": null,
+      "term": "pluralistic ignorance",
+      "evidence": "research",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "incident-postmortem",
+        "team-crisis",
+        "meeting-facilitation"
+      ],
+      "quote": "Therefore, everyone is likely to see everyone else looking unruffled and failing to act.",
+      "where": "Uncertainty: In Its Throes, Conformity Grows"
+    },
+    {
+      "claim": "To get help fast from a group, remove all uncertainty: state clearly that help is needed, single out one specific person, and tell them exactly what to do.",
+      "mechanism": "Groups fail to help because they are unsure, not unkind: unsure whether there is a real need, who is responsible, and what to do. Naming one person and one action resolves all three; once a few act, social proof brings others.",
+      "how": "Do not just signal distress or broadcast a vague request; address one named person directly with a specific action ('You, in the blue jacket, call 911'), then direct a second and third person. Do not worry about embarrassment from overstating the problem.",
+      "backfires_when": "Vague outcries or general calls for help leave bystanders unsure who should act and how, so delay continues.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "incident-postmortem",
+        "team-crisis"
+      ],
+      "quote": "focus on one individual in the crowd, then stare at, speak to, and point directly at that person and no one else",
+      "where": "Devictimizing Yourself"
+    },
+    {
+      "claim": "Show many people doing the thing, not just one, because social proof grows with the number of others seen acting.",
+      "mechanism": "'The many' signals that the action is valid (probably right), feasible (doable) and socially accepted (safe to join).",
+      "how": "Use examples and visuals with multiple adopters, cite larger percentages, and line up several visible supporters rather than a single champion.",
+      "backfires_when": null,
+      "term": "the many",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "written-proposal",
+        "presenting"
+      ],
+      "quote": "The principle of social proof works best when the proof is provided by the actions of many other people.",
+      "where": "People Power"
+    },
+    {
+      "claim": "Telling people that most of their peers already do something can beat appeals to self-interest, because it proves the action is achievable.",
+      "mechanism": "Knowing a benefit exists does not mean people believe they can get it; seeing many others do it removes doubt about feasibility and makes it seem realistic and actionable. People themselves underestimate this effect.",
+      "how": "Instead of only listing benefits (savings, quality, responsibility), state honestly that most comparable people or teams already do it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "written-proposal"
+      ],
+      "quote": "A great strength of “the many” is that it destroys the problem of uncertain achievability.",
+      "where": "FEASIBILITY"
+    },
+    {
+      "claim": "Expect strong emotional pressure when you hold a view against the group, and recognize that the pressure is social, not evidence.",
+      "mechanism": "Defying people (but not machines) activates negative emotion, 'the pain of independence'; groups also attack dissenters and welcome them back when they conform.",
+      "how": "When you dissent, notice the discomfort as social pressure rather than a sign you are wrong; to bring a group around, build visible support rather than standing alone.",
+      "backfires_when": null,
+      "term": "the pain of independence",
+      "evidence": "research",
+      "domain": "D12",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "design-review",
+        "pushback-from-senior",
+        "meeting-facilitation"
+      ],
+      "quote": "It seems that defying other people produced a painful emotional state that pressured participants to conform.",
+      "where": "SOCIAL ACCEPTANCE"
+    },
+    {
+      "claim": "Use examples from people similar to your audience, because people follow peers far more than authorities or outsiders.",
+      "mechanism": "Similar others give the best evidence that an action will be valid, feasible and acceptable for oneself ('peer-suasion'); employees copy coworkers more than managers.",
+      "how": "When pushing a practice, show peers at the same level or on similar teams doing it; get respected peers to model the behavior; stress shared identity ('I'm on a team like yours too').",
+      "backfires_when": null,
+      "term": "peer-suasion",
+      "evidence": "research",
+      "domain": "D8",
+      "domains2": [
+        "D2",
+        "D10"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "giving-feedback"
+      ],
+      "quote": "Employees are more likely to engage in information sharing if they see it modeled by fellow coworkers than by managers.",
+      "where": "Similarity: Peer-suasion"
+    },
+    {
+      "claim": "To change behavior, show people how they compare with the norm of directly comparable peers.",
+      "mechanism": "People who learn they are worse than similar peers move toward the norm; comparisons with closely matched peers ('homes just like yours') work best.",
+      "how": "Publish rankings or comparisons against comparable teams or individuals so outliers can see where they stand.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "research",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "giving-feedback",
+        "cross-team-alignment"
+      ],
+      "quote": "unlikely to change this behavior in a lasting fashion unless informed that their prescription rate exceeds the norm of their peers.",
+      "where": "Similarity: Peer-suasion"
+    },
+    {
+      "claim": "Match your social proof examples to your audience's situation, because a mismatched example can hand them a reason to delay.",
+      "mechanism": "An example from a different kind of decision-maker implies a different decision process (e.g. a couple deciding together), which the listener then copies.",
+      "how": "Cite examples whose decision-makers look like the listener: individual contributors for individual contributors, teams for teams, leaders for leaders.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D2",
+      "domains2": [],
+      "situations": [
+        "decision-request"
+      ],
+      "quote": "If I told a housewife about another couple who had bought, I was inadvertently supplying her with a good reason not to buy right then",
+      "where": "Similarity: Peer-suasion"
+    },
+    {
+      "claim": "The visible reaction of the people in the room shapes how everyone else judges a speaker's performance.",
+      "mechanism": "Observers use audience response as social proof of quality; louder on-site reactions led remote viewers to rate a candidate higher on performance, leadership and likability.",
+      "how": "When presenting, have supportive allies present and visibly engaged; be aware that a loud reaction in the room can make a proposal seem stronger than it is.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "research",
+      "domain": "D6",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "presenting",
+        "design-review"
+      ],
+      "quote": "whichever candidate seemingly received the strongest response from the on-site audience won the day with the remote audiences",
+      "where": "The Many: The More We See, the More There Will Be"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "A Phoenix TV weatherman called Cialdini, depressed that viewers and even colleagues blamed him for bad weather; during floods he got hate mail and a death threat.",
+      "roles": [
+        "weatherman",
+        "narrator: psychologist"
+      ],
+      "what_happened": "Cialdini explained the age-old reaction with the Persian imperial messengers, feasted for news of victory and slain for news of defeat. The weatherman left relieved: \"Thank God I don’t do the weather in Buffalo.\"",
+      "lesson": "People dislike whoever is associated with bad news even if they did not cause it; association with good things works the same way in reverse.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "The engineer who always reports outages or slipped dates gets blamed and seen as less competent, even when they only surface the problem.",
+      "principle_refs": [
+        0,
+        1
+      ],
+      "domain": "D2",
+      "situations": [
+        "exec-update",
+        "being-blamed"
+      ],
+      "where": "Conditioning and Association"
+    },
+    {
+      "situation": "University of Georgia researchers had student participants tell a fellow student that a phone call with good or bad news had come in for him.",
+      "roles": [
+        "student messenger",
+        "student recipient"
+      ],
+      "what_happened": "With good news, tellers said: \"You just got a phone call with great news. Better see the experimenter for the details.\" With bad news, they kept themselves apart from it: \"You just got a phone call. Better see the experimenter for the details.\"",
+      "lesson": "People already understand the messenger effect and instinctively connect themselves to good news and distance themselves from bad.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "People rush to announce launches but let bad news reach leadership through someone else or in vaguer terms.",
+      "principle_refs": [
+        0
+      ],
+      "domain": "D2",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "Conditioning and Association"
+    },
+    {
+      "situation": "Cialdini and Avril Thorne phoned Arizona State students and asked them to describe football games their team had won or lost.",
+      "roles": [
+        "researchers",
+        "students"
+      ],
+      "what_happened": "After wins, students said \"We beat Houston\"; after losses they said \"They lost to Missouri\" or \"Arizona State got beat.\" One student blurted, \"They threw away our chance for a national championship!\"",
+      "lesson": "People link themselves to wins and distance themselves from losses through their pronouns.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "In a postmortem, people say 'we shipped' for successes but 'they broke it' for failures.",
+      "principle_refs": [
+        4
+      ],
+      "domain": "D1",
+      "situations": [
+        "incident-postmortem"
+      ],
+      "where": "From the News and Weather to the Sports"
+    },
+    {
+      "situation": "Hypothetical: negotiating a car price with a highly skilled salesman, Dealin' Dan, who wants to close the deal after 45 minutes.",
+      "roles": [
+        "buyer",
+        "car salesman"
+      ],
+      "what_happened": "Dan has fed the buyer coffee and doughnuts, complimented their choices, made them laugh, and sided with them against the sales manager. Cialdini advises asking whether you like him more than expected, and if so, mentally separating Dan from the car: you will drive the car, not him, off the lot.",
+      "lesson": "Undue liking is the cue to separate the person from the deal and judge only the deal's merits.",
+      "mistake": "Letting fondness for a likable negotiator carry over into accepting the deal.",
+      "better_move": "Notice the unusual liking, then focus exclusively on the merits of the offer.",
+      "workplace_analog": "A charming recruiter or hiring manager you click with makes an offer; evaluate the comp and role terms as if someone neutral had offered them.",
+      "principle_refs": [
+        6
+      ],
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation"
+      ],
+      "where": "Defense"
+    },
+    {
+      "situation": "Restaurants in Beijing, a London pub and McDonald's outlets tested costless ways to raise sales of specific items.",
+      "roles": [
+        "restaurant managers",
+        "researchers",
+        "customers"
+      ],
+      "what_happened": "Labeling dishes as 'most popular' raised their sales 13-20 percent; a truthful sign that porter was the most popular beer doubled porter sales; telling McDonald's customers \"The McFlurry is our visitors’ favorite\" raised McFlurry sales 55 percent. Infrequent, unfamiliar diners were most influenced.",
+      "lesson": "Truthful popularity information is a costless, ethical and strong persuader, especially for people new to the situation.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "Marking the internal library or template most teams use as 'most adopted' increases its uptake, particularly among new hires.",
+      "principle_refs": [
+        7,
+        11
+      ],
+      "domain": "D2",
+      "situations": [],
+      "where": "Chapter 4 opening (Social Proof)"
+    },
+    {
+      "situation": "Netflix had long been secretive about viewing data, but in 2018 reversed course and began publishing which titles were most watched.",
+      "roles": [
+        "Netflix executives (Greg Peters, Ted Sarandros, Reed Hastings)"
+      ],
+      "what_happened": "Internal tests showed members told which shows were popular made them more popular. Executives committed to sharing more data, saying popularity is a data point members can use.",
+      "lesson": "Suppressing true popularity hurts both short-term uptake and people's ability to choose well.",
+      "mistake": "Hiding genuine popularity data.",
+      "better_move": "Share it openly as useful information.",
+      "workplace_analog": "A platform team keeping adoption numbers private loses the momentum that publishing them would create.",
+      "principle_refs": [
+        8
+      ],
+      "domain": "D8",
+      "situations": [],
+      "where": "EBOX 4.1"
+    },
+    {
+      "situation": "A Tulsa Toyota dealership ran radio recruitment ads saying it needed more salespeople to keep up with high demand for its vehicles.",
+      "roles": [
+        "recruitment director",
+        "customers"
+      ],
+      "what_happened": "Applications rose, but so did floor traffic and sales: up 41.7 percent year over year in a market down 4.4 percent. Cialdini notes a direct appeal (\"People are buying our vehicles like crazy! Come get yours\") would likely have worked less well.",
+      "lesson": "Social proof slipped into a message not intended to persuade is especially persuasive.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "Mentioning in a hiring post or roadmap that many teams are onboarding to your service persuades more than a 'please adopt' pitch.",
+      "principle_refs": [
+        9,
+        7
+      ],
+      "domain": "D2",
+      "situations": [],
+      "where": "People Power"
+    },
+    {
+      "situation": "Researchers Festinger, Riecken and Schachter infiltrated a small Chicago doomsday cult led by 'Mrs. Keech' and 'Dr. Armstrong', who predicted a world flood and rescue by flying saucer.",
+      "roles": [
+        "cult leaders",
+        "believers",
+        "undercover researchers"
+      ],
+      "what_happened": "Before the date, the deeply committed group avoided publicity and did not recruit. When midnight passed with no saucer, they nearly dissolved; then a new 'message' explained that their light had saved the world, and they immediately began calling newspapers and proselytizing everyone. Dr. Armstrong: \"I can’t afford to doubt. I have to believe.\"",
+      "lesson": "When physical proof fails, heavily committed people seek social proof by converting others; the push for converts comes from doubt, not certainty.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "A team that bet heavily on an architecture that just failed in production may suddenly lobby harder for org-wide adoption to validate the choice.",
+      "principle_refs": [
+        10
+      ],
+      "domain": "D1",
+      "situations": [
+        "design-review"
+      ],
+      "where": "After the Deluge"
+    },
+    {
+      "situation": "In 1934 grocer Sylvan Goldman invented the shopping cart, but customers would not use the unfamiliar contraption despite prominent placement and explanatory signs.",
+      "roles": [
+        "store owner",
+        "hired shoppers",
+        "customers"
+      ],
+      "what_happened": "About to give up, he hired shoppers to wheel carts through the store. Real customers soon followed, the invention spread nationwide, and he died with an estate of over $400 million.",
+      "lesson": "To reduce uncertainty about something new, show others using it.",
+      "mistake": "Relying on signs explaining benefits.",
+      "better_move": "Seeding visible users.",
+      "workplace_analog": "To get a new internal tool adopted, have a few respected engineers visibly use it in demos and PRs rather than just writing docs.",
+      "principle_refs": [
+        11
+      ],
+      "domain": "D8",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "Uncertainty: In Its Throes, Conformity Grows"
+    },
+    {
+      "situation": "A Danish student sat on a stalled London Underground train with no announcement; another train stood on the opposite platform.",
+      "roles": [
+        "student",
+        "about 200 passengers"
+      ],
+      "what_happened": "A few people switched trains and everyone followed; minutes later a few switched back and everyone returned, still with no announcement.",
+      "lesson": "Without objective cues, social proof takes over completely, even absurdly.",
+      "mistake": "Following the crowd with no information.",
+      "better_move": null,
+      "workplace_analog": "During an incident with no clear comms, teams pile onto whatever fix others seem to be pursuing, then all abandon it together.",
+      "principle_refs": [
+        11
+      ],
+      "domain": "D8",
+      "situations": [
+        "team-crisis"
+      ],
+      "where": "READER’S REPORT 4.2"
+    },
+    {
+      "situation": "A young woman was attacked in daylight near Chicago's Art Institute; thousands passed the site.",
+      "roles": [
+        "victim",
+        "passersby"
+      ],
+      "what_happened": "One man heard a scream but did not investigate \"because no one else seemed to be paying attention.\"",
+      "lesson": "Pluralistic ignorance: in ambiguous situations, others' calm leads everyone to define an emergency as a non-emergency.",
+      "mistake": "Inferring safety from others' inaction.",
+      "better_move": "Investigate yourself.",
+      "workplace_analog": "Everyone sees an alert or a worrying metric in a shared channel and assumes, since no one reacts, it is fine.",
+      "principle_refs": [
+        12
+      ],
+      "domain": "D8",
+      "situations": [
+        "incident-postmortem"
+      ],
+      "where": "Uncertainty: In Its Throes, Conformity Grows"
+    },
+    {
+      "situation": "A woman in Wrocław thought she saw someone fall into a roadworks ditch on a -21C night; others nearby walked on.",
+      "roles": [
+        "passerby",
+        "fallen man",
+        "two other men"
+      ],
+      "what_happened": "Having read the book, she went back to check instead of assuming those closer saw better. A man was lying in shock in the ditch; when she started helping, two passersby stopped to help pull him out.",
+      "lesson": "Do not rely on others' inaction as evidence; once one person acts, others join.",
+      "mistake": null,
+      "better_move": "Check yourself and start acting.",
+      "workplace_analog": "An engineer who double-checks a suspected issue others ignored often catches a real problem, and others then pitch in.",
+      "principle_refs": [
+        12,
+        13
+      ],
+      "domain": "D8",
+      "situations": [
+        "team-crisis"
+      ],
+      "where": "READER’S REPORT 4.3"
+    },
+    {
+      "situation": "Cialdini was injured in an intersection car accident; the other driver was unconscious, and passing drivers gawked but did not stop.",
+      "roles": [
+        "narrator: injured driver",
+        "passing drivers"
+      ],
+      "what_happened": "He pointed at one driver and said \"Call the police,\" and told a second and third \"Pull over, we need help.\" They helped quickly, and other drivers began stopping spontaneously to tend to the other victim.",
+      "lesson": "Direct, specific requests to named individuals start the help, and social proof's momentum does the rest.",
+      "mistake": null,
+      "better_move": "Point at specific people and give each a specific task.",
+      "workplace_analog": "In a sev-1, assign named people specific tasks ('Priya, page the DB on-call') rather than posting 'can someone help?'.",
+      "principle_refs": [
+        13
+      ],
+      "domain": "D8",
+      "situations": [
+        "team-crisis",
+        "incident-postmortem"
+      ],
+      "where": "READER’S REPORT 4.3"
+    },
+    {
+      "situation": "A shopping mall in Essex had a congested food court at lunch and asked researchers to spread demand earlier.",
+      "roles": [
+        "mall managers",
+        "researchers",
+        "shoppers"
+      ],
+      "what_happened": "A poster showing one person eating an early lunch raised pre-noon activity 25 percent; an identical poster showing several people raised it 75 percent.",
+      "lesson": "Showing many people doing something is far more persuasive than showing one, via validity, feasibility and social acceptance.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "A proposal showing several teams already using a pattern persuades more than one showcase team.",
+      "principle_refs": [
+        14
+      ],
+      "domain": "D2",
+      "situations": [
+        "written-proposal"
+      ],
+      "where": "Why Does “The Many” Work So Well?"
+    },
+    {
+      "situation": "Cialdini and colleagues tested four weekly messages urging households to conserve energy.",
+      "roles": [
+        "researchers",
+        "homeowners",
+        "utility officials"
+      ],
+      "what_happened": "Messages citing environment, social responsibility or money savings did far worse than \"Most of your fellow community residents do try to conserve energy at home,\" which produced 3.5 times the savings. Homeowners predicted it would be least effective; utility officials doubted it until Cialdini explained the feasibility point.",
+      "lesson": "Peer behavior persuades by showing the action is doable, and its power is widely underestimated.",
+      "mistake": "Assuming economic self-interest is the strongest motivator.",
+      "better_move": "Honestly report that most peers already do it.",
+      "workplace_analog": "To get teams to adopt cost-saving practices, saying most comparable teams already do it can beat quoting the dollars saved.",
+      "principle_refs": [
+        15
+      ],
+      "domain": "D2",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "FEASIBILITY"
+    },
+    {
+      "situation": "In a smoking-cessation group studied by Irving Janis, most members held that no one could quit all at once; one man announced he had quit completely.",
+      "roles": [
+        "dissenting smoker",
+        "group members"
+      ],
+      "what_happened": "The group attacked him. The next week he said: \"I have gone back to smoking two packs a day; and won’t make any effort to stop again until after the last meeting.\" The group applauded.",
+      "lesson": "Groups punish dissent and reward conformity, even when the dissenter is right.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "An engineer who shows the team's 'impossible' deadline or practice is achievable may face hostility until they back down.",
+      "principle_refs": [
+        16
+      ],
+      "domain": "D1",
+      "situations": [
+        "meeting-facilitation",
+        "conflict-with-peer"
+      ],
+      "where": "SOCIAL ACCEPTANCE"
+    },
+    {
+      "situation": "Cialdini spent two months, then hired a lifeguard grad student, trying to get his three-year-old son Chris to swim without an inner tube.",
+      "roles": [
+        "narrator: father",
+        "graduate student",
+        "son Chris",
+        "Tommy, another 3-year-old"
+      ],
+      "what_happened": "Both failed. Then at day camp Chris jumped into the deep end and swam: \"I’m three years old, and Tommy is three years old. And Tommy can swim without a ring, so that means I can too.\"",
+      "lesson": "People look to similar peers, not experts, for what they can and should do.",
+      "mistake": "Relying on authority and coaxing.",
+      "better_move": "Arrange exposure to a similar peer modeling the behavior.",
+      "workplace_analog": "Junior engineers adopt a practice faster after seeing a peer at their level do it than after a staff engineer lectures them.",
+      "principle_refs": [
+        17
+      ],
+      "domain": "D10",
+      "situations": [
+        "giving-feedback"
+      ],
+      "where": "Similarity: Peer-suasion"
+    },
+    {
+      "situation": "A college student selling Bible reference books door to door began citing previous customers' names in his pitch.",
+      "roles": [
+        "salesman (later statistics professor)",
+        "prospects"
+      ],
+      "what_happened": "Using names lifted weekly sales from $550.80 to $893, but when he told a housewife that a married couple had bought, she decided to wait and talk with her husband. Once he used only housewives' names with housewives, men's with men and couples' with couples, sales jumped to $1506 and averaged $1209.15.",
+      "lesson": "Social proof from similar others works best; mismatched examples can supply a reason to delay.",
+      "mistake": "Citing a couple's purchase to a single decision-maker.",
+      "better_move": "Match testimonials to the listener's situation.",
+      "workplace_analog": "Telling a single tech lead that another team decided 'after a full architecture review' invites them to defer to a review too.",
+      "principle_refs": [
+        19,
+        17
+      ],
+      "domain": "D2",
+      "situations": [
+        "decision-request"
+      ],
+      "where": "READER’S REPORT 4.5"
+    },
+    {
+      "situation": "Opower, where Cialdini was chief scientist, sends households reports comparing their energy use with nearby, similar homes.",
+      "roles": [
+        "narrator: chief scientist",
+        "utility customers"
+      ],
+      "what_happened": "Comparisons are specifically with 'homes just like yours'; households above the peer norm cut use, saving over 36 billion pounds of CO2 and $700 million per year in bills.",
+      "lesson": "Comparisons with closely matched peers drive behavior change at scale.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "Showing each team its cloud spend or on-call load against comparable teams drives the outliers to improve.",
+      "principle_refs": [
+        18
+      ],
+      "domain": "D8",
+      "situations": [],
+      "where": "Similarity: Peer-suasion"
+    },
+    {
+      "situation": "Researchers altered on-site audience reactions in recordings of US presidential debates (1984, 1992, 2016) shown to remote viewers.",
+      "roles": [
+        "researchers",
+        "candidates",
+        "remote viewers"
+      ],
+      "what_happened": "Whichever candidate seemed to get the strongest on-site response was judged by remote audiences as winning on performance, leadership and likability. Candidates now seed audiences with loud supporters.",
+      "lesson": "Visible audience reaction is social proof that shapes how others judge a performance.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "In an all-hands or design review, visible enthusiasm from a few attendees sways how others rate a proposal.",
+      "principle_refs": [
+        20
+      ],
+      "domain": "D6",
+      "situations": [
+        "presenting"
+      ],
+      "where": "The Many: The More We See, the More There Will Be"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "you are about to agree to a deal with someone you have quickly come to like",
+      "line": "In the forty-five minutes I’ve known this guy, have I come to like him more than I would have expected?",
+      "avoid": false,
+      "instead": null,
+      "why": "Unusual liking is a sign a tactic may be at work and cues you to judge the offer on its merits.",
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation",
+        "scope-negotiation"
+      ],
+      "where": "Defense"
+    },
+    {
+      "use_when": "you urgently need someone in a group to act",
+      "line": "You, sir, in the blue jacket, I need help. Call 911 for an ambulance.",
+      "avoid": false,
+      "instead": null,
+      "why": "Naming one person and one action removes uncertainty about whether help is needed, who should help and how.",
+      "domain": "D8",
+      "situations": [
+        "team-crisis",
+        "incident-postmortem"
+      ],
+      "where": "Devictimizing Yourself"
+    },
+    {
+      "use_when": "encouraging people to adopt a behavior most of their peers already practice",
+      "line": "Most of your fellow community residents do try to conserve energy at home.",
+      "avoid": false,
+      "instead": null,
+      "why": "An honest peer norm beat environmental, moral and financial appeals 3.5 to 1 by making the action seem feasible.",
+      "domain": "D2",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "FEASIBILITY"
+    },
+    {
+      "use_when": "recommending one option among several",
+      "line": "How about a dessert? The McFlurry is our visitors’ favorite.",
+      "avoid": false,
+      "instead": null,
+      "why": "Truthfully naming the most popular choice raised its uptake 55 percent.",
+      "domain": "D2",
+      "situations": [
+        "decision-request"
+      ],
+      "where": "Chapter 4 opening (Social Proof)"
+    },
+    {
+      "use_when": "asking for support from people you share an identity with",
+      "line": "I’m a student here too",
+      "avoid": false,
+      "instead": null,
+      "why": "Claiming similarity more than doubled donations, since people follow those like themselves.",
+      "domain": "D2",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "Similarity: Peer-suasion"
+    },
+    {
+      "use_when": "you want to use demand or adoption as a persuader",
+      "line": "People are buying our vehicles like crazy! Come get yours",
+      "avoid": true,
+      "instead": "Mention the demand incidentally in a message not aimed at persuading, e.g. that you need to grow the team to keep up with demand.",
+      "why": "Information seen as not intended to persuade is more persuasive than an overt appeal.",
+      "domain": "D2",
+      "situations": [],
+      "where": "People Power"
+    }
+  ],
+  "notes": ""
+}

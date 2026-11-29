@@ -1,0 +1,564 @@
+{
+  "unit": "yt-alexanderlyon-L49",
+  "source": {
+    "type": "youtube",
+    "title": "Alexander Lyon",
+    "author": "Alexander Lyon",
+    "year": 2026
+  },
+  "principles": [
+    {
+      "claim": "Treat slides as a visual aid for the audience, not as your speaking notes; keep separate notes for yourself.",
+      "mechanism": "When slides double as notes they get overloaded with text and the speaker turns their back to read them, breaking contact with the room.",
+      "how": "Build every slide decision around what listeners need; put your prompts on note cards or presenter notes you can glance at, and never read from the screen behind you.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "Your slides are for your listeners. Your note cards are for you.",
+      "where": "Bb4SrF5ALAA [02:01]"
+    },
+    {
+      "claim": "Make slides big, clear and simple, with each one helping you make a single point.",
+      "mechanism": "Cluttered, busy, animated slides compete with the speaker for attention; simple ones support the spoken point instead of replacing it.",
+      "how": "Use large fonts (headlines 50-60pt or larger, bullets 35pt or larger), avoid packing everything you will say onto the slide, and when in doubt cut content rather than add it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "is to aim for slides that are big, clear, simple, and help you make a",
+      "where": "Bb4SrF5ALAA [02:01]"
+    },
+    {
+      "claim": "Limit each slide to two or three chunks of content, and never exceed roughly five bullets of five words.",
+      "mechanism": "A clear headline plus a small number of items keeps the structure easy to follow; more items overwhelm listeners trying to listen and read at once.",
+      "how": "Aim for 2-3 bullets or chunks per slide; treat 5x5 (five bullets, five words each) as a ceiling and 7x7 as the absolute outer limit, preferring fewer bullets with fewer words.",
+      "backfires_when": "Direct quotations can bend the word limit slightly, especially when there are only two bullets.",
+      "term": "5x5 rule",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "is to have no more than two or three bullet points, two or three chunks of",
+      "where": "Bb4SrF5ALAA [04:01]"
+    },
+    {
+      "claim": "Write bullets as keywords and short phrases, not full sentences.",
+      "mechanism": "Keywords are all listeners need to follow along, and full sentences pull the speaker into turning around and reading the slide aloud.",
+      "how": "Shave every bullet down to its essence, at most one line across; with only two or three bullets each can carry a little more, and direct quotes are the exception.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "that you'll be much less likely to turn around and read directly from the slide.",
+      "where": "Bb4SrF5ALAA [06:01]"
+    },
+    {
+      "claim": "Keep the deck visually consistent and plain: one or two fonts, one colour scheme, and barely noticeable transitions.",
+      "mechanism": "Many fonts, clashing colours and flashy animations make a deck look like an unpolished first draft and distract listeners from the point.",
+      "how": "Use a bold and regular weight of one font (or at most two fonts); keep a dark font on a light background throughout (low-contrast pairs like blue on red wash out on projectors); use no transitions or only a subtle fade/dissolve.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "you want to use as few fonts as possible to create an overall cohesive",
+      "where": "Bb4SrF5ALAA [07:01]"
+    },
+    {
+      "claim": "Default to images, charts and diagrams over text, but only use an image if it makes a point.",
+      "mechanism": "A well-chosen picture communicates faster and is more memorable than bullets describing the same thing; decorative images add nothing.",
+      "how": "When building a deck, first hunt for one strong visual per main point (photo, chart, diagram, graph); drop any image that is there just for decoration.",
+      "backfires_when": "An image put up for no reason is just noise.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "The right image is always better than filling up your slide",
+      "where": "Bb4SrF5ALAA [10:03]"
+    },
+    {
+      "claim": "For any talk of five minutes or less, try using just one slide, and be able to present with no slides at all.",
+      "mechanism": "Too many slides make the talk about the deck rather than about how the speaker engages the audience, which is the skill that matters.",
+      "how": "Put a compressed version of your big-picture message as the headline, three or so bullets for the main points, and optionally an image on one side.",
+      "backfires_when": null,
+      "term": "one slide challenge",
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "presenting",
+        "exec-update"
+      ],
+      "quote": "For any presentation that's say five minutes or less, try to use",
+      "where": "Bb4SrF5ALAA [11:04]"
+    },
+    {
+      "claim": "Do not build presentation slides as a self-standing written report; slides play a supporting role to what you say.",
+      "mechanism": "Decks written to survive without a presenter become dense and demanding to look at live; complexity signals poor speaking, not good speaking.",
+      "how": "If a detailed document is needed, write it separately; keep the presentation slides simplified with little text and clean images.",
+      "backfires_when": "A dense, schematic layout may be fine as a page in a written report, just not as a live visual aid.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting",
+        "written-proposal"
+      ],
+      "quote": "reports usually make very poor, demanding, and oversted presentation",
+      "where": "Bb4SrF5ALAA [13:06]"
+    },
+    {
+      "claim": "Write each slide headline as the takeaway sentence, not a topic label or a question.",
+      "mechanism": "A topic or question headline only announces content; a declarative headline tells listeners the point, which the rest of the slide then supports.",
+      "how": "For every slide ask 'so what? what is the big-picture message here?', then put that bottom-line claim in the largest font. Ask questions out loud during the talk instead of on the slide.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting",
+        "exec-update"
+      ],
+      "quote": "announce the topic of your slide. That headline should state your big picture",
+      "where": "Bb4SrF5ALAA [14:07]"
+    },
+    {
+      "claim": "Use simple visual cues such as arrows, boxes and highlights to point the audience at the exact piece of data that matters.",
+      "mechanism": "Highlighting adds clarity and emphasis and turns a chart from information into a story of contrast.",
+      "how": "Circle or box the specific numbers you are talking about, add an arrow to show a process or contrast, or cover part of an image to make the point visible.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "highlight or circle a specific piece of the image to add clarity and emphasis,",
+      "where": "Bb4SrF5ALAA [16:07]"
+    },
+    {
+      "claim": "Turn static facts into a before-and-after story that shows change, progress or contrast.",
+      "mechanism": "Stories have movement; a static statistic does not feel like a story, while a contrast with a later state or a real person creates tension and memorability.",
+      "how": "Present the baseline figure as the 'before', then contrast it with an 'after' (a specific person's outcome, this year vs last year, pros vs cons), either split on one slide side by side or across a short two-slide sequence.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "presenting",
+        "exec-update"
+      ],
+      "quote": "slide merely presents data and information as static, that's not going",
+      "where": "Bb4SrF5ALAA [18:09]"
+    },
+    {
+      "claim": "Make each bullet or element add something new; never restate earlier bullets in different words.",
+      "mechanism": "Each fresh piece of information creates a sense of progress; repetition stalls the story and taxes listeners.",
+      "how": "Check every bullet or chart segment: does it advance the headline's story? If it only rephrases, cut it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting",
+        "written-proposal"
+      ],
+      "quote": "Don't use additional bullet points simply to reiterate the previous bullet",
+      "where": "Bb4SrF5ALAA [20:09]"
+    },
+    {
+      "claim": "Tell short real stories about specific people, places and moments, and frame research or quotes as mini-stories.",
+      "mechanism": "Most presenters can explain information and cite research, but few tell real stories, which have a beginning, middle and end and hold attention.",
+      "how": "Add a 30-second story from your own experience or your organization. For research: how you found it, how the study was done, what it concluded. For a quote: who the person is, the quote, what it means to you.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "You could tell a short 30 second story about things that have happened to you,",
+      "where": "Bb4SrF5ALAA [21:11]"
+    },
+    {
+      "claim": "Spend about 80% of slide effort on the story and only 20% on making slides look nicer.",
+      "mechanism": "Plain slides that tell a clear story outperform beautiful ones that do not; the goal is not an artistic award.",
+      "how": "Get the headline, structure and visual cues right first, then add small touches (a colour image, a journal cover) only at the end.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "the basic steps of how to use slides to tell a story and then 20% of your time",
+      "where": "Bb4SrF5ALAA [23:12]"
+    },
+    {
+      "claim": "Keep the deck proportional to the talk: about 10-15% of slides for the introduction, 80% for the body and 5-10% for the conclusion.",
+      "mechanism": "Disproportionate decks confuse listeners about where they are in the story; a balanced split visually signals a clear beginning, middle and end.",
+      "how": "Break the talk into intro, body, conclusion; count slides per section; trim intro and conclusion slides and do not add slides just because you have a cool image or a point you want to squeeze in.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "Let's say about 10 to 15% of your slides should support your",
+      "where": "Bb4SrF5ALAA [28:14]"
+    },
+    {
+      "claim": "Organize the body around about three related main points, and never more than five.",
+      "mechanism": "A few connected points read as a narrative listeners get swept up in; a top-10 list is clear but does not engage the same way.",
+      "how": "Aim for three body points (two to four is fine, five for a very long talk) that are parts of one whole, such as three steps of a process, rather than a loose list.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting",
+        "written-proposal"
+      ],
+      "quote": "in the body and if you have to make small adjustments, try not to go more",
+      "where": "Bb4SrF5ALAA [30:14]"
+    },
+    {
+      "claim": "To persuade, structure the body as problem, solution, benefits, giving the benefits their own slide(s).",
+      "mechanism": "This classic persuasive arc leads listeners one step at a time and creates a before-and-after transformation; folding benefits into the solution weakens that arc.",
+      "how": "Use one slide (short talk) or a short sequence (long talk) each for problem, solution and benefits. Alternatives: chronological steps, problem-cause-solution, or symptoms-causes-treatments.",
+      "backfires_when": "Some subjects (e.g. honoring a person) have no prefab structure; then invent your own logical subpoints.",
+      "term": "problem-solution-benefits",
+      "evidence": "first-hand",
+      "domain": "D2",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "presenting",
+        "decision-request",
+        "written-proposal"
+      ],
+      "quote": "is to communicate the problem, solution, and benefits of",
+      "where": "Bb4SrF5ALAA [32:17]"
+    },
+    {
+      "claim": "Give each key point of the story its own slide, like a scene in a storyboard.",
+      "mechanism": "Combining two points on one slide because there is space breaks the smooth visual story the slide sequence should tell.",
+      "how": "Map your main points one-to-one onto slides (or short slide sequences); do not double up steps just to save slides.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "each key point in the story of your presentation should get its own slide",
+      "where": "Bb4SrF5ALAA [31:15]"
+    },
+    {
+      "claim": "Decide the story first, then cut every slide that does not directly support it.",
+      "mechanism": "The presenter, not the slides, creates the narrative; slides added for other reasons dilute coherence.",
+      "how": "Choose the best angle on your topic, break it into natural subpoints that form the mental framework for slide flow, then delete anything outside that framework.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting",
+        "written-proposal"
+      ],
+      "quote": "Get rid of any slide that doesn't support directly that story that you",
+      "where": "Bb4SrF5ALAA [36:19]"
+    },
+    {
+      "claim": "Inside each main point, use short two-slide sequences to show change, development or contrast.",
+      "mechanism": "A quick 'how it started / how it is now' pair shows progress, tension and transformation, which makes the deck feel like a story.",
+      "how": "Look for moments of change in your content and design a before/after pair: last year vs this year, quarter vs quarter, pros vs cons, looking back vs looking forward.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "presenting",
+        "exec-update"
+      ],
+      "quote": "look for moments of change, development, contrast in your content.",
+      "where": "Bb4SrF5ALAA [38:21]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Lyon shows an old McKinsey & Company slide from an online deck as a bad example of a presentation visual aid.",
+      "roles": [
+        "narrator: communication coach",
+        "McKinsey: slide author"
+      ],
+      "what_happened": "The slide has nine boxes with a rational schema but tiny, barely readable fonts and too many bullets per box. Lyon says it might be fine as a page in a written report but is far too busy for a live presentation.",
+      "lesson": "Organized is not the same as presentable; dense report-style slides overload a live audience.",
+      "mistake": "Using a report-style, densely packed slide as a presentation visual aid.",
+      "better_move": "Use a clear headline with a limited number of bullets and words; when in doubt, simpler.",
+      "workplace_analog": null,
+      "principle_refs": [
+        1,
+        2,
+        7
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [05:01]"
+    },
+    {
+      "situation": "Lyon and co-author Julian Mirville presented to a client organization on the point that people overestimate how many co-workers want strictly professional relationships.",
+      "roles": [
+        "narrator: presenter",
+        "Julian Mirville: co-presenter",
+        "client organization: audience"
+      ],
+      "what_happened": "They headlined the slide 'Most co-workers want to get to know each other better' instead of a topic label ('The types of relationships employees want with a co-worker') or a question. A pie chart below showed 11% preferred strictly professional terms and 89% preferred friendly or close relationships, each segment advancing the story.",
+      "lesson": "A declarative headline states the bottom line and the rest of the slide explains it; each element should add a fresh part of the story.",
+      "mistake": null,
+      "better_move": "State the takeaway in the headline, not the topic or a question.",
+      "workplace_analog": null,
+      "principle_refs": [
+        8,
+        11,
+        5
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [15:07]"
+    },
+    {
+      "situation": "In a client workshop on asking questions in meetings, Lyon cited research showing that asking more questions correlated with team performance.",
+      "roles": [
+        "narrator: presenter"
+      ],
+      "what_happened": "He took the research chart and only added red boxes and a green arrow around the inquiry-vs-advocacy numbers: low-performing teams asked fewer questions relative to stating views, high-performing teams had nearly a one-to-one ratio. The near-empty slide told a clear story of contrast.",
+      "lesson": "Small visual cues on existing data can turn a chart into a story without any redesign.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        9
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [17:08]"
+    },
+    {
+      "situation": "At the 2007 iPhone launch keynote, Steve Jobs needed to show what was wrong with existing smartphones.",
+      "roles": [
+        "Steve Jobs: presenter",
+        "competitor phones: foil"
+      ],
+      "what_happened": "He put four competitor phones on screen, said they all shared a problem, then covered the top half to show that the physical keyboards took up about half the device space that could have been screen. No animations or effects; the moment was memorable and distinguished the iPhone.",
+      "lesson": "The simplest visual move that shows the point beats complexity.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "When proposing a new architecture, show the current system diagram and visually highlight the part that wastes the most capacity, rather than listing problems in bullets.",
+      "principle_refs": [
+        9,
+        5
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [17:08]"
+    },
+    {
+      "situation": "Lyon describes how he would present median US retirement savings on a slide.",
+      "roles": [
+        "narrator: presenter",
+        "David Wescott: example saver"
+      ],
+      "what_happened": "On its own the statistic is static and not a story. He frames it as the 'before', then contrasts it with how much a specific person, David Wescott, saved by following a simple plan most Americans don't follow.",
+      "lesson": "A before/after contrast personalized to a real person turns a static fact into a story.",
+      "mistake": "Showing a statistic as a static fact.",
+      "better_move": "Present it as the 'before' and contrast it with a concrete 'after'.",
+      "workplace_analog": "Show the team's current p95 latency as the baseline, then contrast it with what one service achieved after adopting the proposed change.",
+      "principle_refs": [
+        10
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [18:09]"
+    },
+    {
+      "situation": "Lyon watched a skilled, experienced presenter about a year earlier.",
+      "roles": [
+        "experienced presenter",
+        "narrator: audience member"
+      ],
+      "what_happened": "The introduction had six or seven slides while the body had only two or three. Lyon thought they were already in the body when they were still in the intro; other attendees told him afterward they were also confused.",
+      "lesson": "Slide proportions signal story structure; an overweight intro disorients the audience.",
+      "mistake": "Letting the introduction take most of the slides.",
+      "better_move": "Roughly 10-15% intro, 80% body, 5-10% conclusion.",
+      "workplace_analog": null,
+      "principle_refs": [
+        14
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [28:14]"
+    },
+    {
+      "situation": "Lyon coaches students and professional clients to structure persuasive talks as problem, solution, benefits.",
+      "roles": [
+        "narrator: coach",
+        "clients and students"
+      ],
+      "what_happened": "Even after this advice, some skip a separate benefits slide and talk about benefits while explaining the solution. Lyon says it is not technically wrong but loses the before-and-after transformational quality.",
+      "lesson": "Separate problem, solution and benefits so the persuasive arc feels fully developed.",
+      "mistake": "Folding benefits into the solution slide.",
+      "better_move": "Give benefits their own slide or short sequence.",
+      "workplace_analog": null,
+      "principle_refs": [
+        16
+      ],
+      "domain": "D2",
+      "situations": [
+        "presenting",
+        "decision-request"
+      ],
+      "where": "Bb4SrF5ALAA [32:17]"
+    },
+    {
+      "situation": "Lyon helped a CEO build a deck about how far the company had come in the past year.",
+      "roles": [
+        "narrator: presentation coach",
+        "CEO: presenter"
+      ],
+      "what_happened": "The first slide hit last year's highlights and the next showed key improvements, forming a simple two-slide before/after sequence.",
+      "lesson": "A two-slide 'then vs now' sequence turns a status update into a story of progress.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        19,
+        10
+      ],
+      "domain": "D5",
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [37:20]"
+    },
+    {
+      "situation": "Hypothetical: introducing Michael Jordan at an award ceremony, a topic with no prefab structure like problem-solution-benefits.",
+      "roles": [
+        "narrator: presenter",
+        "Michael Jordan: honoree"
+      ],
+      "what_happened": "Lyon would pick three dominant areas of Jordan's life: athlete, brand ambassador, businessman, one slide each. Within the brand point, one slide on his first sponsor Nike and a second on all the brands added since: how it started vs how it is now.",
+      "lesson": "When no standard arc fits, invent logical subpoints that form the framework, then use short sequences within them.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "Introducing a departing principal engineer at an all-hands: three slides on the systems they built, the people they grew, and the practices they set.",
+      "principle_refs": [
+        16,
+        18,
+        19
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [35:18]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "drafting each slide of a deck",
+      "line": "what's the big picture message of this slide?",
+      "avoid": false,
+      "instead": null,
+      "why": "Forces you to find the takeaway that belongs in the headline.",
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [14:07]"
+    },
+    {
+      "use_when": "writing a slide headline",
+      "line": "the types of relationships employees want with a co-orker",
+      "avoid": true,
+      "instead": "most co-workers want to get to know each other better",
+      "why": "A topic headline only announces content; the declarative version makes the point.",
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [15:07]"
+    },
+    {
+      "use_when": "writing a slide headline",
+      "line": "what types of relationships do people want?",
+      "avoid": true,
+      "instead": "most co-workers want to get to know each other better",
+      "why": "A question headline doesn't tell the story; ask questions aloud during the talk instead.",
+      "domain": "D5",
+      "situations": [
+        "presenting"
+      ],
+      "where": "Bb4SrF5ALAA [15:07]"
+    }
+  ],
+  "notes": ""
+}

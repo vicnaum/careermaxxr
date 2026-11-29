@@ -1,0 +1,3583 @@
+{
+ "batch": "D9-01",
+ "domain": "D9",
+ "entries": [
+  {
+   "tid": "D9-01-001",
+   "title": "Speak in public to be seen as a leader",
+   "claim": "Seek out chances to present and speak to groups, including short stand-up updates, because people read fluent speaking as competence and leadership.",
+   "mechanism": "The speaker is the most visible person in the room; audiences infer ability, leadership and composure under pressure from clear speaking, and because most people avoid the spotlight and few do it well, doing it well stands out. Speaking to many at once also scales your influence and broadcasts your expertise beyond your immediate circle, building networks that lead to offers.",
+   "how": "Volunteer for presentations, internal trainings and three-minute updates before you hold the title; represent your team in meetings; practise speaking and writing deliberately, since it only improves with practice in front of others. Repeated exposure turns fear into manageable nervousness.",
+   "limits": "The visibility can outrun actual skill: audiences credit speakers with more ability than they may have.",
+   "staff_eng": "Volunteer to give the architecture overview at the all-hands or the eng-wide tech talk; a crisp five-minute demo in front of directors does more for your Staff case than a quiet quarter of good code.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P02012",
+    "P02272",
+    "P03774",
+    "P09847",
+    "P10040",
+    "P10223",
+    "P10465",
+    "P10715",
+    "P11275",
+    "P12630",
+    "P12650"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10465",
+    "P03774"
+   ]
+  },
+  {
+   "tid": "D9-01-002",
+   "title": "Treat a presentation as a conversation",
+   "claim": "Approach a presentation as an extension of everyday conversation: organise topics, tailor to the listener, tell stories and adapt when faces look confused.",
+   "mechanism": "You already use these skills thousands of times in ordinary talk; seeing public speaking as the same skill reduces anxiety and gives you a foundation to build on.",
+   "how": "Before a talk, remind yourself you do this daily; watch the audience and adjust as you would with one person.",
+   "limits": null,
+   "staff_eng": "When presenting a design to a review board, talk it through as you would at a whiteboard with one colleague, and stop to re-explain when someone looks lost.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "design-review"
+   ],
+   "domain": "D6",
+   "members": [
+    "P10383"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10383"
+   ]
+  },
+  {
+   "tid": "D9-01-003",
+   "title": "Rotate who runs the team meeting",
+   "claim": "Give team members turns running the regular meeting, with advance notice, so they practise leading and speaking.",
+   "mechanism": "Public speaking is a leadership skill; people who have run the meeting become more attentive listeners, and quiet people often surprise everyone.",
+   "how": "Set a rotation, announce it ahead of time, and celebrate people who run it well.",
+   "limits": null,
+   "staff_eng": "As a tech lead, let different engineers chair the weekly architecture sync; it grows future leads and takes you off the critical path.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07514"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07514"
+   ]
+  },
+  {
+   "tid": "D9-01-004",
+   "title": "Ask your manager explicitly for what you want",
+   "claim": "Tell your manager directly what you want (promotion, raise, project, help), ask what it would take, and read their response as information.",
+   "mechanism": "Managers are busy and can't read minds, so unspoken wants go unmet; good work whispers rather than speaks. Asking for criteria instead of demanding the promotion is hard to refuse, and managers rarely say 'no scope' outright, delivering it instead as delays.",
+   "how": "Say you are targeting the next level and ask whether there is scope for it on the team and what it would take; frame the request from the manager's side so it is an easy yes rather than a demand; treat repeated vague delays as a no and act on it.",
+   "limits": "Works only if you already meet expectations at your current scope. A less conscientious manager may like you less for asking, which is still useful information.",
+   "staff_eng": "In a 1:1, say plainly 'I want to be at Staff within a year; what would you need to see, and is there room for that on this team?' and write down the answer.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P02222",
+    "P04540",
+    "P04664",
+    "P06397"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04664",
+    "P02222"
+   ]
+  },
+  {
+   "tid": "D9-01-005",
+   "title": "Ask what 'going the extra mile' actually earns",
+   "claim": "When a manager says you meet expectations but should 'want more', confirm you meet expectations, then ask what exceeding them would concretely get you before signing up.",
+   "mechanism": "Vague requests for extra effort often have no raise, promotion or path behind them and depend on you not asking; a direct question makes the manager name a real reward or admit there isn't one. Rephrasing a fuzzy ask in plain words ('more work, same pay') forces the other person to own it.",
+   "how": "First get explicit confirmation that you meet expectations. Then ask what exceeding them leads to. Repeat the request back in plain terms so its real content is on the table.",
+   "limits": null,
+   "staff_eng": "If your manager asks you to 'show more ownership' by taking on the oncall rotation redesign, ask whether that is scoped as Staff-level evidence for your promo case or just extra load.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "scope-negotiation",
+    "saying-no",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05371",
+    "P05405",
+    "P05495",
+    "P05558",
+    "P05611",
+    "P05559"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 6
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05558",
+    "P05559"
+   ]
+  },
+  {
+   "tid": "D9-01-006",
+   "title": "Inform, don't ask, about non-negotiable personal needs",
+   "claim": "For a personal need you will not give up (a family funeral, say), tell your manager it is happening rather than asking permission, and propose how you will stay productive.",
+   "mechanism": "Asking turns a fixed fact into something the manager can veto; stating it as notice keeps the decision with you and makes the conversation about logistics. Offering a plan shows good faith.",
+   "how": "Phrase it as notice ('I'll be out Thursday for a funeral'), then offer coverage or remote work.",
+   "limits": "Where a formal approval process (PTO policy) exists, a refused heads-up can still be logged as an unapproved absence.",
+   "staff_eng": "Give notice of a family emergency in your 1:1 along with who is covering your reviews and incident duties, instead of asking whether you may go.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "saying-no"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05494",
+    "P05560"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05560"
+   ]
+  },
+  {
+   "tid": "D9-01-007",
+   "title": "Tell your manager what you did; they see a fraction of it",
+   "claim": "Regularly and explicitly tell your manager and management chain what you and your team have done, with impact; never assume they already know.",
+   "mechanism": "Managers see maybe 10% of your work: not most PRs, Slack help, docs or prevented outages, especially for remote and self-directed engineers. Busy leaders only see output, not effort, decisions or invisible prevention, and can't reward or defend what they never see; the gap is where good work gets overlooked in reviews.",
+   "how": "Use 1:1s to report finished work with measured business impact and difficulty; share your team's wins upward; on long solo work, keep your manager updated on progress and timelines; give context for invisible value such as incidents avoided; close the loop visibly on feedback gaps.",
+   "limits": "Don't make noise all the time; be strategic. Managing only upward while neglecting the team lets the team evaporate.",
+   "staff_eng": "After a migration lands, tell your manager and skip-level what it unblocked, how risky it was and the incidents it prevented, rather than assuming the launch email covered it.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "skip-level",
+    "exec-update",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P01105",
+    "P03246",
+    "P03257",
+    "P03752",
+    "P04534",
+    "P04836",
+    "P11991",
+    "P12931",
+    "P02709"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P02709 (Power) concedes 'the nail that sticks up gets hammered down' may hold in some places.",
+   "quote_ids": [
+    "P04836",
+    "P03257"
+   ]
+  },
+  {
+   "tid": "D9-01-008",
+   "title": "Speak for your work: decision-makers don't see it",
+   "claim": "Don't expect good work to speak for itself; actively communicate your impact to the people who decide promotions, because unseen work effectively doesn't exist for them.",
+   "mechanism": "Promotion decisions happen in rooms you are not in, among people who don't feel your value day to day. In strong organisations everyone works hard, so effort alone doesn't differentiate; people passed over often rate themselves highly but are invisible. Senior roles are judged largely on coordinating others and making work visible.",
+   "how": "Do great work and also tell the deciders about it, tied to business outcomes. Take responsibility for being seen instead of waiting for your boss to notice. As you get more senior, shift effort from producing toward organising and publishing what was done.",
+   "limits": "Communication cannot replace substance; you still need excellent work.",
+   "staff_eng": "Make sure the directors in your promo committee have heard, from you, what your cross-team API standard changed; a merged design doc nobody read won't count.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration",
+    "exec-update"
+   ],
+   "domain": "D9",
+   "members": [
+    "P13023",
+    "P12879",
+    "P03800",
+    "P12065",
+    "P12633",
+    "P12725",
+    "P12764",
+    "P03528",
+    "P05699",
+    "P05088",
+    "P03292"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12879",
+    "P13023"
+   ]
+  },
+  {
+   "tid": "D9-01-009",
+   "title": "Your communication caps how good you are perceived to be",
+   "claim": "Invest in communication alongside technical skill, because people judge your competence by how well you communicate it.",
+   "mechanism": "Others can't see technical skill directly; they infer it from what they see and hear. A 9-10/10 engineer who communicates at 3/10 is perceived as a 3 and kept as a back-office technician, while a less skilled but better communicator often wins; good ideas get rejected because they are badly delivered.",
+   "how": "Build both: keep technical excellence, and train delivery (fewer fillers, clear story, confident framing) so your ideas land at their real value.",
+   "limits": "The same source insists you must still be technically brilliant; communication without substance fails.",
+   "staff_eng": "If your design proposals keep getting deferred, look at how you present them in review before assuming the room lacks judgement.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D9",
+   "members": [
+    "P11426",
+    "P12184",
+    "P12271",
+    "P12369",
+    "P12413",
+    "P12463",
+    "P12536",
+    "P12590",
+    "P11407"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 8
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12463",
+    "P12271"
+   ]
+  },
+  {
+   "tid": "D9-01-010",
+   "title": "Learn how promotions really get decided",
+   "claim": "Treat promotion as a process to learn and drive, not a meritocracy that will notice hard work; find out how it actually works at your company, written and unwritten.",
+   "mechanism": "As organisations grow, direct impact is harder to map, so perception, sponsors, politics and process mechanics weigh heavily, more so at senior levels. Real outcomes hinge on unwritten factors (a 'promotion project', weight of staff/director feedback, manager influence), and missed steps cost whole cycles. Your promotion is urgent to no one else, so people who drive it move faster. Titles often come from moving to a company with a strong internal advocate.",
+   "how": "Learn the official process and ask tenured people how it really plays out; assemble broad evidence including leadership and impact beyond your team; actively drive your case rather than waiting your turn; keep your network and a willingness to move as real levers.",
+   "limits": null,
+   "staff_eng": "Ask a recently promoted Staff engineer what actually swung their packet (which reviewers, what evidence, which committee) instead of relying only on the ladder doc.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03278",
+    "P03751",
+    "P04555",
+    "P04663",
+    "P02299",
+    "P03289"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04555",
+    "P03278"
+   ]
+  },
+  {
+   "tid": "D9-01-011",
+   "title": "Pursue promotion without looking like you only want promotion",
+   "claim": "Have a promotion plan, but don't be seen chasing it or pushing colleagues aside to climb.",
+   "mechanism": "Visible obsession with advancement and hogging projects or credit read as naked self-interest, alienating managers and peers, who then withhold the support and help your case needs.",
+   "how": "Keep the plan between you and your manager; share opportunities and credit; let your work and others' support carry the case.",
+   "limits": null,
+   "staff_eng": "Don't grab every high-profile design from teammates near promo time; peers who feel pushed aside will write lukewarm peer feedback.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "conflict-with-peer"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03299",
+    "P03517"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03299"
+   ]
+  },
+  {
+   "tid": "D9-01-012",
+   "title": "Take initiative only on top of your core work",
+   "claim": "Volunteer beyond assigned work (investigations, docs, demos, helping others) but only once your expected deliverables are done, and make that extra help visible.",
+   "mechanism": "Initiative builds reputation and can be career-defining in autonomous cultures, and doing something nobody thought of, especially scrappily without budget, gets credited as proactive. But help credited to others can leave you looking unfocused, and initiatives don't compensate for missed core work.",
+   "how": "Finish committed work first; then pick up extras; make glue work and help visible so it isn't mistaken for lack of focus.",
+   "limits": "Spending too much time helping can make you look unfocused on your own work.",
+   "staff_eng": "Mentoring and unblocking other teams is real Staff work, but if your own roadmap items slip, it will read as distraction in calibration; log it and keep your commitments.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03340",
+    "P03269",
+    "P05804"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03340",
+    "P03269"
+   ]
+  },
+  {
+   "tid": "D9-01-013",
+   "title": "Promotion recognises next-level work you already do",
+   "claim": "Expect to be promoted only once you are visibly operating at the next level; promotion is not a reward for doing your current job well.",
+   "mechanism": "Tech has no demotions, only improvement plans or termination, so companies avoid Peter-principle promotions and want proof you can handle broader scope. Managers promote people they want leading projects at the next level. The next level is often a different job (leadership), not more of the same, and there must be room for another person at that level.",
+   "how": "Demonstrate next-level scope before the promotion; as a manager, restructure work to create room if no one can operate higher.",
+   "limits": null,
+   "staff_eng": "If you're Senior aiming for Staff, the packet needs evidence of cross-team direction-setting already happening, not just excellent delivery of your team's roadmap.",
+   "terms": [
+    "Peter principle"
+   ],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04453",
+    "P04556",
+    "P04724",
+    "P02301",
+    "P05279"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04556",
+    "P04724"
+   ]
+  },
+  {
+   "tid": "D9-01-014",
+   "title": "Act in the next role before you have the title",
+   "claim": "Do the next level's work before anyone asks (write the RFC, propose the fix, run the pilot, identify your own promotion-worthy achievements), and apply when the role opens.",
+   "mechanism": "Titles follow demonstrated behaviour; when a position opens, observers pick whoever is already acting as a leader, having mentally moved them from individual contributor to emerging leader. Senior promotions are rare and fuzzy, and managers can't manufacture qualifying opportunities, so waiting for permission hands control to others.",
+   "how": "Propose the projects that would justify your promotion; write proposals nobody asked for; lead by example; still put yourself forward when the opening appears.",
+   "limits": "Managers usually can't guarantee a promotion even when you do this. 'Keep your head down and be patient' advice mostly keeps you useful where you are.",
+   "staff_eng": "Write the cross-team RFC for the flaky build system nobody owns and run a small pilot; that becomes the Staff evidence your manager couldn't hand you.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "written-proposal"
+   ],
+   "domain": "D9",
+   "members": [
+    "P12892",
+    "P12926",
+    "P10779",
+    "P10798",
+    "P09948",
+    "P02223"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12926",
+    "P10779"
+   ]
+  },
+  {
+   "tid": "D9-01-015",
+   "title": "Grow by taking on scope, not team size or title",
+   "claim": "To grow past senior, take on cross-cutting, hard projects and learn to create and scope projects for others rather than only finishing assigned ones.",
+   "mechanism": "Team size and titles are inflationary and zero-sum, but organisations always need owners for hard cross-cutting work. Promotions argue for bigger scope; more volume of the same kind of work doesn't widen it, while the next level creates the projects that get handed to others.",
+   "how": "Learn how projects get scoped upstream; volunteer to own initiatives that span teams; shape work for others.",
+   "limits": null,
+   "staff_eng": "Instead of asking for reports, take ownership of a multi-team reliability initiative and write its project breakdown for the teams that execute it.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01108",
+    "P05194"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01108"
+   ]
+  },
+  {
+   "tid": "D9-01-016",
+   "title": "Check there's room at the next level",
+   "claim": "At senior-and-above, take control of your own progression and check that there is budget, business need and an open slot before counting on a promotion.",
+   "mechanism": "Senior promotions often need a business case and budget; performing above expectations isn't enough without space. Past Senior, the pipeline and safety net that carried you largely disappear: companies don't expect anyone to move past the career level, existing Staff engineers protect their prestige and budgets limit headcount. Hiring managers also have an incentive to promise principal-level scope whether or not it exists.",
+   "how": "Ask directly whether a slot and budget exist; set yourself and your manager up for success rather than waiting for them to; discount hiring managers' growth-scope claims.",
+   "limits": null,
+   "staff_eng": "Before investing a year in a Staff packet, ask your director whether the org has headcount for another Staff engineer; if not, consider moving teams or companies.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "1on1-manager",
+    "interview"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03280",
+    "P03631",
+    "P03680",
+    "P04446"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03680",
+    "P03280"
+   ]
+  },
+  {
+   "tid": "D9-01-017",
+   "title": "Don't race ahead of readiness",
+   "claim": "Make sure you are solidly meeting your current level (and technically grounded) before pushing for the next one.",
+   "mechanism": "People who optimise for an outcome two steps ahead neglect today's bar, burn energy, don't get promoted and risk performance issues. Early promotions away from hands-on work feel like compliments but cut short the experience that underpins later effectiveness.",
+   "how": "Confirm you clearly meet expectations now; protect your hands-on learning years before jumping to management or staff roles.",
+   "limits": "Higher scope without preparation can create performance problems and make the next move harder.",
+   "staff_eng": "If you're a newly senior engineer offered a tech-lead-manager role, weigh whether you still need two years of deep systems work first.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "new-role"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04521",
+    "P04103"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04521",
+    "P04103"
+   ]
+  },
+  {
+   "tid": "D9-01-018",
+   "title": "Keep meeting your level while stretching",
+   "claim": "While taking on next-level scope, keep meeting the expectations of your current level; don't give the stretch work 100% of your capacity.",
+   "mechanism": "Many companies rate you against your current level but promote on next-level work, so neglecting at-level duties (code, operations, meetings) produces a middling rating that sets the promotion back and suggests you can't handle more scope.",
+   "how": "Cut at-level work to its minimum threshold rather than dropping it; decide in advance which areas you'll do only the minimum in so effort goes where it counts.",
+   "limits": "Seniors who switch to only principal-style non-coding work get low-to-average ratings and aren't considered for promotion.",
+   "staff_eng": "Keep shipping your share of code reviews and oncall while you lead the cross-org design effort; skipping them will dent your rating before the Staff case is heard.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04597",
+    "P05178",
+    "P05269",
+    "P08894"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05178"
+   ]
+  },
+  {
+   "tid": "D9-01-019",
+   "title": "Make the promo case about next-level gaps",
+   "claim": "Build your case on readiness for bigger scope, and when told you're not ready, ask which next-level decision or skill you haven't shown before volunteering for more work.",
+   "mechanism": "Promotion panels judge whether you can play the next level's different game; excelling at current scope doesn't prove that, and another finished project without naming the missing judgement leads to the same conversation later.",
+   "how": "Ask for the specific gap, work on it rather than doing more of what you're good at, and point the case at that evidence.",
+   "limits": "If the gap is already clear and valid, work on it rather than demanding a new test.",
+   "staff_eng": "When your manager says 'not yet', ask 'which Staff-level decision haven't I demonstrated?' before agreeing to lead another migration.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "1on1-manager",
+    "receiving-criticism"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04665",
+    "P13076"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13076"
+   ]
+  },
+  {
+   "tid": "D9-01-020",
+   "title": "Build a personal board of mentors",
+   "claim": "Build several mentors (one a level above at your company, ad hoc experts, trusted peers, even 'virtual' ones from books) instead of waiting for one assigned mentor.",
+   "mechanism": "No single person knows everything or has your situational context. Someone recently promoted at your company knows the real bar and becomes an ally; experienced non-manager colleagues often say yes simply because you asked. Waiting to be owed help breeds passivity, and you absorb the traits of the people you spend professional time with.",
+   "how": "Go to different people for specific growth areas; keep a circle of peers for candid career talk; ask a recently promoted engineer what the bar is; learn from books by asking what the author would do, without idolising them; choose mentors whose values you share.",
+   "limits": "A mentor doesn't guarantee promotion. Not all outside advice fits your context, and values-misaligned mentors can steer you badly.",
+   "staff_eng": "Ask a Staff engineer from a neighbouring org for a monthly 30-minute chat about how they ran their last cross-team design, alongside your manager's guidance.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "networking"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03291",
+    "P03337",
+    "P03734",
+    "P05696",
+    "P07372",
+    "P08856",
+    "P12391"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03734",
+    "P03291"
+   ]
+  },
+  {
+   "tid": "D9-01-021",
+   "title": "Make the people above you invested in your success",
+   "claim": "Ask your manager what it takes to succeed, act on their advice and credit it when you report the win, so they acquire a stake in your success.",
+   "mechanism": "People above you can promote or block you, and ambition alone doesn't move them. Those who give guidance watch to see whether you follow it; seeing you act on it makes you proof of their judgement and builds their investment in you.",
+   "how": "Ask early 'what does it take to succeed here?'; follow the advice visibly; when reporting a result, mention the part their earlier suggestion played.",
+   "limits": null,
+   "staff_eng": "When your migration plan succeeds, tell your director 'your suggestion to pilot on one service first is what made this work'.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "skip-level",
+    "new-role"
+   ],
+   "domain": "D9",
+   "members": [
+    "P02543",
+    "P05797",
+    "P02716"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02543",
+    "P05797"
+   ]
+  },
+  {
+   "tid": "D9-01-022",
+   "title": "Push back on unpaid 'acting' and prove-yourself roles",
+   "claim": "When offered higher-level work with no pay and no guaranteed promotion, ask what it pays and guarantees, say the deal back plainly, and point to the track record that already proves you.",
+   "mechanism": "Unpaid trials let the organisation cover a vacancy cheaply while keeping the right not to promote; doing the higher job for free often doesn't lead to the title, and being too good at your current job can keep you in it. Saying the terms out loud makes the imbalance obvious and reframes it as a budget question.",
+   "how": "Ask for pay with the work and a guarantee; cite evidence you already have (covering the role, documentation you wrote, strong reviews); decline calmly if the terms stay one-sided.",
+   "limits": "You may be warned that declining 'won't look good', and in the source an external hire happened anyway. Declining 'permanently' in anger can close the path entirely.",
+   "staff_eng": "If asked to be 'acting tech lead' for two quarters with no level change, ask what happens at the end and whether the role will be leveled, before saying yes.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "promo-case",
+    "comp-negotiation",
+    "saying-no"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05345",
+    "P05377",
+    "P05385",
+    "P05453",
+    "P05519",
+    "P05573",
+    "P05627"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 6
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05627",
+    "P05519"
+   ]
+  },
+  {
+   "tid": "D9-01-023",
+   "title": "Manage your reputation deliberately",
+   "claim": "Find out what reputation precedes you and actively shape it, because people judge your actions through it and an unmanaged reputation gets written by others.",
+   "mechanism": "People can't see inside others, so they judge by appearances; the same act is read as good or bad depending on the actor's reputation. Evaluators rate people who create favourable impressions above better performers who don't. Negative impressions weigh far more than positive ones, so reputation is slow to build and fast to lose; once it slips, past acts are reinterpreted against you. Results alone don't determine your 'personal brand'.",
+   "how": "Learn what the grapevine says and decide whether to reinforce or contradict it; reflect on whether you're seen as someone who gets things done or someone with opinions who rarely rolls up their sleeves; shape your own professional identity instead of accepting an assigned role; if damaged, associate with people whose credibility offsets the weakness.",
+   "limits": "Obsessing over reputation makes you tense and inauthentic and less liked; it can slide into style over substance and negative politics.",
+   "staff_eng": "If you're known as the engineer who critiques designs but never builds, pick up a hard implementation piece and ship it visibly before your next big review comment.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P00049",
+    "P00051",
+    "P00053",
+    "P01250",
+    "P02804",
+    "P09162",
+    "P03407",
+    "P00170"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01250",
+    "P02804"
+   ]
+  },
+  {
+   "tid": "D9-01-024",
+   "title": "Show you put your people before your own credit",
+   "claim": "Make it real through actions that you care more about the people working with you than your own credit and rewards.",
+   "mechanism": "When people believe the leader puts them first, they treat the organisation as their own and enforce standards on each other; strong people only work for someone who has their interests at heart.",
+   "how": "Back it with decisions: share credit, fight for their rewards, sacrifice your own when needed.",
+   "limits": "It can't be faked, and the author thinks it is nearly impossible to teach.",
+   "staff_eng": "When a project you led wins recognition, push the reward and the exec shout-out to the engineers who built it.",
+   "terms": [],
+   "situations": [
+    "team-crisis",
+    "credit-stolen"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01671"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01671"
+   ]
+  },
+  {
+   "tid": "D9-01-025",
+   "title": "Hand your methods to believers with their own credibility",
+   "claim": "When others must carry work whose value is tied to you, pick people who already succeeded with your approach and who bring credible experience of their own.",
+   "mechanism": "People helped by your methods trust them and can show results, and their own seniority keeps them from looking like stand-ins for you.",
+   "how": "Recruit adopters who have seen results; prefer experienced ones.",
+   "limits": null,
+   "staff_eng": "To spread a new incident-review practice, ask leads from teams where it already worked to champion it in their orgs.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04966"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04966"
+   ]
+  },
+  {
+   "tid": "D9-01-026",
+   "title": "Get visible by teaching and sharing",
+   "claim": "Build visibility by teaching, speaking and publishing what you know (internal talks, trainings, writing, podcasts) rather than broadcasting achievements.",
+   "mechanism": "Self-promotion reads as arrogant, but people you help with knowledge and tools remember you; ideas only gain influence when others can learn from them, and internal talks are a low-barrier first platform.",
+   "how": "Start inside your organisation with talks or trainings; share useful tools and notes with the broader group; then publish and speak externally.",
+   "limits": null,
+   "staff_eng": "Run an internal session on how you debugged the latency regression and share the runbook; it spreads your approach and your name across teams.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "written-proposal"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05755",
+    "P10657",
+    "P11329"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05755",
+    "P10657"
+   ]
+  },
+  {
+   "tid": "D9-01-027",
+   "title": "Influence through visible results",
+   "claim": "Influence others by doing the thing yourself and making the results visible, rather than telling them what to do.",
+   "mechanism": "Seeing someone succeed creates a desire to copy without triggering resistance to being told; thought leaders turn ideas into real results, and good ideas alone don't reach people.",
+   "how": "Apply your approach to real problems, show concrete outcomes, and put as much effort into getting the results seen as into the work.",
+   "limits": null,
+   "staff_eng": "Instead of mandating a new testing pattern, adopt it in your service, publish the defect-rate drop, and let other teams ask how.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10658",
+    "P11372",
+    "P12618",
+    "P12694"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12618",
+    "P11372"
+   ]
+  },
+  {
+   "tid": "D9-01-028",
+   "title": "Hold distinctive, well-grounded opinions about direction",
+   "claim": "Be opinionated about where the team should go, with good and distinctive opinions, so you set direction and ideas can be tied to you.",
+   "mechanism": "Senior roles are leadership without authority; executing well and running standups is management, while seniors are distinguished by setting direction. Influence is your presence in the room when you're not there; if you think like everyone else, nobody can credit the ideas to you.",
+   "how": "Challenge how others frame the problem; state a clear direction and rally the team to it.",
+   "limits": null,
+   "staff_eng": "In planning, propose a specific architectural direction that reframes the debate, rather than adding a slightly different version of the consensus.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04812",
+    "P04451"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04812"
+   ]
+  },
+  {
+   "tid": "D9-01-029",
+   "title": "Keep a running brag document",
+   "claim": "Keep a short running record of your wins (when, what, who, impact, evidence), written when they happen, so you never reconstruct them from memory.",
+   "mechanism": "Memory fails, yours and your manager's; work is scattered across Slack, docs and PRs; a new manager knows nothing of your history; staff work without tickets feels shapeless and is easy to undercount. At review, promo, resume or layoff time you otherwise start from scratch and undersell yourself. Logging feedback received also shows growth on past criticism.",
+   "how": "Write a short paragraph whenever something noteworthy happens (event-driven, ~30 seconds), roughly a page a year; include praise and criticism you received; log scattered help and meetings to spot patterns of impact.",
+   "limits": "Heavyweight journalling gets dropped when work heats up; don't go overboard on detail.",
+   "staff_eng": "After each incident you led or design you unblocked, add two lines to your brag doc; at promo time you have a year of Staff evidence instead of three remembered projects.",
+   "terms": [
+    "brag document"
+   ],
+   "situations": [
+    "promo-case",
+    "layoffs",
+    "interview"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04882",
+    "P04478",
+    "P04479",
+    "P05236",
+    "P05246",
+    "P03293",
+    "P03759",
+    "P02220",
+    "P12927"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04478",
+    "P04479"
+   ]
+  },
+  {
+   "tid": "D9-01-030",
+   "title": "Give your manager the ammunition to advocate for you",
+   "claim": "Bring your running log of wins to 1:1s and hand your manager the evidence, mapped to what you're measured on, so they can argue your case in calibration rooms you're not in.",
+   "mechanism": "A manager can only be your biggest advocate if you give them tools; calibration rooms are long, tired and time-pressured, so a crisp headline lands where a long list doesn't. Without your own record, credit drifts to others and reviews rely on faulty memory.",
+   "how": "Know your business metrics and 'how' attributes; keep a quarterly section in the 1:1 doc mapping attributes to projects, talking points and colleagues who can vouch; review the log with your manager every few weeks; give them a one-line headline for your impact.",
+   "limits": "A manager who rates everyone high and defends each with a long list still loses in the room.",
+   "staff_eng": "Give your manager a one-line summary ('led the storage migration that cut infra cost 18% across four teams') plus a short doc of evidence before calibration week.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "calibration",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05877",
+    "P05960",
+    "P03247",
+    "P12910",
+    "P13090",
+    "P05958",
+    "P05230"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05877",
+    "P05230"
+   ]
+  },
+  {
+   "tid": "D9-01-031",
+   "title": "Write the self-review against the rubric",
+   "claim": "Build your self-review from the company's ladder or rubric, filled with evidence from your actual records, quantified results and an honest self-rating, and hand it to your manager early.",
+   "mechanism": "Reviews are judged against level expectations and defined attributes, so mapping work onto them gives your manager and calibrators what they need; recency bias and memory lose early-year wins. Stating your own rating surfaces any disconnect early. Separating team results from your own contribution is more credible and preserves collaborators' credit.",
+   "how": "Pull from emails, docs and calendar, not memory; map each contribution to the rubric's attributes with metrics; add an executive summary; include an honest rating; distinguish what the team achieved from what you did; get it in before calibration.",
+   "limits": "Some managers see self-rating as pushy. Writing it after ratings are locked is too late.",
+   "staff_eng": "In your Staff packet, map each project to the ladder's 'technical direction' and 'org impact' rows and say explicitly which decisions were yours versus the team's.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P01142",
+    "P03272",
+    "P03273",
+    "P06002",
+    "P06110",
+    "P04837",
+    "P06136",
+    "P13077"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06136",
+    "P04837"
+   ]
+  },
+  {
+   "tid": "D9-01-032",
+   "title": "Start self-promotion by crediting others",
+   "claim": "If self-promotion feels gross, start by publicly crediting other people's work, then include your own part in the same factual way.",
+   "mechanism": "Recognising others costs nothing and is appreciated by them and their managers, which shows you visibility isn't resented; once comfortable, reporting your part alongside the team's reads as accurate reporting, not bragging. A milestone post that tags teammates makes self-promotion read as appreciation.",
+   "how": "Post a short milestone write-up that credits and tags teammates, then states your role plainly.",
+   "limits": null,
+   "staff_eng": "In the launch announcement, thank the three engineers who built the pieces, then add one line on the design decision you drove.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "presenting"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04841",
+    "P04890",
+    "P05187",
+    "P05698"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04890",
+    "P05698"
+   ]
+  },
+  {
+   "tid": "D9-01-033",
+   "title": "Credit people publicly and by name",
+   "claim": "Give credit generously and publicly, by name, to the people who did the work, helped, or whose buy-in you need, even when you are the one presenting.",
+   "mechanism": "Naming the real owner builds trust and loyalty and keeps you from looking like a credit-taker; credit gives people a stake in defending an idea; public praise multiplies their sense of importance and signals you as someone talented people want to work with. Managers may undervalue people's out-of-team work unless someone with standing surfaces it.",
+   "how": "In wrap-ups, chats and presentations, thank sponsors, then key contributors, then the core team, yourself last; have the group add names so no one is missed; tell teammates' managers about their unnoticed work.",
+   "limits": "Omitting someone hurts.",
+   "staff_eng": "When you present the cross-team design to execs, name the engineer on the partner team who solved the hardest part, and tell their manager too.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "credit-stolen"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05733",
+    "P01901",
+    "P01377",
+    "P03460",
+    "P05835",
+    "P03488",
+    "P00061"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": "P00061 (48 Laws) instead says to secure credit for your own work and keep valuable ideas quiet until you can protect them, since others readily claim unprotected work.",
+   "quote_ids": [
+    "P05733",
+    "P01377"
+   ]
+  },
+  {
+   "tid": "D9-01-034",
+   "title": "As a manager, reward top performers without forcing promotion",
+   "claim": "Reward performance in ratings and recognition, praise the work you want more of, and never make promotion the only or a mandatory reward.",
+   "mechanism": "Who you promote signals your values loudly. Rationing top ratings for promotion candidates underpays steady top performers; promoting people who don't want or can't do the next job (Peter principle) makes everyone unhappy. Celebrating promotions publicly drives status competition, while praising specific work reinforces what matters.",
+   "how": "Promote on performance; give every top performer a top rating; tailor recognition (money, speaking, teaching, private thanks); praise work and behaviours publicly instead of announcing promotions.",
+   "limits": "If someone ends up far over their head, recycle them back to a job they did well. Avoid grade inflation.",
+   "staff_eng": "When advising on promo decisions as a Staff engineer, argue that a steady expert who wants to stay hands-on deserves a top rating, not a push into a role they don't want.",
+   "terms": [
+    "Peter principle"
+   ],
+   "situations": [
+    "calibration",
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01848",
+    "P03050",
+    "P03051",
+    "P03057",
+    "P03202"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03051",
+    "P03050"
+   ]
+  },
+  {
+   "tid": "D9-01-035",
+   "title": "Growth is more impact, not management",
+   "claim": "Define career growth as increasing impact over time and pursue it on the IC track; don't move into management for scope or influence.",
+   "mechanism": "Many ICs stay on steep growth paths their whole careers. When management is the only route to pay and status, people become reluctant managers and experts get pulled off their craft; day to day, management is supporting, growing and recruiting people, not scale.",
+   "how": "Choose management only if you want the support role; otherwise grow scope as an IC; push for a prestigious IC path.",
+   "limits": null,
+   "staff_eng": "If you're tempted into an EM role to get a seat at architecture decisions, aim for Staff+ scope instead, which carries that influence without people management.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "promo-case"
+   ],
+   "domain": "D11",
+   "members": [
+    "P03045",
+    "P03061",
+    "P04975"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04975",
+    "P03045"
+   ]
+  },
+  {
+   "tid": "D9-01-036",
+   "title": "Titles buy you credibility, but less than you think",
+   "claim": "Treat a Staff+ title as valuable for credibility, access and future job level, while building the skills that the title only finishes off.",
+   "mechanism": "People are status-conscious and judge by title; a title sets expectations before you speak, gets you into rooms, earlier information and less resistance, cuts time spent re-proving competence (informal seniority gauges are biased toward confidence), and anchors the level of your next offer. Yet organisational authority still needs nuance and restraint; the title helps over the final ledge but does less than expected. Visible titles also drive comparison and chasing.",
+   "how": "Push for the title when you're doing the work; don't treat it as the thing blocking your goals; expect people to compare titles and pay.",
+   "limits": "If you're already well established, the title adds less. Women and minorities often find it materially reduces the energy spent proving themselves.",
+   "staff_eng": "Negotiate the Staff title when changing jobs, since it sets how execs receive you on day one, but don't wait for it to start leading cross-team decisions.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "comp-negotiation",
+    "new-role"
+   ],
+   "domain": "D9",
+   "members": [
+    "P01645",
+    "P03595",
+    "P03775",
+    "P03867",
+    "P04927",
+    "P03596"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P03596 says the title does far less work than expected; P01645 and P04927 note titles trigger status comparisons and chasing.",
+   "quote_ids": [
+    "P03867",
+    "P03775"
+   ]
+  },
+  {
+   "tid": "D9-01-037",
+   "title": "With a senior title, think out loud carefully",
+   "claim": "As a staff engineer, be careful about thinking out loud: your half-formed ideas will be taken as plans.",
+   "mechanism": "A senior title makes people assume you know what you're talking about, so your speculation gets less scrutiny and more weight.",
+   "how": "Label speculation explicitly as such, or think it through before voicing it.",
+   "limits": null,
+   "staff_eng": "Musing in a team channel that 'we should probably rewrite this in Rust' can send a team off planning it; flag it as idle thinking.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04100"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04100"
+   ]
+  },
+  {
+   "tid": "D9-01-038",
+   "title": "Diagnose underperformance before pushing harder",
+   "claim": "When someone underperforms, ask whether they can't or won't, and check your own part first: wrong role, too much too fast, unclear expectations, or a personal issue.",
+   "mechanism": "Underperformance has two causes, capability or motivation, each with different remedies; a strong person doing poorly is often a mismatch the manager created, which harder pushing or lower ratings won't fix.",
+   "how": "Ask 'could they do it if their life depended on it?'; review the role fit and expectations you set; then train or motivate accordingly.",
+   "limits": null,
+   "staff_eng": "If a strong engineer you mentor is struggling on the platform project, check whether you handed them too much ambiguity too fast before escalating.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01823",
+    "P03067"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03067"
+   ]
+  },
+  {
+   "tid": "D9-01-039",
+   "title": "Judge leaders on more than results",
+   "claim": "Assess a leader on whether objectives were set right, how they manage the team, invest in the future and work with peers, and the value they personally added, not just lagging results.",
+   "mechanism": "Expectation-managers can 'succeed' with low goals and strong performers can 'fail' with high ones; goals can be hit by burning the team out or with a horrible architecture; results lag while knowing what to do and getting it done shows earlier.",
+   "how": "Check objectives fit the opportunity, then weigh capability and the leader's added value alongside output.",
+   "limits": "Early on, objectives are especially misleading because nobody knows the opportunity's size.",
+   "staff_eng": "When giving peer feedback on a tech lead, note whether they hit the date by piling on tech debt, not only whether they shipped.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "calibration"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01688",
+    "P01652",
+    "P01846"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01652"
+   ]
+  },
+  {
+   "tid": "D9-01-040",
+   "title": "Find out what your company rewards",
+   "claim": "Long before reviews, find out what standout work means at your company (speed or quality, which goals) and over-deliver on that axis.",
+   "mechanism": "Companies value different things and outstanding ratings go to people who help the business hit its goals; excelling on the wrong axis goes unrewarded.",
+   "how": "Ask your manager, tenured peers and influential people, and listen to leadership, to identify what's valued.",
+   "limits": null,
+   "staff_eng": "Ask your director whether this year's Staff bar leans toward shipping the platform fast or toward reliability, and aim your evidence there.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "1on1-manager"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03315",
+    "P03265"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03265"
+   ]
+  },
+  {
+   "tid": "D9-01-041",
+   "title": "Stand out on hard, unwanted work",
+   "claim": "Take on hard, neglected or unglamorous work others avoid, own it, and become the go-to person for it.",
+   "mechanism": "Areas stay empty because they're hard, not because they lack value; uncontested work makes you an outlier in stack-ranked orgs and gets you known by leaders. In undifferentiated work (only upgrades and migrations) the only way to stand out is speed, which nobody notices; crowded top priorities leave little room for meaningful impact.",
+   "how": "Seek work where an amazing job is distinguishable from a merely done one; run toward urgent, painful work; outside emergencies, choose important but under-attended areas.",
+   "limits": "Works best when you enjoy the hard thing.",
+   "staff_eng": "Own the gnarly build-and-release pipeline everyone complains about; a visible fix there differentiates you more than joining the crowded AI initiative.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04471",
+    "P04714",
+    "P05148",
+    "P05961",
+    "P03606"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P03700 / P05150 advise working on what leadership already cares about; P03606 says to avoid piling onto leadership's top priority.",
+   "quote_ids": [
+    "P05148",
+    "P04714"
+   ]
+  },
+  {
+   "tid": "D9-01-042",
+   "title": "Volunteer for visible coordinating tasks",
+   "claim": "Volunteer for small coordinating tasks and assignments that put you in front of senior leaders and across the organisation.",
+   "mechanism": "Mundane cross-org tasks (formalising onboarding or staffing) create information and relationships; visible stretch assignments are scarce, and peers who decline because they're busy hand away the visibility.",
+   "how": "Say yes quickly to organising something for a VP or running a cross-team process; couple it with hard, effective work.",
+   "limits": "Alone it isn't enough. The speaker admits never saying no drove him to 8am-to-midnight weeks.",
+   "staff_eng": "Offer to organise the eng-wide architecture review rotation; it puts you in touch with every senior lead.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D9",
+   "members": [
+    "P02863",
+    "P04721"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04721"
+   ]
+  },
+  {
+   "tid": "D9-01-043",
+   "title": "Share wins without boasting",
+   "claim": "Make sure people know your wins, but check your motive and pair the win with the struggle behind it.",
+   "mechanism": "Good work nobody sees builds no influence, yet pushy boasting and one-upping put people off; people connect with struggle, not highlight reels, and checking whether you want praise or are acting from insecurity helps you choose what to share.",
+   "how": "Use existing showcase forums; before sharing, ask what you're after; mention the cost or difficulty alongside the result.",
+   "limits": "It can tip into pushy boasting.",
+   "staff_eng": "In the demo forum, show the shipped feature and the two failed approaches that got you there, rather than just the win.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "small-talk"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03406",
+    "P08289",
+    "P12008"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12008",
+    "P03406"
+   ]
+  },
+  {
+   "tid": "D9-01-044",
+   "title": "Increase your surface area for luck",
+   "claim": "Make your work and interests publicly visible and put yourself in more situations so opportunities can find you.",
+   "mechanism": "People can't pick someone they never see; breaks need someone with influence to notice you, so exposure turns a lottery into odds you can improve. Visible wins also attract peers like you, reducing isolation.",
+   "how": "Showcase work publicly (talks, finished projects); show up, talk to more people and stay pleasant.",
+   "limits": null,
+   "staff_eng": "Present your team's work at the org demo day and open-source the internal tool; that's how a director looking for a lead finds you.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "presenting"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04647",
+    "P04756",
+    "P05306",
+    "P09164",
+    "P09742",
+    "P04703"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04756",
+    "P05306"
+   ]
+  },
+  {
+   "tid": "D9-01-045",
+   "title": "Contest a rating that contradicts the year's feedback",
+   "claim": "If your rating or raise contradicts the praise you got during the year, bring that written feedback to the review and ask for the decision to go to leadership.",
+   "mechanism": "Year-end ratings drift toward the middle and are often capped by policy ('we never give a five'); dated stakeholder praise is hard evidence that makes the gap visible and pushes the decision to someone who can change it.",
+   "how": "Save written praise as it comes; at review time present it and ask why it doesn't match; decline the number and request escalation.",
+   "limits": "The reviewer may have no authority; expect an escalation, not an immediate change.",
+   "staff_eng": "If you get 'meets expectations' after execs praised your incident leadership in writing, bring those messages and ask your manager to take it to the director.",
+   "terms": [],
+   "situations": [
+    "calibration",
+    "receiving-criticism",
+    "comp-negotiation"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05372",
+    "P05433",
+    "P05496",
+    "P05563",
+    "P05620"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05433",
+    "P05496"
+   ]
+  },
+  {
+   "tid": "D9-01-046",
+   "title": "Break out of your manager's bucket with a step change",
+   "claim": "Expect your manager to have sorted you into a high, middle or low bucket; move up only through a clearly impressive result or explicitly agreed ambitious goals, not gradual improvement.",
+   "mechanism": "Managers work in calibration from coarse buckets plus a few people on the bubble; a 25% gain still reads as middle. Review processes give the same people the same ratings regardless of performance, so only a standout result or explicit agreed goals change the category. Top buckets go to people the manager trusts and who make their life easier, and get the best projects.",
+   "how": "Agree with your manager in writing what earns the rating you want; aim for one delighting, visible result rather than incremental polish.",
+   "limits": "Relying on your manager to design your path only works when momentum already favours you.",
+   "staff_eng": "Agree with your manager at the start of the half that leading the cross-team schema migration to completion earns 'exceeds', then deliver it visibly.",
+   "terms": [
+    "designation momentum"
+   ],
+   "situations": [
+    "calibration",
+    "1on1-manager"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04762",
+    "P05226",
+    "P05227",
+    "P01145"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05226",
+    "P01145"
+   ]
+  },
+  {
+   "tid": "D9-01-047",
+   "title": "Run calibration against the ladder, not pitches",
+   "claim": "Calibrate ratings with peer managers by having everyone read the reviews and compare people with the ladder, not with each other or by live pitches.",
+   "mechanism": "Without a shared standard, ratings depend on the manager and feel unfair; live pitches reward managers who present well; comparing people creates false equivalences and forced curves distort.",
+   "how": "Share written reviews in advance; compare against level expectations; check whether your distribution is an outlier.",
+   "limits": "Done poorly, calibration becomes a stronghold of bias and politics.",
+   "staff_eng": "When you sit in a promo committee, ask the group to judge each packet against the Staff ladder text rather than whose manager argued best.",
+   "terms": [],
+   "situations": [
+    "calibration"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01143",
+    "P03188"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01143"
+   ]
+  },
+  {
+   "tid": "D9-01-048",
+   "title": "Write clear, self-contained career ladders",
+   "claim": "Write career ladders clear enough for people to assess themselves, with summary and long-form descriptions tied to pay bands.",
+   "mechanism": "Ladders underpin performance management; vague criteria invite level arguments, while clear boundaries show people their peers and role models.",
+   "how": "Keep levels distinct and self-contained; provide a side-by-side summary plus long descriptions; design bands and keystone levels deliberately.",
+   "limits": "Ladders that need deep knowledge of precedent, or levels too close together to tell apart, fail.",
+   "staff_eng": "If asked to help write the Staff/Principal ladder, make each level distinguishable by concrete behaviours an engineer can self-assess.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01141",
+    "P02446"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01141"
+   ]
+  },
+  {
+   "tid": "D9-01-049",
+   "title": "Build advocates beyond your manager",
+   "claim": "Make sure directors, other managers and senior ICs who sit in the promotion room know your contribution, so you don't depend on one manager's advocacy.",
+   "mechanism": "Promotion decisions are made by a group above your manager who need concrete memories of your work; a credible voice saying the right thing outweighs a written list. Calibration outcomes depend on your manager's tenure and influence, and managers leave, resetting your case.",
+   "how": "Assess how strong a champion your manager can be and overcompensate with evidence if weak; get your work in front of people one or two levels up; build reputation with the VPs and directors who decide.",
+   "limits": null,
+   "staff_eng": "Present your design to the principal engineer and the partner-team director before promo season so someone besides your manager can speak to it in calibration.",
+   "terms": [],
+   "situations": [
+    "calibration",
+    "promo-case",
+    "skip-level"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05231",
+    "P06101",
+    "P03763",
+    "P03298",
+    "P03271"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05231",
+    "P03763"
+   ]
+  },
+  {
+   "tid": "D9-01-050",
+   "title": "Own failures visibly",
+   "claim": "Take visible responsibility for failures and say what you learned, accepting a short-term dip in standing, instead of blaming others.",
+   "mechanism": "Owning failure signals honesty and competence-through-learning; blaming others hands away your power to fix the outcome. Others take a snapshot of who admitted it, so perception dips at first, but openness yields better diagnosis and performance over time. In interviews, blame signals immaturity.",
+   "how": "When buy-in fails, look first at your own delivery; give a specific, modest real example of failure in interviews; describe the lesson.",
+   "limits": "In systems that reward a clean record over performance, owning failure may cost more; in interviews, a huge failure raises red flags.",
+   "staff_eng": "In the postmortem for an outage your design caused, say so first and present the fix; the room will trust your next proposal more.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "being-blamed",
+    "interview"
+   ],
+   "domain": "D9",
+   "members": [
+    "P02109",
+    "P05717",
+    "P11499",
+    "P11622"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11622",
+    "P02109"
+   ]
+  },
+  {
+   "tid": "D9-01-051",
+   "title": "Show an upward trajectory after a stumble",
+   "claim": "After a mistake or weak start, own it and show a steady improving trend, because potential is judged by trajectory.",
+   "mechanism": "Evaluators project trend lines into the future; an upward slope reads as high potential, while hiding mistakes, blaming others, repeating them or inconsistency make no trend or a bad one.",
+   "how": "Acknowledge the miss, then deliver consistently better results.",
+   "limits": "Inconsistent performance means no trend line can be drawn.",
+   "staff_eng": "After a rocky first quarter as tech lead, own it in your 1:1 and make each following milestone visibly cleaner.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "being-blamed"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04676",
+    "P05284"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04676"
+   ]
+  },
+  {
+   "tid": "D9-01-052",
+   "title": "Show up reliably to meetings",
+   "claim": "Don't habitually cancel or skip meetings to look in-demand; frequent absence reads as unreliability, not importance.",
+   "mechanism": "Overcommitted people think absence signals status, but peers conclude they aren't reliable, and you can't show leadership potential when you're not in the room.",
+   "how": "Avoid overcommitting; attend what you've accepted.",
+   "limits": "People who already hold status and formal authority can get away with cancelling; emerging leaders cannot.",
+   "staff_eng": "Skipping the cross-team design sync because you're 'too busy' tells peers you don't value it; show up or decline cleanly ahead of time.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D9",
+   "members": [
+    "P10772",
+    "P10790",
+    "P12939"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P12939 (YT theseriouscto) advises contributing once and leaving meetings where nobody needs you.",
+   "quote_ids": [
+    "P10790"
+   ]
+  },
+  {
+   "tid": "D9-01-053",
+   "title": "Boring meetings signal missing conflict",
+   "claim": "Treat boring, overscripted meetings as a sign that healthy disagreement is missing and the team has no say.",
+   "mechanism": "Good meetings draw opinions out; when one leader talks the whole time or disagreement is shut down, people stop contributing to direction.",
+   "how": "Invite opinions and disagreement; stop doing all the talking.",
+   "limits": null,
+   "staff_eng": "If your architecture review is a monologue with no pushback, start asking specific people for objections.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P02377"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02377"
+   ]
+  },
+  {
+   "tid": "D9-01-054",
+   "title": "Promotion isn't the only reward",
+   "claim": "Set goals that make you more valuable whether or not the promotion comes, and remember top performance at your level can pay more than a promotion.",
+   "mechanism": "Pay-for-performance gives top performers outsized bonuses and equity while a promotion lands you at the bottom of the next band; promotion rates at higher levels are low, so outcome-independent goals protect motivation.",
+   "how": "Pick goals that build skills and impact regardless of the decision; weigh top-of-band performance as a reward path.",
+   "limits": null,
+   "staff_eng": "If the Staff case is unlikely this cycle, aim for a top rating at Senior and a skill goal like owning a cross-team design, which pay off either way.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "comp-negotiation"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03284",
+    "P03300"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03284"
+   ]
+  },
+  {
+   "tid": "D9-01-055",
+   "title": "Keep your word consistently",
+   "claim": "Commit only to what you can deliver, then deliver, consistently, and tell people when you over-deliver.",
+   "mechanism": "Reliability is built over many transactions; when people know you keep your word, bluntness reads as reliable, not rude. Over-delivery nobody hears about earns no credit.",
+   "how": "Under-commit, follow up, keep your word even when no one is watching, and inform people of work beyond expectations.",
+   "limits": "Announcing over-delivery can tip into boasting.",
+   "staff_eng": "Promise the design doc for Thursday only if you'll hit it; a track record of on-time commitments is what lets you push back hard in reviews.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "scope-negotiation"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03343",
+    "P07366",
+    "P08878",
+    "P09116"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07366",
+    "P03343"
+   ]
+  },
+  {
+   "tid": "D9-01-056",
+   "title": "Be the most prepared person in the room",
+   "claim": "Show competence by doing the pre-work and arriving with informed opinions; when an opportunity you want comes, prepare properly.",
+   "mechanism": "Competence earns group respect; many attendees plan to catch up as they go, so preparation alone sets you apart. People get invited to use skills others know they have, and a poorly prepared talk wastes the visibility.",
+   "how": "Read the materials, form a view, and prepare thoroughly for talks and key meetings.",
+   "limits": null,
+   "staff_eng": "Read the RFC and its predecessors before the review and come with two concrete questions; that alone puts you ahead of most of the room.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "presenting",
+    "meeting-facilitation"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04189",
+    "P10780",
+    "P10799"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10799"
+   ]
+  },
+  {
+   "tid": "D9-01-057",
+   "title": "Network deliberately and with a few trusted people",
+   "claim": "Network from a target list and prepare: choose whom to meet, contact them ahead, learn their work, start with short specific asks, and give value back.",
+   "mechanism": "Networking takes thought more than time; trusted relationships, not contact counts, help with hard problems; a short specific question is easy to answer; knowing someone's work makes them feel valued; providing value keeps them engaged.",
+   "how": "Research attendee lists, pick a few people, reach out in advance; ask a specific advice question; follow up and help in return.",
+   "limits": "Reciting someone's whole CV is creepy; collecting contacts in bulk crosses boundaries and doesn't work.",
+   "staff_eng": "Before a conference, pick three engineers whose work touches your platform, read their talks, and send a short specific question ahead.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "small-talk"
+   ],
+   "domain": "D11",
+   "members": [
+    "P02772",
+    "P03667",
+    "P11810"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03667",
+    "P02772"
+   ]
+  },
+  {
+   "tid": "D9-01-058",
+   "title": "Pick promotion projects the company actually needs",
+   "claim": "Choose promotion projects by what your company currently needs and values, not by what looks promotion-worthy in the abstract.",
+   "mechanism": "Shiny frameworks and automation that don't fit current needs (e.g. a delivery crunch) don't move the needle and can hurt; at scale, engineers optimise for the rubric and pick projects that make little sense for the company.",
+   "how": "Find out what the organisation values before committing; tie the project to a current business need.",
+   "limits": "Large organisations probably still need levels and rubrics.",
+   "staff_eng": "Instead of building an internal framework for your promo, take the reliability problem blocking this quarter's launch.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04594",
+    "P05270",
+    "P04926"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05270",
+    "P04926"
+   ]
+  },
+  {
+   "tid": "D9-01-059",
+   "title": "Size promotion projects carefully",
+   "claim": "Prefer fewer, bigger, visible projects for a promotion case, but don't wait for a perfectly sized one; show next-level behaviour in current work.",
+   "mechanism": "Committees do fuzzy math, and one big project compares cleanly while many disparate ones force apples-to-oranges. But big projects dilute your contribution, launch late, get cancelled or reorged, tying promotion to externalities. Whoever sees upcoming work early can route stretch projects to people close to promotion.",
+   "how": "Consolidate effort into a few visible projects; meanwhile demonstrate next-level behaviour in how you deliver; as a lead, route stretch work to those near promotion.",
+   "limits": null,
+   "staff_eng": "Rather than five medium cleanups, anchor your packet on one cross-team initiative, and still show Staff behaviour in day-to-day design reviews in case it slips.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05179",
+    "P04525",
+    "P02300"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P05179 favours a few big projects; P04525 warns that big projects tie promotion to externalities.",
+   "quote_ids": [
+    "P05179",
+    "P04525"
+   ]
+  },
+  {
+   "tid": "D9-01-060",
+   "title": "Visibility early, restraint later",
+   "claim": "When new or junior, make yourself visible, memorable and distinct; once established, appear less and dampen the display of brilliance.",
+   "mechanism": "To be hired or promoted you must first be noticed, and people pick those they remember (mere exposure), so differentiation matters most early. Later, overexposure makes you common and displayed brilliance breeds resentment; scarcity works only after people value your presence.",
+   "how": "Early: self-promote, be memorable even if it irritates some. Later: show up less often and be more discreet.",
+   "limits": "Before you have presence, absence just makes you forgotten; playing dumb early keeps you unnoticed. Arrogance can alienate peers.",
+   "staff_eng": "In your first months at a new company, present often and volunteer for demos; once you're the known expert, let others present and step in selectively.",
+   "terms": [
+    "mere exposure effect"
+   ],
+   "situations": [
+    "new-role",
+    "networking"
+   ],
+   "domain": "D9",
+   "members": [
+    "P00135",
+    "P02754",
+    "P00102",
+    "P00101",
+    "P02710"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02710",
+    "P00135"
+   ]
+  },
+  {
+   "tid": "D9-01-061",
+   "title": "Judge others' slips more leniently than your own",
+   "claim": "Hold yourself to high standards, but don't measure others, especially less experienced people, by your own yardstick.",
+   "mechanism": "People with high self-control see others' small slips as bigger and hold grudges longer; expecting juniors to behave like you do now becomes constant fault-finding that crushes them and ignores their good qualities.",
+   "how": "Consciously downweight small slips by others; look for their genuine strengths.",
+   "limits": null,
+   "staff_eng": "When reviewing a junior engineer's PR, don't flag every deviation from how you'd write it; focus on what matters.",
+   "terms": [],
+   "situations": [
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01896",
+    "P09661"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09661"
+   ]
+  },
+  {
+   "tid": "D9-01-062",
+   "title": "Show small genuine imperfections",
+   "claim": "If you come across as highly competent and disciplined, occasionally show small, genuine flaws so people can connect with you.",
+   "mechanism": "Appearing perfect makes others feel inferior and reads as less warm and human; envy turns into silent opposition, while small visible defects make you approachable.",
+   "how": "Admit minor weaknesses or mistakes naturally.",
+   "limits": "Obviously false modesty breeds more envy; trauma-dumping or listing many insecurities feels performative.",
+   "staff_eng": "Mention a design call you got wrong last year when mentoring; it makes your strong opinions easier to hear.",
+   "terms": [],
+   "situations": [
+    "small-talk",
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00368",
+    "P09655"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09655"
+   ]
+  },
+  {
+   "tid": "D9-01-063",
+   "title": "Re-learn success at each new level",
+   "claim": "After a promotion or role change, work out explicitly what success and leadership presence look like at the new level, because old strengths may not transfer.",
+   "mechanism": "Each level demands different competencies and behaviours; after promotion you become the lead actor whose every act is read as a signal. Past success is context-specific, so people great at the old job may not be qualified for the new one.",
+   "how": "Define the new level's expectations and the brand you want; recheck whether the skills (yours or your team's) still fit.",
+   "limits": null,
+   "staff_eng": "On becoming Staff, ask what your director expects from you that a Senior wasn't expected to do, and stop measuring yourself by PR count.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D9",
+   "members": [
+    "P01355",
+    "P01188",
+    "P01565"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01355"
+   ]
+  },
+  {
+   "tid": "D9-01-064",
+   "title": "Stop being the hero firefighter",
+   "claim": "Position yourself as the person who prevents fires and levels others up, not the always-available hero or approver everything routes through.",
+   "mechanism": "Companies promote people who stop problems; firefighting reliability makes you a dependency and single point of failure with no time for leverage work, and trains the org to keep you where you are. A boss who profits from your work may hoard you, and competence in your current role doesn't signal readiness for more. The approve-everything senior becomes the team's bottleneck.",
+   "how": "Delegate by skill and workload; fix root causes; amplify others so decisions don't need you; watch for a boss keeping you hidden.",
+   "limits": null,
+   "staff_eng": "If every 3am page for the payments service goes to you, invest in runbooks and train two others, then point to the drop in your pages as Staff evidence.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P12785",
+    "P12941",
+    "P13082",
+    "P02717",
+    "P05082"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13082",
+    "P12941"
+   ]
+  },
+  {
+   "tid": "D9-01-065",
+   "title": "Small acts of follow-through",
+   "claim": "Show ownership through small, effortful acts of care, like committing to find an answer and following up, and build a system so you don't forget.",
+   "mechanism": "They cost little but signal care beyond the minimum precisely because they are rare, so you get remembered as reliable and labelled a high performer; caring also protects against burnout.",
+   "how": "Say 'I'll find out' and do; keep reminders for follow-ups and thoughtful gestures.",
+   "limits": null,
+   "staff_eng": "When someone in another team asks a question outside your area in a review, find the answer and send it the next day.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D9",
+   "members": [
+    "P01925",
+    "P04677",
+    "P05285"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04677"
+   ]
+  },
+  {
+   "tid": "D9-01-066",
+   "title": "Use 'most of your peers already do this'",
+   "claim": "Telling people that most of their peers already do something can persuade better than appeals to self-interest.",
+   "mechanism": "Knowing a benefit exists doesn't mean people believe they can get it; seeing many others do it removes doubt about feasibility.",
+   "how": "Cite how many comparable people or teams already do the thing.",
+   "limits": null,
+   "staff_eng": "When pushing a new on-call practice, lead with 'eight of the twelve product teams already run it'.",
+   "terms": [
+    "social proof"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02077"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02077"
+   ]
+  },
+  {
+   "tid": "D9-01-067",
+   "title": "Use honest scarcity",
+   "claim": "Emphasise what is genuinely unique about your offer and what would be lost by missing it; never invent scarcity.",
+   "mechanism": "Scarcity applies to unique features and combinations, not just counts, so honest uniqueness carries the value boost without deception.",
+   "how": "Name the distinctive feature and the cost of passing it up.",
+   "limits": "False limited-number claims are deceptive.",
+   "staff_eng": "When pitching a platform investment, explain that this is the only window before the vendor contract renews.",
+   "terms": [
+    "scarcity"
+   ],
+   "situations": [
+    "written-proposal",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02114"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02114"
+   ]
+  },
+  {
+   "tid": "D9-01-068",
+   "title": "Let others vouch for you instead of claiming expertise",
+   "claim": "Never call yourself an expert or stretch your qualifications; build real impact and let others tout your work.",
+   "mechanism": "Not self-advocating when expected reads as incompetence, but blatant self-promotion seems arrogant and less credible; third-party praise is more believable, and real experts spot pretenders.",
+   "how": "State concrete qualifications briefly without labels; build endorsements, collaborations and citations; get colleagues to speak for your work.",
+   "limits": "'Fake it till you make it' destroys credibility.",
+   "staff_eng": "Open a talk with 'I led the migration of our 40 services' instead of 'I'm the expert on this', and let the principal who reviewed it vouch for you.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P02812",
+    "P10118",
+    "P10654",
+    "P11328"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02812",
+    "P10654"
+   ]
+  },
+  {
+   "tid": "D9-01-069",
+   "title": "Know why the business funds your team",
+   "claim": "Find out whether leadership sees your team as a profit or cost center, why it is funded and what return is expected, and tie your work to those metrics.",
+   "mechanism": "Businesses tilt rewards toward money-makers and it's easier to sell a promotion with revenue impact; teams that can't show business value struggle for headcount and are cut first.",
+   "how": "Ask until you get a non-shallow answer; map your KPIs to revenue, growth or cost.",
+   "limits": "At Big Tech Staff+ levels, org-wide engineering challenges (often platform work) are also required.",
+   "staff_eng": "On a platform team, translate your infra work into cost saved or product velocity so execs can see the return.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "promo-case",
+    "layoffs"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03281",
+    "P03309",
+    "P03506"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03506"
+   ]
+  },
+  {
+   "tid": "D9-01-070",
+   "title": "Line up peer feedback early",
+   "claim": "Ask likely peer reviewers for feedback well before promotion time, decide what feedback you'd want from each, earn it, and remind them later.",
+   "mechanism": "Peers will be asked to support your case; consulting early surfaces gaps while you can close them and invests them in your growth; working backwards from desired feedback turns a vague goal concrete.",
+   "how": "Identify reviewers; ask for input months ahead; draft the feedback you hope for; remind them at review time.",
+   "limits": null,
+   "staff_eng": "Six months before the packet, ask the two senior engineers on partner teams what they'd need to see to call you Staff.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03290",
+    "P04558"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04558"
+   ]
+  },
+  {
+   "tid": "D9-01-071",
+   "title": "Write peer reviews for two audiences",
+   "claim": "Write peer reviews both for the colleague who wants to grow and for the managers and committees who will read them.",
+   "mechanism": "'What could they do better' is a growth question, but words taken out of context can sink a deserved promotion.",
+   "how": "Frame growth points constructively and avoid phrases that read as damning out of context.",
+   "limits": null,
+   "staff_eng": "In a peer review for a Staff candidate, phrase growth areas as next steps rather than deficits a committee might misread.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "calibration"
+   ],
+   "domain": "D10",
+   "members": [
+    "P04147"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04147"
+   ]
+  },
+  {
+   "tid": "D9-01-072",
+   "title": "Believe people who say you have impact",
+   "claim": "When people you respect keep telling you that you have more impact than you think, believe them.",
+   "mechanism": "Self-doubters, especially under-represented engineers, notice only failures and miss that people are listening and acting on what they say.",
+   "how": "Treat repeated feedback from trusted people as data over your self-assessment.",
+   "limits": null,
+   "staff_eng": "If several leads tell you your design doc changed their roadmap, count it as Staff-level influence in your packet.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P03777"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03777"
+   ]
+  },
+  {
+   "tid": "D9-01-073",
+   "title": "Work on what leadership already cares about",
+   "claim": "Connect your work to problems leadership and powerful people already feel, rather than pulling their attention toward you.",
+   "mechanism": "Leadership promotes people it knows and believes in, and leaders are already focused on business outcomes; framing work in those terms creates visibility naturally while consuming little attention. Small fixes to pains people feel weekly get noticed while hidden hard work gets nothing; refactors that change nothing for anyone earn little.",
+   "how": "Choose work tied to stated priorities; describe it in business outcomes; make sure people who felt the pain see who solved it.",
+   "limits": "Quick, negative ways to get visible exist, and visibility that consumes too much leadership bandwidth backfires.",
+   "staff_eng": "Frame your build-time work as 'cuts release cycle from two days to four hours', the metric your VP already tracks.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03700",
+    "P05150",
+    "P04886",
+    "P03245"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05150",
+    "P04886"
+   ]
+  },
+  {
+   "tid": "D9-01-074",
+   "title": "Set goals you expect to partly miss",
+   "claim": "Set goals ambitious enough that you'd hit about 70% and miss 30%; hitting everything means you aimed too low.",
+   "mechanism": "Expecting some failure lets you take bigger risks, and the 70% pays off more than safe goals; 100% signals sandbagging. Picturing an ambitious target gives you something concrete to aim at.",
+   "how": "Draft stretch goals; regularly imagine bigger possibilities unconstrained.",
+   "limits": null,
+   "staff_eng": "Set a half-year goal to unify three teams' deploy pipelines, knowing you might only land two.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04813",
+    "P05300",
+    "P11514"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05300"
+   ]
+  },
+  {
+   "tid": "D9-01-075",
+   "title": "Broadcast progress on big projects",
+   "claim": "On high-stakes or cross-team projects, send frequent progress updates to everyone involved; uninterested people will filter them out.",
+   "mechanism": "A steady stream shows in real time who is driving the work, so nobody needs reminding at launch; a direct technical update moves faster than a TPM's interpretation; the cost of annoying people is low while invisibility risks others claiming the work.",
+   "how": "Send regular, concise updates broadly, not only to key stakeholders.",
+   "limits": "A big jargon-filled dump of work items gets tuned out.",
+   "staff_eng": "Post a short weekly status on the cross-org migration to all affected teams' channels, with blockers and next steps, in your own name.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04839",
+    "P04888",
+    "P05185",
+    "P05154"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04888",
+    "P05154"
+   ]
+  },
+  {
+   "tid": "D9-01-076",
+   "title": "Send a wrap-up when the project ships",
+   "claim": "Wrap up every project with a concise final update to a wide audience (why it matters, impact, work, contributors, links), sent as it goes live rather than after all results are in.",
+   "mechanism": "Without a wrap-up the team gets no credit, rollouts drift and learnings aren't internalised; waiting months lets the moment pass.",
+   "how": "Send it at launch with a way to track results later; name key contributors.",
+   "limits": null,
+   "staff_eng": "The day the new service cuts over, send the eng-wide wrap-up with a link to the dashboard where impact will show.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03457",
+    "P03459"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03459"
+   ]
+  },
+  {
+   "tid": "D9-01-077",
+   "title": "Keep a steady public presence",
+   "claim": "Maintain a low-effort, continuous presence (a weekly post or short lesson) and some external visibility, rather than appearing only when you need something.",
+   "mechanism": "People don't answer contacts who vanished for years; steady posting keeps you known for a topic, builds trust through familiarity and brings inbound opportunities. External visibility raises internal stature and offers more room than competing with peers for internal leaders' attention.",
+   "how": "Post one short lesson from your work weekly; write, speak and help journalists or publications.",
+   "limits": "Don't share confidential work; talk about skills learned instead.",
+   "staff_eng": "Write a short weekly post on a distributed-systems lesson from your work; it builds a reputation that protects you in a layoff and raises your profile internally.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "layoffs"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04949",
+    "P05336",
+    "P12639",
+    "P02810",
+    "P03701"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12639",
+    "P03701"
+   ]
+  },
+  {
+   "tid": "D9-01-078",
+   "title": "Measure and benchmark your impact",
+   "claim": "Decide how you'll measure impact before starting work, state quantified impact (using honest proxies when needed), and compare it against a baseline.",
+   "mechanism": "Unmeasured work rarely earns credit even when valuable; numbers make achievements credible and comparable, and a raw figure can look weak until set against an average. The effort of measuring matters more than precision. Benchmarking your own pace gives early warning before formal feedback.",
+   "how": "Build measurement into the plan; use proxies (volume vs peers, dollar value) when you didn't see the outcome; compare to team averages; never invent figures.",
+   "limits": "Fabricated numbers are out. Benchmarking is calibration, not rivalry.",
+   "staff_eng": "Before the dev-experience project, capture baseline CI times so you can show '45% faster than org median' later.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "exec-update"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05147",
+    "P05657",
+    "P06020",
+    "P05959",
+    "P03368"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05147",
+    "P06020"
+   ]
+  },
+  {
+   "tid": "D9-01-079",
+   "title": "Don't over-explain your effort (recognise the tactic)",
+   "claim": "Resist telling everyone how hard you worked or how clever your shortcuts were; hinting and leaving room for interpretation can raise perceived value.",
+   "mechanism": "Explaining effort makes achievements seem ordinary and reproducible; when explanation is withheld, others fill the gap with their own, often inflated, interpretations.",
+   "how": "Report results and impact rather than struggle narratives; recognise when others use mystery to inflate their standing.",
+   "limits": null,
+   "staff_eng": "In an exec update, state the outcome and impact; skip the play-by-play of late nights.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "presenting"
+   ],
+   "domain": "D9",
+   "members": [
+    "P00226",
+    "P00202",
+    "P00046"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": "Conflicts with P12008 (pair wins with the struggle) and with the many entries urging you to explicitly speak for your work.",
+   "quote_ids": [
+    "P00226"
+   ]
+  },
+  {
+   "tid": "D9-01-080",
+   "title": "Make the work notable before seeking visibility",
+   "claim": "Make sure the work is notable before investing in getting it seen; visibility amplifies whatever people see.",
+   "mechanism": "Unseen work counts for nothing and distinctive work gives you a place in people's minds, but extra attention on ordinary work associates you with mediocrity.",
+   "how": "Raise the quality bar first; then publicise.",
+   "limits": "Visibility can offend secure superiors or look attention-greedy.",
+   "staff_eng": "Don't demo a half-working prototype to the VP; ship the version that shows real impact, then present it.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D9",
+   "members": [
+    "P05145",
+    "P00054"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05145"
+   ]
+  },
+  {
+   "tid": "D9-01-081",
+   "title": "Ask your boss for feedback before giving yours",
+   "claim": "Around 90 days in, or before being candid upward, ask your boss for feedback first, act on it, then ask permission to share yours, starting small.",
+   "mechanism": "Seeking and visibly acting on candid feedback signals maturity; asking first builds trust, and a small test reveals whether candour is rewarded or punished.",
+   "how": "Open an informal 'how am I doing?' conversation; act on it; then 'can I share an observation?' with a minor point.",
+   "limits": "Don't raise it before the relationship is established. If your boss punishes candour, stop; it isn't your duty to risk your job.",
+   "staff_eng": "In your third month as Staff, ask your director what you should do differently, then later offer one small observation about the planning process.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "giving-feedback",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01239",
+    "P03152"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03152"
+   ]
+  },
+  {
+   "tid": "D9-01-082",
+   "title": "Check 'abrasive' feedback for bias, then reflect",
+   "claim": "Before labelling someone abrasive, swap their gender and replace labels with examples; if you're labelled abrasive, keep challenging directly while honestly checking whether you were harsh.",
+   "mechanism": "Competent women who challenge directly get penalised, and small rating biases compound into large gaps; yet the label is sometimes earned, especially in how people treat those below versus above them, and dropping direct challenge to be liked makes you less effective.",
+   "how": "Ask for specific examples; check for bias; don't be candid downward but aggressive upward.",
+   "limits": "The research doesn't prove the person wasn't actually out of line.",
+   "staff_eng": "If a calibration comment calls a senior engineer 'abrasive in reviews', ask for concrete examples and whether the same behaviour from someone else would get that word.",
+   "terms": [],
+   "situations": [
+    "calibration",
+    "receiving-criticism",
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P03156",
+    "P03157"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03157"
+   ]
+  },
+  {
+   "tid": "D9-01-083",
+   "title": "Ask people what growth they want",
+   "claim": "Ask people directly what they want from the job and what trajectory they want now, instead of judging 'potential' or assuming.",
+   "mechanism": "Managers assume others want what they or a predecessor wanted; 'potential' devalues people who are great and want to keep doing what they do; a predictable recurring question makes people prepare real answers.",
+   "how": "End every 1:1 asking how you can support them better; ask about desired trajectory.",
+   "limits": "Some want more money or recognition without changing how they contribute; you must discern that.",
+   "staff_eng": "With engineers you mentor, ask each quarter whether they want broader scope, deeper specialty, or a steady pace, and steer projects accordingly.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08408",
+    "P03044"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03044"
+   ]
+  },
+  {
+   "tid": "D9-01-084",
+   "title": "Value collaborators who think differently",
+   "claim": "Value collaborators whose problem-solving style clashes with yours; together you catch more holes.",
+   "mechanism": "Someone who asks for clarification on what you think is obvious exposes hidden assumptions and gaps.",
+   "how": "Bring such people into reviews early.",
+   "limits": null,
+   "staff_eng": "Ask the engineer who always questions your premises to review your design doc first.",
+   "terms": [],
+   "situations": [
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03807"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03807"
+   ]
+  },
+  {
+   "tid": "D9-01-085",
+   "title": "Confirm leadership expectations before taking a role",
+   "claim": "Before taking a leadership role, confirm explicitly what kind of leader it expects, then lean into your strengths and route around gaps.",
+   "mechanism": "Mismatched expectations waste everyone's time; leaders with a gap can still succeed by being open about it.",
+   "how": "Ask recruiters and hiring managers what the role's leader does day to day.",
+   "limits": "The hiring manager may still expect something different.",
+   "staff_eng": "When interviewing for Staff, ask whether the role expects hands-on coding, org-wide architecture, or people leadership.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04786"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04786"
+   ]
+  },
+  {
+   "tid": "D9-01-086",
+   "title": "Present a job gap as forward-looking",
+   "claim": "If between jobs, present your status as a forward-looking entry naming the role you seek and what you've done meanwhile.",
+   "mechanism": "First impressions form fast; a bare gap label reads weak while an active, quantified description signals momentum.",
+   "how": "Replace 'position eliminated' with a target role and recent activities.",
+   "limits": "Some disagree; an explicit career-break label is also legitimate.",
+   "staff_eng": "After a layoff, set your profile headline to 'Staff backend engineer, seeking platform roles; recently built X'.",
+   "terms": [],
+   "situations": [
+    "layoffs",
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P06001"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06001"
+   ]
+  },
+  {
+   "tid": "D9-01-087",
+   "title": "Choose leadership values you want to be known for",
+   "claim": "Find your leadership values by listing what you admired in past leaders, spotting patterns, and picking three words you'd want in your evaluations.",
+   "mechanism": "What you admire in others and hope people will say of you reveals values you hold or aspire to.",
+   "how": "List admired traits, cluster them, choose three words.",
+   "limits": null,
+   "staff_eng": "Before a new Staff role, choose three words (say 'clear, fair, unblocking') and check your design-review behaviour against them.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P10331"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10331"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00332",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00060",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00213",
+   "reason": "dubious"
+  },
+  {
+   "id": "P12816",
+   "reason": "off-topic"
+  }
+ ],
+ "notes": "Many principles in this batch are near-identical restatements of 'work does not speak for itself'; split by audience (manager vs promotion deciders vs communication skill). Greene-style visibility tactics (mystery, challenging powerful targets) conflict with the dominant explicit-visibility advice; flagged in tensions or dropped."
+}

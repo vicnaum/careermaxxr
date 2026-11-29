@@ -1,0 +1,1299 @@
+{
+ "domain": "D9",
+ "title": "Visibility, promotion and performance reviews",
+ "intro": "This domain is about getting your work recognised: visibility, reputation, performance reviews and promotion, especially the jump to Staff and beyond. For a Staff Engineer the core problem is that most of your value (alignment, prevention, decisions, growing others) is invisible by default, and promotion above Senior is decided by a group of people who mostly never see your daily work. The sources, mainly engineering-career YouTube channels plus the Staff Engineer books, The Software Engineer's Guidebook and Pfeffer's Power, agree strongly on that diagnosis.\n\nA few big ideas organise it. First, good work does not speak for itself, but visibility only amplifies real substance: deliver first, then make sure deciders see it. Second, promotion is a process to learn and drive, not a reward that arrives: it recognises next-level work you already do, needs a real slot, and is won in calibration by advocates (your manager, skip-level, sponsors) whom you equip with evidence. Third, evidence beats adjectives: keep a running brag doc, state outcomes in business metrics, show leverage and prevention, and write the case against the rubric early. Fourth, act at the next level before the title, without dropping your current level, and choose valued, preventive work over firefighting and chores.\n\nThe main tensions: self-promotion versus modesty (most sources say speak for your work; 48 Laws and culture-aware sources warn against display, grandstanding and showing strain). Default to factual, outcome-first reporting with generous credit, and tune the volume to the culture. Hard, unglamorous work versus work leadership already cares about, and versus becoming the expert in low-value chores: take neglected work when it is genuinely valuable and you can make an amazing job distinguishable, and avoid owning legacy chores nobody rewards. One big promotion project versus steady execution: anchor on a few visible projects but show next-level behaviour everywhere in case one slips. Finally, waiting versus pushing: don't race ahead of meeting your current level, but don't accept vague 'next cycle' deflection either; ask for the specific gap and whether a slot exists, and move if the answer keeps changing.",
+ "sections": [
+  {
+   "title": "Good work does not speak for itself",
+   "summary": "Promotion decisions are made by people who never see most of your work, so substance must be paired with communication, and communication must rest on substance.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-008",
+      "D9-02-010"
+     ],
+     "tier": "core",
+     "title": "Good work alone won't get you promoted: speak for it",
+     "claim": "Stop assuming performance speaks for itself; actively communicate your work, progress and results to the people who decide promotions, because work they never see effectively doesn't exist for them.",
+     "mechanism": "Promotion decisions happen in rooms you are not in, among people who don't feel your value day to day. Studies show performance explains little of who gets promoted or kept; visibility, relationships and political skill matter more. In strong organisations everyone works hard and, past 'good enough', nobody can tell skill levels apart, but they remember the visible, trusted person. Much real work is invisible unless surfaced, even in small companies; without a narrative, working software goes unused and problems get read as incompetence. Senior roles are judged largely on coordinating others and making work visible.",
+     "how": "Do great work and also tell the deciders about it, tied to business outcomes. Communicate progress, roadblocks and complexity to peers and managers, and tell the story of what you built. Take responsibility for being seen instead of waiting for your boss to notice. As you get more senior, shift effort from producing toward organising and publishing what was done; develop both technical and communication skill.",
+     "limits": "Communication cannot replace substance: craft alone makes you invisible, talk alone gets you exposed, and pure politics without delivery also stalls. Advice must fit your org's political culture, and a visible role doesn't guarantee the project succeeds.",
+     "staff_eng": "Make sure the directors in your promo committee have heard, from you, what your cross-team API standard changed, and write up hard infra changes for the eng org; a merged design doc nobody read won't count.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-01-009",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-071",
+      "D9-02-008"
+     ],
+     "tier": "core",
+     "title": "Deliver on the core job first; visibility rests on it",
+     "claim": "Build a reputation for reliably delivering your core role before investing in visibility, politics, leadership or promotion asks; they only work on top of a solid track record.",
+     "mechanism": "Promotion arguments and political skill have nothing to stand on if people don't see you as someone who delivers. Reliable delivery earns more scope; groups only follow people seen as competent and committed to the shared goal, and visibility without a track record lacks credibility. Competence is the price of entry; what makes you exceptional is low drama and how you treat people off-stage.",
+     "how": "Ship meaningful results first, then make them visible. Crush your assigned work, study the best engineers here to learn what 'impactful' means locally, stay calm under pressure and get along with people; then pursue visibility and the promotion ask.",
+     "limits": "Busywork or politics without real results doesn't count. Waiting too long to raise promotion risks the slot being planned for someone else.",
+     "staff_eng": "Land the migration, or ship your first commitments in a new Staff role cleanly, before launching an org-wide initiative or lobbying for the title on its strength.",
+     "situations": [
+      "promo-case",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D12-08-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-001",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-03-023",
+     "tier": "standard",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Know what you want and keep perspective",
+   "summary": "Decide whether and why you want the next level, set a concrete goal, and hold realistic expectations about reviews and promotions.",
+   "items": [
+    {
+     "merge": [
+      "D11-01-066",
+      "D9-02-023"
+     ],
+     "tier": "standard",
+     "title": "Know why you want the next level before chasing it",
+     "claim": "Before chasing Staff or any level, work out what you actually want from it and check whether the day-to-day work at that level suits you; don't copy someone else's path.",
+     "mechanism": "The urge for a level often stands in for money, respect, scope or access, which the promotion may or may not deliver. Staff is a different job, not a better Senior: higher levels bring more work, may be mostly politics and alignment rather than craft, and often remove hands-on work people enjoyed. Staff success depends on finding and selling impactful work, which is much easier when you enjoy the area; chasing the title alone can strand you in a role you dislike.",
+     "how": "Write down what you want from the role and test it against what people at that level around you actually do; talk to people in the role; ask whether you'd take the life of people two levels up tomorrow; be willing to take a lower level for work you love.",
+     "limits": null,
+     "staff_eng": "Before building a Staff or Principal case, shadow or talk to two people at that level about their week; if it's mostly alignment meetings and exec docs and you hate that, reconsider.",
+     "situations": [
+      "promo-case",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-035",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-06-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-07-091",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-01-078",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-07-089",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-03-024",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "How promotions and reviews actually work",
+   "summary": "Learn the real, partly unwritten mechanics: next-level evidence, available slots, what the company rewards, calibration buckets, and what happens after promotion.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-010",
+      "D10-03-023"
+     ],
+     "tier": "core",
+     "title": "Learn how promotions really get decided at your company",
+     "claim": "Treat promotion as a process to learn and drive, not a meritocracy that will notice hard work: find out how it actually works at your company, written and unwritten, and benchmark against peers as they were when promoted.",
+     "mechanism": "Written ladders lack detail; committees and quotas set the real rules. As organisations grow, direct impact is harder to map, so perception, sponsors, politics and process mechanics weigh heavily, more so at senior levels. Real outcomes hinge on unwritten factors (a 'promotion project', the weight of staff/director feedback, manager influence), and missed steps cost whole cycles. Your promotion is urgent to no one else, so people who drive it move faster. Comparing yourself to someone years into the role is discouraging and misleading. Titles often come from moving to a company with a strong internal advocate.",
+     "how": "Learn the official process, discuss it with your manager, and ask tenured people how committees really decide; look at recently promoted peers' cases at the time of promotion; assemble broad evidence including leadership and impact beyond your team; actively drive your case rather than waiting your turn; keep your network and a willingness to move as real levers.",
+     "limits": null,
+     "staff_eng": "Before building a Staff packet, ask who sits on the committee and what actually swung a recently promoted Staff engineer's packet, instead of relying only on the ladder doc.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "1on1-manager"
+     ],
+     "terms": [
+      "career ladder"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D9-01-013",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-016",
+      "D11-01-067"
+     ],
+     "tier": "core",
+     "title": "Check there is room at the next level, and move if there isn't",
+     "claim": "At senior-and-above, take control of your own progression: check that there is budget, business need, an open slot and Staff-sized problems before counting on a promotion, and if there aren't, consider moving rather than waiting.",
+     "mechanism": "Senior promotions often need a business case and budget; performing above expectations isn't enough without space. Past Senior, the pipeline and safety net largely disappear: companies don't expect anyone to move past the career level, existing Staff engineers protect their prestige and budgets limit headcount. If the only path is someone leaving or the team gaining scope, you depend on things you don't control. Hiring managers also have an incentive to promise principal-level scope whether or not it exists. To reach Staff you must already be doing more than you know how to; comfort avoids failure and growth alike.",
+     "how": "Ask your manager or director directly whether a slot, budget and Staff-sized scope exist; volunteer for hard, ambiguous work; set yourself and your manager up for success rather than waiting; if there's no room, look at other teams or companies; discount hiring managers' growth-scope claims.",
+     "limits": null,
+     "staff_eng": "Before investing a year in a Staff packet, ask your director whether the org has headcount and a Staff-sized problem for the next year; if not, a transfer to a growing org may beat waiting.",
+     "situations": [
+      "promo-case",
+      "1on1-manager",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D9-01-040",
+      "D9-01-058"
+     ],
+     "tier": "standard",
+     "title": "Find out what your company rewards and aim there",
+     "claim": "Long before reviews, find out what standout work means at your company right now (speed or quality, which goals) and choose promotion projects and effort on that axis, not on what looks promotion-worthy in the abstract.",
+     "mechanism": "Companies value different things and outstanding ratings go to people who help the business hit its current goals; excelling on the wrong axis goes unrewarded. Shiny frameworks and automation that don't fit current needs (e.g. a delivery crunch) don't move the needle and can hurt; at scale, engineers optimise for the rubric and pick projects that make little sense for the company.",
+     "how": "Ask your manager, tenured peers and influential people, and listen to leadership, to identify what's valued; tie each promotion project to a current business need before committing.",
+     "limits": "Large organisations probably still need levels and rubrics.",
+     "staff_eng": "Ask your director whether this year's Staff bar leans toward shipping the platform fast or toward reliability, and instead of building an internal framework for your promo, take the reliability problem blocking this quarter's launch.",
+     "situations": [
+      "promo-case",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-059",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-02-072",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-024",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-01-043",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Your manager as promotion partner",
+   "summary": "Say what you want, agree goals, hand over the evidence, get specific gaps, and push back when the deal is one-sided.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-004",
+      "D9-02-003",
+      "D1-01-067"
+     ],
+     "tier": "core",
+     "title": "Tell your manager exactly what you want and ask what it would take",
+     "claim": "Say explicitly what you want (target level, raise, project, help), ask what it would take and whether there is room for it, and ask your manager to create opportunities for each gap, instead of waiting to be offered.",
+     "mechanism": "Managers are busy, can't read minds, rarely start growth conversations and assume you're content unless told, so unspoken wants go unmet; people who don't ask get less money and influence, and good work whispers rather than speaks. Promotion is a team effort: your manager turns your packet into the company's format, argues for you in calibration, tells you your gaps and controls the assignments that close them. Asking for criteria instead of demanding the promotion is hard to refuse, and managers rarely say 'no scope' outright, delivering it instead as delays.",
+     "how": "State your career goal in one specific sentence with a target timeline and your results; ask what they would need to see and whether there is scope on the team; once you agree on gaps, ask for a concrete assignment for each; frame the request from the manager's side so it is an easy yes; treat repeated vague delays as a no and act on it.",
+     "limits": "Give information, not ultimatums. Works only if you already meet expectations at your current scope. A less conscientious manager may like you less for asking, which is still useful information.",
+     "staff_eng": "In a 1:1, say plainly 'I want to be at Staff within 12-18 months; what would you need to see, and is there room on this team?', write down the answer, then ask for the cross-team project that would show it.",
+     "situations": [
+      "1on1-manager",
+      "promo-case",
+      "comp-negotiation"
+     ],
+     "terms": [
+      "sponsor"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D7-01-024",
+      "D9-01-030"
+     ],
+     "tier": "core",
+     "title": "Make it easy for your manager to advocate for you",
+     "claim": "Agree written goals with your manager until they endorse them, then keep handing them the evidence, mapped to what you're measured on, so they can argue your case in calibration rooms you're not in; build the promo case with them.",
+     "mechanism": "A manager who signed off on your goals is invested in your success, and your recognition is also their win. They must defend your goals in calibration, so pushback that goals aren't ambitious enough often predicts what their peers will say. A manager can only be your biggest advocate if you give them tools: calibration rooms are long, tired and time-pressured, so a crisp headline lands where a long list doesn't, and without your own record credit drifts to others and reviews rely on faulty memory. They know what the committee wants; you know the details.",
+     "how": "Come prepared with goals and a work log; iterate goals until explicitly endorsed and record them; know your business metrics and 'how' attributes; keep a quarterly section in the 1:1 doc mapping attributes to projects, talking points and colleagues who can vouch; review it every few weeks; give your manager a one-line headline for your impact; write the packet together; make open, mutually beneficial deals such as extra effort in exchange for explicit backing at calibration.",
+     "limits": "A responsible manager can't promise a rating for hitting goals because ratings are calibrated; unethical deals are out. A manager who rates everyone high and defends each with a long list still loses in the room.",
+     "staff_eng": "Keep a shared doc of Staff-level goals your manager signed off on, update it monthly, and before calibration week give them a one-line summary ('led the storage migration that cut infra cost 18% across four teams') plus a short evidence doc.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D1-01-017",
+      "D9-01-019",
+      "D9-02-062"
+     ],
+     "tier": "core",
+     "title": "When told 'not yet', get the specific gap and plan against it",
+     "claim": "If you keep getting passed over or are told you're not ready, ask leaders directly which next-level decision or skill you haven't shown, and build a plan that targets exactly that, instead of explaining it away or volunteering for more of the same work.",
+     "mechanism": "Victim and villain stories ('others butter people up', 'I have integrity') keep you silent and resentful; asking makes you an actor. Promotion panels judge whether you can play the next level's different game; excelling at current scope doesn't prove that, and another finished project without naming the missing judgement leads to the same conversation later. Addressing feedback systematically yields ever more specific feedback and focused progress.",
+     "how": "Ask your manager, skip-level or calibration members what would have to change for you to be promoted; map each reason to work; work on the gap rather than on what you're already good at; point the next case at that evidence and revisit it with your manager.",
+     "limits": "If the gap is already clear and valid, work on it rather than demanding a new test.",
+     "staff_eng": "After a missed Staff promo, ask 'which Staff-level decision haven't I demonstrated?' before agreeing to lead another migration; if the committee said 'scope unclear', lead a clearly org-wide initiative next half and document it.",
+     "situations": [
+      "promo-case",
+      "1on1-manager",
+      "skip-level",
+      "receiving-criticism"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-050",
+      "D9-01-070"
+     ],
+     "tier": "standard",
+     "title": "Run your own feedback loop with your manager and peers",
+     "claim": "Seek specific feedback from your manager and likely peer reviewers well before review or promotion time, decide what feedback you'd want from each, earn it, and gather peer input yourself.",
+     "mechanism": "Managers' time is split and some save negative feedback for the review; asking early surfaces problems while there's time to act. Peers will be asked to support your case, so consulting them early surfaces gaps while you can close them and invests them in your growth; peer input also gives your manager team context. Working backwards from the feedback you want turns a vague goal concrete.",
+     "how": "Ask regularly and tell your manager how you like to receive feedback; if they have nothing, say you'll assume you're exceeding expectations; identify peer reviewers and ask for input months ahead; draft the feedback you hope for; collect and write down peer feedback; remind reviewers at review time; if you disagree with feedback, ask them to check with teammates rather than arguing.",
+     "limits": "The review itself is not the place to call your manager out for not telling you sooner.",
+     "staff_eng": "Six months before the packet, ask your manager what would block your Staff promo today and ask two senior engineers on partner teams what they'd need to see to call you Staff.",
+     "situations": [
+      "1on1-manager",
+      "promo-case",
+      "calibration"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-02-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-065",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Advocates beyond your manager: skip-levels, sponsors, mentors, network",
+   "summary": "Promotions above Senior are decided by a group, so build relationships with the people who judge and approve, and with sponsors, mentors and a wider network.",
+   "items": [
+    {
+     "merge": [
+      "D7-01-004",
+      "D9-01-049"
+     ],
+     "tier": "core",
+     "title": "Build advocates beyond your manager and know who approves",
+     "claim": "For Staff-and-above promotions, make sure your skip-level, directors, other managers and senior ICs who sit in the promotion room know your contribution, and find out who judges the evidence and who actually approves, so you don't depend on one manager.",
+     "mechanism": "Promotions above senior get heavy input from the whole chain, and approvers rarely back someone whose work they don't know; a credible voice saying the right thing outweighs a written list. A manager may be able to nominate but not grant the level; calibration outcomes depend on your manager's tenure and influence; managers leave, resetting your case; and a manager who would lose you on promotion may not see it as in their interest.",
+     "how": "Clarify who decides; assess how strong a champion your manager can be and overcompensate with evidence if weak; make sure your skip-level remembers your impact; get your work in front of people one or two levels up and build reputation with the VPs and directors who decide; lean harder on skip-level support when promotion would move you out from under your manager.",
+     "limits": null,
+     "staff_eng": "Before a Staff push, ask your manager 'who in the committee needs to know my work?', walk your director through your biggest project, and present your design to the principal engineer and partner-team director so someone besides your manager can speak to it.",
+     "situations": [
+      "skip-level",
+      "promo-case",
+      "calibration"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-041",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-057",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-044",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-081",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-043",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-02-045",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Make your work visible",
+   "summary": "Tell your chain what you did, broadcast progress and wrap-ups, keep a light routine, and teach and publish so your thinking is seen.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-007",
+      "D10-01-084"
+     ],
+     "tier": "core",
+     "title": "Tell your manager and chain what you did, including why it was hard",
+     "claim": "Regularly and explicitly tell your manager and management chain what you and your team have done, why it was hard, why it mattered and what it achieved; never assume they already know.",
+     "mechanism": "Managers see maybe 10% of your work: not most PRs, Slack help, docs or prevented outages, especially for remote and self-directed engineers. Busy leaders see output, not effort, decisions or invisible prevention, and judge by what's communicated; they can't reward or defend what they never see. Reviews are also distorted by recency, halo and similar biases and by managers' articulation skills, and the gap is where good work gets overlooked.",
+     "how": "Use 1:1s to report finished work with measured business impact and difficulty; write explicit impact summaries; share your team's wins upward; on long solo work, keep your manager updated on progress and timelines; give context for invisible value such as incidents avoided; counter recency with a running log.",
+     "limits": "Don't make noise all the time; be strategic. Managing only upward while neglecting the team lets the team evaporate. In some places 'the nail that sticks up gets hammered down'.",
+     "staff_eng": "After a migration lands, tell your manager and skip-level what it unblocked, why it was hard and the incidents it prevented, rather than assuming the launch email covered it.",
+     "situations": [
+      "1on1-manager",
+      "skip-level",
+      "exec-update",
+      "promo-case",
+      "calibration"
+     ],
+     "terms": [
+      "recency bias",
+      "halo effect"
+     ],
+     "tensions": "D9-01-007 member P02709 (Power) concedes sticking out can be punished in some cultures."
+    },
+    {
+     "tid": "D9-01-075",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-076",
+      "D9-02-064",
+      "D5-03-064"
+     ],
+     "tier": "standard",
+     "title": "Send a short, quantified wrap-up when a project ships",
+     "claim": "Wrap up every project with a concise recap to people who will value it, sent as it goes live: open with a two-to-three sentence quantified TL;DR, then why it matters, targets versus results, contributors, learnings and links.",
+     "mechanism": "Without a wrap-up the team gets no credit, rollouts drift and learnings aren't internalised; waiting months lets the moment pass. Most people read only the first lines: senior leaders stop after the summary, and peers use the size of impact to decide whether to read on. Recaps framed as useful broadcast results acceptably; easy-to-repeat updates make readers feel in the loop and route questions to you, while irrelevant blasts erode your signal.",
+     "how": "Send it at launch with a way to track results later; put numbers and benchmarks where the eyes land; give a one-word status; name key contributors; include original targets, real metrics and learnings; trim recipient lists.",
+     "limits": "Over-formal recaps stuffed with detail go unread.",
+     "staff_eng": "The day the new service cuts over, send affected teams' leads a recap starting 'TL;DR: cut build time 42% (18 to 10 min) for 300 engineers', with goals vs results, lessons and a dashboard link.",
+     "situations": [
+      "exec-update",
+      "cross-team-alignment",
+      "promo-case"
+     ],
+     "terms": [
+      "TL;DR"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-016",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-083",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-076",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-026",
+      "D9-02-042"
+     ],
+     "tier": "standard",
+     "title": "Get visible by teaching and publishing how you think",
+     "claim": "Build visibility by teaching, speaking and publishing what you know (internal talks, trainings, writing, real work products) rather than broadcasting achievements, so people can see your thinking.",
+     "mechanism": "Self-promotion reads as arrogant, but people you help with knowledge and tools remember you; ideas only gain influence when others can learn from them. People look you up before meeting you, so public writing pre-sells you; explaining hard things makes your thinking visible, grows authority and forces real understanding; new features have no tutorials, so explaining them puts you ahead. Artefacts convince more than self-description, and internal talks are a low-barrier first platform.",
+     "how": "Start inside your organisation with talks or trainings and share useful tools and notes; then one thoughtful comment a week, then your own posts; summarise what you learn in your own words; teach via talks and walkthroughs; showcase cleared work products.",
+     "limits": "Only share work cleared for external release.",
+     "staff_eng": "Run an internal session on how you debugged the latency regression and share the runbook, then turn the learning into a sanitised blog post; it spreads your approach and name across teams.",
+     "situations": [
+      "presenting",
+      "written-proposal",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-044",
+     "tier": "standard",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Frame and measure your impact",
+   "summary": "State outcomes in numbers tied to the business metrics leaders value, show leverage and prevention, and make your own decisions and contribution attributable.",
+   "items": [
+    {
+     "merge": [
+      "D9-02-036",
+      "D5-04-026"
+     ],
+     "tier": "core",
+     "title": "Describe work as measured outcomes, not tasks or adjectives",
+     "claim": "State accomplishments as what you achieved, how it was measured and what resulted, replacing duty lists, technical activity and self-praise with concrete results so the reader reaches the conclusion themselves.",
+     "mechanism": "Duty lists can't be evaluated and signal you don't think in outcomes; decision-makers don't read code, so work they can't map to an outcome stays invisible. Adjective-laden self-description ('delivered exceptional results') is unverifiable, unconvincing and forgettable, while a hard number or concrete detail is strong without any adjective. Readers judge your grasp of measurement more than the size of the numbers.",
+     "how": "Use 'accomplished X, as measured by Y, resulting in Z'; strip adjectives about yourself and substitute the measurable outcome or what actually happened; end every story with how the world changed, quantitative first, then qualitative; never stop at 'we now have X'.",
+     "limits": "Don't fabricate metrics; a trade-off or faster date is not business impact.",
+     "staff_eng": "In the promo packet and exec update, write 'cut login errors 50%' and 'reduced on-call pages 70%' instead of 'fixed authentication' or 'drove outstanding reliability improvements'.",
+     "situations": [
+      "promo-case",
+      "exec-update",
+      "interview",
+      "calibration"
+     ],
+     "terms": [
+      "XYZ formula",
+      "show, don't tell"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D9-02-037",
+      "D11-02-089"
+     ],
+     "tier": "core",
+     "title": "Translate your work into the business metrics leaders value",
+     "claim": "Learn the business metrics your evaluators value (revenue, cost, risk) and explain in those terms which one your work moves and why it matters strategically.",
+     "mechanism": "Impact only counts when it moves something the org already values; VPs decide on revenue, cost and risk, not ticket counts or uptime. Executives see only cost in work like onboarding docs whose strategic value engineers rarely articulate, and they discount the engineer's expertise. Chaining an internal improvement to productivity and revenue makes infrastructure work legible. Companies default to judging engineers by direct output.",
+     "how": "Name the metric each project moves; translate each piece of work into the business outcome it enables, chaining internal effects to downstream business metrics; without hard metrics, explain how the work fits the customer's or company's business model; state risk reduced or effectiveness gained without bragging.",
+     "limits": "A metric people appreciate but don't value won't carry a promotion.",
+     "staff_eng": "In the exec update, frame developer-platform work as faster time-to-market and observability work as 'cut mean time to recovery, reducing revenue at risk per incident', not as tooling.",
+     "situations": [
+      "exec-update",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-029",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-078",
+      "D9-02-039"
+     ],
+     "tier": "standard",
+     "title": "Define the metric before you start, baseline it, and report against it",
+     "claim": "Decide how you'll measure a piece of work before starting, capture a baseline, state quantified impact against it (using honest proxies when needed), and post short regular updates against that baseline.",
+     "mechanism": "Unmeasured work rarely earns credit even when valuable; promotions that sail through rest on clear evidence, while ones that stall highlight effort, and evidence gathered after the fact is weaker. Numbers make achievements credible and comparable, and a raw figure can look weak until set against an average; the effort of measuring matters more than precision. Regular brief updates against a baseline make your name a reliable signal, clean reported failures are trusted more than quiet ones, and benchmarking your own pace gives early warning before formal feedback.",
+     "how": "Write the baseline and target into the plan; use proxies (volume vs peers, dollar value) when you didn't see the outcome; compare to team averages; post brief periodic updates showing your math, including failures; never invent figures.",
+     "limits": "Fabricated numbers are out. Benchmarking is calibration, not rivalry.",
+     "staff_eng": "Before a latency or dev-experience project, record current p99 or CI times, post a fortnightly one-line update, and later show '45% faster than org median'.",
+     "situations": [
+      "promo-case",
+      "exec-update"
+     ],
+     "terms": [
+      "baseline"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-031",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-069",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-040",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-060",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Keep the record and write the promotion case",
+   "summary": "Log wins as they happen, then write a self-review and packet against the rubric, early, with a headline, evidence and a story that steers the criteria.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-029",
+      "D9-02-027"
+     ],
+     "tier": "core",
+     "title": "Keep a running brag document you own",
+     "claim": "Keep a short running record of your wins, praise and decisions (when, what, who, impact, evidence), written as they happen in a place you control, and reuse it as the single source for reviews, promo cases, 1:1s, resumes and interviews.",
+     "mechanism": "Memory fails, yours and your manager's; reviewers recall recent work; work is scattered across Slack, docs and PRs; a new manager knows nothing of your history; Staff work without tickets feels shapeless and is easy to undercount. At review, promo, resume or layoff time you otherwise start from scratch, do archaeology and undersell yourself. If records live on a company laptop you lose them exactly when laid off. Logging feedback received also shows growth on past criticism.",
+     "how": "Write a short entry whenever something noteworthy happens or weekly (about 30 seconds, roughly a page a year); include praise and criticism and scattered help to spot patterns of impact; keep it on a personal account after sanitising confidential details; if rebuilding it with AI from meeting notes, use an approved tool and review every claim.",
+     "limits": "Heavyweight journalling gets dropped when work heats up. Copying confidential company information externally violates policy; sanitise first. AI may credit you with others' wins.",
+     "staff_eng": "After each incident you led or design you unblocked, add two lines with links to RFCs, write-ups and kudos; at promo time you have a year of Staff evidence instead of three remembered projects.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "layoffs",
+      "interview"
+     ],
+     "terms": [
+      "brag document",
+      "recency bias"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D9-01-031",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D9-02-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-02-056",
+      "D2-03-087"
+     ],
+     "tier": "standard",
+     "title": "Steer which criteria you're judged on",
+     "claim": "Shape how you're judged by emphasising the dimensions where you are strong and different, building the case around your own story and, when you lack the usual track record, competing on a different kind of value and making it known.",
+     "mechanism": "Performance has many dimensions; whoever frames which count steers the evaluation. Incumbents win on established measures, so a different kind of value gets a newcomer past that barrier. At senior levels a coherent story of your superpowers beats template answers, and committees recognise unusual impact better with a named archetype.",
+     "how": "Find where you are both better and different, consistently emphasise it and publicise it; write your story first, then fit it into the template; get your management chain to articulate an archetype for unusual profiles.",
+     "limits": "A well-informed evaluator can bring contrary data.",
+     "staff_eng": "If your impact is cross-org technical strategy rather than one big project, or you're new without deep service history, get your director to frame you as the 'solver/architect' archetype and lead where you're strongest.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "new-role"
+     ],
+     "terms": [
+      "Staff archetypes"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D9-01-059",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-085",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-04-088",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-028",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-05-087",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "What Staff-level evidence looks like",
+   "summary": "Staff cases rest on org-wide scope, influence and decisions, leadership without reports, and growing others, not on more implementation.",
+   "items": [
+    {
+     "tid": "D9-02-005",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D8-04-092",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-02-088",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-107",
+     "tier": "standard",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Tell career stories that signal your level",
+   "summary": "Promo and interview stories work when you choose and act, the obstacles show scale, endings are believable, and failures become prevention.",
+   "items": [
+    {
+     "tid": "D5-04-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-093",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-033",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-092",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-06-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-022",
+     "tier": "standard",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Act at the next level and take the right stretch",
+   "summary": "Do next-level work before the title, without dropping your current level, ask for the projects you want, and accept some visible risk.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-014",
+      "D9-02-033",
+      "D12-06-018"
+     ],
+     "tier": "core",
+     "title": "Act in the next role before you have the title",
+     "claim": "Do the next level's work before anyone asks (define your own job and success criteria, write the RFC, propose the fix, run the pilot) and still put yourself forward when the role opens; almost nothing that distinguishes higher levels needs approval.",
+     "mechanism": "Titles follow demonstrated behaviour: nobody trusts you with a role until they've seen you act in it, and when a position opens, observers pick whoever is already acting as a leader. People respond to how you act, not an invisible title; owning outcomes and defining success marks leaders, while needing direction marks followers. Senior promotions are rare and fuzzy and managers can't manufacture qualifying opportunities, so waiting for permission hands control to others. Fast-moving places that value results over resumes give you room to do this.",
+     "how": "Propose the projects that would justify your promotion; write proposals and strategy docs nobody asked for; define the 'what' and success criteria yourself, erring toward clarity; lead by example; favour teams where results count more than titles; apply when the opening appears.",
+     "limits": "A few things genuinely require level or role, and managers usually can't guarantee a promotion even when you do this. 'Keep your head down and be patient' advice mostly keeps you useful where you are.",
+     "staff_eng": "Write the cross-team RFC or technical strategy for the area nobody owns and run a small pilot; Senior engineers get to Staff by already running that alignment work before the title exists.",
+     "situations": [
+      "promo-case",
+      "new-role",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D9-01-012",
+      "D9-01-018"
+     ],
+     "tier": "standard",
+     "title": "Stretch on top of your current level, not instead of it",
+     "claim": "Take initiative and next-level scope only on top of your committed work: keep meeting your current level's expectations and don't give extras or stretch work 100% of your capacity, and make the extra help visible.",
+     "mechanism": "Many companies rate you against your current level but promote on next-level work, so neglecting at-level duties (code, operations, meetings, roadmap items) produces a middling rating that sets the promotion back and suggests you can't handle more scope; initiatives don't compensate for missed core work. Initiative still builds reputation and gets credited as proactive, but help credited to others can leave you looking unfocused.",
+     "how": "Finish committed work first; cut at-level work to its minimum threshold rather than dropping it, deciding in advance where you'll do only the minimum; then pick up extras and make glue work and help visible.",
+     "limits": "Seniors who switch to only principal-style non-coding work get low-to-average ratings and aren't considered for promotion; too much time helping can make you look unfocused.",
+     "staff_eng": "Keep shipping your share of code reviews, on-call and roadmap items while you lead the cross-org design effort and mentor other teams; log the extra work so it reads as Staff impact, not distraction.",
+     "situations": [
+      "promo-case",
+      "calibration"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-03-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-048",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-04-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-02-049",
+      "D12-03-077"
+     ],
+     "tier": "niche",
+     "title": "Accept some visible risk; timidity has costs too",
+     "claim": "Take some visible, non-career-ending risks, recognising that your fear of acting boldly is usually exaggerated and that always playing safe carries its own costs.",
+     "mechanism": "Some risk-takers succeed through skill or luck and claim it as skill, moving up faster, so the always-safe path gets eclipsed. Fear overweights risk; boldness draws attention and presence, while timidity lowers your value and starts a self-fulfilling cycle of doubt, and problems from audacity can usually be fixed.",
+     "how": "When hesitating, weigh the cost of staying invisible against the feared downside; take bets that aren't career-ending, with a fallback plan.",
+     "limits": "Some risk-takers fail and are judged poorly; truly career-ending risks exist.",
+     "staff_eng": "Propose the ambitious re-architecture or cross-org initiative with a fallback plan rather than only safe increments.",
+     "situations": [
+      "promo-case",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    }
+   ]
+  },
+  {
+   "title": "Choose work that gets noticed and be known for something",
+   "summary": "Pick hard, valued, preventive work over firefighting and low-value chores, and build a distinct reputation for a specific area.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-064",
+      "D9-02-030"
+     ],
+     "tier": "standard",
+     "title": "Escape the hero-firefighter trap",
+     "claim": "Position yourself as the person who prevents fires and levels others up, not the always-available hero or approver everything routes through; turn each fix into prevention.",
+     "mechanism": "Companies promote people who stop problems. The person who always saves the day becomes the fixer: a dependency and single point of failure, too valuable in the trenches to promote, never in planning, with no time for leverage work. Fires earn quick kudos but leave no narrative beyond 'I fought fires', and competence in your current role doesn't signal readiness for more. A boss who profits from your work may hoard you, and the approve-everything senior becomes the team's bottleneck.",
+     "how": "Triage requests and say no to many; document and teach each fix; delegate by skill and workload; propose systemic or process fixes; amplify others so decisions don't need you; protect time for long-term projects; watch for a boss keeping you hidden.",
+     "limits": null,
+     "staff_eng": "After the third escalation to you for the same system, write the runbook, train two engineers and propose the architectural fix, then point to the drop in your pages as Staff evidence.",
+     "situations": [
+      "incident-postmortem",
+      "saying-no",
+      "promo-case"
+     ],
+     "terms": [
+      "fixer vs preventer"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D9-01-041",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-007",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-042",
+      "D9-02-058"
+     ],
+     "tier": "standard",
+     "title": "Volunteer for cross-team coordinating roles and groups",
+     "claim": "Volunteer for small coordinating tasks, working groups and standards committees that span teams and put you in front of senior leaders, even if you feel underqualified.",
+     "mechanism": "Mundane cross-org tasks (formalising onboarding or staffing) and cross-team groups create information and relationships, expose you to many engineers and give broad-impact work and concrete evidence of influence; visible stretch assignments are scarce, and peers who decline because they're busy hand away the visibility.",
+     "how": "Say yes quickly to organising something for a VP, running a cross-team process or joining a working group; couple it with hard, effective work.",
+     "limits": "Alone it isn't enough. The speaker admits never saying no drove him to 8am-to-midnight weeks.",
+     "staff_eng": "Join the API standards group or offer to organise the eng-wide architecture review rotation; it puts you in touch with every senior lead and gives influence evidence for the packet.",
+     "situations": [
+      "networking",
+      "cross-team-alignment",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-034",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-02-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-068",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-069",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-061",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-041",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Reputation and reliability",
+   "summary": "Reputation precedes you and colours every act; it is built from kept commitments, small follow-through, how you speak, and how you handle failure.",
+   "items": [
+    {
+     "tid": "D9-01-023",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-029",
+      "D9-02-016",
+      "D9-01-055"
+     ],
+     "tier": "core",
+     "title": "Be reliable: commit only to what you'll deliver, then deliver",
+     "claim": "Commit only to what you can deliver, finish what you start, and make working with you effortless, consistently and wherever you are, even in a role that isn't critical; tell people when you over-deliver.",
+     "mechanism": "Reliability accumulates like social capital over many transactions and lets others delegate to you and plan around you; unreliable output can't be planned around however talented you are. Most lost trust traces to a missed delivery. When people know you keep your word, bluntness reads as reliable, not rude. Your reputation travels with you across roles, so coasting damages what you keep, and over-delivery nobody hears about earns no credit. What counts as great work differs by environment (speed vs quality).",
+     "how": "Under-commit, meet commitments and follow up; keep your word even when no one is watching; reduce friction for the people you work with; learn what 'great' means here and aim for top-percentile execution rather than ticking boxes; don't coast because you feel replaceable; inform people of work beyond expectations.",
+     "limits": "Announcing over-delivery can tip into boasting. Flakiness often has a deeper cause worth finding.",
+     "staff_eng": "If you say the RFC will be ready Thursday, have it ready, even on a maintenance rotation you didn't want; a record of on-time commitments is what lets you push back hard in reviews and get handed the ambiguous problems.",
+     "situations": [
+      "new-role",
+      "cross-team-alignment",
+      "deadline-pressure",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D9-01-065",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-052",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-066",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-060",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Self-promotion without bragging",
+   "summary": "Share wins and credit others generously, calibrate the volume to the culture, and let others vouch for you.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-033",
+      "D1-02-009"
+     ],
+     "tier": "core",
+     "title": "Share credit publicly, by name, and show it to their managers",
+     "claim": "Treat credit as non-zero-sum: give it generously and publicly, by name, to the people who did the work, helped or whose buy-in you need, including leaders, and make their contributions visible to those who evaluate them, even when you are the one presenting.",
+     "mechanism": "Many roles are necessary to a result, and zero-sum glory breeds resentment. Naming the real owner builds trust and loyalty and keeps you from looking like a credit-taker; credit gives people a stake in defending an idea; public praise multiplies their sense of importance and signals you as someone talented people want to work with. Managers may undervalue people's out-of-team work unless someone with standing surfaces it, and showing it to their teams and managers builds goodwill toward you.",
+     "how": "In wrap-ups, chats and presentations thank sponsors, then key contributors, then the core team, yourself last; have the group add names so no one is missed; in launch emails put named people in To and CC their teams and managers; tell teammates' managers about their unnoticed work; acknowledge PMs and managers who helped.",
+     "limits": "Omitting someone hurts.",
+     "staff_eng": "When your cross-team project ships or you present it to execs, name the partner-team engineer who solved the hardest part and CC or tell their manager.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "credit-stolen",
+      "promo-case",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "D9-01-033 member P00061 (48 Laws) instead says to secure credit for your own work and keep valuable ideas quiet until you can protect them."
+    },
+    {
+     "tid": "D9-01-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-068",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-07-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-087",
+      "D9-01-079"
+     ],
+     "tier": "niche",
+     "title": "Don't put your effort and strain on display (and recognise the tactic)",
+     "claim": "Present finished results without showcasing the long hours, struggle or clever shortcuts behind them; recognise when others use this kind of mystery to inflate their standing.",
+     "mechanism": "Visible toil reads as showing off or as barely being up to the task, while apparent ease reads as skill. Explaining effort makes achievements seem ordinary and reproducible; when explanation is withheld, others fill the gap with their own, often inflated, interpretations.",
+     "how": "Lead with the result and impact rather than struggle narratives; recognise when others use mystery to inflate their standing.",
+     "limits": "Some audiences enjoy seeing how things are done; then a deliberate partial disclosure works better. Hiding effort can hide real overload from your manager.",
+     "staff_eng": "In an exec update or promo packet, state the outcome and impact of the migration, not how many weekends it cost; but don't let this hide genuine overload from your manager.",
+     "situations": [
+      "exec-update",
+      "presenting",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": "Conflicts with D9-01-043 (pair wins with the struggle behind them) and D9-01-007 (tell your chain why the work was hard), and with the many entries urging you to speak for your work."
+    }
+   ]
+  },
+  {
+   "title": "Presence in meetings and speaking",
+   "summary": "Speak to groups, contribute in every meeting, ask prepared questions, speak beyond your specialty, and avoid support-role signals.",
+   "items": [
+    {
+     "tid": "D9-01-001",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-02-009",
+      "D12-08-027"
+     ],
+     "tier": "standard",
+     "title": "Contribute visibly in every meeting",
+     "claim": "Set a minimum per meeting (at least one question and one contribution) and say yes to graduated asks to present, because decision-makers only consider people they notice.",
+     "mechanism": "Research on willingness to communicate shows people who talk somewhat more are quickly seen as more credible and as opinion leaders. Primacy and recency mean contributions at a meeting's start and end are remembered best. A concrete per-meeting target turns a vague intention to 'speak up more' into a practised habit, and visible competence gets read as confidence and leads to presenting asks.",
+     "how": "Before each meeting commit to one question and one contribution and check afterwards; speak once near the start and once near the end; say yes to requests to explain your topic even if you don't feel fully ready.",
+     "limits": "Acting more charismatic doesn't guarantee people respond to you that way.",
+     "staff_eng": "In architecture reviews and cross-team syncs, offer an early framing comment or sharp question and a closing summary rather than staying silent until asked.",
+     "situations": [
+      "meeting-facilitation",
+      "design-review",
+      "presenting",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "willingness to communicate",
+      "primacy-recency"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-085",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-052",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  }
+ ],
+ "cross_domain": [
+  {
+   "tids": [
+    "D9-01-033",
+    "D9-01-079"
+   ],
+   "note": "Generous public credit and explicit reporting of effort (D9) versus Greene-style withholding of credit/effort and protecting ideas; check D1 power entries drawn from 48 Laws for the same tension."
+  },
+  {
+   "tids": [
+    "D9-01-007",
+    "D9-01-052"
+   ],
+   "note": "Showing up reliably and reporting upward versus D12/D8 advice to protect time and leave meetings where you aren't needed (P12939); reconcile with self-management boundaries."
+  },
+  {
+   "tids": [
+    "D10-02-027",
+    "D9-01-041",
+    "D9-02-007"
+   ],
+   "note": "Taking hard/unglamorous or glue work versus avoiding low-value chores; overlaps D8 glue-work and D12 saying-no entries."
+  },
+  {
+   "tids": [
+    "D9-01-016",
+    "D11-02-072"
+   ],
+   "note": "Checking for a slot and moving if none overlaps D11 stay-versus-move entries; keep one canonical home."
+  },
+  {
+   "tids": [
+    "D9-01-001",
+    "D9-02-009"
+   ],
+   "note": "Visibility-through-speaking entries overlap D6 delivery/presence entries on speaking up in meetings."
+  },
+  {
+   "tids": [
+    "D9-02-021",
+    "D9-01-013"
+   ],
+   "note": "Conservative promotion norm versus D10 manager advice to promote ready people early (P04729); reconcile with D10 leading-people entries."
+  }
+ ],
+ "notes": "15 sections (above the typical 5-12) because the domain is large; cross_domain tids are D9 entries only, the other-domain counterparts were not in this input."
+}

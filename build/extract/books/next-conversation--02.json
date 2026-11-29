@@ -1,0 +1,767 @@
+{
+  "unit": "next-conversation--02",
+  "source": {"type": "book", "title": "The Next Conversation", "author": "Jefferson Fisher", "year": 2025},
+  "principles": [
+    {
+      "claim": "Treat another person's raised voice or anger as a signal that they feel threatened, and look for the trigger rather than answering the attack.",
+      "mechanism": "Escalation comes from a perceived physical or psychological threat; removing the threat cools the argument, whereas countering the surface attack adds fuel.",
+      "how": "When someone heats up, ask yourself what threat they perceive (status, competence, safety) and address that first. Use your knowledge of your own triggers to recognize theirs.",
+      "backfires_when": null,
+      "term": "ignition phase / cooling phase",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": [],
+      "situations": ["conflict-with-peer", "pushback-from-senior"],
+      "quote": "You’ll begin to hear someone’s raised voice not as an attack but as a plea to remove the threat.",
+      "where": "Chapter Summary (Chapter 4)"
+    },
+    {
+      "claim": "In the tense moment just before a conflict starts, spend your attention preparing yourself rather than planning your opening line against the other person.",
+      "mechanism": "Most people use the pre-conflict lull to load arguments, so they miss the chance to regulate themselves before fight-or-flight momentum builds; self-control in that moment gives you the high ground.",
+      "how": "Learn to notice the shift (a pause that lingers, a changed tone, an odd word choice). In that second, take a controlled breath, scan your body and recall your cue phrase instead of rehearsing a rebuttal.",
+      "backfires_when": null,
+      "term": "Control the Moment",
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": ["D3"],
+      "situations": ["conflict-with-peer", "pushback-from-senior"],
+      "quote": "You’ll never have a better chance for control than when it’s quiet, right before the storm hits. So don’t waste that chance preparing for them—spend it preparing for you.",
+      "where": "Chapter 5: Control the Moment"
+    },
+    {
+      "claim": "Make a controlled breath the first 'word' of every response in a tense exchange.",
+      "mechanism": "Under stress breathing either speeds up or locks up, both of which degrade thinking and speech; a slow nasal inhale with a long exhale (physiological sigh, rhythmic breathing) lowers arousal and stops ignition momentum in the first two seconds.",
+      "how": "Conversational breath: inhale through the nose for 2 seconds, add a quick 1-second second inhale, exhale through the nose for about 6 seconds (exhale twice as long as inhale); repeat at least twice. Do it while the other person is talking or just before you answer; done right it looks like normal breathing.",
+      "backfires_when": null,
+      "term": "Your first word is your breath / conversational breath",
+      "evidence": "research",
+      "domain": "D12",
+      "domains2": ["D6", "D3"],
+      "situations": ["pushback-from-senior", "interview", "being-blamed"],
+      "quote": "Whenever you’re about to begin a sentence, let your *breath* be the first *word* that you say.",
+      "where": "Your First Word Is Your Breath"
+    },
+    {
+      "claim": "Do a two-second body scan during a hard conversation to find and release hidden tension and name the emotion you are feeling.",
+      "mechanism": "Stress hides in the body (clenched jaw, raised shoulders, shallow breath) without your awareness; locating it and labeling the feeling restores clear thinking and keeps emotional control in your hands.",
+      "how": "Take a conversational breath into the belly; at the top of the inhale close your eyes for 1-2 seconds like a long blink; on the exhale feel for tightness and send the exhale there to release it; label the emotion in your head with one word.",
+      "backfires_when": null,
+      "term": "quick scan",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": ["D6"],
+      "situations": ["presenting", "pushback-from-senior"],
+      "quote": "As you exhale, feel for the places in your body where your stress is hiding. Where do you feel discomfort or tightness?",
+      "where": "How to do a quick scan"
+    },
+    {
+      "claim": "Name your emotional state out loud with 'I can tell...' and pair it with what you need.",
+      "mechanism": "Voicing the feeling prevents bottling it up toward an outburst, removes the mystery for the other person, and makes your needs explicit, turning insecurity into a display of control.",
+      "how": "Translate the label from your scan into a sentence: 'I can tell I'm getting frustrated. I need a time-out.' or 'I can tell I'm overwhelmed at the moment. Can we take this step-by-step?'",
+      "backfires_when": null,
+      "term": "I can tell",
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": ["D3"],
+      "situations": ["conflict-with-peer", "deadline-pressure", "decision-request"],
+      "quote": "The phrase “I can tell” is the key to translating your labeled emotion in step four into a verbal communication.",
+      "where": "How to do a quick scan"
+    },
+    {
+      "claim": "Prepare a short, verb-led, personal cue phrase tied to your goal for the conversation and keep it in front of you.",
+      "mechanism": "The words you use shape your mindset; a concrete, action-oriented cue recalls the behavior you want in the moment far better than an abstract affirmation.",
+      "how": "Tie it to the conversation's goal ('Seek to understand', 'Voice it'), start with a verb ('Stand firm', 'Find the heart of it'), keep it short and personally meaningful. Write it at the top of your notepad before the meeting.",
+      "backfires_when": null,
+      "term": "small talk",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": ["presenting", "interview", "pushback-from-senior"],
+      "quote": "But whereas a positive affirmation typically includes an abstract statement of identity or self-empowerment like “I am loved” or “I am enough,” a small talk is more concrete and tied to context, such as: “Start with my breath.”",
+      "where": "Your First Conversation Is a Small Talk"
+    },
+    {
+      "claim": "When questioned under pressure, refuse to match a rushed tempo; let the other person finish and take your moment before each answer.",
+      "mechanism": "Stress makes you talk faster, so you react emotionally, miss information and become easy to steer; slowing down signals composure and disrupts a questioner trying to rush you.",
+      "how": "Wait for the full question, pause, then answer as calmly as if asked about weekend plans. If you notice yourself rushing, take a short break and reset with something mundane.",
+      "backfires_when": null,
+      "term": "Control the Pace",
+      "evidence": "first-hand",
+      "domain": "D6",
+      "domains2": ["D12"],
+      "situations": ["pushback-from-senior", "interview", "incident-postmortem"],
+      "quote": "More often than not, the person who controls the pace of the conversation is the person most in control of themselves.",
+      "where": "The Gift of a Pause"
+    },
+    {
+      "claim": "Insert a short pause of one to four seconds before answering questions to sound firmer and more credible.",
+      "mechanism": "An immediate reply sounds thoughtless or flippant; a brief pause signals the answer was weighed, adding force and making the speaker seem deliberate and confident.",
+      "how": "After a question, pause 1-4 seconds (the length of a conversational breath inhale) before replying; also use short pauses before key words for emphasis.",
+      "backfires_when": "A pause longer than about ten seconds stops being a pause and becomes a time-out.",
+      "term": "short pauses are reading glasses",
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": ["D5"],
+      "situations": ["interview", "exec-update", "saying-no"],
+      "quote": "The person who pauses before responding—whether it’s in the classroom, boardroom, or living room—will almost always come across as more controlled and confident.",
+      "where": "Short pauses are reading glasses"
+    },
+    {
+      "claim": "Use the pause before speaking to decide whether something needs saying at all, now, and by you.",
+      "mechanism": "Silence gives time to choose rather than react, to read the other person's reactions, and to check alignment with your goals; words chosen after deliberate silence carry more weight.",
+      "how": "In the pause, ask: Does this need to be said? Now? By me? Will it help or hurt? Am I adding value or just hearing myself? Is there more I need to understand first? Observe their expressions and body language before you continue.",
+      "backfires_when": null,
+      "term": "time to reflect / time to reconsider",
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": ["D3"],
+      "situations": ["meeting-facilitation", "conflict-with-peer"],
+      "quote": "Is what I want to say something that needs to be said? Does it need to be said now? And am I the one to say it?",
+      "where": "The Gift of a Pause"
+    },
+    {
+      "claim": "Use silence to break the rapid back-and-forth that escalates arguments.",
+      "mechanism": "Space between stimulus and response lowers emotional intensity for both sides and prevents 'flooding'; it also lets you decide when the exchange ends rather than letting it end on their terms.",
+      "how": "When an exchange heats up, stop replying immediately; let a pause sit, recalibrate your tone, and resume only when clearheaded.",
+      "backfires_when": null,
+      "term": "time to regulate",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": ["D12"],
+      "situations": ["conflict-with-peer", "team-crisis"],
+      "quote": "Pauses keep arguments more fractured because they prevent the back-and-forth rhythm that quickly ramps up tension.",
+      "where": "The Gift of a Pause"
+    },
+    {
+      "claim": "Answer a rude, insulting or belittling remark with a long pause of five to ten seconds instead of a comeback, and do not fight for the last word.",
+      "mechanism": "The silence lets their words echo back so they often retract or apologize; silence can never be misquoted; and topping a cutting remark requires cutting deeper, which leaves you the one expected to apologize.",
+      "how": "Hold silence 5-10 seconds while their comment hangs in the air; resist the urge to have the last say, leaving their words exposed.",
+      "backfires_when": "Beyond about ten seconds the silence becomes a time-out rather than a pause.",
+      "term": "long pauses are mirrors",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": ["D6"],
+      "situations": ["toxic-boss", "conflict-with-peer", "being-blamed"],
+      "quote": "When someone is rude to you, insults you, or belittles you, a long pause is your greatest weapon.",
+      "where": "Long pauses are mirrors"
+    },
+    {
+      "claim": "When you suspect someone is being untruthful or overstating (especially with absolutes like 'never'), let a long silence do the work.",
+      "mechanism": "Honest people tolerate silence; dishonest people feel they must fill it and often walk back or unravel their own story.",
+      "how": "After a doubtful claim, stay silent about 8-10 seconds; if they back off, calmly repeat the original question.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [],
+      "situations": ["incident-postmortem", "being-blamed"],
+      "quote": "Honest people don’t mind the discomfort of a pause. It’s in the silence that honest people know their truth has no need to hide.",
+      "where": "Long pauses are mirrors"
+    },
+    {
+      "claim": "Build confidence by repeatedly acting assertively rather than waiting to feel confident first.",
+      "mechanism": "Confidence is a feeling that cannot be summoned on command; assertive behavior creates experiences that produce the feeling, and the feeling then makes assertion easier in a feedback loop.",
+      "how": "Pick one assertiveness lesson you struggle with and apply it in your next conversation, email or text; add another once it feels natural.",
+      "backfires_when": null,
+      "term": "Confidence is as assertive does",
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": ["D6"],
+      "situations": [],
+      "quote": "The question isn’t “How do I feel confident?” The question is “What can I do to create experiences that build my confidence?”",
+      "where": "Confidence Is a Feeling"
+    },
+    {
+      "claim": "Strip hedges, softening adverbs and clutter phrases from what you say and write.",
+      "mechanism": "Words like 'just', 'sort of', 'I guess', 'actually' and openers like 'No offense, but' or 'To be honest' signal hesitation or disingenuousness and dilute your point.",
+      "how": "Delete 'just/so/very/actually/basically/essentially/literally' and phrases like 'What I'm saying is', 'It's just that', 'I mean'; say only what comes after them ('I'll ask the team' not 'I'm sort of wondering if I should maybe ask the team').",
+      "backfires_when": "In casual conversation these words are fine; trim them when you need to be assertive.",
+      "term": "Every word matters / Cut the excess",
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": ["D6"],
+      "situations": ["written-proposal", "exec-update"],
+      "quote": "The first sentence, with *just*, sounds almost hesitant, as if you don’t mean to bother them (even though you do).",
+      "where": "Lesson 1: Every word matters"
+    },
+    {
+      "claim": "Announce your next action out loud in the present tense, then follow through every time.",
+      "mechanism": "Calling your shot and delivering builds self-trust and a reputation that you mean what you say; empty threats teach others you are all bark and no bite.",
+      "how": "Say 'I'm attaching the contract', 'I'm setting a reminder', 'I'm going to end the call' and then do it. Never threaten an action you won't take.",
+      "backfires_when": "Announcing an action and not doing it (e.g. threatening to leave and staying) destroys your credibility.",
+      "term": "Prove it to yourself",
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": ["D3", "D12"],
+      "situations": ["saying-no", "conflict-with-peer"],
+      "quote": "By telling people what you’re going to do and then doing it, you’re proving that you’re the kind of person who, when you say something, you mean it.",
+      "where": "Lesson 2: Prove it to yourself"
+    },
+    {
+      "claim": "State your needs directly, starting sentences with 'I need', as if you were your own advocate.",
+      "mechanism": "People speak forcefully on behalf of a client but hedge for themselves; adopting the advocate's stance and owning needs explicitly makes requests clear and respected.",
+      "how": "Imagine arguing for yourself as a lawyer ('My client won't accept that'), then swap in 'I': 'I won't accept that', 'I need assurance this won't happen again', 'I need a moment'.",
+      "backfires_when": null,
+      "term": "Express your needs unapologetically",
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": ["D4", "D7"],
+      "situations": ["saying-no", "scope-negotiation", "1on1-manager"],
+      "quote": "To be more assertive, set your default to stating your needs. Begin sentences with “I need.”",
+      "where": "Lesson 3: Express your needs unapologetically"
+    },
+    {
+      "claim": "Replace reflexive apologies with gratitude, and save real apologies for actual mistakes.",
+      "mechanism": "Habitual 'sorry' frames you as a nuisance, erodes self-worth and others' perception of you; thanks keeps politeness without the self-diminishment.",
+      "how": "'Sorry I'm late' becomes 'Thank you for your patience'; 'Sorry to bother you' becomes 'I appreciate your help'; 'Sorry for all the questions' becomes 'Thank you for clarifying that for me'.",
+      "backfires_when": "Real apologies (owning a mistake, asking forgiveness, sympathizing with pain) should still be made.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": ["D12"],
+      "situations": [],
+      "quote": "Instead of over-apologizing, use words of gratitude, or nothing at all.",
+      "where": "Lesson 3: Express your needs unapologetically"
+    },
+    {
+      "claim": "Speak up selectively in meetings; contribute when your input is needed rather than commenting on everything.",
+      "mechanism": "Constant chiming-in reads as insecurity and erodes credibility, while someone who speaks rarely and pertinently commands attention when they do.",
+      "how": "Before weighing in, check whether your point is needed and relevant; avoid poking holes without offering solutions, name-dropping, one-upping or insisting on the last word.",
+      "backfires_when": "This is not advice to stay silent when you should express concern or support the team.",
+      "term": "Speak when it matters",
+      "evidence": "first-hand",
+      "domain": "D6",
+      "domains2": ["D9", "D8"],
+      "situations": ["meeting-facilitation", "design-review"],
+      "quote": "One of the biggest separators between those who show confidence and those who don’t is how often they feel the need to say something.",
+      "where": "Lesson 4: Speak when it matters"
+    },
+    {
+      "claim": "Say less and do not overexplain.",
+      "mechanism": "Attention works like supply and demand: fewer words carry more value each; overexplaining comes from fear of not being believed and ironically makes you sound less believable.",
+      "how": "State the point once in the fewest words; resist adding justifications.",
+      "backfires_when": null,
+      "term": "Say less",
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": ["D6"],
+      "situations": ["exec-update", "saying-no"],
+      "quote": "The more words it takes to tell the truth, the more it sounds like a lie.",
+      "where": "Lesson 5: Say less"
+    },
+    {
+      "claim": "Replace filler words with silence in professional settings.",
+      "mechanism": "Fillers ('um', 'like', 'you know', 'right?', 'so, yeah') signal lack of preparation and confidence, whereas silent gaps sound intentional to listeners.",
+      "how": "Slow down and put intention into the next word so a filler can't take its place; tolerate the brief silence even if it feels awkward to you.",
+      "backfires_when": "Fillers are harmless in informal talk with friends and family.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": [],
+      "situations": ["presenting", "interview", "exec-update"],
+      "quote": "Instead, simply replace your fillers with *silence*.",
+      "where": "Lesson 6: Remove filler words"
+    },
+    {
+      "claim": "Drop self-deprecating preambles and the 'Does that make sense?' tag.",
+      "mechanism": "Underselling primes listeners to expect a bother or a dumb point, obliges them to reassure you before you get to substance, and 'Does that make sense?' either sounds unsure or implies they couldn't follow.",
+      "how": "Cut 'I hate to bother you', 'This might sound stupid', 'I'm probably missing something'. Use 'I'd like to build upon what you said' or 'I have some insight that might add value here'; replace 'Does that make sense?' with 'What are your thoughts?' or 'How does that sound?'",
+      "backfires_when": null,
+      "term": "Never undersell",
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": ["D5"],
+      "situations": ["meeting-facilitation", "design-review", "presenting"],
+      "quote": "That is, when you say, “I hate to bother you,” what the other person hears is: “What I’m about to tell you *will* bother you.”",
+      "where": "Lesson 7: Never undersell"
+    },
+    {
+      "claim": "When asked something you don't know, anchor your answer in relevant experience or admit it and commit to find out.",
+      "mechanism": "Falling back on experience gives a solid footing instead of a blank stare, and honest admission plus follow-up builds trust.",
+      "how": "Use 'I haven't come across this before', 'In my experience...', 'From what I've seen...', or 'I don't know' followed by a commitment to find out.",
+      "backfires_when": null,
+      "term": "When in doubt, fall back on experience",
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": ["D6"],
+      "situations": ["exec-update", "interview", "design-review"],
+      "quote": "Relying on your past gives you a more solid foundation for responding, even when you don’t know the immediate answer.",
+      "where": "Lesson 9: When in doubt, fall back on experience"
+    },
+    {
+      "claim": "Open answers with 'I'm confident' instead of 'I think', 'I believe' or 'I guess'.",
+      "mechanism": "Listeners associate the word 'confident' with the speaker and trust it more than tentative framings.",
+      "how": "'I'm confident my skills will be an asset to your company' instead of 'I think my skills...'.",
+      "backfires_when": null,
+      "term": "Say 'I'm confident'",
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": ["D11"],
+      "situations": ["interview", "exec-update"],
+      "quote": "Before you give your answer, begin with the phrase “I’m confident.”",
+      "where": "Lesson 10: Say “I’m confident”"
+    },
+    {
+      "claim": "Deliver statements with a steady, even tone, a neutral or downward ending, and a measured pace.",
+      "mechanism": "Uptalk makes declarations sound like requests for approval; a balanced tone conveys respect for self and other, distinguishing assertiveness from aggression; rushed speech reads as nervous, overly slow as uncertain.",
+      "how": "End sentences flat or falling, as when asking someone to pass the salt; speak clearly at a measured pace giving each word its due.",
+      "backfires_when": null,
+      "term": "Mind your tone",
+      "evidence": "assertion",
+      "domain": "D6",
+      "domains2": [],
+      "situations": ["presenting", "comp-negotiation", "promo-case"],
+      "quote": "To sound more confident, end your sentences with a downward or neutral inflection.",
+      "where": "Mind Your Tone"
+    },
+    {
+      "claim": "If sustained eye contact is hard, make eye contact on the last few words of each sentence.",
+      "mechanism": "Moderate eye contact signals engagement and conviction; constant staring reads as intense or confrontational, while ending on eye contact delivers the signal without strain.",
+      "how": "Look away while forming the sentence, then catch the listener's eye as you finish it.",
+      "backfires_when": "Too much eye contact can be perceived as confrontational or creepy.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D6",
+      "domains2": [],
+      "situations": ["presenting", "meeting-facilitation"],
+      "quote": "wait to make eye contact until the last few words of your sentence; end with eye contact.",
+      "where": "Mind Your Tone"
+    },
+    {
+      "claim": "When kindness and patience stop working with a difficult person, neither walk on eggshells nor retaliate; respond assertively with clear, respectful boundaries.",
+      "mechanism": "Appeasing sacrifices your authenticity and matching their hostility escalates; an assertive response leaves no room for misinterpretation while keeping respect intact.",
+      "how": "Keep playing nice but not soft: you don't need to push back, you just can't be pushed over. State plainly what is unacceptable to you.",
+      "backfires_when": null,
+      "term": "When push comes to shove",
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": ["D12"],
+      "situations": ["toxic-boss", "conflict-with-peer"],
+      "quote": "There’s a third option. It involves using your new assertive voice to create responses that leave no room for misinterpretation, responses that have all the boldness of aggression with none of the disrespect.",
+      "where": "When Push Comes to Shove"
+    },
+    {
+      "claim": "Decide consciously whether a person or issue is worth standing up for before engaging.",
+      "mechanism": "Not every provocation deserves your energy or peace of mind; choosing your battles preserves both credibility and composure.",
+      "how": "Before confronting, ask whether this person means something to you and whether the issue matters enough to spend effort on.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": ["D1"],
+      "situations": ["conflict-with-peer"],
+      "quote": "The first thing to know about standing up for yourself is when to do it, because not everyone is worth getting out of your chair for.",
+      "where": "When Push Comes to Shove"
+    },
+    {
+      "claim": "Treat insults as bids for a reaction and deny them that reaction: long pause, slowly repeat their words back, and keep breathing.",
+      "mechanism": "Put-downs are often driven by the attacker's insecurity and the reward of your visible upset; firing back keeps the cycle going, while silence and calm echoing turns the spotlight back on them.",
+      "how": "1) Give a long pause. 2) If more is needed, repeat what they said very slowly. 3) Keep exhaling to stay loose and avoid a delayed outburst; set a boundary if needed.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": ["D12"],
+      "situations": ["toxic-boss", "conflict-with-peer"],
+      "quote": "The key is to see these types of comments for what they truly are: an attempt to elicit a response.",
+      "where": "When they insult or offend you"
+    },
+    {
+      "claim": "When someone condescends or patronizes you, ask them to repeat it, then ask what outcome they intended, then stay silent.",
+      "mechanism": "Requesting a repeat removes the payoff and swings the spotlight back to them; naming the reaction they were fishing for exposes it, and silence leaves their behavior hanging.",
+      "how": "'I need you to repeat that.' Then a question of outcome: 'Was that supposed to make me feel small?' Then let silence be your reply, whatever excuse they offer.",
+      "backfires_when": null,
+      "term": "question of outcome",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": [],
+      "situations": ["toxic-boss", "pushback-from-senior", "conflict-with-peer"],
+      "quote": "When you ask the other person to repeat what they just said, you take all the fun—a.k.a. dopamine—out of it.",
+      "where": "When they belittle, patronize, or condescend to you"
+    },
+    {
+      "claim": "When someone is rude or dismissive, pause briefly, ask about their intent, and wait for them to clarify.",
+      "mechanism": "Most curt remarks are not meant as they sound; asking about intent lets them correct course and saves you from taking it personally, while ill-intended remarks are exposed.",
+      "how": "Short pause, then 'Did you mean for that to sound rude?' or 'Was that meant to be helpful, or hurtful?' Wait. If they clarify, move on; if ill-willed, give silence and move on. Works in email and chat too.",
+      "backfires_when": null,
+      "term": "question of intent",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": [],
+      "situations": ["conflict-with-peer", "cross-team-alignment"],
+      "quote": "A quick email or text with “Did you mean for that to sound short?” can cure most poorly worded and shortsighted messages.",
+      "where": "When they’re rude or dismissive"
+    },
+    {
+      "claim": "Refuse non-apologies by naming what a real apology would need to contain.",
+      "mechanism": "Fake apologies shift focus to your feelings, make harm conditional, blame circumstances, play victim or dismiss it as a joke; a calm redirect puts accountability back on their behavior.",
+      "how": "Match the response to the type: no-empathy ('sorry you feel that way'), no-apology ('if'), excuse ('I've been stressed'), toxic ('I'm such a horrible person'), justification ('just kidding'). Repeat your line if they try again. When you are the one who erred, apologize or say you need time to calm down first rather than withholding.",
+      "backfires_when": "Not intended for people who play the victim to manipulate you into apologizing; those need other strategies.",
+      "term": "bad apologies",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": [],
+      "situations": ["conflict-with-peer", "receiving-criticism"],
+      "quote": "you can stand up for yourself and let it be known that you will no longer be accepting bad, useless apologies.",
+      "where": "Pushing Back Against Bad Apologies"
+    },
+    {
+      "claim": "Stop repeated interruptions in three steps: let the first one go and restart your exact sentence, then say their name, then correct the behavior with an I-statement.",
+      "mechanism": "Letting the first interruption pass keeps you looking mature and lets them vent; resuming verbatim signals you weren't done; a name gets attention without triggering defensiveness; an I-statement makes interrupting again an obvious violation few will risk.",
+      "how": "1) Let them finish, then resume exactly where you left off without addressing their comment. 2) If it happens again, say their name at normal volume, louder if needed. 3) Calmly say 'I cannot hear you when you interrupt me' or 'I will listen to you when I'm finished'.",
+      "backfires_when": "Cutting off the first interruption with 'Excuse me, I was still talking' or sarcasm makes you look insecure and emotional. Casual conversations with friends don't need this.",
+      "term": "The End of Interruptions",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": ["D6"],
+      "situations": ["being-interrupted", "meeting-facilitation", "design-review"],
+      "quote": "As soon as they’re finished with their thought, go back to exactly where you left off. Don’t address their comment.",
+      "where": "The End of Interruptions"
+    },
+    {
+      "claim": "Before getting pulled into a disagreement, ask whether you actually need to agree, and if so, whether you need to agree right now.",
+      "mechanism": "Most arguments are about low-stakes issues or hypotheticals; the question forces both sides to weigh priority and timing, often defusing it or allowing a decision to be postponed until more information exists.",
+      "how": "Ask 'Is this something we have to agree on?' If yes, ask 'Is this something we have to agree on right at this moment?' and propose trying it or deciding later.",
+      "backfires_when": null,
+      "term": "Is it worth it? filter",
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": ["D8"],
+      "situations": ["conflict-with-peer", "design-review", "cross-team-alignment"],
+      "quote": "Before it goes too far, apply a quick *Is it worth it?* filter. Ask, “Is this something we have to agree on?”",
+      "where": "Apply the Is it worth it? filter"
+    },
+    {
+      "claim": "Disagree by stating your vantage point rather than a verdict on theirs.",
+      "mechanism": "'I disagree' is heard as 'You're wrong' and triggers status/competence defenses ('respectfully' doesn't help); framing as a different view, approach or tendency keeps dialogue open and emphasizes a shared goal.",
+      "how": "Use 'I see things differently' (add nuance or context), 'I take another approach' (same goal, different method), or 'I tend to lean the opposite' (grounded in experience or values). If pushed, calmly repeat the phrase.",
+      "backfires_when": "Not meant for plainly false factual claims (like insisting the sky is green).",
+      "term": "Use your vantage point",
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": ["D3", "D8"],
+      "situations": ["design-review", "pushback-from-senior", "cross-team-alignment"],
+      "quote": "Instead, opt for phrases that signal viewpoints, not verdicts.",
+      "where": "Use your vantage point"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "The author represented Elizabeth at her personal injury deposition; the opposing attorney was known for rattling witnesses to damage their credibility.",
+      "roles": ["narrator: Elizabeth's trial attorney", "Elizabeth (Mrs. Carson): deponent", "opposing attorney: aggressive questioner"],
+      "what_happened": "In prep the author mimicked the aggressive attorney until she froze, then taught her 'your first word is your breath'. During the deposition she began to tremble and speed up, but when pressed 'Fair to say you weren't paying attention at all that day, were you?' she breathed, lowered her shoulders and calmly said 'No.' When jabbed 'Did you not like my question?' she smiled: 'Oh, no, I like your questions just fine... I appreciate you helping me clarify it. Again, the answer is no.' The attorney, deflated, asked a few softball questions and finished.",
+      "lesson": "You can't control hostile questions, but taking a breath before answering lets you control yourself and denies the questioner the reaction they want.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "A senior leader grills you in a review with leading, rapid-fire questions; breathe before each answer and respond calmly rather than defensively.",
+      "principle_refs": [2, 7],
+      "domain": "D12",
+      "situations": ["pushback-from-senior", "being-blamed"],
+      "where": "Your First Word Is Your Breath"
+    },
+    {
+      "situation": "As a young lawyer at his first trial, the author faced an intimidating opposing counsel with thirty-plus years of experience and found himself nervous and rushing.",
+      "roles": ["narrator: junior trial lawyer", "opposing counsel: veteran"],
+      "what_happened": "On day one he rushed his words and focused on his next question instead of listening to the witness. Driving home he talked through the day and landed on phrases: 'You be Jefferson.' 'Wait for the right pitch.' 'Let the facts tell the truth.' He wrote them atop his legal pad the next morning and felt less insecure and rushed; he still writes a small talk on his pad before every trial.",
+      "lesson": "A short, concrete cue phrase written where you'll see it recalls the mindset and behavior you want under pressure.",
+      "mistake": "Rushing and planning the next line instead of listening.",
+      "better_move": "Prepare and write down short verb-led cue phrases before the high-stakes session.",
+      "workplace_analog": null,
+      "principle_refs": [5, 1],
+      "domain": "D12",
+      "situations": ["presenting", "pushback-from-senior"],
+      "where": "Your First Conversation Is a Small Talk"
+    },
+    {
+      "situation": "During his deposition, the author's client Chuck kept answering before the opposing attorney finished her questions, despite being prepared not to.",
+      "roles": ["narrator: Chuck's attorney", "Chuck: client being deposed", "opposing attorney"],
+      "what_happened": "After Chuck interrupted twice, the author called a break, sat him down and casually asked about his weekend plans. Chuck paused, relaxed and answered slowly. The author said: 'Treat each question like she's asking you what you're going to do this weekend... Take your moment... You control the pace. Not her.' Back inside, Chuck never stepped on a question again and the attorney's rapid-fire rhythm was disrupted.",
+      "lesson": "A quick mundane reset breaks a rushed, anxious tempo, and taking a moment before each answer restores control of the pace.",
+      "mistake": "Answering before the question is finished, which makes you easier to steer.",
+      "better_move": "Let the full question land, pause, then answer at your own pace.",
+      "workplace_analog": "In a tense incident review, if you notice yourself blurting answers, take a short break, reset, then let each question finish and pause before replying.",
+      "principle_refs": [6, 7],
+      "domain": "D6",
+      "situations": ["pushback-from-senior", "incident-postmortem"],
+      "where": "Chapter 6: Control the Pace"
+    },
+    {
+      "situation": "In a deposition, a truck driver who had crashed into the author's client claimed he never texted while driving; the author held phone records showing otherwise, which the driver didn't know.",
+      "roles": ["narrator: plaintiff's attorney", "truck driver: witness"],
+      "what_happened": "'Were you texting while driving?' 'Nope. I never text when I'm driving.' The author held an eight-second silence; the driver squirmed and backtracked ('I guess sometimes I do... I honestly don't remember'). Another ten-second pause, then the question repeated: 'I might've been, yeah.' With a hand on an unrelated folder, the author said 'You were texting your coworker,' and the driver admitted it.",
+      "lesson": "Long pauses let people hear their own words; dishonest people rush to fill the silence and walk back absolutes.",
+      "mistake": "The witness used an absolute ('never') he couldn't defend.",
+      "better_move": "Hold silence after a doubtful claim, then calmly repeat the question.",
+      "workplace_analog": "In a postmortem, when someone flatly insists 'that never happens,' stay silent a few seconds and calmly re-ask instead of arguing.",
+      "principle_refs": [11, 10],
+      "domain": "D3",
+      "situations": ["incident-postmortem"],
+      "where": "Long pauses are mirrors"
+    },
+    {
+      "situation": "At an end-of-year partners' meeting at the author's former law firm (bonuses, raises, initiatives), one low-contributing partner kept derailing progress with 'but what if' objections.",
+      "roles": ["narrator: partner", "chronic objector: partner with fewest hours and billings", "senior partner: most valued, rarely spoke"],
+      "what_happened": "Each time the objector chimed in, colleagues groaned or rolled their eyes and the person lost credibility. The most valued senior partner hardly spoke, but when they did, everyone stopped and paid attention.",
+      "lesson": "Frequency of speaking signals confidence or insecurity; choosing the moment of input earns attention, while constant criticism without ownership of solutions burns credibility.",
+      "mistake": "Commenting on everything and poking holes without offering solutions.",
+      "better_move": "Speak selectively, when your voice is actually needed.",
+      "workplace_analog": null,
+      "principle_refs": [17],
+      "domain": "D6",
+      "situations": ["meeting-facilitation", "design-review"],
+      "where": "Lesson 4: Speak when it matters"
+    },
+    {
+      "situation": "Two sisters who inherited a business were negotiating a buyout; the author's client wanted to keep the business, while her sister met every reasonable offer with hostility and hurtful personal attacks.",
+      "roles": ["narrator: client's attorney", "client: sister buying out shares", "other sister: hostile counterpart"],
+      "what_happened": "The client asked how long to keep playing nice; the author said 'You always play nice. That doesn't mean you play soft. You don't need to push back. You just can't be pushed over.' At a final meeting the sister said 'I've never liked you. You're dead to me anyway.' After a long pause the client said 'I need you to repeat that.' The sister couldn't: 'I'm not repeating that.' The client replied 'Then I won't be repeating this. I'm getting off this roller coaster. If you want to get off with me, do it now. And I've always loved you.' The sister teared up and the case settled minutes later.",
+      "lesson": "Responding to a verbal grenade with a long pause and a request to repeat it, followed by a firm, calm boundary, can end a cycle of hostility without retaliation.",
+      "mistake": null,
+      "better_move": "Long pause, ask them to repeat it, then state a clear boundary and offer a way forward.",
+      "workplace_analog": "When a peer or manager makes a cutting personal remark in a tense negotiation, pause, ask them to repeat it, then calmly state what you will and won't continue with.",
+      "principle_refs": [10, 28, 25],
+      "domain": "D3",
+      "situations": ["toxic-boss", "conflict-with-peer"],
+      "where": "Chapter 8: Difficult People"
+    },
+    {
+      "situation": "Illustrative exchange: you raise a problem with a project timeline and coworker Alex keeps interrupting.",
+      "roles": ["you: raising a timeline concern", "Alex: coworker who interrupts"],
+      "what_happened": "Alex interrupts the first time; you say nothing, breathe, then restart exactly: 'The main issue with the current project timeline is that it doesn't account for the new budget approvals...' Alex cuts in again; you say 'Alex.' He pauses. 'I can't hear you when you interrupt me. Let me finish.' Alex nods and yields.",
+      "lesson": "Allow the first interruption, resume verbatim, then use their name and an I-statement; snapping 'I'm talking!' or sarcasm would cost you the power dynamic.",
+      "mistake": "Reacting to the first interruption with 'I'm talking!' or sarcastic lines.",
+      "better_move": "Let it pass once, restart your sentence, then name plus calm I-statement.",
+      "workplace_analog": null,
+      "principle_refs": [31],
+      "domain": "D3",
+      "situations": ["being-interrupted", "meeting-facilitation"],
+      "where": "The End of Interruptions"
+    },
+    {
+      "situation": "Illustrative exchange: a partner proposes switching laundry detergent and the disagreement drifts into 'you never go along unless it's your idea.'",
+      "roles": ["you", "partner"],
+      "what_happened": "You ask 'Is this something we have to agree on?' The partner concedes. In a variant where they say yes, you ask 'Is this something we have to agree on right at this moment?' and they suggest trying it first and deciding later.",
+      "lesson": "Questioning whether agreement is needed, and needed now, defuses low-stakes arguments and opens the option of postponing.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "In a debate over a minor tooling or style choice, ask whether the team must align on it, or whether you can trial it and decide later.",
+      "principle_refs": [32],
+      "domain": "D3",
+      "situations": ["conflict-with-peer", "design-review"],
+      "where": "Apply the Is it worth it? filter"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "you notice you're getting heated and need to step back",
+      "line": "I can tell I’m getting frustrated. I need a time-out.",
+      "avoid": false, "instead": null,
+      "why": "Names the emotion and the need transparently instead of letting it build to an outburst.",
+      "domain": "D12", "situations": ["conflict-with-peer"], "where": "How to do a quick scan"
+    },
+    {
+      "use_when": "a conversation is piling too much on you at once",
+      "line": "I can tell I’m overwhelmed at the moment. Can we take this step-by-step?",
+      "avoid": false, "instead": null,
+      "why": "Turns overwhelm into a concrete process request.",
+      "domain": "D12", "situations": ["deadline-pressure", "scope-negotiation"], "where": "How to do a quick scan"
+    },
+    {
+      "use_when": "you're being pressed for a decision before you're ready",
+      "line": "I can tell I’m a bit nervous about this decision. I need to go over the details again.",
+      "avoid": false, "instead": null,
+      "why": "Buys time honestly while stating what you need.",
+      "domain": "D12", "situations": ["decision-request"], "where": "How to do a quick scan"
+    },
+    {
+      "use_when": "the other side is being impossible in a disagreement",
+      "line": "I’m interested in a solution. If that’s not on the table, tell me now.",
+      "avoid": true, "instead": "Avoid saying 'You're impossible.'",
+      "why": "Holds your ground and puts the choice on them without attacking.",
+      "domain": "D3", "situations": ["conflict-with-peer", "scope-negotiation"], "where": "Make it short and personal"
+    },
+    {
+      "use_when": "a message to a colleague feels tentative",
+      "line": "I just wanted to touch base on the outline.",
+      "avoid": true, "instead": "I wanted to touch base on the outline.",
+      "why": "Removing 'just' turns caution into a direct statement of purpose.",
+      "domain": "D5", "situations": ["written-proposal"], "where": "Lesson 1: Every word matters"
+    },
+    {
+      "use_when": "you need clearer expectations from your manager",
+      "line": "I need more clarity on your expectations.",
+      "avoid": false, "instead": null,
+      "why": "Replaces 'I guess I'm just looking for a bit more clarity' with a direct need.",
+      "domain": "D7", "situations": ["1on1-manager"], "where": "Lesson 1: Every word matters"
+    },
+    {
+      "use_when": "sending a document by email",
+      "line": "Please see the attached.",
+      "avoid": true, "instead": "I’m attaching the contract.",
+      "why": "Active phrasing claims the action instead of a passive, empty formula.",
+      "domain": "D5", "situations": [], "where": "Lesson 2: Prove it to yourself"
+    },
+    {
+      "use_when": "a heated call or meeting needs to end",
+      "line": "I’m going to end the call",
+      "avoid": false, "instead": null,
+      "why": "Announcing then doing it is credible, unlike hanging up abruptly or threatening and not following through.",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "Lesson 2: Prove it to yourself"
+    },
+    {
+      "use_when": "something went wrong and you need a commitment it won't recur",
+      "line": "I need assurance this won’t happen again.",
+      "avoid": false, "instead": null,
+      "why": "States a need with the force you'd use advocating for a client.",
+      "domain": "D3", "situations": ["incident-postmortem", "1on1-manager"], "where": "Lesson 3: Express your needs unapologetically"
+    },
+    {
+      "use_when": "you're asking someone for their time or help",
+      "line": "So sorry to bother you.",
+      "avoid": true, "instead": "I appreciate your help.",
+      "why": "Gratitude keeps politeness without casting yourself as a nuisance.",
+      "domain": "D6", "situations": [], "where": "Lesson 3: Express your needs unapologetically"
+    },
+    {
+      "use_when": "you arrive late",
+      "line": "Sorry I’m late.",
+      "avoid": true, "instead": "Thank you for your patience.",
+      "why": "Thanks the others instead of reflexively diminishing yourself.",
+      "domain": "D6", "situations": [], "where": "Lesson 3: Express your needs unapologetically"
+    },
+    {
+      "use_when": "checking understanding after explaining something",
+      "line": "Does that make sense?",
+      "avoid": true, "instead": "What are your thoughts? / How does that sound?",
+      "why": "The original sounds unsure or implies the listener couldn't follow.",
+      "domain": "D5", "situations": ["presenting", "design-review"], "where": "Lesson 7: Never undersell"
+    },
+    {
+      "use_when": "about to contribute an idea in a meeting",
+      "line": "I know this might sound stupid.",
+      "avoid": true, "instead": "I have some insight that might add value here.",
+      "why": "Underselling primes the listener to discount you and forces reassurance before your point.",
+      "domain": "D6", "situations": ["meeting-facilitation", "design-review"], "where": "Lesson 7: Never undersell"
+    },
+    {
+      "use_when": "extending someone else's point in discussion",
+      "line": "I’d like to build upon what you said.",
+      "avoid": false, "instead": null,
+      "why": "Leans into your contribution and connects it collaboratively.",
+      "domain": "D2", "situations": ["meeting-facilitation", "design-review"], "where": "Lesson 7: Never undersell"
+    },
+    {
+      "use_when": "asked a question you don't know the answer to",
+      "line": "I haven’t come across this before.",
+      "avoid": false, "instead": null,
+      "why": "Honest and steady; follow with relevant experience ('In my experience...') or a commitment to find out.",
+      "domain": "D5", "situations": ["exec-update", "interview"], "where": "Lesson 9: When in doubt, fall back on experience"
+    },
+    {
+      "use_when": "stating your ability or a recommendation",
+      "line": "I’m confident I can help.",
+      "avoid": true, "instead": "Avoid 'I believe I can help' / 'I think...'",
+      "why": "Listeners associate the word 'confident' with you and trust it more than 'I think'.",
+      "domain": "D6", "situations": ["interview", "exec-update"], "where": "Lesson 10: Say “I’m confident”"
+    },
+    {
+      "use_when": "someone makes a belittling, insulting or condescending remark",
+      "line": "I need you to repeat that.",
+      "avoid": false, "instead": null,
+      "why": "Removes the payoff and swings the spotlight back to them; most won't repeat it.",
+      "domain": "D3", "situations": ["toxic-boss", "conflict-with-peer"], "where": "When they belittle, patronize, or condescend to you"
+    },
+    {
+      "use_when": "after a patronizing remark, whether or not they repeat it",
+      "line": "Was that supposed to make me feel small?",
+      "avoid": false, "instead": null,
+      "why": "A question of outcome names the reaction they were fishing for; then stay silent.",
+      "domain": "D3", "situations": ["toxic-boss", "pushback-from-senior"], "where": "When they belittle, patronize, or condescend to you"
+    },
+    {
+      "use_when": "someone is curt or dismissive in person or in a message",
+      "line": "Did you mean for that to sound rude?",
+      "avoid": false, "instead": null,
+      "why": "A question of intent usually prompts a clarification or apology and prevents taking it personally.",
+      "domain": "D3", "situations": ["conflict-with-peer", "cross-team-alignment"], "where": "When they’re rude or dismissive"
+    },
+    {
+      "use_when": "a remark's purpose is ambiguous and possibly hostile",
+      "line": "Was that meant to be helpful, or hurtful?",
+      "avoid": false, "instead": null,
+      "why": "Forces them to own their intent.",
+      "domain": "D3", "situations": ["conflict-with-peer", "receiving-criticism"], "where": "When they’re rude or dismissive"
+    },
+    {
+      "use_when": "someone says 'I'm sorry you feel that way'",
+      "line": "Don’t apologize for my feelings, apologize for what you did.",
+      "avoid": false, "instead": null,
+      "why": "Redirects accountability from your reaction to their behavior.",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "The no-empathy apology"
+    },
+    {
+      "use_when": "someone apologizes conditionally ('sorry if I upset you')",
+      "line": "I need you to change the *if* to *that*.",
+      "avoid": false, "instead": null,
+      "why": "Turns a hypothetical apology into acknowledgment of actual harm.",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "The no-apology apology"
+    },
+    {
+      "use_when": "an apology blames stress or circumstances",
+      "line": "You don’t need to apologize for your stress. I need you to apologize for your words.",
+      "avoid": false, "instead": null,
+      "why": "Strips the excuse and puts responsibility back on their words.",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "The excuse apology"
+    },
+    {
+      "use_when": "someone 'apologizes' by playing the victim ('I'm such a horrible person')",
+      "line": "I’m willing to accept an apology.",
+      "avoid": false, "instead": null,
+      "why": "Neutral line that refuses to make you the comforter; repeat it if needed.",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "The toxic apology"
+    },
+    {
+      "use_when": "someone excuses a hurtful remark with 'I was just kidding'",
+      "line": "Then find new material",
+      "avoid": false, "instead": null,
+      "why": "Makes clear humor doesn't justify harm (alternatives: 'Then be funnier', 'I wasn't').",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "The justification apology"
+    },
+    {
+      "use_when": "someone interrupts you a second time after you've said their name",
+      "line": "I cannot hear you when you interrupt me.",
+      "avoid": true, "instead": "Avoid 'I'm talking!' or sarcasm like 'Did the middle of my sentence interrupt the beginning of yours?'",
+      "why": "An I-statement corrects the behavior calmly and makes repeat interruption an obvious violation.",
+      "domain": "D3", "situations": ["being-interrupted", "meeting-facilitation"], "where": "Step 3: Correct the behavior"
+    },
+    {
+      "use_when": "being interrupted and wanting to stay collaborative",
+      "line": "I want to listen to you. I need to finish my thought before I do.",
+      "avoid": false, "instead": null,
+      "why": "Signals willingness to listen while holding your turn.",
+      "domain": "D3", "situations": ["being-interrupted"], "where": "Step 3: Correct the behavior"
+    },
+    {
+      "use_when": "a disagreement over something minor starts to spiral",
+      "line": "Is this something we have to agree on?",
+      "avoid": false, "instead": null,
+      "why": "Forces both sides to weigh whether agreement matters; follow with '...right at this moment?' if needed.",
+      "domain": "D3", "situations": ["conflict-with-peer", "design-review"], "where": "Apply the Is it worth it? filter"
+    },
+    {
+      "use_when": "you disagree with someone's view or proposal",
+      "line": "I see things differently.",
+      "avoid": true, "instead": "Avoid 'I disagree' or 'I respectfully disagree'; alternatives: 'I take another approach.' / 'I tend to lean the opposite.'",
+      "why": "Frames a viewpoint rather than a verdict, so they don't hear 'you're wrong'.",
+      "domain": "D2", "situations": ["design-review", "pushback-from-senior", "cross-team-alignment"], "where": "Use your vantage point"
+    },
+    {
+      "use_when": "you were asked to apologize but are still too upset to do it sincerely",
+      "line": "I’m not ready to apologize at the moment. I’m too upset and I need to calm down first.",
+      "avoid": false, "instead": null,
+      "why": "Honest communication instead of withholding or faking an apology.",
+      "domain": "D3", "situations": ["conflict-with-peer"], "where": "Pushing Back Against Bad Apologies"
+    }
+  ],
+  "notes": ""
+}

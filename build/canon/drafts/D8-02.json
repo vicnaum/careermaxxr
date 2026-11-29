@@ -1,0 +1,4220 @@
+{
+ "batch": "D8-02",
+ "domain": "D8",
+ "entries": [
+  {
+   "tid": "D8-02-001",
+   "title": "Plan from what can go wrong",
+   "claim": "Plan by imagining failure and remote dangers, not the happy ending; run a pre-mortem before committing to an approach.",
+   "mechanism": "Most 'planning' is really a hoped-for outcome; anticipated problems no longer surprise you. Asking people to write failure stories makes raising problems the expected task, so concerns surface that a normal review never hears, and bad assumptions are caught before building.",
+   "how": "Before agreeing to an approach, assume it has already failed and ask everyone how; deliberately list unhappy endings and remote risks alongside the outcome you want.",
+   "limits": null,
+   "staff_eng": "Open a design review for a risky migration with a 15-minute pre-mortem ('it's six months from now and this failed, why?') so quieter engineers can raise the risks they would otherwise sit on.",
+   "terms": [
+    "pre-mortem"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal",
+    "incident-postmortem"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00025",
+    "P00221",
+    "P12968",
+    "P13012"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13012",
+    "P00221"
+   ]
+  },
+  {
+   "tid": "D8-02-002",
+   "title": "Hold a clear goal but plan for several futures",
+   "claim": "Fix a clear destination, but plan against several plausible scenarios with alternative routes, and don't lock emotionally into either the optimistic or the doomed story.",
+   "mechanism": "Rigid plans break under shifts of fortune, yet vagueness and constant improvisation fail too; a clear goal is what makes flexibility possible. Under deep uncertainty you can't know which story is right until later, and leaders who extrapolate the present and stay in firefighting miss changes on the horizon.",
+   "how": "Write the objective, then sketch two or three scenarios and how you'd adapt in each; reserve time away from short-term deadlines to ask how the environment may change; treat scenario practice with the team as building adaptability.",
+   "limits": "Treating the scenarios as the only possible futures leaves you unprepared for truly unforeseen events.",
+   "staff_eng": "In a multi-year technical strategy, state the target architecture plainly but show how the plan changes if traffic doubles, the team halves, or a key vendor disappears.",
+   "terms": [
+    "scenario planning"
+   ],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00223",
+    "P10697",
+    "P01661",
+    "P10698"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00223",
+    "P10697"
+   ]
+  },
+  {
+   "tid": "D8-02-003",
+   "title": "Don't copy a recipe; learn the current context",
+   "claim": "Don't assume a predecessor's or your old context's recipe will work here; borrow only from people who achieved the outcome, adapt it, and learn the new context by shipping to real users.",
+   "mechanism": "Circumstances never repeat exactly, and copying appeals mainly because it is easy. Requirements carried from a previous environment reflect that environment; only exposure to real users in the new one teaches what to build, and shipping forces you to learn what actually matters.",
+   "how": "Check whether the source of a method has actually achieved what you want; add something of your own; get a small version in front of real users (even ten) early rather than finishing requirements from memory.",
+   "limits": null,
+   "staff_eng": "When joining a new org, resist re-implementing the platform you built at your last company; ship a thin slice to the new users and let their behaviour shape the design.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00327",
+    "P11611",
+    "P01564",
+    "P04626"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01564",
+    "P00327"
+   ]
+  },
+  {
+   "tid": "D8-02-004",
+   "title": "Let others reach the goal their own way",
+   "claim": "When delegating or aligning people, fix the goal but let them achieve it in their own, visibly distinct way, and fold your vision into theirs even if it means a detour.",
+   "mechanism": "Delegation doesn't produce a clone; imposing your approach undoes ownership and learning. Holding everyone to your exact vision caps progress around you, while growing other leaders gets far more done. People also balance conformity with a need to express uniqueness.",
+   "how": "Agree on goals and success criteria, then step back as long as they will meet them; accept differences in route and style; resist stepping in to impose your approach.",
+   "limits": null,
+   "staff_eng": "When a tech lead you're mentoring designs the service differently than you would but it meets the requirements, approve it and coach on risks rather than rewriting it.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "cross-team-alignment",
+    "giving-feedback"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04173",
+    "P03641",
+    "P02123"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04173",
+    "P03641"
+   ]
+  },
+  {
+   "tid": "D8-02-005",
+   "title": "Win small battles first; don't fight for every position",
+   "claim": "When you can't win head-on, win small battles to improve your position, and be willing to give up contested local positions to win overall.",
+   "mechanism": "Attacking where opposition is strongest tends to fail; small wins build position step by step. Fighting over every area wastes effort and makes you predictable.",
+   "how": "Map the whole board: which fights matter for the overall goal; concede the rest; pick winnable early fights that strengthen your standing.",
+   "limits": null,
+   "staff_eng": "If a platform consolidation is blocked by one powerful team, migrate the willing teams first and concede minor API-style disputes so the big change keeps momentum.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "scope-negotiation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00399",
+    "P12385"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12385"
+   ]
+  },
+  {
+   "tid": "D8-02-006",
+   "title": "Concentrate effort on a few things and finish them",
+   "claim": "Pick a few priorities (one or two big pushes, or three to five ideas) and fund them to completion one after another instead of spreading effort thinly.",
+   "mechanism": "Returns on most projects are back-weighted and only arrive near completion; spreading investment moves no effort across a threshold, while concentrated investment gets one to a new state, after which it stops consuming attention. Attention, not ideas, is the scarce resource. Broad context shows you thirty worthwhile things; nudging each a little produces little.",
+   "how": "Choose one or two problems to push hard this year and deliberately ignore the rest unless a team already owns one and you can unblock it; sequence resources across teams rather than sharing them out for fairness; when competition is tough, focus on what you are best at.",
+   "limits": "When you are the weaker side against a stronger force, dispersal can be better; extra capacity tempts you into more things instead of better ones.",
+   "staff_eng": "As a Staff engineer with visibility into many problems, name the one or two you will drive to completion this half and say explicitly which ones you are not taking on.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00143",
+    "P00400",
+    "P01032",
+    "P04380",
+    "P03783",
+    "P11551",
+    "P01247",
+    "P05244",
+    "P01714"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03783",
+    "P04380"
+   ]
+  },
+  {
+   "tid": "D8-02-007",
+   "title": "Make a vision that survives the bad times",
+   "claim": "Articulate a vision compelling enough that people stay when things go badly, and build the expected setbacks into the story.",
+   "mechanism": "Crisis-driven credibility fades once the crisis ends; a vivid contrast between the flawed present and a better future gives people a lasting reason to follow. When people expect hard stretches, they read problems as part of the journey instead of proof the plan is wrong.",
+   "how": "Describe the flawed present, the better future and the path; say up front which stretches will be hard; keep investing in the vision even while fighting the immediate fire.",
+   "limits": "If you win the crisis but neglect the vision, your standing evaporates once the emergency is over.",
+   "staff_eng": "When pitching a long platform rewrite, tell the team in advance that months 3-5 will feel like slower delivery, so the dip doesn't become a reason to abandon it.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "team-crisis",
+    "presenting"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00557",
+    "P01672",
+    "P03976"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01672",
+    "P03976"
+   ]
+  },
+  {
+   "tid": "D8-02-008",
+   "title": "Have a vision at your own level",
+   "claim": "Spot a gap others miss in your area, paint the better future clearly enough that people want to build it, and act to close the gap.",
+   "mechanism": "Vision gives people a purpose rather than a task and is needed at every level, not just for CEOs. People can only ask for improvements to what they know, so a leader must paint the new thing. Vision without action is inert; action without a clear goal is random. Visionaries look delusional until they find people to execute, and people commit resources only when they can picture the outcome.",
+   "how": "Name the gap between how things are and how they could be; describe it concretely; validate it so others believe in it; then take visible steps to narrow it.",
+   "limits": "Leading without ever following erodes how your contribution is received.",
+   "staff_eng": "Write a one-page 'where our build system should be in 18 months' that contrasts today's pain with a concrete end state, then start the first step yourself.",
+   "terms": [
+    "transformational leadership"
+   ],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11131",
+    "P11164",
+    "P11358",
+    "P11559",
+    "P03636",
+    "P12386"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11358",
+    "P11559"
+   ]
+  },
+  {
+   "tid": "D8-02-009",
+   "title": "Keep re-explaining and spreading your ideas",
+   "claim": "Put as much effort into getting your ideas and vision to people as into the work itself, and expect to explain them again for every new audience.",
+   "mechanism": "Good ideas don't spread on their own; ideas you can't express stay invisible and get misread. People follow those who state a position, support it with evidence and move them; one explanation is never enough. Your reach is the channel your writing, talks and results travel through.",
+   "how": "Restate the vision with evidence to each new group; build channels (docs, talks, demos) for your work; state clearly what you think and why.",
+   "limits": "Treating popularity as the goal; fame can fool people into thinking they are real experts.",
+   "staff_eng": "After the architecture decision is made, present it again at each affected team's sync and in the eng all-hands rather than assuming the design doc did the job.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "cross-team-alignment",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10467",
+    "P10656",
+    "P12223"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10656",
+    "P10467"
+   ]
+  },
+  {
+   "tid": "D8-02-010",
+   "title": "Tell powerful people what you actually think",
+   "claim": "Use your vantage point to tell leaders uncomfortable truths candidly, framed as a request rather than blame, instead of anticipating what they want to hear.",
+   "mechanism": "Leaders are surrounded by yes-people and can't see what your position shows you; people who can raise risky issues without triggering defensiveness become the ones others rely on and earn a distinct trust. New ideas are easily heard as an indictment of how things were run, which triggers defensive reasons nothing can change. People-pleasing is exhausting and unhelpful.",
+   "how": "Say what you see and why it matters; phrase changes as requests, not blame or even 'contribution'; raise issues early and calmly rather than after long frustration.",
+   "limits": "Speaking out abruptly after long frustration or when tension peaks can hurt your career; one source's 'big mouth' got him fired twice and brought personal retaliation from a CEO.",
+   "staff_eng": "When a VP's pet initiative has a scaling flaw only you can see from the infra side, raise it in your 1:1 as 'can we look at X before launch' with the data, not as 'this plan is wrong'.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "1on1-manager",
+    "skip-level",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00575",
+    "P00906",
+    "P04781",
+    "P04629",
+    "P00983"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P00394 (48 Laws) advises reading leaders' desires and framing changes as their wishes, versus P04629 (YT ALifeEngineered) saying to state your view rather than anticipate what they want.",
+   "quote_ids": [
+    "P00575",
+    "P04781"
+   ]
+  },
+  {
+   "tid": "D8-02-011",
+   "title": "Keep a challenge network and listen openly",
+   "claim": "As your influence grows, keep a few trusted people who question your thinking, and listen to contradicting views while still holding your own.",
+   "mechanism": "Rising influence surrounds you with agreement and creates an echo chamber; a challenge network exposes blind spots. Leaders tend to be stubborn, and deep listening reliably yields fresh perspective that helps them adapt even when it doesn't change their mind.",
+   "how": "Name two or three people whose job is to poke holes; listen to opposing ideas fully before responding; let them inform you without abandoning your position.",
+   "limits": "Openness does not mean abandoning your point of view.",
+   "staff_eng": "Before publishing a strategy doc, send it to the peer most likely to disagree and ask them for the strongest counter-argument.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "receiving-criticism"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11464",
+    "P10610",
+    "P10633",
+    "P11319"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11464",
+    "P10633"
+   ]
+  },
+  {
+   "tid": "D8-02-012",
+   "title": "Listen beyond your chain as your scope grows",
+   "claim": "As you move up, deliberately build direct channels to the front line and informal networks across and outside the org, rather than relying on official channels or a few sources.",
+   "mechanism": "Information passed upward is edited and scrubbed of bad news; senior decisions touch everyone, so localized listening leaves blind spots. Isolation creeps up when you lean on a few sources or make people afraid to bring bad news, leading to uninformed decisions and lost credibility. One-to-one communication also stops scaling, so you need broadcast channels for your intent.",
+   "how": "Keep regular contact with engineers on the ground and in other teams; use multiple channels; make it safe to bring bad news; add broadcast channels for your direction.",
+   "limits": "Direct channels must not bypass and undermine the chain of command.",
+   "staff_eng": "Hold occasional office hours or join other teams' on-call reviews so you hear about platform pain before it reaches a postmortem.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "cross-team-alignment",
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01336",
+    "P01187",
+    "P11199",
+    "P11217"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11217",
+    "P01336"
+   ]
+  },
+  {
+   "tid": "D8-02-013",
+   "title": "Say how the decision will be made before discussing it",
+   "claim": "Before discussion starts, make explicit what decision is needed, by when, who decides, who is consulted, who can veto, and who is informed.",
+   "mechanism": "Inviting everyone to share views creates an implied expectation of shared decision rights; when someone then decides alone, people feel betrayed. Divergent unspoken assumptions escalate into power battles. Research (Hirokawa) shows groups with an explicit shared process decide better; explicit structure prevents surprise vetoes, which look political. In a big group stuck in analysis paralysis, saying 'I'll hear everyone, then decide' breaks the stalemate.",
+   "how": "Separate open discussion from the decision; agree jointly on 'who decides and how' when ownership is unclear, without opening with threats; involve people who care, know, or must agree, and as few as still gives quality and support.",
+   "limits": "Involving people who add nothing slows things; if you lack organizational support for the deciding role, you may not be set up to succeed.",
+   "staff_eng": "At the start of an RFC review, state 'feedback closes Friday, the platform lead decides, security has a veto' so nobody assumes consensus is required.",
+   "terms": [
+    "decision rights"
+   ],
+   "situations": [
+    "decision-request",
+    "meeting-facilitation",
+    "cross-team-alignment",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00689",
+    "P00691",
+    "P10240",
+    "P01790",
+    "P00695",
+    "P04083"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00689",
+    "P01790"
+   ]
+  },
+  {
+   "tid": "D8-02-014",
+   "title": "Choose the decision method deliberately",
+   "claim": "Pick command, consult, vote or consensus per decision by trading involvement and commitment against speed, and don't hide behind votes for decisions you should own.",
+   "mechanism": "More involvement raises commitment but slows things. Consult-and-decide is faster but you may spend the time later selling it. Voting leaves losers who may not commit and, as a routine, breeds coalitions and vote-trading; it assumes equally informed, invested participants and can be cruel to the outvoted person. Consensus brings unity but wastes time if misapplied. Experts should inform but not replace group discussion when the group decides.",
+   "how": "Use voting only when everyone agrees to support the outcome; reserve consensus for high-stakes, complex issues everyone must back; own bad-news decisions yourself; when using expert input, still let the group discuss fully.",
+   "limits": "Overusing involvement grinds things to a halt; consensus with an inexperienced team risks frustration and an imposed decision anyway.",
+   "staff_eng": "For a language choice affecting five teams, consult each team lead and then decide as the owner rather than running a team-wide poll that leaves a resentful minority.",
+   "terms": [
+    "command / consult / vote / consensus"
+   ],
+   "situations": [
+    "decision-request",
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00692",
+    "P01304",
+    "P10241",
+    "P00694",
+    "P10244",
+    "P02321"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00692",
+    "P10244"
+   ]
+  },
+  {
+   "tid": "D8-02-015",
+   "title": "Make decisions final and stop relitigating",
+   "claim": "Treat most decisions as single-owner calls, make them final once made, and when a constraint comes from outside, make it work instead of reopening it.",
+   "mechanism": "Decisions that can be appealed are just more debate; frequent overrides make the decision process meaningless. Much of what looks like a boss's choice is passing on external demands, so debating it wastes effort.",
+   "how": "Name one owner; once decided, close it; use any veto rarely and announce it in advance; channel energy into execution of imposed constraints.",
+   "limits": "If veto power is used often, decision meetings become meaningless.",
+   "staff_eng": "When leadership fixes a launch date for regulatory reasons, stop arguing the date in design reviews and redirect the discussion to what scope fits it.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "deadline-pressure"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00693",
+    "P03217"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03217"
+   ]
+  },
+  {
+   "tid": "D8-02-016",
+   "title": "Own the big call on incomplete information",
+   "claim": "When you hold the full picture, take ownership of the core decision on incomplete information, even against the vote of people who matter, and invoke your authority openly when a deadlock persists.",
+   "mechanism": "Decisions are always made with a fraction of hindsight's information; people without all the pieces give advice logical from their view but wrong for the whole, and the accountable person can't hedge responsibility. Naming the disagreement and grounding the instruction in your role lets others comply without conceding they were wrong.",
+   "how": "Collect all the data but stop soliciting recommendations from people who lack context; decide; acknowledge the disagreement explicitly and secure commitment to the action.",
+   "limits": "Most things should still be delegated; this is for fundamental calls. Invoke authority only after genuine attempts to resolve the disagreement have failed.",
+   "staff_eng": "As incident commander or tech lead on a rollback-vs-fix-forward call, gather facts fast, decide, and say 'I know some of you disagree; we're rolling back, here's why.'",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "team-crisis",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01556",
+    "P01685",
+    "P01858"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01685",
+    "P01858"
+   ]
+  },
+  {
+   "tid": "D8-02-017",
+   "title": "Be calm and decisive in a crisis",
+   "claim": "In a crisis, respond calmly, boldly and decisively, and project confidence in public even if you are struggling.",
+   "mechanism": "Uncertainty makes people crave certainty and gravitate to whoever reduces it, so a decisive person is seen as more charismatic and gains standing. Showing weakness publicly is unfair to those depending on you, which is why peers who seem in control are often struggling too.",
+   "how": "Make clear decisions and state them confidently; keep private struggles for trusted peers; remember others' calm is often a front.",
+   "limits": null,
+   "staff_eng": "During a major outage, the engineer who calmly sets priorities and next steps in the war room becomes the de facto leader regardless of title.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "team-crisis"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00474",
+    "P00554",
+    "P01702"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00554",
+    "P01702"
+   ]
+  },
+  {
+   "tid": "D8-02-018",
+   "title": "Push decisions to the people closest to the facts",
+   "claim": "Push decisions to those with the most relevant knowledge, aim for a team that can decide without you, and if you must tighten control, make it temporary with stated exit criteria.",
+   "mechanism": "People with direct knowledge decide better and faster, and the team isn't bottlenecked on the leader; when whoever is senior in the room decides, decisions get worse and smart people disengage. Teams where everyone feels they have a valid say are more productive. Tight control without exit conditions just keeps you the bottleneck.",
+   "how": "Delegate decisions to people whose incentives point to the org's good and who see the wider implications; if you take control, state when and how you'll hand it back.",
+   "limits": "People given scope who don't understand the larger implications of their choices may make unwise calls.",
+   "staff_eng": "Instead of deciding every schema question yourself, let the team that owns the data decide within agreed principles, and step in only on cross-team implications.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01275",
+    "P03001",
+    "P03092",
+    "P03497",
+    "P13044"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03092",
+    "P13044"
+   ]
+  },
+  {
+   "tid": "D8-02-019",
+   "title": "Make project roles explicit at kickoff",
+   "claim": "At project start, make leadership roles explicit (who leads, who decides what, what your manager expects), and remember the lead owns every unfilled role.",
+   "mechanism": "Senior roles blur (staff engineer, EM, TPM); implicit roles cause two people to claim the same role, decisions without consultation, or dropped work. A neutral framework like a responsibilities table lets you raise 'who decides what' without it feeling personal. Pulling rank unannounced breeds resentment, so if you want tiebreaker authority later, establish it at kickoff.",
+   "how": "Write a responsibilities table or RACI; clarify your manager's expectations first; claim the lead role up front if you'll need it, then let the group drive; fill gaps yourself or recruit someone.",
+   "limits": "Implicit roles can work in teams with good communication; RACI can be overkill; filling every gap can add up and create a single point of failure.",
+   "staff_eng": "On a cross-team launch, spend the kickoff agreeing that you own technical decisions, the EM owns staffing and the TPM owns the schedule, and note who covers the missing PM role.",
+   "terms": [
+    "RACI"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03475",
+    "P04026",
+    "P03948",
+    "P04028"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04026",
+    "P03948"
+   ]
+  },
+  {
+   "tid": "D8-02-020",
+   "title": "Give every leadership role a single owner",
+   "claim": "Don't put two people jointly in one leadership role; name a single final decision maker even when the conversation is awkward.",
+   "mechanism": "Shared authority spares the leaders an uncomfortable conversation but makes everyone else get double approval, slows direction setting and removes accountability; the lines blur further over time.",
+   "how": "Have the 'who's in charge' conversation; pick one owner.",
+   "limits": "Extra meetings or carving up the job mitigate it only very briefly.",
+   "staff_eng": "If you and another Staff engineer are both 'tech lead' on a project, agree which of you breaks ties, or ask your manager to decide.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01626",
+    "P01667"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01667"
+   ]
+  },
+  {
+   "tid": "D8-02-021",
+   "title": "Stress-test solutions and surface every view",
+   "claim": "Get all relevant information, including controversial views, into the open and deliberately stress-test candidate solutions rather than letting the popular one pass.",
+   "mechanism": "A group decides only as well as the information it shares; when people withhold views out of fear, smart individuals make collectively bad decisions. Research (Hirokawa) shows effective groups are better at identifying solutions that won't work, while ineffective groups overvalue harmony.",
+   "how": "Ask explicitly for dissent; run a structured critique of each option before selecting; don't let harmony end the discussion.",
+   "limits": null,
+   "staff_eng": "In an architecture review, assign someone to argue against the leading option and require each option's failure modes to be written down before voting.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P00579",
+    "P11129",
+    "P11162"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11162",
+    "P00579"
+   ]
+  },
+  {
+   "tid": "D8-02-022",
+   "title": "Reset expectations when your role changes",
+   "claim": "When your role changes, even with the same boss, reset the working relationship, and expect roles to keep changing every few years.",
+   "mechanism": "A new role brings different expectations and resource needs; assuming the old pattern still applies creates misalignment. Static jobs are disappearing, and people who exploit change thrive while those who force the old way struggle.",
+   "how": "Have an explicit conversation about new expectations and resources; treat change as something to exploit rather than resist.",
+   "limits": null,
+   "staff_eng": "After promotion to Staff, re-contract with your manager on scope and success measures rather than continuing the senior-engineer pattern.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01220",
+    "P04922"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01220"
+   ]
+  },
+  {
+   "tid": "D8-02-023",
+   "title": "When direction shifts, negotiate the transition",
+   "claim": "When strategy changes or the team is hit by attrition or many new hires, push for a controlled transition and renegotiate expectations with stakeholders early, then explain the change calmly.",
+   "mechanism": "Abrupt changes make people feel like cogs and expose a middle leader as powerless; structural shocks temporarily reduce output, and early expectation-setting prevents the team being judged against its old pace.",
+   "how": "Ask for time to finish in-flight work and early involvement in the new work; tell leadership how output will dip; explain reasons to the team calmly and with enthusiasm.",
+   "limits": null,
+   "staff_eng": "When a reorg moves your team to a new product area, negotiate two weeks to land the in-flight migration and tell the new stakeholders explicitly that velocity will dip for a quarter.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "team-crisis",
+    "1on1-manager"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02389",
+    "P03486"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02389",
+    "P03486"
+   ]
+  },
+  {
+   "tid": "D8-02-024",
+   "title": "Step up into gaps, step back when others should lead",
+   "claim": "Adapt to what the team needs now: step up into gaps, step back when someone else should lead, and drop 'that's not my job'.",
+   "mechanism": "Priorities shift, people leave and deadlines move; rigid adherence to old plans or roles makes you a bottleneck, while flexible coverage keeps the team effective.",
+   "how": "When something changes, ask what the team needs this week and adjust your role accordingly.",
+   "limits": null,
+   "staff_eng": "When the EM leaves mid-quarter, temporarily take on planning and stakeholder updates, then hand them back cleanly when a new manager arrives.",
+   "terms": [],
+   "situations": [
+    "team-crisis",
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11147",
+    "P11178"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11178"
+   ]
+  },
+  {
+   "tid": "D8-02-025",
+   "title": "Add structure gradually as the group grows",
+   "claim": "As a group grows, add specialization, process and stable direction gradually, neither too early nor too late, and stop changing your mind often.",
+   "mechanism": "Communication, shared knowledge and decision making degrade with size; each reversal by a leader must propagate to more people, so the cost of changing direction climbs. Structure usually arrives too late rather than too early, but too much too early makes things heavy.",
+   "how": "Watch for confusion and waste from reversals; introduce process when the pain appears; make fewer, firmer decisions as the team grows.",
+   "limits": "Too early makes the organization sluggish; too late and it melts down.",
+   "staff_eng": "When your platform group grows from 6 to 20 engineers, introduce a lightweight RFC process and stop revising the roadmap weekly.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02463",
+    "P01655"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02463",
+    "P01655"
+   ]
+  },
+  {
+   "tid": "D8-02-026",
+   "title": "Spread a practice by proving it, not lobbying",
+   "claim": "To spread a practice or improvement without authority, build it or prove it on your own team, document it, and model it until others ask, rather than asking permission or mandating.",
+   "mechanism": "A request invites debate and refusal; a working, measured result removes objections and signals initiative. Forcing people doesn't make them value a practice; seeing its impact creates the desire. Confronting people's bad past experience with your argument is a hard sell.",
+   "how": "Quietly pilot on your own team, measure it, write a usable guide, share it without lobbying; for small improvements, build them and present them as done.",
+   "limits": "It sometimes simply goes nowhere; it suits slow, decentralized change, not cases needing speed.",
+   "staff_eng": "Instead of proposing org-wide contract testing, adopt it on your service, publish the incident reduction and a setup guide, and let other teams come to you.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01071",
+    "P12497",
+    "P04650"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01071",
+    "P04650"
+   ]
+  },
+  {
+   "tid": "D8-02-027",
+   "title": "Filter leadership requests instead of relaying them",
+   "claim": "Filter and reshape requests coming down from leadership instead of passing them to the team and back.",
+   "mechanism": "Knowing the technology and current projects lets you weed out infeasible ideas and map new requests onto work in progress; a pure go-between adds no value.",
+   "how": "When a request arrives, check feasibility and overlap first, then respond to leadership or translate it for the team.",
+   "limits": null,
+   "staff_eng": "When a director asks 'can we add real-time sync?', answer with how it fits the existing event pipeline work instead of forwarding the question to the team.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "scope-negotiation"
+   ],
+   "domain": "D7",
+   "members": [
+    "P02390"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02390"
+   ]
+  },
+  {
+   "tid": "D8-02-028",
+   "title": "Reserve ~20% for sustaining work",
+   "claim": "Reserve about 20% of every planning cycle for sustaining engineering (stability, cleanup, migrations, on-call), and slow the roadmap when instability causes overwork.",
+   "mechanism": "Product roadmaps never include tech debt and otherwise consume all capacity; a 100% feature schedule soon slows feature delivery and starves sustaining work until it becomes a crisis. Steady cleanup provides slack for surprises.",
+   "how": "Make the allocation standing, not negotiated per item; slow features when instability rises.",
+   "limits": "20% is not enough for big technical projects or rewrites.",
+   "staff_eng": "In quarterly planning, defend a fixed 20% engineering bucket rather than pitching each cleanup task against features.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02310",
+    "P02387",
+    "P02451"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02387"
+   ]
+  },
+  {
+   "tid": "D8-02-029",
+   "title": "Diagnose the team's state before fixing it",
+   "claim": "Diagnose whether a team is falling behind, treading water, repaying debt or innovating, and apply that state's structural fix (headcount, focus, time, slack) rather than heroics or default hiring.",
+   "mechanism": "Each state has a different bottleneck; teams only move up when the system changes, and tactical heroics exhaust the leader while the backlog wins. Stakeholders assume a firefighting team is slacking, and impatience during debt repayment can push a team back.",
+   "how": "Name the state; apply its fix; raise a stuck keep-the-lights-on cycle with management with a plan (e.g. limit WIP); while repaying debt, keep shipping something visible.",
+   "limits": "These fixes are slow because the problems accumulated over months or years.",
+   "staff_eng": "When asked why your team ships nothing, show that it's treading water and propose cutting WIP to three projects, plus one small visible deliverable per month.",
+   "terms": [
+    "four team states"
+   ],
+   "situations": [
+    "exec-update",
+    "scope-negotiation",
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01029",
+    "P04379",
+    "P03484",
+    "P01031"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04379",
+    "P01031"
+   ]
+  },
+  {
+   "tid": "D8-02-030",
+   "title": "Plan early: today's gap is yesterday's planning failure",
+   "claim": "Put effort into early-stage planning and actions today that prevent tomorrow's problem; separate what you need to do from what you can do.",
+   "mechanism": "By the time a gap is visible, cheap fixes are behind you; scrambling is like looking for gas after the tank is empty. Mixing necessity with feasibility quietly lowers ambition, while separating them surfaces the residual gap to escalate or accept. Too-frequent replanning destroys the feedback needed to judge decisions.",
+   "how": "Judge plans by actions they trigger now; know scaling bottlenecks a year or two ahead; commit only to the part before the next planning cycle; don't replan so often you can't see effects.",
+   "limits": "Anticipating infra limits years ahead isn't what a startup still searching for product-market fit would normally do.",
+   "staff_eng": "Track capacity headroom so the database sharding project is scheduled a year before it's needed, not started during an outage.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01717",
+    "P01799",
+    "P01797",
+    "P04930",
+    "P01800"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01799",
+    "P01797"
+   ]
+  },
+  {
+   "tid": "D8-02-031",
+   "title": "Don't fix a late project with heroics",
+   "claim": "Don't answer a late or failing project by telling people to work harder or rewarding heroes; spread knowledge instead.",
+   "mechanism": "Hero mode gets a short burst from long hours and skipped communication, burns out the heroes and sidelines others; heroes become single points of failure who take knowledge with them when they leave.",
+   "how": "Look for the structural cause; distribute knowledge; stop praising all-nighters.",
+   "limits": "Sometimes the problem really is that people aren't trying.",
+   "staff_eng": "In an incident retro, highlight the missing runbook rather than thanking the one engineer who stayed up all night fixing it.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "incident-postmortem",
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01121",
+    "P12959"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01121"
+   ]
+  },
+  {
+   "tid": "D8-02-032",
+   "title": "Agree on the problem before the solution",
+   "claim": "Before discussing solutions, align on the problem: describe what each team wants in words they'd agree with, and keep an open mind until the problem is agreed.",
+   "mechanism": "Teams hold different mental models, hidden constraints and vocabulary; without alignment they drive to different destinations. Factions argue solutions because the destination is undefined. Leads who arrive with an architecture cling to it and reject contradicting information.",
+   "how": "Ban implementation talk until the problem statement is agreed; set the expectation that any strategy makes trade-offs and can't please everyone; seriously consider existing or boring solutions.",
+   "limits": "The rule never entirely works, but keep trying.",
+   "staff_eng": "When two teams are fighting over microservices vs monolith, pause and get both to sign off on a written problem statement and constraints first.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04035",
+    "P04084",
+    "P04036"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04035",
+    "P04084"
+   ]
+  },
+  {
+   "tid": "D8-02-033",
+   "title": "Learn why things exist before changing them",
+   "claim": "Before changing an existing structure or practice, or building something new, find out why it came to be and how the problem has already been solved.",
+   "mechanism": "Existing arrangements encode constraints and past efforts you can't see; tearing them down blindly destroys value and insults their builders. Most problems aren't new, and prior art leads to better solutions. Humility and curiosity earn respect and reveal safeguards that make local practices rational.",
+   "how": "Ask the history of a process before proposing changes; research internal and external prior art; in a new environment, seek to understand before imposing your playbook.",
+   "limits": null,
+   "staff_eng": "Before proposing to remove a 'weird' deploy gate, ask who added it and after which incident.",
+   "terms": [
+    "Chesterton's fence"
+   ],
+   "situations": [
+    "new-role",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01180",
+    "P03899",
+    "P03584"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01180",
+    "P03584"
+   ]
+  },
+  {
+   "tid": "D8-02-034",
+   "title": "Assume peers who disagree mean well",
+   "claim": "Assume peers who disagree are trying to do their best for the organization, and treat working through such disagreements as core to driving change.",
+   "mechanism": "Change initiatives stall when people assume they're right and opponents are self-interested; implementation forces disagreements about priorities and measures. Different functions value different things, so disagreement is often style, not malice; absence of trust is a fundamental team dysfunction.",
+   "how": "Look for the legitimate value behind a peer's position; adapt to their style; invest in the hard conversations change requires.",
+   "limits": null,
+   "staff_eng": "When the product lead keeps rejecting your reliability work, assume they're optimizing for a real customer commitment and ask about it rather than labelling them short-sighted.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00765",
+    "P02417"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations: How to Discuss",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02417"
+   ]
+  },
+  {
+   "tid": "D8-02-035",
+   "title": "Read disagreement that isn't spoken",
+   "claim": "In indirect cultures and teams, look for disagreement in body language, word choice, silence and informal settings.",
+   "mechanism": "Disagreement is still communicated, just not explicitly; people expecting open pushback misread silence as agreement and miss the real signal.",
+   "how": "Watch for hedged language and silence; follow up one-on-one or informally to check real views.",
+   "limits": null,
+   "staff_eng": "If a remote team goes quiet after your design proposal, follow up privately with their lead before taking silence as approval.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "design-review"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00996"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00996"
+   ]
+  },
+  {
+   "tid": "D8-02-036",
+   "title": "Keep mission, vision and strategy distinct",
+   "claim": "Treat mission as what you do, vision as the long-term future you aim at, and strategy as the practical, detailed plan; write few visions and as many strategies as useful.",
+   "mechanism": "A simple what/why/how split stops definitional debates. A strategy addresses one specific challenge and must be accurate to act on, while a vision is gentle, aspirational long-term pressure across many teams. Separating present activity from future goal makes each usable.",
+   "how": "Label documents clearly; keep visions aspirational and few; make strategies concrete and challenge-specific.",
+   "limits": null,
+   "staff_eng": "Split your 'platform vision' doc into a short aspirational vision and separate strategies for observability, CI and data.",
+   "terms": [
+    "mission",
+    "vision",
+    "strategy"
+   ],
+   "situations": [
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01268",
+    "P04382",
+    "P10366"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04382"
+   ]
+  },
+  {
+   "tid": "D8-02-037",
+   "title": "State a team's mission by what it achieves",
+   "claim": "Write a team's or role's mission as a concise statement of why it exists, whom it serves and how, defined by what it achieves, not by work it takes off others.",
+   "mechanism": "Defining a function as support for another makes its work look secondary and impact hard to see. A mission covering purpose, audience and method clarifies day-to-day work; fluff turns it into marketing.",
+   "how": "Write it like a plain job description; avoid both marketing polish and vagueness.",
+   "limits": "Too fancy sounds like marketing; too terse can mean anything.",
+   "staff_eng": "Describe a developer-platform team as 'cutting time from commit to production for every product team', not 'taking infra work off product engineers'.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01152",
+    "P10363"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01152"
+   ]
+  },
+  {
+   "tid": "D8-02-038",
+   "title": "Use the lightest artifact that gets alignment",
+   "claim": "Write a vision or strategy document only if you need one; otherwise use the lightest artifact or just make the blocking decision. When you do write one, copy a proven internal structure and do your own thinking.",
+   "mechanism": "Big documents carry high opportunity cost, and many problems need only a goals section or a decision. Once an org outgrows direct involvement, though, a written vision of a future where today's trade-offs don't conflict lets distributed teams decide coherently. Structures leadership already accepts save inventing a format.",
+   "how": "Ask what alignment problem exists; if a vision is warranted, start from the end goal and work backwards using the best internal example's structure.",
+   "limits": "Two overlapping visions in one area are worse than none; if the team is already aligned, skip it. Copy structure, not content; a real strategy can still take months.",
+   "staff_eng": "Before spending a quarter on a 'storage vision', check whether a single decision record on the database choice would unblock the teams.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03938",
+    "P01049",
+    "P05208"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03938",
+    "P01049"
+   ]
+  },
+  {
+   "tid": "D8-02-039",
+   "title": "Encode direction in tools and written defaults",
+   "claim": "Bake desired technical direction into tooling, workflows, onboarding and written defaults (style guides, paved roads) rather than relying on documents or repeated debate.",
+   "mechanism": "Habits are hard to change once formed and many people never read the vision doc; tooling and onboarding create habits by default. Writing recurring decisions down stops re-arguing and reduces decision fatigue.",
+   "how": "Make the preferred path the easiest one; decide recurring questions once and publish them; use policies sparingly.",
+   "limits": "Too many policies pile up edge cases and get forgotten.",
+   "staff_eng": "Ship a service template with the approved logging and auth libraries pre-wired instead of a wiki page asking teams to use them.",
+   "terms": [
+    "paved road"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03623",
+    "P04167"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03623",
+    "P04167"
+   ]
+  },
+  {
+   "tid": "D8-02-040",
+   "title": "Reorganize only for structural problems",
+   "claim": "Reorganize only to fix a real structural problem, not to route around people, process, skills or culture issues, and check people have the skills the new structure demands.",
+   "mechanism": "Reorgs can improve communication and focus, but aimed at the wrong root cause they defer the problem, create misalignments and cost credibility. A move to a matrix requires influence and conflict skills people may never have needed.",
+   "how": "Diagnose the root cause first; if reorganizing, assess and build the skills the new structure needs.",
+   "limits": null,
+   "staff_eng": "If asked to back splitting a team because two leads clash, point out the reorg won't fix the relationship and suggest addressing it directly.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01060",
+    "P01263",
+    "P01267"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01060"
+   ]
+  },
+  {
+   "tid": "D8-02-041",
+   "title": "Go first on building team goodwill",
+   "claim": "Build team cohesion by going first on relationships and goodwill; caring about team health is itself leadership.",
+   "mechanism": "You can't force cohesion, but going first models the behaviour and greatly raises the odds others follow; people want to work with people they like. Explicit team-building strengthens bonds among people who may be leaving.",
+   "how": "Initiate relationships and help; hold off formal team-building until the core team is set, but keep meeting on the work.",
+   "limits": "Explicit team-building is wasted before the core team is in place.",
+   "staff_eng": "On a newly formed cross-team project, be the one who sets up the first informal lunch and offers help, which signals you're leading even without a title.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "cross-team-alignment"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10783",
+    "P10802",
+    "P01285"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10802"
+   ]
+  },
+  {
+   "tid": "D8-02-042",
+   "title": "Generate ideas individually before the group meets",
+   "claim": "Have people generate ideas alone before meeting, keep the leader's ideas back, and use group time to build on and select ideas.",
+   "mechanism": "People are most creative alone; open brainstorming suffers group pressure, anchoring on the first or loudest speaker, and extroverts. A dominant leader's pressure makes the group pick what the leader would have chosen anyway. When the group does brainstorm, removing judgment and fear lets ideas build. People also drop good ideas because carrying them out is too much friction.",
+   "how": "Collect individual lists in advance; use a facilitator and no-criticism rule for live sessions; as leader, speak last; remove friction for acting on ideas.",
+   "limits": null,
+   "staff_eng": "Before a design workshop, ask each engineer to submit two approaches in writing, then hold your own until the others are on the table.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P05978",
+    "P10251",
+    "P10253",
+    "P01412",
+    "P07523"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10251",
+    "P10253"
+   ]
+  },
+  {
+   "tid": "D8-02-043",
+   "title": "Multiply options deliberately",
+   "claim": "Generate more than one solution by moving between problem, diagnosis, general approach and specific actions, and by borrowing approaches from other disciplines.",
+   "mechanism": "Every concrete action applies a general approach; naming it opens whole families of alternatives and stops jumping from complaint to single fix. Each discipline diagnoses differently, and much creative problem-solving is applying a known approach from elsewhere.",
+   "how": "Cycle: state the problem, diagnose causes, sketch broad approaches, turn each into actions; ask how an economist, designer or ops person would see it.",
+   "limits": null,
+   "staff_eng": "In a design doc, list at least three genuinely different approaches, including one borrowed from another domain, before recommending one.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01416",
+    "P04403",
+    "P01417",
+    "P03361"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04403",
+    "P03361"
+   ]
+  },
+  {
+   "tid": "D8-02-044",
+   "title": "Hold back a pivot until you're ready to execute",
+   "claim": "Don't reveal a contingency plan or pivot before you're ready to execute it if it would undermine the work people must keep doing now.",
+   "mechanism": "Once people know a different future is coming, everyone wants to work on it, collapsing the current effort you still depend on.",
+   "how": "Prepare the contingency privately with those who need to know; announce when ready to act.",
+   "limits": "Staff without the full picture may worry and push back on decisions that look irrational from their vantage point.",
+   "staff_eng": "If you're scoping a replacement for a system the team must keep stable this quarter, keep the exploration small until the plan is approved and staffed.",
+   "terms": [],
+   "situations": [
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01557"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01557"
+   ]
+  },
+  {
+   "tid": "D8-02-045",
+   "title": "Treat every metric as an incentive and pair it",
+   "claim": "Test every metric or goal against the behaviour it will create, pair it with a counter-metric for its side effects, and include qualitative goals.",
+   "mechanism": "People optimize what is measured; incomplete metrics produce what you asked for, not what you wanted. A lone metric invites gaming and overcorrection; a paired metric keeps things in the middle.",
+   "how": "Before rolling out a metric, imagine how it will be gamed; add a counter-metric (speed with quality); watch for negative side effects.",
+   "limits": "If you substitute metrics for product vision, you will not get what you want.",
+   "staff_eng": "If you propose 'deploys per week' as a platform KPI, pair it with change-failure rate so teams don't ship smaller but riskier changes.",
+   "terms": [
+    "counter-metric"
+   ],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01624",
+    "P01704",
+    "P01727"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01727",
+    "P01624"
+   ]
+  },
+  {
+   "tid": "D8-02-046",
+   "title": "Renegotiate how your success is measured",
+   "claim": "Show your manager what your output costs you and renegotiate your success measures from tasks closed to outcomes and leverage.",
+   "mechanism": "Managers see output, not its hidden cost; if metrics reward tickets closed and problems you solved personally, you keep being pulled into low-value execution and the org thinks that's your level.",
+   "how": "Make the cost of your current work visible; propose outcome-based measures in a 1:1.",
+   "limits": null,
+   "staff_eng": "Tell your manager that being the go-to firefighter is eating 60% of your week and propose being measured on reduced incident rate across teams instead.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "domain": "D7",
+   "members": [
+    "P12999",
+    "P13126"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13126"
+   ]
+  },
+  {
+   "tid": "D8-02-047",
+   "title": "Judge yourself by the output you influence",
+   "claim": "Measure your contribution by the output of the teams you lead or influence, not by your own activity or knowledge.",
+   "mechanism": "Business results come from teams; expertise kept in one head has near-zero leverage. An individual contributor who supplies key know-how to other groups is effectively a manager.",
+   "how": "Ask what changed in other teams' output because of your work; move expertise into others' work.",
+   "limits": null,
+   "staff_eng": "In your promo packet, show the three teams whose latency dropped after adopting your caching library, not the lines of code you wrote.",
+   "terms": [
+    "managerial leverage"
+   ],
+   "situations": [
+    "promo-case",
+    "1on1-manager"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01706",
+    "P01738"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01738"
+   ]
+  },
+  {
+   "tid": "D8-02-048",
+   "title": "Optimize for leverage, not throughput",
+   "claim": "Seek leverage: say no on purpose, let some fires burn, learn how you're evaluated, show up where decisions are made, and build skills that multiply output instead of working more hours.",
+   "mechanism": "Execution volume isn't leverage; leverage is people asking your opinion before deciding, controlling your focus, and shaping direction. Skills like automation multiply each hour, while long hours on manual work don't. Knowing evaluation criteria and decision makers aims effort; an exit plan keeps you resilient through reorgs.",
+   "how": "Decline low-leverage work; invest in multiplying skills; find where decisions happen and be there; keep an exit plan.",
+   "limits": "Some people can sustain very long hours; that is a skill, just not leverage.",
+   "staff_eng": "Stop taking every escalation personally; instead get into the quarterly planning meeting where the platform's priorities are actually set.",
+   "terms": [
+    "leverage"
+   ],
+   "situations": [
+    "saying-no",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04716",
+    "P12915",
+    "P13102"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13102"
+   ]
+  },
+  {
+   "tid": "D8-02-049",
+   "title": "Earn followers through vision, care, competence and honesty",
+   "claim": "Judge leadership by how many good people want to follow you, which depends on a compelling vision, visible care for their interests, competence, and trust built through integrity and humility.",
+   "mechanism": "People follow when they buy the direction, trust the leader is on their side, and believe the leader can get them there. Research (Kouzes and Posner) finds honesty the most desired leader trait; humble leaders take feedback, which makes people feel free to speak up.",
+   "how": "Do what you say; be honest about difficult things; ask for and take feedback; show care for people's interests.",
+   "limits": null,
+   "staff_eng": "Your influence as Staff shows in whether strong engineers volunteer to join your initiatives; admitting a design mistake openly builds that more than defending it.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01670",
+    "P11130",
+    "P11163"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01670",
+    "P11163"
+   ]
+  },
+  {
+   "tid": "D8-02-050",
+   "title": "Build a reputation for trustworthiness",
+   "claim": "Build persuasive power over time through a reputation for trustworthiness, fairness, care, expertise and good judgment, and be open to being influenced yourself.",
+   "mechanism": "People defer to those they see as credible in hard moments, and that reputation leads to roles with formal power. Mutual trust is non-zero-sum: two trustworthy people can influence each other far more than two dishonest ones.",
+   "how": "Keep commitments; be fair; let others' good arguments move you; build a supportive network.",
+   "limits": null,
+   "staff_eng": "Admitting a peer's point changed your design makes them more willing to accept your pushback next time.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00984",
+    "P01532"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01532"
+   ]
+  },
+  {
+   "tid": "D8-02-051",
+   "title": "Let others co-own the idea",
+   "claim": "Let others shape and complete your idea, pick up on solutions they hint at, and champion a better option from a colleague, so they experience the solution as theirs.",
+   "mechanism": "People trust and implement what they helped create or discovered themselves and dislike feeling sold. Owning the solution lets people keep their dignity. Showing you care about the best outcome rather than ownership lowers perceived self-interest; leading people toward an idea earns leadership credit, while guarding ideas keeps people from joining.",
+   "how": "Offer suggestions and let people reach the conclusion; ask them to describe how it will be implemented; thank them when their idea meets your need; openly back a colleague's better proposal.",
+   "limits": null,
+   "staff_eng": "In a design review, ask the owning team how they'd roll out your proposed change; if their variant is better, adopt it publicly.",
+   "terms": [
+    "IKEA effect"
+   ],
+   "situations": [
+    "design-review",
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01921",
+    "P01975",
+    "P02558",
+    "P09145",
+    "P03526",
+    "P04499",
+    "P00394"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01975",
+    "P03526"
+   ]
+  },
+  {
+   "tid": "D8-02-052",
+   "title": "Show stakeholders their input shaped your proposal",
+   "claim": "Ask key stakeholders for input before writing a proposal, then show them how it shaped or inspired the idea.",
+   "mechanism": "Seeing their impact gives people ownership, and people support what they own; early supporters make it easier to win over the rest.",
+   "how": "Interview stakeholders first; reference their input and past initiatives explicitly in the proposal.",
+   "limits": null,
+   "staff_eng": "Before writing the RFC, chat with the three most affected team leads and cite their concerns by name in the 'Requirements' section.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00523",
+    "P03419"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03419"
+   ]
+  },
+  {
+   "tid": "D8-02-053",
+   "title": "Float ideas as unfinished",
+   "claim": "Contribute ideas even when not fully formed, and pitch them as partial ('I've got 60% of this') so others build them instead of shooting them down.",
+   "mechanism": "People judge ideas offered in meetings as complete, pass/fail, and poke holes in ideas that aren't theirs; a partial idea makes others co-responsible. Great ideas emerge from imperfect contributions; waiting for perfection leaves you invisible.",
+   "how": "State what percentage you have; invite others to complete it; speak up early.",
+   "limits": null,
+   "staff_eng": "In an architecture discussion, offer 'half an idea' for decoupling the billing service and ask who can see how to finish it.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07580",
+    "P08051",
+    "P12608"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07580"
+   ]
+  },
+  {
+   "tid": "D8-02-054",
+   "title": "Don't be the smartest person in the room",
+   "claim": "Watch for 'smartest person in the room' behaviour (gotcha-hunting, withholding credit, fighting every correctness battle, belittling mistakes); it costs influence.",
+   "mechanism": "When intelligence is treated as authority, colleagues feel threatened and go quiet and culture shifts toward fear. Intelligence explains little of who gets ahead; very smart people tend to go it alone, dismiss dissent and miss others' perspectives. Such people often undermine reports and hoard information, so they suit technical strategy more than people management.",
+   "how": "Give credit; pick which correctness battles matter; respond to mistakes without belittling; share information.",
+   "limits": "Highly technical hands-on managers can work for small senior teams, and some learn to manage well.",
+   "staff_eng": "In code and design reviews, drop nit-level 'actually' comments and credit good ideas so juniors keep bringing problems to you.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "giving-feedback"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02243",
+    "P02244",
+    "P02737"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02243",
+    "P02737"
+   ]
+  },
+  {
+   "tid": "D8-02-055",
+   "title": "Make yourself redundant",
+   "claim": "Document and hand off what only you know, grow others into long-term owners, and work inside a process only long enough to codify it.",
+   "mechanism": "Being a single point of failure keeps you stuck and makes you the bottleneck; a team that runs without you frees you for bigger scope. Continuity removes the org's excuse not to move you; if they still refuse, you learn they never will.",
+   "how": "List what only you can do and teach it; make growing owners an explicit project goal; document and hand off; don't wait for permission.",
+   "limits": "Balance growing ownership against keeping decisions aligned with the org's direction; it takes time.",
+   "staff_eng": "Pair a mid-level engineer as co-owner of the system you built, have them run the next design review, and write the runbooks so you can take the next big problem.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02343",
+    "P12851",
+    "P13117",
+    "P13149",
+    "P01165",
+    "P03831"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13117",
+    "P03831"
+   ]
+  },
+  {
+   "tid": "D8-02-056",
+   "title": "Position yourself as the learner in unfamiliar areas",
+   "claim": "When taking over an area outside your expertise, openly be the learner: ask its experts to teach you and spend extra time there.",
+   "mechanism": "In unfamiliar areas you don't know which details matter, so problems hide; curiosity signals appreciation and builds trust, and avoids looking like an aloof know-it-all. Growing expertise reveals more gaps, so feeling ignorant is a map, not a verdict.",
+   "how": "Ask many questions; listen actively; treat the expert as a mentor; use noticed gaps to direct learning.",
+   "limits": "Simply trusting and delegating in an unfamiliar area lets problems run too long.",
+   "staff_eng": "When you inherit the mobile platform without mobile experience, ask its senior engineer for weekly teaching sessions and check in on it more than on areas you know.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02375",
+    "P03524",
+    "P09077"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02375"
+   ]
+  },
+  {
+   "tid": "D8-02-057",
+   "title": "Show an expert your model and ask them to correct it",
+   "claim": "Instead of asking an expert to explain from scratch, show them your sketch of the system and hand them the pen.",
+   "mechanism": "Experts spot what's wrong or missing in a concrete model quickly, while explaining from zero produces an avalanche; it takes less of their time and shows you did your homework.",
+   "how": "Draw your current understanding first; ask 'what's wrong or missing here?'",
+   "limits": null,
+   "staff_eng": "Before meeting the payments architect, sketch the flow as you understand it and ask them to mark it up.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04674",
+    "P04796",
+    "P05283"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05283"
+   ]
+  },
+  {
+   "tid": "D8-02-058",
+   "title": "Back big proposals with real analysis and adjacent-team knowledge",
+   "claim": "Ground any large cross-team proposal in deep design and in real knowledge of adjacent teams' priorities and capacity.",
+   "mechanism": "Persuaded teams expect a payoff; if things get worse, your credibility drops. Big architectural projects need other teams' work and alignment, so a proposal blind to their resources fails.",
+   "how": "Do the design work and analysis before pitching; talk to adjacent teams about priorities and capacity; describe a credible approach.",
+   "limits": null,
+   "staff_eng": "Before pitching an event-bus re-architecture, map each consuming team's roadmap and staffing so the proposal includes a realistic adoption plan.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04455",
+    "P04596"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04596"
+   ]
+  },
+  {
+   "tid": "D8-02-059",
+   "title": "Let the doers present and answer hard questions candidly",
+   "claim": "To build buy-in across a large group, let the teams doing the work present it, and have leaders answer hard questions candidly and unscripted.",
+   "mechanism": "Decisions look mysterious or sinister to people far from them; honest answers to tough questions persuade more than polished presentations.",
+   "how": "Put the implementers on stage; leave real time for open questions; answer without scripts.",
+   "limits": null,
+   "staff_eng": "At an all-hands on a platform migration, have the engineers who built it demo it and take the skeptical questions alongside you.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03218"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03218"
+   ]
+  },
+  {
+   "tid": "D8-02-060",
+   "title": "Keep proposals within what the org sees as reasonable",
+   "claim": "Keep proposals current but within the range your organization currently considers reasonable; build standing before pushing unconventional ideas.",
+   "mechanism": "Ideas too far ahead of the audience fail to land and cost the author credibility; ambition works only inside what people accept. Standing makes people listen.",
+   "how": "Gauge what's thinkable now; stage radical ideas in steps; earn credibility before pushing the unconventional.",
+   "limits": "Outdated ideas look ridiculous too; being too forward-thinking means no one understands you.",
+   "staff_eng": "Rather than proposing to rewrite everything in a new language, propose one bounded service as a trial.",
+   "terms": [
+    "Overton window"
+   ],
+   "situations": [
+    "written-proposal",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P03970",
+    "P00161",
+    "P00303"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03970"
+   ]
+  },
+  {
+   "tid": "D8-02-061",
+   "title": "Scale headcount and onboarding with care",
+   "claim": "Add people to a late project only when they bring domain knowledge and the work splits cleanly; in fast-hiring orgs, improving onboarding is high leverage.",
+   "mechanism": "Onboarding and communication overhead eat added capacity unless newcomers already know the code; scaleups invest heavily in hiring but little in onboarding, so fixing it multiplies many joiners' productivity.",
+   "how": "Check deadline length, parallelizability and newcomers' context before adding people; invest in onboarding paths.",
+   "limits": "Short deadlines, unparallelizable work or truly new people make adding staff counterproductive.",
+   "staff_eng": "When leadership offers four extra engineers for a late launch in six weeks, explain why it would slow you down and suggest they fix onboarding for next quarter instead.",
+   "terms": [
+    "Brooks's law"
+   ],
+   "situations": [
+    "deadline-pressure",
+    "scope-negotiation",
+    "hiring"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03443",
+    "P03313"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03443"
+   ]
+  },
+  {
+   "tid": "D8-02-062",
+   "title": "Pick early wins that build toward your long-term goals",
+   "claim": "In a new role, own your onboarding and pick early wins that are substantial, achievable quickly, lay groundwork for agreed goals and model the behaviour you want.",
+   "mechanism": "Perceptions formed in the first months last for years; quick wins that don't build toward long-term objectives lose momentum once excitement fades.",
+   "how": "Score candidate wins on the four tests with common sense; skip easy but irrelevant fixes.",
+   "limits": "Don't treat the scoring mechanically.",
+   "staff_eng": "In your first 90 days as Staff, choose a win like cutting CI time for the core repo that matters to leadership and shows the cross-team collaboration you want to be known for.",
+   "terms": [
+    "quick wins"
+   ],
+   "situations": [
+    "new-role",
+    "promo-case"
+   ],
+   "domain": "D11",
+   "members": [
+    "P01246",
+    "P04396",
+    "P03325"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days (Updated and Expanded)",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04396"
+   ]
+  },
+  {
+   "tid": "D8-02-063",
+   "title": "Work in the open and iterate in small steps",
+   "claim": "Share outlines and work in short visible iterations, saying explicitly whether you're ready for feedback; take feedback by listening and noting, then synthesize later.",
+   "mechanism": "Long stretches without feedback yield huge reviews no one can evaluate and late discoveries; isolation causes loss of proportion. Openness builds trust, while a ready/not-ready signal keeps premature critique from swamping early work. Responding on the spot cuts listening short and produces half-baked fixes.",
+   "how": "Publish drafts early with a status label; iterate in small chunks; in reviews, take notes and respond after reflection.",
+   "limits": "Research, some infra work and prototypes may not need feedback cycles.",
+   "staff_eng": "Post the design doc outline in the team channel marked 'not ready for detailed review', gather direction-level comments, and in the review just take notes.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "written-proposal",
+    "receiving-criticism"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03357",
+    "P03723",
+    "P04275",
+    "P00111",
+    "P00225"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": "P00225 (48 Laws) says to show only finished work to those who judge it, versus P03357/P03723/P00111 favouring early, open sharing.",
+   "quote_ids": [
+    "P03723",
+    "P03357"
+   ]
+  },
+  {
+   "tid": "D8-02-064",
+   "title": "Catch problems at the earliest, cheapest stage",
+   "claim": "Review work, including delegated work, at its rough-draft stage and reject problems before more value is invested.",
+   "mechanism": "Work gains value as it moves through a process; a defect caught late wastes everything invested after the point it could have been caught.",
+   "how": "Ask for early drafts; review direction before polish.",
+   "limits": null,
+   "staff_eng": "Ask to see the one-page design sketch before a teammate spends two weeks writing a full RFC.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "giving-feedback"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01723",
+    "P01755"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01755"
+   ]
+  },
+  {
+   "tid": "D8-02-065",
+   "title": "Give reviews a clear objective and review in passes",
+   "claim": "Give every review a clear objective, review from high level to detail, and keep changes small enough to review.",
+   "mechanism": "Without a goal, reviewers hunt for faults and always find a skeleton; detail comments are pointless if the approach is wrong and bury the one comment that matters. Huge changes get rubber-stamped because no one can evaluate a whole system at once.",
+   "how": "State what the review is for; comment on fundamentals first and stop if they fail; split large changes.",
+   "limits": "Overreliance on reviews makes authors complacent about checking their own work.",
+   "staff_eng": "When reviewing a design that solves the wrong problem, leave one comment about the problem framing and skip the 30 naming nits.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "giving-feedback"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04158",
+    "P12789",
+    "P12980"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04158"
+   ]
+  },
+  {
+   "tid": "D8-02-066",
+   "title": "Make requests effortless to act on",
+   "claim": "When you need something from colleagues, remove friction: link the exact spot, say when their input unblocks you, and agree how they like to be pinged.",
+   "mechanism": "People delay requests that take effort to locate or understand; every bit of searching lowers follow-through. Experienced colleagues prioritize unblocking you once they know it matters, and agreeing the channel first avoids seeming pushy.",
+   "how": "Assume first that you didn't make it easy enough; point to the exact cell or comment; flag blocking status.",
+   "limits": null,
+   "staff_eng": "Instead of 'please review the RFC', send 'section 3.2 needs your sign-off on the auth change by Thursday; it's blocking the rollout'.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05965",
+    "P06069",
+    "P06087",
+    "P03375"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06087"
+   ]
+  },
+  {
+   "tid": "D8-02-067",
+   "title": "Respect other teams' processes when you need something",
+   "claim": "Before demanding another team 'just click the button', recognize your request is one of many and that approving it shares responsibility; use their standard process.",
+   "mechanism": "The other team may be understaffed or rebuilding its process; approvals transfer accountability, so they're cautious.",
+   "how": "Go through their intake; make it easy and low-risk for them to say yes.",
+   "limits": null,
+   "staff_eng": "File the firewall change through the security team's queue with risk notes instead of pinging their lead to approve it now.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04064"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04064"
+   ]
+  },
+  {
+   "tid": "D8-02-068",
+   "title": "Go deep to become the go-to expert",
+   "claim": "Go deep in at least one area, understanding every step, to become the person called into the room.",
+   "mechanism": "Depth is scarce because many settle for 'good enough'; it compounds into staff-level expertise that looks like magic. Mastering a newly released feature makes you the authority before best practices exist.",
+   "how": "Pick an area; understand it end to end, even manually; dive into new features others wait on.",
+   "limits": null,
+   "staff_eng": "Becoming the person who truly understands the query planner gets you pulled into every major data design review.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03379",
+    "P04623",
+    "P05294"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03379"
+   ]
+  },
+  {
+   "tid": "D8-02-069",
+   "title": "Break work into small, demonstrable milestones",
+   "claim": "Break projects into dated milestones of no more than a few weeks, each usable or demonstrable and defined by its end result.",
+   "mechanism": "All estimates are off; hitting milestones shows by how much. People don't act urgently until a deadline is near, and demonstrable milestones yield user feedback early. Defining milestones as end results gives clear 'done' states.",
+   "how": "Define each milestone's outcome; keep the task list visible beside it; stay flexible as each increment changes requirements.",
+   "limits": "Each increment may change requirements for the next, so stay flexible.",
+   "staff_eng": "Replace a six-month migration plan with monthly demos of one migrated service each.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03439",
+    "P04030",
+    "P05929"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04030"
+   ]
+  },
+  {
+   "tid": "D8-02-070",
+   "title": "Give a clear starting point, not a full plan",
+   "claim": "Give the team a work plan with a clear initial focus and actionable starting point rather than specifying every detail.",
+   "mechanism": "As people dig in they learn things that change focus; over-specified plans go stale, and clarity on where to start is what matters.",
+   "how": "Define the first concrete step and focus; revisit as learning arrives.",
+   "limits": null,
+   "staff_eng": "Kick off a new initiative with 'first two weeks: prototype the ingestion path' instead of a full Gantt chart.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10966",
+    "P10981"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10981"
+   ]
+  },
+  {
+   "tid": "D8-02-071",
+   "title": "Own the outcome, not the ticket",
+   "claim": "Before starting a task, ask why it's being done, who benefits and what it costs, and refuse to start while the why or key decisions are missing.",
+   "mechanism": "Your job is creating value, not closing tickets; leaders sketch plans from a distance and omit details, so literal execution misses intent. Asking why before how shows judgment, prevents waste, and gets product people seeking your input earlier. A precise ask forces missing decisions.",
+   "how": "Ask the purpose and cost; look for a better way to the goal; tell stakeholders exactly what you need decided before work starts.",
+   "limits": null,
+   "staff_eng": "When handed a feature spec, ask the PM what business metric it moves; you may find a config change achieves it.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03582",
+    "P05694",
+    "P13085",
+    "P03452"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13085"
+   ]
+  },
+  {
+   "tid": "D8-02-072",
+   "title": "Shadow strategy meetings to learn how decisions are made",
+   "claim": "Ask to shadow product, business and strategy meetings you're not normally in, observe without input, and track what actually gets resources.",
+   "mechanism": "Staff engineers usually see only engineering planning; seeing the system behind decisions lets you predict outcomes and act early. Decision quality depends on knowledge built up continuously before the decision arrives. The cost of asking is at most a no.",
+   "how": "Request to listen and learn; ask business questions; gather decision-relevant information in every conversation.",
+   "limits": null,
+   "staff_eng": "Ask your director if you can silently attend the quarterly product prioritization meeting.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "skip-level"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03510",
+    "P03585",
+    "P12916",
+    "P01686"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12916",
+    "P03510"
+   ]
+  },
+  {
+   "tid": "D8-02-073",
+   "title": "Ask what decision is needed before accepting a meeting",
+   "claim": "Before accepting a vague meeting invite, ask what decision is needed from you.",
+   "mechanism": "Engineers are often invited as a safety net ('you were there') rather than because their input is needed; the question forces the organizer to clarify.",
+   "how": "Reply asking what input or decision is expected; decline or send notes if none.",
+   "limits": "When a CEO or a screaming client demands your presence, attend but limit participation.",
+   "staff_eng": "When invited to a 'sync on Q3 plans' with 15 people, ask which decision needs you before blocking the hour.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "meeting-facilitation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P12938"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12938"
+   ]
+  },
+  {
+   "tid": "D8-02-074",
+   "title": "Know your Staff archetype and your peers'",
+   "claim": "Identify which Staff archetype you and each peer fit (tech lead, architect, solver, right hand), choose yours by energy and what the company has, and expect reporting lines to follow it.",
+   "mechanism": "Each archetype has a different scope, rhythm and source of authority; reporting position decides scope, information access and borrowed authority.",
+   "how": "Name your archetype; adapt collaboration with peers by theirs; check your reporting line fits it.",
+   "limits": "Few organizations fully align reporting with archetypes.",
+   "staff_eng": "If you're acting as a right hand to the VP but reporting to a line manager, raise the mismatch since it limits your information access.",
+   "terms": [
+    "Staff archetypes"
+   ],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03535",
+    "P03598",
+    "P03842"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03598"
+   ]
+  },
+  {
+   "tid": "D8-02-075",
+   "title": "If someone should do something, it's you",
+   "claim": "As Staff, expect the job to be largely people work (reconciling priorities, clearing up miscommunication) and assume that when 'someone should do something', that someone is you.",
+   "mechanism": "Staff engineers work in a system of technology and people, with biggest impact from influencing both; as peers of managers they're expected to be the grown-ups, and if everyone waits, nothing happens.",
+   "how": "Get comfortable talking a lot; step in on unowned problems.",
+   "limits": null,
+   "staff_eng": "When a cross-team incident review ends with no owner for the follow-up, volunteer to drive it.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "incident-postmortem",
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03872",
+    "P03835"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03872"
+   ]
+  },
+  {
+   "tid": "D8-02-076",
+   "title": "Talk at the altitude of the whole business",
+   "claim": "Talk about what issues mean for the whole business, not just your function, and stay aligned with the business your technical work serves.",
+   "mechanism": "In 360 surveys of rising executives, the most common low score was communicating a broad strategic view; those who kept advancing did it. Believing technical work matters more than the business is toxic in a Staff engineer, and orgs eventually eject misaligned leaders.",
+   "how": "Frame technical updates in terms of business impact; connect your area to company goals.",
+   "limits": null,
+   "staff_eng": "In an exec update, explain the latency work as protecting conversion during peak season rather than as p99 improvements.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P11193",
+    "P11211",
+    "P11369",
+    "P03859"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11193"
+   ]
+  },
+  {
+   "tid": "D8-02-077",
+   "title": "Secure an executive sponsor by serving their goals",
+   "claim": "For big efforts, recruit an empowered executive sponsor by tying the work to their success metrics, review progress with them, and treat failing to find one as a verdict.",
+   "mechanism": "Organizations act as they do because it's optimal for their constraints; only someone powerful can shift those constraints. Sponsors commit resources when the work unblocks their goals. New functions hit rough edges in their first headcount cycles and need backing.",
+   "how": "Pitch in terms of the sponsor's goals; give each team specific goals and tooling; hold regular sponsor reviews.",
+   "limits": "Except in grassroots cultures, efforts without high-level support rarely succeed; leaders protecting their teams' time may decline even ideas they like.",
+   "staff_eng": "Pitch the observability overhaul to the VP whose OKR is reducing incident minutes, and set up a monthly progress review with them.",
+   "terms": [
+    "executive sponsor"
+   ],
+   "situations": [
+    "written-proposal",
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03626",
+    "P03943",
+    "P03982",
+    "P01151"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03943",
+    "P03626"
+   ]
+  },
+  {
+   "tid": "D8-02-078",
+   "title": "Don't rely on a single sponsor",
+   "claim": "If your position depends on one senior sponsor, build support among peers and staff functions too.",
+   "mechanism": "Independent success and executive access breed resentment among those bypassed; once the protector is gone, they can eliminate you regardless of results.",
+   "how": "Invest in peer relationships alongside the sponsor.",
+   "limits": null,
+   "staff_eng": "If you operate as the CTO's right hand, deliberately help peer directors' teams so you're not exposed if the CTO leaves.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02849"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02849"
+   ]
+  },
+  {
+   "tid": "D8-02-079",
+   "title": "When your project runs without you, find the next step change",
+   "claim": "If your project would continue the same without you, treat it as a signal to reinvent the work or move on, not to coast.",
+   "mechanism": "If you add no marginal value, you're not adding value; the scope that justifies the next level comes from creating step changes.",
+   "how": "Ask what would take this to a new level; otherwise move to more useful work.",
+   "limits": null,
+   "staff_eng": "Once the service you led is stable and staffed, propose the next-generation design or pick up a new org problem.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04980",
+    "P05339"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05339"
+   ]
+  },
+  {
+   "tid": "D8-02-080",
+   "title": "Weigh projects against your personal resources",
+   "claim": "Judge every new project by its effect on your energy, quality of life, credibility, social capital and skills, not just company value.",
+   "mechanism": "Each resource limits what you can take on next; nobody else will track them for you.",
+   "how": "Before accepting, assess what each project costs and builds.",
+   "limits": "Don't overthink small tasks; there's no exact formula.",
+   "staff_eng": "Decline a high-visibility but draining project if it would spend social capital you need for your main initiative.",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03988"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03988"
+   ]
+  },
+  {
+   "tid": "D8-02-081",
+   "title": "Get things done through relationships and exchange",
+   "claim": "Treat getting work done outside your chain of command as negotiation: build cooperative relationships with other leaders, exchange value, and read organizational dynamics.",
+   "mechanism": "In networked, matrixed orgs responsibility and authority rarely coincide; stakeholders and peers aren't subordinates, so cooperation is earned through give-and-take. Multiple leaders with unclear expectations are a common source of power struggles.",
+   "how": "Invest in peer relationships; offer value in exchange; avoid power struggles; combine excellent work with understanding of the politics.",
+   "limits": null,
+   "staff_eng": "To get another team to adopt your API, help them with their migration first and build a working relationship with their lead.",
+   "terms": [
+    "influence without authority"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04025",
+    "P10035",
+    "P10149",
+    "P01395",
+    "P02853"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10035",
+    "P02853"
+   ]
+  },
+  {
+   "tid": "D8-02-082",
+   "title": "Build relationships before you need them",
+   "claim": "Start building relationships early with people you'll need later, before you need to spend political capital.",
+   "mechanism": "In a new role you have little relationship capital; if your first interaction is a disagreement, you start at a deficit.",
+   "how": "Meet key people early without an ask; keep in touch.",
+   "limits": "Don't slide into people-pleasing.",
+   "staff_eng": "Have coffee with the security and SRE leads in your first month so your first conversation isn't a request for an exception.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "networking"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01308",
+    "P03745"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03745"
+   ]
+  },
+  {
+   "tid": "D8-02-083",
+   "title": "Treat your peers as your first team",
+   "claim": "Treat your peer leadership group, not the team you support, as your first team, putting the business ahead of your own area.",
+   "mechanism": "Senior leaders optimizing for their own function fragment the company; committing to peers aligns priorities with your manager's, lets you practice the next-level job, and builds trust for wide-scope problems.",
+   "how": "Prioritize the peer group's shared goals; build community with peers.",
+   "limits": "Collaboration without a referee holding people accountable breaks down when one defects; it can feel isolating with few fellow engineers.",
+   "staff_eng": "Among Staff peers, back the org-wide priority even when it means your own team's project waits.",
+   "terms": [
+    "first team"
+   ],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01116",
+    "P02414"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02414"
+   ]
+  },
+  {
+   "tid": "D8-02-084",
+   "title": "Delegate to AI only what you can verify, and own it",
+   "claim": "Only delegate to AI work you could do yourself, and own the outcome of any delegated work, never blaming the tool.",
+   "mechanism": "AI produces plausible output; only someone with the expertise can validate it. The director of the work is responsible for what ships; blaming the AI erodes trust in your judgment.",
+   "how": "Review AI output with domain expertise; take responsibility publicly.",
+   "limits": null,
+   "staff_eng": "If an AI-generated migration script breaks production, own it in the postmortem as your review gap.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04704",
+    "P04743"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04743"
+   ]
+  },
+  {
+   "tid": "D8-02-085",
+   "title": "Position yourself where AI can't: accountability, intent, synthesis",
+   "claim": "As AI makes code and information cheap, anchor your value in owning intent and accountability, verifying correctness, gathering first-hand information and turning output into decisions.",
+   "mechanism": "Organizations need someone who can be held responsible; AI mostly serves back existing content and floods teams with generic code, so scarce skills become proving systems sound, finding new information through people, and synthesizing it so others act.",
+   "how": "Seek roles that sign off on decisions; talk to people for real information; translate raw output into clear next steps.",
+   "limits": "Accountability could weaken if AI gains some legal personhood.",
+   "staff_eng": "Become the person who certifies the AI-generated service is secure and compliant, and who turns analysis into a one-page decision for leadership.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "decision-request"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04918",
+    "P04923",
+    "P12064",
+    "P12984"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12984",
+    "P12064"
+   ]
+  },
+  {
+   "tid": "D8-02-086",
+   "title": "Apply senior judgment by supervising AI",
+   "claim": "Use system-design and production experience to direct and review AI agents' work rather than coding everything yourself; juniors should learn that judgment early.",
+   "mechanism": "AI lacks architecture, scaling and reliability judgment, so that experience becomes leverage as supervision. Experienced engineers who resist AI risk being leapfrogged by juniors who combine it with less experience.",
+   "how": "Shift time toward specifying and reviewing; learn modularity, decoupling and resilience early.",
+   "limits": null,
+   "staff_eng": "Spend your time reviewing the designs AI tools generate for teams rather than personally writing the boilerplate.",
+   "terms": [],
+   "situations": [
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04986",
+    "P04744",
+    "P05343"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04986"
+   ]
+  },
+  {
+   "tid": "D8-02-087",
+   "title": "Run recurring meetings from a shared agenda",
+   "claim": "Use a shared agenda where each contributor adds topic, owner, time and pre-reads, keep notes in one place, and make the convening team own notes and action items.",
+   "mechanism": "Structured agendas separate topics, set time expectations, force presenters to prepare takeaways, and save the organizer time; clear ownership prevents action items falling through.",
+   "how": "Create a shared sheet; assign a note-taker; keep cross-team notes centralized.",
+   "limits": null,
+   "staff_eng": "Run the weekly cross-team architecture sync from a shared agenda doc where each team adds items with pre-reads.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P05742",
+    "P05743",
+    "P06071"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05742"
+   ]
+  },
+  {
+   "tid": "D8-02-088",
+   "title": "Summarize a dominator before passing the floor",
+   "claim": "After interrupting someone dominating a meeting, summarize their point in one sentence, then hand the floor to someone else.",
+   "mechanism": "Cutting someone off without acknowledgment makes them feel dismissed; a quick summary shows they were heard, and the hand-off restores turn-taking.",
+   "how": "Interrupt, summarize, then invite a named person.",
+   "limits": "Skipping the summary makes the person feel shut down.",
+   "staff_eng": "In a design review where one engineer keeps talking, say 'So your concern is migration cost; got it. Priya, what's your view?'",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "being-interrupted"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06312",
+    "P06898",
+    "P06955"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06898"
+   ]
+  },
+  {
+   "tid": "D8-02-089",
+   "title": "Facilitate a web, not a hub",
+   "claim": "As discussion leader, don't respond first to every comment; leave space and invite others so participants respond to each other.",
+   "mechanism": "A leader who answers everything turns the meeting into a series of one-on-ones and kills collaboration.",
+   "how": "Pause after comments; look around; invite another member to respond.",
+   "limits": null,
+   "staff_eng": "In an RFC review you chair, redirect a question to the team most affected rather than answering it yourself.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P09829",
+    "P10540",
+    "P11287"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10540"
+   ]
+  },
+  {
+   "tid": "D8-02-090",
+   "title": "Suggest a process to lead from the side",
+   "claim": "Show emerging leadership by suggesting a process for the discussion, but give the formal leader room first and offer it as a question.",
+   "mechanism": "If the group adopts your process, they are following your lead; it can step on the official leader, so framing it as a question lowers risk while steering a drifting discussion.",
+   "how": "Wait for the leader to add focus; then ask 'Should we go round for opinions?' or similar.",
+   "limits": "Skip it if the leader already routinely suggests processes or seems sensitive.",
+   "staff_eng": "When a cross-team meeting drifts, ask 'Would it help to list the options and pros and cons first?'",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P10909",
+    "P10938",
+    "P11127"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11127"
+   ]
+  },
+  {
+   "tid": "D8-02-091",
+   "title": "Develop colleagues with encouragement, not unsolicited advice",
+   "claim": "Help people around you grow through offers of help, encouragement and compliments rather than bossy, unsolicited advice, especially when you're not their manager.",
+   "mechanism": "Unrequested advice from a non-manager pushes people away; encouragement makes them open to growth and builds influence.",
+   "how": "Offer help; recognize good work; give advice when asked.",
+   "limits": "Unsolicited advice outside a reporting line backfires.",
+   "staff_eng": "Instead of rewriting a peer's design doc with your comments, praise what works and offer to pair on the tricky section.",
+   "terms": [],
+   "situations": [
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09896",
+    "P10574",
+    "P11310"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11310"
+   ]
+  },
+  {
+   "tid": "D8-02-092",
+   "title": "Share information and risks early",
+   "claim": "Share relevant information and risks proactively and early, before anyone asks, instead of hoarding it or waiting until it's on fire.",
+   "mechanism": "Teams can only react to risks they know about; treating information as personal currency erodes trust, while early sharers become trusted.",
+   "how": "Send simple early flags; share updates unprompted.",
+   "limits": null,
+   "staff_eng": "Flag in the weekly update that a dependency's deprecation could slip your launch, months before it becomes urgent.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P11140",
+    "P11174",
+    "P11363"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11140"
+   ]
+  },
+  {
+   "tid": "D8-02-093",
+   "title": "Announce a new standard and enforce it early",
+   "claim": "If you'll hold a stricter standard, announce it in advance through opinion leaders, then enforce it on a low-stakes first case.",
+   "mechanism": "Fair warning makes later enforcement legitimate rather than an ambush; enforcing early demonstrates certainty cheaply and the rule rarely needs enforcing again.",
+   "how": "Communicate the standard widely; enforce consistently on the first small instance.",
+   "limits": "Doing it smugly backfires.",
+   "staff_eng": "Before requiring design docs for all new services, announce it at the tech leads' meeting, then hold the first small service to it.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "design-review"
+   ],
+   "domain": "D10",
+   "members": [
+    "P00743",
+    "P10069"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Accountability (excerpt, ch.1, b",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00743"
+   ]
+  },
+  {
+   "tid": "D8-02-094",
+   "title": "Name the human blockers honestly",
+   "claim": "In any strategy, honestly name the people and political constraints, and expect many blockers to act on status rather than merits.",
+   "mechanism": "Real blockers are usually human; a strategy that avoids them can't address them. A stakeholder who feels slighted or implicitly criticized may kill an initiative to protect standing.",
+   "how": "List organizational constraints explicitly; avoid framing that implies a team 'needs' help.",
+   "limits": null,
+   "staff_eng": "When proposing to take over a team's flaky service, frame it as partnership so their lead doesn't feel publicly criticized.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01048",
+    "P02561"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02561"
+   ]
+  },
+  {
+   "tid": "D8-02-095",
+   "title": "Move teams with metrics they can see",
+   "claim": "Lead org-wide change without authority by making a metric explorable, attributing it to the responsible teams, benchmarking them and notifying them when it changes.",
+   "mechanism": "Most teams want to be responsible; contextual data about their own behaviour moves them without orders. Dashboards get ignored, but a timely push with a relevant change gives them something to act on.",
+   "how": "Build per-team metric views; send notifications on changes (absolute and vs peers); involve an exec only for laggards.",
+   "limits": "The final stage usually needs an executive sponsor to reprioritize lagging teams.",
+   "staff_eng": "Send each team a monthly note on their cloud-cost change vs peers rather than lobbying for a cost mandate.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01053",
+    "P01054"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01053"
+   ]
+  },
+  {
+   "tid": "D8-02-096",
+   "title": "Run cross-team migrations to completion",
+   "claim": "Design migrations with the hardest teams first, stop new usage of the old way, push status to managers, apply pressure on holdouts, finish the long tail yourself, and never leave one half-done.",
+   "mechanism": "Easy teams give false confidence while hard cases reveal flaws and convince others. Blocking new usage turns time into an ally; managers prioritize, so a non-migrating team means leadership hasn't prioritized it. Holdouts need costs to move. Teams adopting your migration bet their trust; one abandoned effort makes everyone suspicious.",
+   "how": "Embed with atypical teams; freeze legacy usage; report to management chains; withdraw support or hand holdouts ownership of the old path; finish.",
+   "limits": "Hardball tactics need organizational support and must not break customers.",
+   "staff_eng": "For a logging migration, pilot with the oddest service, block new use of the old library in CI, and send status to directors.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01055",
+    "P01056",
+    "P01058",
+    "P04082"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01058",
+    "P01056"
+   ]
+  },
+  {
+   "tid": "D8-02-097",
+   "title": "Decide for company, team, then yourself",
+   "claim": "Make decisions by what's right for the company, then the team, then yourself, while checking that the team actually wants to continue and not just you.",
+   "mechanism": "The ordering checks externalities and avoids self-serving choices; caring for yourself guards against burnout leaking onto the team. A leader's drive can mask team exhaustion.",
+   "how": "Apply the ordering; quietly check with trusted reports before major continue-or-exit decisions.",
+   "limits": "Asking too widely can panic the organization.",
+   "staff_eng": "Before volunteering your team for another quarter of a draining migration, ask your leads honestly if they have the energy.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01102",
+    "P01579"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01102"
+   ]
+  },
+  {
+   "tid": "D8-02-098",
+   "title": "Recalibrate your altitude after stepping up",
+   "claim": "After moving to a broader scope, keep a wider view but check on everything frequently until you learn what you can safely stop checking.",
+   "mechanism": "Your old 'high level' is a narrow slice in the new role; you lack instincts on where to dive, so problems go undetected while people retreat to what feels familiar.",
+   "how": "Review all areas regularly at first; choose deliberately when to drill in.",
+   "limits": null,
+   "staff_eng": "On taking a multi-team scope, review each team's metrics weekly for a few months before relying on exceptions.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01186",
+    "P02361"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02361"
+   ]
+  },
+  {
+   "tid": "D8-02-099",
+   "title": "Change culture through systems and your own behaviour",
+   "claim": "Change culture indirectly by changing metrics, incentives and structure, offering a better alternative pattern, and working on your own behaviour, which the team amplifies.",
+   "mechanism": "Culture is shaped by organizational architecture and leader behaviour, not exhortation; teams mirror and exaggerate the leader's traits. Familiar patterns persist because they deliver benefits, so spotting their limits isn't enough.",
+   "how": "Adjust incentives and structure; offer an alternative people prefer and build skills for it; solicit feedback on your worst traits.",
+   "limits": null,
+   "staff_eng": "If design reviews are combative, change your own review tone first and introduce a review template, rather than lecturing about kindness.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "receiving-criticism"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01280",
+    "P03223",
+    "P00801"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01280",
+    "P03223"
+   ]
+  },
+  {
+   "tid": "D8-02-100",
+   "title": "Judge belief and execution by behaviour, not words",
+   "claim": "Judge whether people believe in something, or whether a strategy is being carried out, by what they do, not what they say.",
+   "mechanism": "Opinions cost nothing; behaviour shows conviction and reveals whether a problem lies in the plan or its execution.",
+   "how": "Watch actions and resource allocation over statements.",
+   "limits": null,
+   "staff_eng": "If teams say they support the new API but keep shipping on the old one, treat that as the real signal.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01272",
+    "P04920"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01272"
+   ]
+  },
+  {
+   "tid": "D8-02-101",
+   "title": "Arm the person who must sell it internally",
+   "claim": "To move an organization, pick the one person you're dealing with, see their position, and give them the arguments they need to persuade their own side.",
+   "mechanism": "You can't persuade an abstraction like 'the company'; decisions are made by a person who must sell them internally.",
+   "how": "Identify the decision maker; understand their constraints; equip them with talking points.",
+   "limits": null,
+   "staff_eng": "When another org must approve your API change, write the summary their director can forward to their VP.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01424"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01424"
+   ]
+  },
+  {
+   "tid": "D8-02-102",
+   "title": "Move into management for the right reasons",
+   "claim": "Switch to management by taking on leadership responsibilities first and finding a sponsor, and expect years before you feel confident.",
+   "mechanism": "The switch changes how you derive value from work; basing it on real strength with organizational support makes it work.",
+   "how": "Try leadership tasks first; secure a sponsor; give it time.",
+   "limits": "Even well-reasoned transitions cause self-doubt; without support it may not work.",
+   "staff_eng": "Before taking the EM role, lead a project's planning and 1:1-style mentoring for a quarter with your director's backing.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04904"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04904"
+   ]
+  },
+  {
+   "tid": "D8-02-103",
+   "title": "Break deadlock with one shared draft",
+   "claim": "To break a deadlock, work from a single draft nobody is committed to: gather interests, table it, invite criticism, revise repeatedly, then recommend a final version.",
+   "mechanism": "Concessions are hard but criticism is easy; one shared text separates inventing from deciding and keeps egos detached.",
+   "how": "Collect interests; draft; iterate with critiques; present the final for decision.",
+   "limits": "Pressing people for concessions on positions makes them more attached to them.",
+   "staff_eng": "When three teams can't agree on an API contract, write one strawman spec and iterate it with everyone's critiques.",
+   "terms": [
+    "single negotiating text"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01458"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01458"
+   ]
+  },
+  {
+   "tid": "D8-02-104",
+   "title": "Do the hard direct work on existential problems",
+   "claim": "If the company faces an existential threat or your work is simply worse, drop other things and do the hard direct work instead of seeking clever escapes.",
+   "mechanism": "Companies must survive each round first; under threat people seek escape hatches to avoid a head-on fight, but if customers buy, just not from you, only improving the work helps.",
+   "how": "Name the core problem; reprioritize everything to it.",
+   "limits": "If no one is buying from anyone, a pivot may be right.",
+   "staff_eng": "If reliability is losing customers, pause your platform-vision work and lead the reliability push.",
+   "terms": [],
+   "situations": [
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01608",
+    "P03605"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03605"
+   ]
+  },
+  {
+   "tid": "D8-02-105",
+   "title": "Write down what the job is",
+   "claim": "Write down what good and bad look like in a role, including what you think your own job is, and share it with your manager.",
+   "mechanism": "Different interpretations of the job cause wildly varying performance; managers may picture the Staff role very differently, and writing it exposes gaps before performance review.",
+   "how": "Draft a short expectations doc; review it with your manager.",
+   "limits": null,
+   "staff_eng": "Write a one-page 'my role as Staff on this team' and agree it with your manager early in the cycle.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01613",
+    "P03888"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03888"
+   ]
+  },
+  {
+   "tid": "D8-02-106",
+   "title": "Take written positions",
+   "claim": "Put your positions on important contested issues, and your principles, in writing instead of voicing opinions and complaining that no one listens.",
+   "mechanism": "A written position is concrete, reviewable and attributable; verbal complaining and 'I told you so' earn no influence. Writing beliefs down makes them visible and chosen.",
+   "how": "Write a short position doc; share it with decision makers.",
+   "limits": null,
+   "staff_eng": "Rather than grumbling in hallways about the microservices push, write a two-page position and send it to the architecture group.",
+   "terms": [],
+   "situations": [
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P01614",
+    "P10330"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01614"
+   ]
+  },
+  {
+   "tid": "D8-02-107",
+   "title": "Be a trusted helper, not the police",
+   "claim": "If your role is spotting quality problems in others' work, act as a helper and fix things with owners directly before escalating.",
+   "mechanism": "Nobody cooperates with a tattletale; problems surface only to someone trusted to help rather than collect political ammunition.",
+   "how": "Go to owners first; offer help; escalate only if needed.",
+   "limits": "The function loses value if its leader hoards knowledge or plays politics.",
+   "staff_eng": "As security champion, bring findings to the owning team privately with a fix before mentioning them in leadership reviews.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01631"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01631"
+   ]
+  },
+  {
+   "tid": "D8-02-108",
+   "title": "Ask what you're not doing and whether it needs to exist",
+   "claim": "Regularly ask 'what are we not doing?' and question whether work needs to exist at all, rather than just improving it.",
+   "mechanism": "Recurring meetings review existing work, so old drop decisions are never revisited; questioning necessity can replace weeks of work with a tiny change.",
+   "how": "Add the question to planning; ask what happens if we don't do this.",
+   "limits": "Questioning everything into analysis paralysis.",
+   "staff_eng": "In roadmap planning, ask which neglected opportunity matters more than the current list, and whether a feature could be removed rather than fixed.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "meeting-facilitation"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01575",
+    "P12874"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12874"
+   ]
+  },
+  {
+   "tid": "D8-02-109",
+   "title": "Decide build vs buy before code is written",
+   "claim": "Make build-vs-buy decisions before anyone writes code, accounting for engineers' bias toward building.",
+   "mechanism": "Once people invest in an internal effort, attachment distorts evaluation; building is more fun and more rewarded at promotion than vendor work.",
+   "how": "Decide upfront; name the incentive bias.",
+   "limits": "There is no universal rule; successful companies often ignore 'own the core, buy the rest'.",
+   "staff_eng": "Before the team starts prototyping an in-house feature-flag system, run the buy analysis.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01576",
+    "P03549"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01576"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P11646",
+   "reason": "platitude"
+  },
+  {
+   "id": "P00304",
+   "reason": "dubious"
+  },
+  {
+   "id": "P08865",
+   "reason": "platitude"
+  }
+ ],
+ "notes": ""
+}

@@ -1,0 +1,1308 @@
+{
+ "batch": "D11-03",
+ "domain": "D11",
+ "entries": [
+  {
+   "tid": "D11-03-001",
+   "title": "Pick interview stories at your target level",
+   "claim": "Choose stories whose scope, impact, difficulty and counterpart match the level you are interviewing for; good telling cannot rescue an under-level story.",
+   "mechanism": "Interviewers read your level from the substance of a story, silently rating scope, contribution, impact and difficulty and roughly averaging them. Your 'proudest' story is read as your ceiling, a fix touching 5% of the work reads as task-level, a mistake's blast radius shows the scope you held, and what and whom you disagreed with shows your altitude.",
+   "how": "Score each candidate story on scope, contribution, impact and difficulty and keep ones that hit your target level on at least one or two. For 'most proud', pick a story whose scale matches your years. For conflict, pick a substantive design disagreement, ideally with someone senior. For 'biggest mistake', pick one with real blast radius and show what you learned. Check the story also fits what this company values (startup vs enterprise).",
+   "limits": "A story that is only medium on every dimension averages out below target.",
+   "staff_eng": "For a Staff loop, stories should span multiple teams or a whole system and involve disagreements with directors or other Staff engineers, not a single-service bug fix.",
+   "terms": [
+    "leveling"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05029",
+    "P05035",
+    "P05042",
+    "P05059",
+    "P05066",
+    "P05330"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05035",
+    "P05042"
+   ]
+  },
+  {
+   "tid": "D11-03-002",
+   "title": "Mine one big project for several stories",
+   "claim": "Pull several distinct stories (conflict, delivery, ambiguity) from your largest multi-year project, and reuse a rich story across questions by shifting the emphasis.",
+   "mechanism": "A long, high-scope arc contains many senior-level moments, so reusing it keeps every answer at your strongest scope. Mixing several themes into one answer dilutes the signal; keeping the story but changing the focus fits it to each question.",
+   "how": "List the conflict, delivery, ambiguity and stakeholder moments inside your biggest project. For a debugging question tell it with technical depth; for a stakeholder question, foreground the stakeholder management.",
+   "limits": null,
+   "staff_eng": "A multi-quarter migration or platform effort can supply your conflict, influence-without-authority and delivery stories for a Staff loop.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05028",
+    "P05010"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05010"
+   ]
+  },
+  {
+   "tid": "D11-03-003",
+   "title": "Give delivery stories real stakes",
+   "claim": "Make a delivery story vivid by showing how hard the situation was with a concrete size comparison and including a late obstacle that put it at risk.",
+   "mechanism": "Interviewers want to know if they could drop you into their own big, tight-deadline projects. A relative comparator makes the difficulty concrete, and a late wrinkle raises the stakes and makes the story realistic, since real projects are messier than clean narratives.",
+   "how": "Frame it like a movie: '4 weeks for something that took 4 months last time'. Include one late obstacle such as an assumption that didn't hold or cut scope coming back in.",
+   "limits": null,
+   "staff_eng": "In a Staff interview, describe the cross-team dependency that broke late and how you re-planned, rather than a clean linear launch.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "deadline-pressure"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05326",
+    "P05027"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05326"
+   ]
+  },
+  {
+   "tid": "D11-03-004",
+   "title": "Let others vouch for you",
+   "claim": "Signal that you were right or strong through other people's validation rather than claiming it yourself.",
+   "mechanism": "Saying 'I was right' sounds arrogant and makes the interviewer wonder if you are difficult; a senior person's unprompted admission signals both conviction and collaboration. Volunteering a reference shows confidence in how your old manager would describe you without having to claim it.",
+   "how": "In a story, report that the senior person came back and said you were right. Offer to connect the interviewer with your previous manager.",
+   "limits": null,
+   "staff_eng": "When telling a design-disagreement story, end with the director later adopting your approach rather than 'I was right'.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "promo-case"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05020",
+    "P05988"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05020"
+   ]
+  },
+  {
+   "tid": "D11-03-005",
+   "title": "State outcomes, not activities",
+   "claim": "Describe the result your work produced, finding it by asking 'so what?' until you reach an outcome someone cares about, and quantify it even when metrics aren't obvious.",
+   "mechanism": "Activity verbs and buzzwords leave the reader unable to judge the implication of your work. Each 'so what' climbs one level from activity to consequence. On-time delivery is a baseline, so extra outcome signals show quality and stakeholder trust. Almost any work has countable dimensions; you just need prompting to see them.",
+   "how": "Ask 'so what?' repeatedly about each task. Report signals beyond 'shipped on time': early delivery, zero incidents, fast follows delivered, partner satisfaction. If your role has no obvious metrics, brainstorm candidate measures systematically (e.g. ask an AI for five relevant metrics) rather than giving up or inventing numbers.",
+   "limits": null,
+   "staff_eng": "In a promo packet or interview, 'led the migration' becomes 'cut p99 latency 40% and unblocked three teams' launches with zero incidents'.",
+   "terms": [
+    "so what test"
+   ],
+   "situations": [
+    "interview",
+    "promo-case"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05921",
+    "P05923",
+    "P05026",
+    "P06035"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05923",
+    "P05921"
+   ]
+  },
+  {
+   "tid": "D11-03-006",
+   "title": "Lead your resume with defensible, quantified wins",
+   "claim": "Put quantified business wins at the top of your resume and make every bullet a defensible claim backed by proof, not a list of skills or tools.",
+   "mechanism": "Hiring managers read top down and prioritize resumes where something distinctive appears early. Tech nouns and skill walls prove nothing and an interviewer will probe claims; demonstrated, role-relevant skills raised interview selection in cited research (60% of hiring managers want proof of AI skills, not a list). Tools change, so transferable traits make stronger stated strengths.",
+   "how": "Write each bullet as system, your action, the constraint, what changed. Back each claim about yourself with hand-picked case-study bullets matching the target role. Present transferable traits, not a specific tool, as your greatest strength. Test the resume like a system: check parsing, run a hostile-reader test, change one variable at a time and track results.",
+   "limits": "A resume can't fix a bad market, arbitrary hiring or a role already filled. Claiming a tool as your top strength can seem presumptuous to people who used it longer.",
+   "staff_eng": "A Staff resume should open with org-level impact (cost, reliability, revenue unlocked), with every bullet one you can defend in a deep-dive.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P12970",
+    "P13065",
+    "P06161",
+    "P05774",
+    "P05675",
+    "P13066"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13065",
+    "P12970"
+   ]
+  },
+  {
+   "tid": "D11-03-007",
+   "title": "Make your intro a signal of fit",
+   "claim": "Treat 'tell me about yourself' as a deliberate pitch for this specific role: short, structured, with planted highlights and what genuinely drives you.",
+   "mechanism": "Interviewers form a first hypothesis about level and fit from the intro, and every item either supports or dilutes it. Listeners ask about whatever sounds most impressive, so a planted highlight steers follow-ups toward stories you prepared. Between equal candidates, the one who clearly loves the craft wins; generic skills belong on the resume.",
+   "how": "Use Present, Past, Future in under about two minutes. Choose what to mention by what the employer needs, put one concrete highlight per experience, and replace generic skills ('I know AWS') with what drives you about the work.",
+   "limits": "If you haven't prepared the full story behind a highlight, the follow-up exposes you.",
+   "staff_eng": "For a Staff role, the intro should foreground the cross-team technical direction you've set, with a highlight that invites the 'tell me more' you want.",
+   "terms": [
+    "Present-Past-Future"
+   ],
+   "situations": [
+    "interview",
+    "networking"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05056",
+    "P05643",
+    "P06038",
+    "P05072"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05643",
+    "P05056"
+   ]
+  },
+  {
+   "tid": "D11-03-008",
+   "title": "Decode the role and prepare to its spec",
+   "claim": "Treat the job posting and interview loop as a specification: find the few things it tests and prepare real stories that show your skills transfer immediately.",
+   "mechanism": "Postings are noisy; isolating the top responsibilities and success metric reveals what the hiring manager really cares about. Interviews extract only a few signals, so generic polish or 'I shouldn't have to prepare' gives them nothing to observe. Hiring managers want someone who can do the job well as soon as possible.",
+   "how": "Decode the posting into its three most important responsibilities (a word-cloud of the JD shows what it stresses) and build answers around them. Match each to a real story and make the transfer to the new job explicit.",
+   "limits": "A JD doesn't paint a complete picture of the role.",
+   "staff_eng": "Before a Staff loop, map the ladder's signals (technical direction, cross-org influence, mentoring) to specific stories rather than relying on reputation.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P13061",
+    "P06037",
+    "P05653",
+    "P05986"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13061",
+    "P06037"
+   ]
+  },
+  {
+   "tid": "D11-03-009",
+   "title": "Use insider prep sources",
+   "claim": "Use every prep resource the recruiter gives you and mine review sites for recent questions for the same role and company.",
+   "mechanism": "Recruiters are judged on hires, unlike the interviewing team, so their prep documents often list the actual questions. Companies reuse question banks, so past candidates' reports preview what you'll be asked.",
+   "how": "Read the recruiter's prep material closely and ask for more. Search review sites for questions asked for the same role, company and location.",
+   "limits": "Reported questions may be outdated or inaccurate; treat them as a starting point.",
+   "staff_eng": "Ask the recruiter for the Staff-level rubric and interview format; it often reveals the system design and leadership focus areas.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05139",
+    "P05647"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05139"
+   ]
+  },
+  {
+   "tid": "D11-03-010",
+   "title": "Answer process questions with your real routine",
+   "claim": "When asked how you work (time management, tools, remote setup, uncertainty, weakness, self-care), give your concrete routine or a specific story, not adjectives.",
+   "mechanism": "Interviewers want evidence of how you prioritize when nobody watches; a specific routine is credible where adjectives aren't. A tool list proves exposure while a story of driving adoption proves impact. Questions that look like ice-breakers test fit with the current setup. A concrete weakness example proves self-awareness and lets the answer end on progress.",
+   "how": "Time management: describe your daily workflow and tools. Collaboration tools: tell how you improved team productivity with one. Remote/hybrid: explain how you structure time and that you'll adapt to policy. Uncertainty: show resilience, solving with minimal guidance, and repeatable steps. Weakness: one past example plus the steps you're taking. Self-care: answer honestly with concrete boundary tactics.",
+   "limits": null,
+   "staff_eng": "For 'how do you handle ambiguity' at Staff level, describe the concrete steps you took to frame an unowned problem and get alignment, in a form you could repeat.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05859",
+    "P05860",
+    "P05858",
+    "P05863",
+    "P05843",
+    "P05865"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05859",
+    "P05843"
+   ]
+  },
+  {
+   "tid": "D11-03-011",
+   "title": "Answer 'why here' and 'why leaving' with genuine fit",
+   "claim": "Answer motivation, 'why us' and 'why are you leaving' with true reasons that overlap with what the company needs, backed by an example and delivered with enthusiasm.",
+   "mechanism": "The question underneath is what it would be like to work with you. 'I need a job', perks or generic motivations sound false and show no research. A pre-scripted short explanation of why you're leaving prevents ranting, and a concrete example shows a genuine fit mismatch.",
+   "how": "Pick true reasons that overlap most with the company's culture and role and back them with a personal example. For leaving: one-to-two prepared sentences, a concrete example that transitions to the new role, then informed excitement about its potential.",
+   "limits": "Don't compromise your values; there is a spectrum of honesty you shouldn't cross.",
+   "staff_eng": "Leaving because your org lacks Staff-scope problems is better told as a specific project you couldn't pursue and how the new role's charter fits it.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05171",
+    "P06176",
+    "P05708"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05171",
+    "P05708"
+   ]
+  },
+  {
+   "tid": "D11-03-012",
+   "title": "Play the casual parts of an interview well",
+   "claim": "Treat pleasantries and the 'fun' questions as part of the interview: answer 'how are you' briefly and upbeat, and prepare a distinctive story-backed answer for easy fallback questions.",
+   "mechanism": "The pleasantry is part of the script; answering too literally breaks the shared frame. After hours of interviews, tired interviewers drift to easy questions where the obvious answer doesn't differentiate you.",
+   "how": "Keep greetings short and positive. Prepare a memorable, story-backed answer for common light questions.",
+   "limits": null,
+   "staff_eng": "In a long onsite, the last-round 'what do you do for fun' is a chance to be memorable to a tired panel.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "small-talk"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05167",
+    "P06121"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05167"
+   ]
+  },
+  {
+   "tid": "D11-03-013",
+   "title": "Show your reasoning in analytical and design questions",
+   "claim": "In case or system-design questions, decompose the problem and justify each step from requirements instead of jumping to an answer.",
+   "mechanism": "There is often no single right answer, so visible reasoning is what gets scored. A diagram of vendor names shows no design; tying each component to a requirement shows judgment.",
+   "how": "Start from requirements, form hypotheses, and add each component only because a requirement forces it.",
+   "limits": null,
+   "staff_eng": "In a Staff system-design round or a real design review, state requirements first and trace each box back to one.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "design-review"
+   ],
+   "domain": "D11",
+   "members": [
+    "P06095",
+    "P13063"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13063"
+   ]
+  },
+  {
+   "tid": "D11-03-014",
+   "title": "Ask researched questions that test the job",
+   "claim": "Prepare two or three specific questions for the end of the interview: who you'd work with, how success is measured, and things from your research.",
+   "mechanism": "Every candidate answers the same questions, so the ones you ask reveal your homework. Asking about partner teams shows whether the role serves your goals and opens a two-way conversation; asking how success is measured shows you're results-oriented and reveals how teams work together. Research that doesn't fit formal answers fits naturally in small talk and closing questions.",
+   "how": "Ask who you'd work with most closely, how success will be measured in the first one or two quarters and how that ties to partner teams' metrics. Slip research findings into small talk and closing questions.",
+   "limits": null,
+   "staff_eng": "As a Staff candidate, ask which org-level metrics the role is accountable for and which partner teams you'd need to align with.",
+   "terms": [],
+   "situations": [
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P11981",
+    "P05855",
+    "P05856",
+    "P05668"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11981",
+    "P05856"
+   ]
+  },
+  {
+   "tid": "D11-03-015",
+   "title": "Vet the manager and role before accepting",
+   "claim": "Before taking a job, gather independent data on the boss and the role: backchannel former reports, run a role-alignment call, and interview the company about what it measures.",
+   "mechanism": "You're rarely the first person to deal with someone; former reports give signals interviews won't. Discussing how you'd approach the first weeks reveals whether the project is the org's top priority (which drives reviews and promos) and how the manager operates. A vague process, or a loop that keeps extending, is risk information about how the company decides.",
+   "how": "Find people who worked for the manager. Run a call with a short doc of priorities, scope, resources and success criteria. Ask what the company measures and what the role owns. Treat an ever-extending loop as indecision or free consulting and be willing to withdraw.",
+   "limits": "Billing a company after rejection burns the bridge.",
+   "staff_eng": "Before accepting a Staff offer, confirm the charter is a top org priority with exec sponsorship, since that drives promo and impact.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "new-role",
+    "comp-negotiation"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05096",
+    "P05122",
+    "P13064",
+    "P05594"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05096",
+    "P05122"
+   ]
+  },
+  {
+   "tid": "D11-03-016",
+   "title": "Make your public profile attract the right inbound",
+   "claim": "Keep a complete, positioned LinkedIn profile with a quantified About section and a clean URL, and hide profile updates while job searching.",
+   "mechanism": "Inbound interest beats outbound pursuit. In cited data a comprehensive profile raised callbacks while a basic one lowered them, and resumes with a LinkedIn link get more responses. Recruiters skim for proof and fit. Profile edits broadcast to your network signal you're job hunting.",
+   "how": "Structure About as: intro with years and specific value, three numbered examples, a close stating opportunities you want; tailor to how you want to be positioned. Add one or two specific personal interests as a rapport hook. Model on real people at target companies, then thank them. Use a custom URL on resume and signature. Turn off update sharing before editing.",
+   "limits": "Link the profile only if it is polished; a bare-bones profile hurts more than none.",
+   "staff_eng": "A Staff engineer's profile should read as a technical leader in a specific area so the right roles come inbound, without tipping off your current org when you update it.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05772",
+    "P05906",
+    "P05723",
+    "P05910",
+    "P05908",
+    "P05778",
+    "P06076"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05723",
+    "P05906"
+   ]
+  },
+  {
+   "tid": "D11-03-017",
+   "title": "Make applications specific to one reader",
+   "claim": "Address applications to a named senior person and open with something only this company would recognise, such as their problem, plus one small point of difference.",
+   "mechanism": "A generic salutation or opening shows no research and gives the reader no reason to continue; readers decide in the first paragraph. Self-centered openings bore, while naming a tension the reader recognises creates curiosity. A small (~5%) difference is enough to be noticed among generic applications.",
+   "how": "Address the role's manager or most senior team member. If a competitor's name could be swapped in and the opening still works, rewrite it. Open with the reader's problem. Add a concrete differentiator such as a personalised video.",
+   "limits": null,
+   "staff_eng": "When writing to a hiring director for a Staff role, open with the technical problem their org faces and how you've solved it before.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "written-proposal"
+   ],
+   "domain": "D11",
+   "members": [
+    "P06015",
+    "P06017",
+    "P06018",
+    "P12327"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06017",
+    "P06018"
+   ]
+  },
+  {
+   "tid": "D11-03-018",
+   "title": "Ask strangers for a small, specific conversation",
+   "claim": "Make cold outreach easy to accept: find the exact person via warm paths, ask permission, and request a short conversation with a set time and agenda.",
+   "mechanism": "Targeted search surfaces warm paths through mutual connections. Face-to-face works better than email, and a dozen typed questions are more effort than a short call. Asking for an introduction to someone who does the job shows initiative. Blocking a stranger's calendar unasked feels presumptuous; a clear time and agenda signals respect, and overrunning hurts your reputation.",
+   "how": "Use search filters to find people in the exact role and company, then go via mutuals. With gatekeepers, connect first, then ask to be introduced to someone in the role. Keep the cold email minimal, lead with common ground, don't list questions. Message before sending an invite. State duration and topics and stick to the time.",
+   "limits": "Asking too much in the first message, before rapport, comes off as aggressive.",
+   "staff_eng": "When reaching a Staff engineer at another company or another org internally, ask for 20 minutes on two named topics via a mutual colleague.",
+   "terms": [],
+   "situations": [
+    "networking"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05697",
+    "P05661",
+    "P05851",
+    "P05810",
+    "P05687"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05851",
+    "P05661"
+   ]
+  },
+  {
+   "tid": "D11-03-019",
+   "title": "Build relationships before you need them",
+   "claim": "Invest in connection before asking for help: seek common ground, stand out with thoughtful questions, and keep dormant ties warm.",
+   "mechanism": "Readers prioritize applications from people they've already interacted with. Discovering common ground sharply increases connection, which later becomes help. When most replies are generic, a thoughtful question earns attention. Recalling a shared positive moment reliably gets a warm response.",
+   "how": "In first meetings aim for connection, not help, and listen for common ground. Connect with the hiring side before applying. Comment with a question rather than congratulations. Send light, personal check-ins that reference a shared memory or humour.",
+   "limits": null,
+   "staff_eng": "Staff engineers who keep warm ties with former colleagues and peer Staff+ elsewhere have referrals and market data ready before a reorg hits.",
+   "terms": [],
+   "situations": [
+    "networking"
+   ],
+   "domain": "D11",
+   "members": [
+    "P11812",
+    "P06023",
+    "P05801",
+    "P05263"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11812",
+    "P06023"
+   ]
+  },
+  {
+   "tid": "D11-03-020",
+   "title": "Close the loop after someone helps you",
+   "claim": "After an intro, chat or interview, follow up with thanks, specific takeaways and a clear next step, and persist politely.",
+   "mechanism": "Closing the loop rewards the helper and keeps you top of mind. Concrete callbacks show you listened. Visible note-taking signals you take their words seriously and supplies the details. Polite persistence on the same thread keeps you remembered without seeming needy.",
+   "how": "Take visible notes (not on your phone), asking permission a few minutes in. Write the follow-up while fresh but send it the next morning, citing highlights. Thank introducers with a takeaway and next step. After interviews, thank within 24 hours, respect the recruiter's timeline, then up to three follow-ups a week apart on the same thread. Students may add a digital card or portfolio QR.",
+   "limits": "More than about three follow-ups gets annoying; starting notes right away feels formal; working professionals don't need personal business cards.",
+   "staff_eng": "After a skip-level or a cross-org advice chat, a next-morning note with what you'll act on makes the sponsor more likely to help again.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05662",
+    "P05724",
+    "P05690",
+    "P05950",
+    "P05838"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05662",
+    "P05724"
+   ]
+  },
+  {
+   "tid": "D11-03-021",
+   "title": "Find direction where strengths, energy and need overlap",
+   "claim": "Find career direction from the overlap of what you love or are curious about, what you're good at and energised by, and real problems people need solved.",
+   "mechanism": "Titles change but a stable theme at that overlap shows where you'll keep adding value. Passion alone is self-centered; tying it to a problem sustains motivation. Draining work is hard to sustain even if you're good at it. Goals often come packaged with a socially defined metric that stands in for the real need.",
+   "how": "Look for the theme across your past roles. List current curiosities and problems you want solved and find overlaps. Judge strengths by whether they energise or drain you. Separate a goal's metric (title, degree) from the underlying need and look for other routes to it.",
+   "limits": "Loving something you're not good at, or that nobody needs, isn't viable. Too much stress and too little autonomy kill curiosity.",
+   "staff_eng": "Choosing between Staff archetypes (architect, tech lead, solver) is easier when you notice which kind of work leaves you energised rather than which title you want.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P07710",
+    "P09086",
+    "P09323",
+    "P08914"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07710",
+    "P09323"
+   ]
+  },
+  {
+   "tid": "D11-03-022",
+   "title": "Commit to a draft direction and check it regularly",
+   "claim": "Choose a specific direction as a draft for the next few years, and regularly check whether it's still right, rather than drifting on default scripts.",
+   "mechanism": "Specificity focuses effort and makes you legible; treating it as a draft removes fear of choosing wrong. Busyness hides misdirection, and fear keeps people climbing a ladder on the wrong wall. Default scripts (repeating your past, pleasing the crowd, chasing one passion) narrow what seems possible. Stalls often come from a mismatch between strengths and environment.",
+   "how": "Name a direction instead of 'any job'. Check whether choices follow a default script. Rate how much of your best work you do and how well your environment supports it, then act on the gap. When you know the wall is wrong, stop and get outside advice. After leaving a job, allow some undistracted rest before forcing the next move.",
+   "limits": "Sometimes you can't pick the right wall straight away, and climbing a 'wrong' one can still pay off. Dropping a script means facing a blank page. Rest between roles requires the luxury of time.",
+   "staff_eng": "A stalled Senior-to-Staff path is often an environment mismatch (no Staff-scope problems) rather than a skill gap; seeing that clearly tells you whether to change teams or companies.",
+   "terms": [
+    "ladder against the wrong wall"
+   ],
+   "situations": [
+    "new-role",
+    "promo-case"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04899",
+    "P09611",
+    "P11480",
+    "P11626",
+    "P08880"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": "P04899 says commit to a specific direction now; P11480 limits note you sometimes can't pick the right wall straight away.",
+   "quote_ids": [
+    "P11480",
+    "P04899"
+   ]
+  },
+  {
+   "tid": "D11-03-023",
+   "title": "Choose employers for people, mission and real growth",
+   "claim": "Pick companies for a mission you care about, ambitious people and real growth, looking beyond famous names, and weight autonomy over perks.",
+   "mechanism": "Caring about the product makes unavoidable politics tolerable. Proximity to ambitious people and a system working at scale teaches transferable skills. Famous companies are flooded with applicants while mid-tier firms struggle to hire. Hedonic adaptation erodes the joy of raises and perks, while commuting and chronic stress keep hurting.",
+   "how": "Early on, go where the most ambitious people are and something is working at hyperscale. Look at less glamorous companies and new communities with unmet needs. Weight autonomy and free time heavily in choices.",
+   "limits": null,
+   "staff_eng": "When weighing Staff offers, a mid-size company with a hard, funded problem may offer more scope and less competition than a big-name one.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "comp-negotiation"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04925",
+    "P04939",
+    "P04897",
+    "P09126"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04925",
+    "P04897"
+   ]
+  },
+  {
+   "tid": "D11-03-024",
+   "title": "Go where your experience is scarce and close to revenue",
+   "claim": "Steer toward roles near the money where your specific experience is scarce and critical, since pay follows fit and business value more than past performance.",
+   "mechanism": "Pay is set by industry and proximity to revenue more than skill. Hiring managers pay for the shortest, lowest-risk path to a result, so someone who has done the thing at a leader de-risks their project.",
+   "how": "Target companies and orgs where your experience is overvalued and the role is critical; move toward revenue-generating areas.",
+   "limits": "Timing can be against you (end of a bad quarter, a level freeze); sometimes waiting months beats moving now.",
+   "staff_eng": "A Staff engineer who has scaled a payments system is worth more to a fintech scaling one than to a team where it's a side concern.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P12977",
+    "P05119"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05119"
+   ]
+  },
+  {
+   "tid": "D11-03-025",
+   "title": "Weigh a move with outside data and full costs",
+   "claim": "Before staying or leaving, test your assumptions with real outside data and count everything you'd give up or risk, not just pay.",
+   "mechanism": "Imposter assumptions about other companies are usually untested; first-hand data often reframes your situation. Accumulated trust at your current company buys slack that a new place won't give. A comfortable bubble job with exceptional perks removes pressure so people stop exploring and lose market competitiveness.",
+   "how": "Talk to people at companies you feel inferior to and research comparable roles and pay. Weigh the reputation you leave behind, the new manager and the role's risk alongside the raise. Notice if comfort is keeping you too long.",
+   "limits": "The bubble warning doesn't apply to everyone.",
+   "staff_eng": "A Staff engineer with years of trust can take bets that a new hire can't; count that against a higher offer.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "comp-negotiation"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05319",
+    "P05135",
+    "P06122"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": "P05135 values the trust built by staying; P06122 warns comfort keeps you too long.",
+   "quote_ids": [
+    "P05135",
+    "P05319"
+   ]
+  },
+  {
+   "tid": "D11-03-026",
+   "title": "Test a pivot cheaply before committing",
+   "claim": "Before switching specialty or field, map the move and try it at low cost through side projects, volunteering, contracting or an internal transfer.",
+   "mechanism": "You can't know what you'll like without trying it. Many pivots are driven by envying someone's result; a concrete roadmap tests realism. Self-driven skill-building gives credibility for an internal transfer. One real paying customer proves you can take something from zero to a user. Contractors gain inside exposure and managers prefer someone already proven. Without a field's history and vocabulary you sound uninformed.",
+   "how": "Map current skills, people to emulate, milestones and risks. Volunteer or do small projects; get one stranger to pay you $1. Build skills extracurricularly, then move internally. Consider contracting as an inside track. Learn the field's history and vocabulary before speaking publicly.",
+   "limits": "Sacrificing too much (bills, family) kills the enjoyment. Contract conversion isn't guaranteed and needs the same bar.",
+   "staff_eng": "Moving from backend to ML infra is easier via a side project and an internal transfer than a cold external application.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P11535",
+    "P11609",
+    "P04915",
+    "P04871",
+    "P06116",
+    "P09085"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11609",
+    "P04915"
+   ]
+  },
+  {
+   "tid": "D11-03-027",
+   "title": "Keep your skills broad and portable",
+   "claim": "Don't let a stable stack or one framework narrow you; move off aging tools early and understand systems end to end.",
+   "mechanism": "Big-company stacks stabilize and keep you narrow, and comfort hides obsolescence until you are forced to change. Framework-only expertise fails on the first cross-system change; owning the system makes judgment portable.",
+   "how": "Build small side projects for fun on other tools. Leave aging tools before the market forces you. Be able to trace a request end to end through rules, data and deployment.",
+   "limits": "Framework-first speed can be rational for an MVP if you know the shortcut you're taking.",
+   "staff_eng": "Staff engineers are trusted with cross-system decisions because they can trace a change through every layer, not just their framework.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04988",
+    "P12809",
+    "P13081"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13081"
+   ]
+  },
+  {
+   "tid": "D11-03-028",
+   "title": "Earn better work through competence and stretch",
+   "claim": "Earn the next, better assignment by doing less-loved work well, and occasionally commit to slightly more than you can currently do.",
+   "mechanism": "Opportunity follows demonstrated competence. Staying strictly within your ability never produces extraordinary results; a stretch commitment forces preparation and growth.",
+   "how": "Get good at the work you don't love. Take stretch commitments, within reason.",
+   "limits": "Overpromising something you fundamentally can't do ends badly.",
+   "staff_eng": "Owning an unglamorous on-call or migration well is often what earns the next high-visibility Staff project.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D9",
+   "members": [
+    "P07375",
+    "P11612"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07375"
+   ]
+  },
+  {
+   "tid": "D11-03-029",
+   "title": "Read org health and stay market-ready",
+   "claim": "Watch hiring signals to see which areas are growing or sinking, and keep resume, runway and interview skills current so a cut is an inconvenience.",
+   "mechanism": "Headcount follows investment: funded areas post roles and get backfills, while falling ones stop hiring before cuts. Decline shows in a predictable sequence of departures and early leavers land best. Preparing during a layoff is too late and too stressful.",
+   "how": "Track open roles and backfills. Plan your exit before you need it. Keep a current resume and financial runway, and interview every year or two to know your worth.",
+   "limits": null,
+   "staff_eng": "If your platform team's departures stop being backfilled, line up an internal move or external options before the reorg.",
+   "terms": [],
+   "situations": [
+    "layoffs"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05224",
+    "P05234",
+    "P05235"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05234",
+    "P05224"
+   ]
+  },
+  {
+   "tid": "D11-03-030",
+   "title": "In a downturn, shore up your base but keep building",
+   "claim": "When layoffs loom, secure your current work first, while still investing in valuable skills.",
+   "mechanism": "Chasing new scope while core work slips creates negative bullet points ('seems distracted'). Pure security plays leave you bland when conditions recover; building skill during disruption pays off later.",
+   "how": "Tighten delivery and quality on your core work before taking new scope; keep investing in a valuable skill.",
+   "limits": "Overreacting toward safety crowds out room to spot opportunities.",
+   "staff_eng": "Before a layoff round, make sure your owned systems are solid and visible rather than launching a new initiative.",
+   "terms": [],
+   "situations": [
+    "layoffs"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05249",
+    "P11524"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05249"
+   ]
+  },
+  {
+   "tid": "D11-03-031",
+   "title": "Decide on management by what satisfies you",
+   "claim": "Before switching from IC to manager, weigh what changes and ask whether you enjoy the outcome being achieved or your role in achieving it.",
+   "mechanism": "Managers spend most time supervising, coaching and in meetings and one-on-ones, are judged on team results, and drop the craft work they enjoyed to fix whatever most improves the team's outcome. Many miss the craft.",
+   "how": "List what changes: your time, accountability for the team, becoming a generalist and full-time communicator. Ask whether you get satisfaction from outcomes or from doing a particular part.",
+   "limits": null,
+   "staff_eng": "Staff engineers face this fork directly; if you love writing the code, the Staff track keeps that while management won't.",
+   "terms": [
+    "IC vs manager track"
+   ],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05966",
+    "P10148"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05966",
+    "P10148"
+   ]
+  },
+  {
+   "tid": "D11-03-032",
+   "title": "Ramp up in a new role with structured questions and early wins",
+   "claim": "In a new role, structure learning around a few question areas tied to your core metrics, and aim for early wins that shape first impressions.",
+   "mechanism": "Breaking ramp-up into questions restores control and signals rigour to your manager. Focusing on what drives your measured results shows you manage your time. Teammates form impressions within about 30 days around warmth and competence.",
+   "how": "Organise questions by customer, product, company and competition and bring findings to manager 1:1s. Prioritise learning that affects your KPIs. Secure early wins rather than expecting to hit your core metric immediately.",
+   "limits": null,
+   "staff_eng": "A new Staff hire can bring a structured map of the system and its stakeholders to early 1:1s and land a small visible fix in the first month.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05944",
+    "P05871",
+    "P06014"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06014",
+    "P05944"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P05444",
+   "reason": "dubious"
+  }
+ ],
+ "notes": "All 118 inputs were singleton clusters; grouped into entries by theme."
+}

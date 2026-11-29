@@ -1,0 +1,135 @@
+# Cross-domain notes from the finalize agents (draft tids mapped to canon ids)
+
+- (D1) D1.109, D1.125, D1.073: Modesty / don't outshine / low profile (48 Laws, Pfeffer) conflicts with D9 visibility advice to report contributions actively (e.g. P04887 YT ALifeEngineered).
+- (D1) D1.105, D1.089, D1.063: Research that anger signals status vs the calm, non-reactive responses recommended in D1 and D3 de-escalation entries.
+- (D1) D1.066, D1.118: 48 Laws 'conceal your aims' vs transparency and trust-building advice in D2/D8 (hidden agendas erode trust).
+- (D1) D1.050, D1.060: Grab the lead / move first (Pfeffer, 48 Laws) vs D8 collaborative influence-without-authority guidance to join existing efforts.
+- (D1) D1.124, D1.124, D1.125: Push back plainly on senior errors vs managing up advice (D7) not to upstage or correct bosses in public; reconcile by domain and setting.
+- (D1) D1.085, D1.085: Overlaps D7/D3 toxic-boss documentation advice; dedupe in reconciliation.
+- (D1) D1.059, D1.071: Disagree-and-commit vs building tolerance to stay in conflict longer (also D4 negotiation persistence).
+- (D1) D1.075, D1.076, D1.076: Escalation entries overlap D8 cross-team alignment and D7 managing-up escalation; decide home domain.
+- (D2) D2.035, D2.121: D2-01-006 (say less, give the short answer) and D2-03-003 (wrap facts in a story) pull against each other; reconcile with D5 lead-with-the-answer / exec-communication entries: give the answer first for execs, use story to make people care.
+- (D2) D2.060, D2.060, D2.062, D2.061: Share ideas early and unfinished vs protect fragile ideas before open debate; D5/D7 entries on polished exec documents and pre-reads may conflict. Suggested reconciliation: rough and early in 1:1s and with trusted peers, structured when it reaches a decision forum.
+- (D2) D2.056, D2.057: Avoid mandates and protect autonomy vs D8 technical-direction entries where a Staff engineer sets standards or makes the call; D2 itself notes letting go of control can slide into abdication.
+- (D2) D2.159, D2.177: Routing messages through third parties and manufactured alliance overlap with D1 power and politics (hidden-source manipulation); check that D1 frames these as recognition and defence consistently.
+- (D2) D2.176, D2.175, D2.174, D2.146, D2.146: Scarcity fever, low-ball, door-in-the-face and no-oriented questions came from D4/D3/D12 batches; check against D4 negotiation entries (anchoring, concession patterns) to avoid duplicates.
+- (D2) D2.171, D2.074: Flattery works even when known to be flattery (Power suggests using more of it) vs sincere appreciation only (How to Win Friends); D9/D7 managing-up entries on praising leaders should follow the sincere-only line.
+- (D2) D2.038: Reframing a 'why' question into the question you want to answer may conflict with D7/D3 guidance on owning mistakes and answering execs directly when blamed.
+- (D2) D2.158, D2.155: Pre-wiring and coalition sequencing overlap with D1 (politics) and D8 (influence without authority); decide which domain owns the canonical pre-wiring entry.
+- (D3) D3.320, D3.319, D3.321, D3.322: Public vs private handling of disrespect and interruptions: D3-04-032 (Staff Engineer's Path) says answer public disrespect publicly; D3-04-031 and D3-05-046 say address it privately afterwards; D3-05-045 says call out talk-overs immediately. Reconcile with D6 (presence, holding the floor) and D1 (power, status in the room).
+- (D3) D3.302, D3.303: Owning mistakes: D3 says admit fast and plainly; D8-05-025 warns a bare admission invites pile-on in blame cultures and P00178 (48 Laws, D1) advises scapegoating. Reconcile with D1 power/politics and D9 visibility.
+- (D3) D3.219, D3.219, D3.207: Move conflict off text vs written-first cultures: D3 says take tense threads to voice; D5 and D8 favour written proposals and async decision records, and D3-07-058 notes some people are better in writing. Reconcile channel advice.
+- (D3) D3.047, D3.047, D3.091: Accusation audit appears both as a hard-conversation opener (D3) and a negotiation tactic (D4, Never Split the Difference); D3-01-030 flags its use to anchor lowball offers. Keep the defence-awareness framing consistent with D4.
+- (D3) D3.178, D3.179, D3.182, D3.185: Directness/candour and bad-news delivery overlap heavily with D10 (giving feedback, Radical Candor) and D5 (lead with the answer). De-duplicate in reconciliation; D3 should keep the conflict angle.
+- (D3) D3.250, D3.253, D3.251: Saying no and holding boundaries overlap with D12 (boundaries, self-management) and D4 (saying no in negotiation); D5-03-051 (and-stance, explain mixed thinking) conflicts with keeping declines very short.
+- (D3) D3.020, D3.022, D3.021: Self-regulation before and during hard conversations duplicates D12 (nerves, composure); decide which domain owns the regulation techniques.
+- (D3) D3.278, D3.279, D3.281, D3.281: Hostile questioning in reviews and exec settings overlaps D6 (presence under Q&A) and D7 (managing up). Brief answers vs folding their point into your case may need a single rule.
+- (D3) D3.153, D3.290, D3.333: Code-review tone, blameless postmortems and handling a non-delivering peer are close to D8 (Staff+ leverage, technical direction); consider moving or cross-linking.
+- (D4) D4.006, D4.063: Stating your walkaway plainly to a manager (D4) overlaps managing up (D7) and boundaries (D12); D4-01-054 warns that 'do X or I leave' reads as an ultimatum. Reconcile the framing as 'announce your own action, not a threat'.
+- (D4) D4.049, D4.049, D4.064, D4.092: Offer-stage comp tactics (first number, exploding offers, offer arithmetic) overlap D11 career moves/offers; decide which domain owns offer negotiation and cross-link.
+- (D4) D4.028, D4.028: Silence as a lever (D4) vs delivery/presence (D6): silence with superiors can read as suspicious or insecure; D6 entries on pauses should be consistent.
+- (D4) D4.075, D4.074, D4.073: Saying no and pricing added work overlap D12 boundaries and D7 managing up; avoid duplicate 'saying no' canon across domains.
+- (D4) D4.063, D4.004: Worsening the other side's alternative or invoking consequences borders on D1 power plays; D1 defence-awareness entries on coercion should reference the 'warn, don't threaten' line.
+- (D4) D4.024, D4.027: Showing understanding/labelling before asking overlaps D3 hard conversations (listening, labelling) and D2 persuasion; keep one canonical listening entry and cross-reference.
+- (D5) D5.012, D5.011: Reasons-first for resisted conclusions draws on Crucial Conversations / Getting to Yes (D3, D4); BLUF members note the recommendation-plus-proof format reads cold in personal disagreements (P05646). Reconcile with D3 hard-conversation openings.
+- (D5) D5.049, D5.041: Keep declines and boundaries to a few sentences vs Getting to Yes (P01533) advice to explain your real thinking rather than a bare 'no'; check against D4 negotiation and D12 boundaries entries on saying no.
+- (D5) D5.043, D5.041: Short declarative sentences, falling endings and pausing at full stops overlap D6 delivery and presence; decide which domain owns vocal delivery.
+- (D5) D5.042: Using silence after your point overlaps D4 negotiation silence tactics and D3; keep the 'anchor, not a weapon' limit consistent.
+- (D5) D5.070, D5.070: Pre-wiring a review by circulating material to affected teams overlaps D1 politics and D8 influence-without-authority pre-wiring entries.
+- (D5) D5.053, D5.053, D5.100: Business-impact framing and target/baseline metrics overlap D9 promo cases and D7 managing up; avoid duplicating the 'translate to business impact' rule.
+- (D5) D5.077, D5.064: Whether a plain 'I don't know' helps depends on established credibility; relates to D12 confidence and D11 interview/new-role entries.
+- (D5) D5.159, D5.155: Written who-what-when and explicit sign-off overlap D8 cross-team alignment and D3 commitment-confirmation entries.
+- (D5) D5.164: Channel choice (email to be tougher vs important asks by phone) overlaps D4 negotiation channel advice.
+- (D5) D5.118, D5.122: Diplomatic framing of predecessors and public comments are as much D1 politics / D3 conflict as structure; consider moving.
+- (D6) D6.069: Assertive, direct voice is a core rule here, but P02482 (Never Split the Difference) says to avoid the assertive voice in negotiation because it invites pushback; reconcile with D4 negotiation guidance (likely: assertive on your own positions, accommodating/late-night-DJ voice when eliciting information).
+- (D6) D6.035, D6.079, D6.035: Delivery mechanics for boundaries and 'no' (slow, low, falling end, preference ladder) should be cross-linked with D12 boundaries and D3 saying-no entries so content and delivery advice don't duplicate.
+- (D6) D6.119, D6.113: 48 Laws advice on calculated/staged anger (P00314) vs Never Split the Difference (P02582: anger must be genuine). Check D1 power and D4 negotiation for the same tension and pick one stance.
+- (D6) D6.074, D6.082: 'Thank instead of apologise' and 'deliver apologies slowly' are delivery notes that touch D3 apology/repair entries; ensure the D3 apology rules reference these rather than restating them.
+- (D6) D6.078: Accept compliments with a plain thank-you vs P00558 (Charisma Myth) redirect praise to named contributors to blunt envy; reconcile with D9 credit-sharing/visibility entries.
+- (D6) D6.076, D6.001: Don't overclaim or spin vs D9 visibility/self-promotion advice; positive framing must stay truthful.
+- (D6) D6.136, D6.150, D6.135: Airtime: claim a share and speak in your first meeting vs say less and make it count; D8 influence and D9 visibility entries on meeting participation should follow the same reconciliation.
+- (D6) D6.231, D6.228: Rehearse leadership sessions only until comfortable (P01083, An Elegant Puzzle) vs rehearse about ten times (alexanderlyon); align with D5 exec-update structuring and D7 managing-up entries.
+- (D6) D6.028, D6.260, D6.260: Status signals and dressing a notch up overlap with D1 power (status display); keep the defence-aware framing consistent.
+- (D7) D7.041, D7.040: Pre-briefing bad news one-on-one (pre-wiring) overlaps D1/D2 pre-wiring and coalition entries; keep one canonical home and cross-link.
+- (D7) D7.035, D7.037, D7.084: Pushing status, giving your boss material to carry upward and asking for visibility overlap D9 visibility/self-promotion entries; check for duplicates with D9.
+- (D7) D7.076, D7.077, D7.075: Exec-presentation rules (direct answers, time-boxed plans, tailor format per exec) overlap D5 structure and D6 delivery entries.
+- (D7) D7.072, D7.070, D7.073: Reciprocal flexibility, handing back work and informing rather than asking are boundary-setting moves; reconcile with D12 boundaries and D4 saying-no entries, especially the 'difficult reputation' limit (P05416, P05493, P05590).
+- (D7) D7.051, D7.055: Stop arguing once a senior decides (48 Laws) vs keep pushing until convinced (Radical Candor); check D3 conflict and D8 technical-direction entries on disagree-and-commit for consistency.
+- (D7) D7.026, D7.060: Written from the manager's side (how to manage Staff engineers; push cost up then back your team); may belong in D10 leading people, kept here with the managed-up translation.
+- (D7) D7.006, D7.007: Being liked / leader-member exchange affects ratings and cut lists; overlaps D1 power & politics and D9 calibration entries.
+- (D7) D7.087, D7.087: Moving teams or companies when the manager blocks growth overlaps D11 career-move entries.
+- (D8) D8.233, D8.276, D8.152, D8.317, D8.290: Negotiation-flavoured entries (problem behind the request, make requesters choose the trade-off, offer to do the work, debt payback, shared selection rules) were routed here; D4 likely has parallel scope-negotiation / saying-no entries to reconcile.
+- (D8) D8.115, D8.054, D8.060, D8.107, D8.116: Sponsor management and acting as an exec's proxy overlap heavily with D7 managing up; decide which domain owns sponsorship mechanics.
+- (D8) D8.355, D8.355, D8.354, D8.354, D8.356, D8.356: Delegation, stretch assignments and sponsorship are also core D10 (leading people) material; D8 versions are framed for people you don't manage. Tension P12818 (match tasks to strengths) vs stretch delegation should be reconciled with D10.
+- (D8) D8.167, D8.177, D8.200, D8.190, D8.190: Disagree-and-commit, picking battles, refusing to sign off and candid pushback to leaders overlap with D3 (hard conversations) and D7 (pushback to seniors). Tension P00394 (48 Laws: frame changes as the leader's wishes) vs P04629 (state your view).
+- (D8) D8.374, D8.374, D8.375, D8.362, D8.024: Personal-resource scoring, load budgeting, 'snacking' and self-set direction overlap with D12 self-management; D8 should keep only the leverage framing.
+- (D8) D8.013, D8.010, D8.246, D8.120, D8.011: Scope growth, glue work, prevented work and owning one metric are promotion-relevant (D9). Tension P05232 (glue work may hinder promotion) vs P03886 (important invisible work is the job).
+- (D8) D8.093, D8.093, D8.091, D8.092, D8.080, D8.179: Writing-to-scale, strategy-document structure and decision logs overlap with D5 (structuring what you write); D8 keeps the direction-setting purpose, D5 should own document craft.
+- (D8) D8.108, D8.108, D8.108: Share rough work early vs P00225 (48 Laws: show only finished work to those who judge it); also relevant to D9 visibility and D1 politics.
+- (D8) D8.211, D8.213, D8.216, D8.215, D8.221: Meeting design and facilitation also appear in D5/D6; D8 framing is facilitating from any seat without authority.
+- (D8) D8.046, D8.329, D8.291, D8.332: Defence-awareness items (dominance contests, promotion-driven complexity, fake urgency, gatekeeping) overlap with D1 power & politics.
+- (D9) D9.126, D9.133: Generous public credit and explicit reporting of effort (D9) versus Greene-style withholding of credit/effort and protecting ideas; check D1 power entries drawn from 48 Laws for the same tension.
+- (D9) D9.053, D9.120: Showing up reliably and reporting upward versus D12/D8 advice to protect time and leave meetings where you aren't needed (P12939); reconcile with self-management boundaries.
+- (D9) D9.105, D9.104, D9.106: Taking hard/unglamorous or glue work versus avoiding low-value chores; overlaps D8 glue-work and D12 saying-no entries.
+- (D9) D9.020, D9.027: Checking for a slot and moving if none overlaps D11 stay-versus-move entries; keep one canonical home.
+- (D9) D9.134, D9.135: Visibility-through-speaking entries overlap D6 delivery/presence entries on speaking up in meetings.
+- (D9) D9.025, D9.019: Conservative promotion norm versus D10 manager advice to promote ready people early (P04729); reconcile with D10 leading-people entries.
+- (D10) D10.256: 'Counteroffers leak' (matching outside offers teaches threats work) sits against D4/D11 comp-negotiation advice to use outside offers as leverage; reconcile the manager-side and employee-side views.
+- (D10) D10.197, D10.195: 'Take your share of the grungy work' and 'don't let glue work land on the same person' vs D9 visibility/promotion advice warning against becoming the expert in low-value work (YT theseriouscto tensions noted in D10-02-028).
+- (D10) D10.075, D10.075, D10.075: Ask-before-advising guidance overlaps D8 influence-without-authority entries; P10815 exempts direct managers, so the coach should frame it for a Staff engineer outside the reporting line.
+- (D10) D10.001, D10.007: Receiving-criticism entries overlap D3 hard-conversations (being blamed, receiving criticism) and D12 self-management (staying calm under criticism); pick one home or cross-reference.
+- (D10) D10.218, D10.218, D10.219, D10.220: Hide your stress from reports vs share doubts and hard problems openly; also touches D12 emotional self-management. Reconcile as: share problems and uncertainty about the work, process your personal stress elsewhere.
+- (D10) D10.115: Promotion over former peers overlaps D11 new-role/first-90-days entries.
+- (D10) D10.241, D10.241: Bias checks on 'abrasive' labels overlap D9 calibration/promo entries and D12 confidence entries on being labelled; consider cross-referencing.
+- (D10) D10.266, D10.267: Within-domain tension also relevant to D11 interviewing: 'define fit as written values, not friendship' vs 'take cultural fit seriously and don't let a strong résumé override doubts'.
+- (D10) D10.041, D10.041, D10.040: Get-to-the-point/no-sandwich vs frame-with-care-and-genuine-praise also appears in D3 hard conversations and D5 structuring; reconcile once (brief caring frame, then the point in the first sentences).
+- (D11) D11.121: 'Say I and describe your part' (interviews/promo) versus Hard Thing's warning (in D11-02-028 tensions) that real contributors describe how the team won; reconcile with D9 promo-packet advice on claiming credit.
+- (D11) D11.089, D11.119: Resume/story quantification rules (XYZ formula, outcomes vs baseline) duplicate D9 promo-packet and self-review writing guidance; consider one shared canonical entry cross-referenced from D9.
+- (D11) D11.181, D11.182: Downturn advice to delay promotion pushes conflicts with D9 visibility/promotion advice to grab scope; D11-02-094 says reorgs can create promotion scope. Needs a reconciled rule by phase (during cuts vs after they settle).
+- (D11) D11.186, D11.067: Visible AI productivity as layoff insurance and steady public presence overlap with D9 visibility entries.
+- (D11) D11.155, D11.164: New-role 'don't arrive with the answer' versus using newcomer status to challenge 'we've always done it this way' (P03750); check D8 technical-direction entries on when a new Staff hire should push change.
+- (D11) D11.148, D11.149: Challenging an offer's level (originally D4) versus not gating on title and accepting down-levelling; reconcile with D4 negotiation canon.
+- (D11) D11.057, D11.059: Networking as strategic investment versus approaching people with no agenda; also overlaps D1 power/network-building entries (Power: Why Some People Have It).
+- (D11) D11.001, D11.001: Career ownership entries originate partly from D12 (self-management) and overlap D7 managing-up advice about bringing your manager a plan.
+- (D11) D11.051, D11.052, D11.053: IC-vs-management guidance spans D9 and D10 (leading people); keep the tension (don't leave technical work too early vs take rare offers, it's reversible) visible in one place.
+- (D12) D12.143, D12.143, D12.190: Making trade-offs explicit and asking your manager to rank priorities overlaps D7 managing up and D4 scope negotiation.
+- (D12) D12.227, D12.227, D12.228: Making extra effort visible and conditional overlaps D9 visibility/credit; the slow-down-on-purpose tactic (P05589) conflicts with D9 advice to make impact visible.
+- (D12) D12.229, D12.229, D12.231, D12.253: Several boundary entries come from hourly-work contexts (GPlusAnimation); reconcile with D8/D9 advice that Staff influence runs on discretionary relationships and visible commitment.
+- (D12) D12.135: 'Get undeniably good' conflicts with D9 visibility/positioning advice that effort alone is not enough (P13109).
+- (D12) D12.168, D12.168, D12.168: Holding a position under pushback overlaps D3 hard conversations and D4 negotiation (not re-arguing, broken record).
+- (D12) D12.035, D12.031: Naming tension in the room and naming emotions on both sides belong partly to D3 hard conversations.
+- (D12) D12.064, D12.065, D12.066, D12.071, D12.076: Presentation nerves and opening rehearsal overlap D6 delivery and presence; keep the regulation side here and delivery mechanics in D6.
+- (D12) D12.189, D12.189, D12.196, D12.201: Office hours, priorities pages, redirecting asks to people who'd grow, and handing off your old job are also D8 Staff leverage.
+- (D12) D12.159, D12.159: Refusing unethical asks overlaps D1 power and D7 managing up (putting refusals in writing, handing the decision back).
+- (D12) D12.225, D12.226, D12.370: Toxic-boss exit planning and keeping an escape hatch overlap D11 career moves.
+- (D12) D12.093, D12.133, D12.374, D12.110: Putting yourself up for promotion, kudos files and done lists feed D9 promo cases and brag documents.
+- (D12) D12.322, D12.322, D12.342: Mentor choice: one-or-two-steps-ahead advisers versus substantially more senior mentors for judgment; relevant to D10 and D11.
+- (D12) D12.102, D12.238, D12.109, D12.108: Networking mindset and conversation goals overlap D11 career moves and D6 presence.
+- (D12) D12.113, D12.032, D12.113: Owning your part vs blaming overlaps D3 contribution vs blame in hard conversations.
+
+# Entry tensions that reference other domains
+
+- D1.125 Insecure bosses punish being outshone: YouTube: ALifeEngineered, see D7.035 (YT ALifeEngineered) says to report contributions actively; staying quiet makes you invisible.
+- D3.052 Open hard conversations by affirming value: YouTube: JeffersonFisher, see D10.041/YouTube: JeffersonFisher, see D10.041 (YT JeffersonFisher) say compliments before bad news sound fake.
+- D3.064 Don't interrupt, especially someone raising a criticism: The Charisma Myth (Charisma Myth) says let others interrupt you without fighting; YouTube: JeffersonFisher, see D3.321 and YouTube: alexanderlyon, see D6.143 say call out or hold the floor.
+- D3.080 Name the emotion you see: YouTube: JeffersonFisher, see D12.026 and YouTube: JeffersonFisher, see D12.026 (JeffersonFisher) warn against 'I can tell you're angry'; Think Faster, Talk Smarter, see D3.081 (Think Faster, Talk Smarter) warns naming the emotion can trigger a debate about the label and suggests acknowledging without naming.
+- D3.135 Both can be true: use the 'and' stance: D5-03-051 conflicts with The Next Conversation, see D5.049 / YouTube: JeffersonFisher, see D5.049 (keep declines very short).
+- D4.049 Let them name the first number; handle anchors: Getting to Yes, see D4.050 and Never Split the Difference, see D4.050 recommend setting a high, justified anchor yourself (see D4-01-069). YouTube: GPlusAnimation, see D11.146/YouTube: GPlusAnimation, see D11.146 (YT GPlusAnimation) urge raising pay early; that is about asking their range, not stating yours.
+- D4.090 Negotiate level, not just salary, when you have leverage: The Staff Engineer's Path, see D11.149 and YouTube: ALifeEngineered, see D11.149 (be realistic, don't gate on title) pull the other way.
+- D5.049 Keep sensitive and declining messages short: Getting to Yes, see D3.135 (Getting to Yes) argues for explaining your real thinking rather than a bare 'no'.
+- D6.001 Delivery is part of the message: YouTube: askvinh, see D12.084 says strong content can carry a nervous delivery.
+- D6.078 Accept compliments with a simple thank-you: The Charisma Myth, see D1.111 (The Charisma Myth) recommends redirecting praise to named contributors to blunt envy.
+- D8.190 Tell powerful people what you actually think: The 48 Laws of Power, see D2.059 (48 Laws) advises reading leaders' desires and framing changes as their wishes, versus YouTube: ALifeEngineered (YT ALifeEngineered) saying to state your view rather than anticipate what they want.
+- D8.200 Refuse to sign off on what you can't back: YouTube: JeffersonFisher says to decline by pointing to a policy; YouTube: alexanderlyon, see D3.190 says to name the ethical reason rather than hide behind policy when the request is unethical
+- D8.249 Measure outputs, not activity: Radical Candor, see D9.057 (Radical Candor) argues for measuring activities too, because results alone hide who drives success.
+- D9.004 Work as if effort is everything, position as if visibility is: YouTube: askvinh, see D12.135 (YT askvinh) emphasises becoming undeniably good as the answer.
+- D9.051 Start a mentoring ask small: Conflicts with The Software Engineer's Guidebook, see D10.167 (formal kickoff); The Software Engineer's Guidebook, see D10.167 is in the mentoring-expectations entry.
+- D9.105 Avoid becoming the expert in low-value work: Power: Why Some People Have It and Others Don't, see D10.197, The Staff Engineer's Path, see D10.197 and YouTube: JeffersonFisher, see D10.197 advocate taking on unglamorous work; see the grungy-work entry.
+- D10.041 Skip the sandwich; get to the point: The Charisma Myth, see D3.052 (The Charisma Myth) advises opening a critical conversation by affirming the person's value; D10-01-012 recommends a caring frame with genuine praise first.
+- D10.167 Set mentoring expectations explicitly: YouTube: ALifeEngineered, see D9.051 (YT ALifeEngineered) advises keeping the initial ask informal and small.
+- D10.197 Take your share of the grungy work: YouTube: theseriouscto, see D9.105/YouTube: theseriouscto, see D9.105 (YT theseriouscto) warn against becoming the expert in low-value work.
+- D11.146 Surface pay early and tie your credentials to the range: YouTube: JeffSu, see D4.049 (YT JeffSu) warns against giving your own number early; asking for their range is consistent with both.
+- D11.149 Be realistic about level; don't gate on title: YouTube: ALifeEngineered, see D4.090/YouTube: ALifeEngineered, see D4.090 (YT ALifeEngineered) push for a level jump when you have leverage.
+- D12.026 Name your own emotion and urge out loud instead of acting them out: YouTube: NewelOfKnowledge, see D3.080 and YouTube: NewelOfKnowledge, see D3.080 (NewelOfKnowledge) recommend naming the other person's emotion; YouTube: JeffersonFisher/YouTube: JeffersonFisher (JeffersonFisher) say the phrase is only for your own feelings.
+- D12.135 Answer unfairness by getting undeniably good: YouTube: theseriouscto, see D9.004 (YT theseriouscto) warns that effort alone is not enough; visibility and positioning also decide outcomes.
+- D12.146 Stop reflexive yeses: check your real capacity first: YouTube: theseriouscto, see D1.051 (YT theseriouscto) says to scale yourself to absorb more work rather than only learning to say no.

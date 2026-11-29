@@ -1,0 +1,2970 @@
+{
+ "batch": "D2-01",
+ "domain": "D2",
+ "entries": [
+  {
+   "tid": "D2-01-001",
+   "title": "Ask more than you tell",
+   "claim": "In conversations you want to influence, ask far more questions than you make statements or give directives.",
+   "mechanism": "Questions set the topic of the next turn, so the asker steers the conversation without dominating airtime; they engage the other person's mind, show you value their view, and once people feel listened to they start listening to you.",
+   "how": "Default to a question where you would issue a statement or instruction. If someone is losing interest, stop talking, name it and ask them a question. With a counterpart who resists, use calm how/what questions so they feel in control while you set direction.",
+   "limits": "There is a time and place for directly giving information and directives; the technique fails without calm, self-controlled delivery.",
+   "staff_eng": "In design reviews and cross-team alignment, asking 'what would have to be true for this to work?' steers the discussion more than restating your position, and keeps a skeptical peer engaged.",
+   "terms": [
+    "question-led conversation",
+    "calibrated questions"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "design-review",
+    "meeting-facilitation",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06367",
+    "P10594",
+    "P10615",
+    "P11318",
+    "P11664",
+    "P12478",
+    "P02544"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06367",
+    "P11318"
+   ]
+  },
+  {
+   "tid": "D2-01-002",
+   "title": "Ask about feelings and values, casually",
+   "claim": "Ask how people feel about the facts of their life and work, what they value or have lived through, phrased as lightly as a shallow question.",
+   "mechanism": "Feeling and value questions invite people to say something real, which starts a real conversation and builds connection quickly; research on strong connectors found they ask 10-20 times more questions than average and go beyond facts.",
+   "how": "Instead of 'what did you do?' ask 'how did you feel about it?' or 'what drew you to that?'. Aim follow-ups at experiences, motivations and passions, not just facts. Keep the tone casual.",
+   "limits": "Deep questions asked too quickly, before rapport has built, meet resistance.",
+   "staff_eng": "In a 1:1 with a new peer or report, 'what part of this project do you actually enjoy?' tells you more about how to work with them than a status question.",
+   "terms": [
+    "deep questions",
+    "super communicators"
+   ],
+   "situations": [
+    "1on1-manager",
+    "small-talk",
+    "networking",
+    "new-role"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06368",
+    "P08036",
+    "P08293",
+    "P08035",
+    "P09207"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 4
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08293"
+   ]
+  },
+  {
+   "tid": "D2-01-003",
+   "title": "Go deeper one step at a time",
+   "claim": "Move from small talk toward depth gradually, one level at a time, going deeper only as the other person opens up and reciprocates.",
+   "mechanism": "People don't resist deep questions, they resist deep questions that come too soon; small talk is a low-risk probe that shows who someone is and which topics are safe, and each answered step makes the next one feel welcome. What you share first sets the depth of the reply.",
+   "how": "Start with a light question and an easy 'deep' question; read whether they want to go further; share something yourself at the depth you want the conversation to reach; treat depth as a gradient across meetings, not one conversation.",
+   "limits": "Some people don't want to go deep or need more time; skipping levels or pushing scares them off.",
+   "staff_eng": "Building trust with a new skip-level or partner-team lead happens across several 1:1s; opening with 'what keeps you up at night?' in the first meeting usually lands badly.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "skip-level",
+    "networking",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06369",
+    "P08037",
+    "P09208",
+    "P09266",
+    "P11543",
+    "P11665",
+    "P12462",
+    "P12168"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06369",
+    "P11665"
+   ]
+  },
+  {
+   "tid": "D2-01-004",
+   "title": "Ask, then stop talking",
+   "claim": "Ask one good question, then stay silent and let the person answer fully, using only small cues to show you are following.",
+   "mechanism": "Conversations die mainly because people stop asking; question-then-silence is the core pattern of strong listeners. Most people are uncomfortable with silence and assume their answer was not enough, so they keep talking and often reveal more.",
+   "how": "After asking, do not fill the pause or stack a second question. Use brief back-channel cues ('uh huh') that signal engagement without taking the turn. When you want more information, wait after their answer.",
+   "limits": null,
+   "staff_eng": "In an incident review or a hard 1:1, staying silent after 'what happened from your side?' surfaces details that a rapid follow-up would cut off.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "1on1-manager",
+    "giving-feedback",
+    "meeting-facilitation"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10733",
+    "P10754",
+    "P08266"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08266",
+    "P10754"
+   ]
+  },
+  {
+   "tid": "D2-01-005",
+   "title": "Ask from real curiosity, not to score points",
+   "claim": "Ask questions you genuinely want answered, out of real interest, not to fish for a gotcha or to look engaged.",
+   "mechanism": "People can tell intent: when they sense curiosity or care they open up even to personal questions, while performative questions are detectable and don't build trust. A question whose answer you already know is really a request for confirmation and shuts dialogue down. Asking 'tell me more' signals confidence and generosity with your time.",
+   "how": "Check your intent before asking. Ask purposeful questions, including ones that test your own assumptions. Use 'tell me more' and real follow-ups.",
+   "limits": "It fails if done to win points rather than from real interest.",
+   "staff_eng": "In a design review, asking a question you already know the answer to in order to expose a flaw reads as a trap; asking because you genuinely don't know how they handled failover opens the discussion.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "1on1-manager",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07794",
+    "P10088",
+    "P08013",
+    "P12531"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07794"
+   ]
+  },
+  {
+   "tid": "D2-01-006",
+   "title": "Say less",
+   "claim": "Answer concisely in two or three sentences and trust people to ask follow-ups instead of flooding them.",
+   "mechanism": "A flood of information buries the message, and over-explaining is usually self-soothing or people-pleasing; long explanations sound like you don't know the topic, while short answers invite questions.",
+   "how": "Give the short answer and stop. In meetings, speak in two or three short sentences and step into awkward stalls with a forward question that moves toward a decision.",
+   "limits": "Asserting yourself should be about respecting everyone's time, not dominating or becoming a know-it-all.",
+   "staff_eng": "When an exec asks 'are we on track?', a two-sentence answer with an offer to go deeper beats a five-minute walk through every dependency.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P08788",
+    "P08581"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08788"
+   ]
+  },
+  {
+   "tid": "D2-01-007",
+   "title": "Answer the question you want to answer",
+   "claim": "You don't have to answer a question as asked; you can turn it into the question you want to answer.",
+   "mechanism": "Turning a backward-looking 'why' into a forward-looking 'where' moves the conversation onto ground you control and away from blame or gossip.",
+   "how": "When asked 'why did this go wrong?', acknowledge it and redirect: 'the more useful question is where we go from here'.",
+   "limits": null,
+   "staff_eng": "In a post-incident exec review, steering from 'why did your team miss this?' to 'here is what changes so it doesn't recur' keeps the conversation productive instead of defensive.",
+   "terms": [],
+   "situations": [
+    "being-blamed",
+    "incident-postmortem",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07776"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07776"
+   ]
+  },
+  {
+   "tid": "D2-01-008",
+   "title": "Use open what/how questions",
+   "claim": "Ask open questions that start with 'what' or 'how' instead of yes/no questions or either/or menus.",
+   "mechanism": "Closed questions get a one-word answer and leave nowhere to go; menus bias the answer and make the person process your ideas. Open questions let people direct the answer to what matters to them, think and talk expansively, and reveal information. In a meeting, an open how/why question gives the group a direction.",
+   "how": "Rephrase 'did/do/are/is/can you' openers into 'what' or 'how'. An easy closed question can start the ball rolling, then follow with open ones. Keep a few go-to open questions ready. When you receive a closed question, answer it like an open one with a short story. Mix in your own details so it is not one-way.",
+   "limits": "Not a law: people usually but not always take you up on it. A string of questions with nothing shared back becomes an interrogation.",
+   "staff_eng": "Leading an architecture discussion with 'how would this behave under 10x load?' gets the group thinking; 'is it scalable?' gets a 'yes' and silence.",
+   "terms": [
+    "open-ended questions"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "design-review",
+    "1on1-manager",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00891",
+    "P02545",
+    "P04316",
+    "P06322",
+    "P06542",
+    "P06882",
+    "P09823",
+    "P10171",
+    "P10595",
+    "P10616",
+    "P11269",
+    "P11864",
+    "P12208",
+    "P12538",
+    "P11116",
+    "P11150",
+    "P11354",
+    "P10857"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 8
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": "P06542 and P09823 say avoid 'why' because it sounds accusatory; P10595, P10616, P11864 and P10857 list 'why' among good open questions.",
+   "quote_ids": [
+    "P02545",
+    "P00891"
+   ]
+  },
+  {
+   "tid": "D2-01-009",
+   "title": "Check in with open questions when words and tone don't match",
+   "claim": "When checking on someone, ask open, curious questions rather than 'you're good, right?', and follow up gently if their words and tone don't match.",
+   "mechanism": "Closed check-ins are easy to dismiss; open ones and a non-confrontational stance give people room to decide whether to share.",
+   "how": "Ask 'how are you feeling about the project?' rather than a closed question. If the answer sounds off, gently name what you noticed and leave them room.",
+   "limits": "Acting like a detective, interrogating, or pushing before they have warmed up shuts people down.",
+   "staff_eng": "After a tense design review, asking a junior engineer 'how did that land for you?' surfaces concerns a 'all good?' would miss.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "giving-feedback",
+    "team-crisis"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11089",
+    "P11106"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11089"
+   ]
+  },
+  {
+   "tid": "D2-01-010",
+   "title": "Disclose to invite disclosure",
+   "claim": "Share something real about yourself first, at a modest and gradually increasing depth, to invite the other person to open up and reciprocate when they do.",
+   "mechanism": "Self-disclosure falls under reciprocity: a revealed confidence is almost always matched, which works like trading small gifts and builds trust and closeness; it also shows you as a whole person rather than a role. Pushing people to disclose makes them deflect.",
+   "how": "Offer a small personal detail beyond your job, a small weakness, your expectations or gratitude; don't ask a question without offering your own answer; reciprocate when others share; deepen gradually, often one-on-one. Share 'scars' you have healed from, not raw 'wounds'.",
+   "limits": "It will not always be reciprocated or received as hoped. Avoid disclosing beyond your comfort level, too personal too fast, inappropriate for work, or as a calculated tactic; some people find depth uncomfortable. Recognise that a 'confidence' offered to you may be a move to draw yours out.",
+   "staff_eng": "Telling a new peer team lead 'I underestimated migrations last year and it burned me' makes it easier for them to share where their own plan is shaky.",
+   "terms": [
+    "self-disclosure",
+    "reciprocity"
+   ],
+   "situations": [
+    "new-role",
+    "1on1-manager",
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00021",
+    "P00093",
+    "P00905",
+    "P02178",
+    "P02185",
+    "P06325",
+    "P06885",
+    "P10173",
+    "P10390",
+    "P10603",
+    "P10626",
+    "P11117",
+    "P11151",
+    "P11313",
+    "P11352",
+    "P12262",
+    "P12731",
+    "P00253",
+    "P07975"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 6
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02185",
+    "P11313"
+   ]
+  },
+  {
+   "tid": "D2-01-011",
+   "title": "Don't one-up or hijack their story",
+   "claim": "When someone shares something, ask a follow-up question about it before mentioning your own story, and keep any shared experience brief and hand the floor back.",
+   "mechanism": "Jumping to your own experience or advice steps on theirs and makes them feel unheard, even when meant as common ground; a follow-up shows what they said has value, and once they feel heard they are receptive to your story. Disclosure that redirects attention to you feels selfish.",
+   "how": "Ask one to three follow-up questions first; ask permission before sharing yours ('can I share something similar?'); keep it short and return the conversation to them. Don't name-drop, top their story, or glance at your phone. Give at least the first half of the conversation to listening.",
+   "limits": "A one-up story or asking a question only so you can tell your own turns connection into competition.",
+   "staff_eng": "When a peer describes their painful migration, asking how they handled the cutover before mentioning your own bigger migration keeps them as an ally rather than a rival.",
+   "terms": [
+    "one-upping"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "1on1-manager",
+    "networking",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06310",
+    "P06702",
+    "P08596",
+    "P08608",
+    "P08639",
+    "P09245",
+    "P10181",
+    "P10735",
+    "P10757",
+    "P11748",
+    "P12705",
+    "P06374",
+    "P06703",
+    "P08223"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 7
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08639",
+    "P11748"
+   ]
+  },
+  {
+   "tid": "D2-01-012",
+   "title": "Ask about what people are doing, not 'how's work?'",
+   "claim": "In small talk, skip 'what do you do?' and 'how's work?' and ask about what people are doing, looking forward to, enjoy, or care about.",
+   "mechanism": "Stock questions produce stock one-word answers; questions about doing, plans, tastes and preferences give people something concrete and positive to talk about and reveal who they are.",
+   "how": "Ask what they've been working on, have coming up, or are excited about; draw on high-yield areas (past, habits, preferences, pet peeves, possibilities) or family, occupation, recreation, dreams. Introduce a question with context and your own example. End politely when you run out of interest.",
+   "limits": "Marching through the areas like a checklist, or firing bare questions in a row, feels like an interrogation.",
+   "staff_eng": "At an offsite with another org, 'what are you most looking forward to shipping this quarter?' starts a real conversation where 'how's work?' gets 'busy'.",
+   "terms": [
+    "FORD"
+   ],
+   "situations": [
+    "small-talk",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06321",
+    "P06881",
+    "P08606",
+    "P08635",
+    "P11595",
+    "P12169",
+    "P12580",
+    "P12674",
+    "P12717"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12717",
+    "P06881"
+   ]
+  },
+  {
+   "tid": "D2-01-013",
+   "title": "Prepare a pocket of questions and openers",
+   "claim": "Before networking or events, prepare a few authentic go-to questions, openers and a short answer to 'how are you?', and set a small curiosity goal.",
+   "mechanism": "Running out of things to say is a preparation problem: improvising while nervous pushes you to weak defaults that fizzle. A ready line lowers the barrier to approaching people, and a small, achievable goal (ask three questions) lowers anxiety; curiosity impresses more than self-promotion.",
+   "how": "Memorise two to five questions you genuinely care about; keep a few go-to topics (where they're from, what fires them up, future plans); set a goal like asking three questions. Only start a question-led conversation if you have time to listen, and have exit lines ready.",
+   "limits": "Questions that aren't authentic to you fall flat; if the other person signals they don't want to talk, drop it gracefully. Asking 'where are you from' in someone's own town can imply they don't belong.",
+   "staff_eng": "Before a conference or an all-hands mixer, having three questions about other teams' work ready makes it far easier to meet the people you will need in later cross-team work.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "small-talk",
+    "new-role"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06895",
+    "P11663",
+    "P11707",
+    "P11850",
+    "P11808",
+    "P10823",
+    "P10846"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11850"
+   ]
+  },
+  {
+   "tid": "D2-01-014",
+   "title": "Open work relationships with curiosity, not transaction",
+   "claim": "Start new professional relationships by asking about the person and their work, not by sizing up what they can do for you.",
+   "mechanism": "Most people enjoy explaining their work; open questions like 'tell me about yourself' get deeper conversation than job-title exchanges, and friendliness is reciprocated, so people who like you go further for you. Transactional openers get you written off by experienced people.",
+   "how": "Ask about their work, priorities, life outside work; compliment something they chose to do; listen for common ground.",
+   "limits": "Don't compliment appearance or things the person didn't choose.",
+   "staff_eng": "When joining a new org as Staff, a round of curious 1:1s about each team's priorities builds the referent power you will later need to drive cross-team changes.",
+   "terms": [
+    "referent power"
+   ],
+   "situations": [
+    "new-role",
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P03926",
+    "P05262",
+    "P07364",
+    "P10003",
+    "P11386"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07364",
+    "P03926"
+   ]
+  },
+  {
+   "tid": "D2-01-015",
+   "title": "Be interested, not interesting",
+   "claim": "Focus on the other person: ask about them and spend most of the conversation curious about them rather than presenting yourself.",
+   "mechanism": "People are mainly interested in themselves, so attention to them builds rapport far faster than trying to impress; focusing on how you come across pulls you out of presence. Showing genuine interest in their view also creates room for them to talk.",
+   "how": "Give full presence; ask open, forward-looking questions; aim for roughly three questions per story you tell; share about yourself mainly later, after goodwill is built, or when they ask directly.",
+   "limits": "The interest must be sincere and two-way. Even after good listening, they may lose interest when you start talking about yourself.",
+   "staff_eng": "In first meetings with stakeholders, letting them talk through their problems earns more credibility than walking them through your résumé or roadmap.",
+   "terms": [
+    "interested not interesting"
+   ],
+   "situations": [
+    "networking",
+    "new-role",
+    "small-talk",
+    "skip-level"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00673",
+    "P01922",
+    "P07321",
+    "P10546",
+    "P10847",
+    "P11662",
+    "P11809",
+    "P12073",
+    "P12110",
+    "P12508"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": "P10546 suggests roughly equal listening and talking; P12508 says about 80% curiosity about the other person.",
+   "quote_ids": [
+    "P01922",
+    "P12073"
+   ]
+  },
+  {
+   "tid": "D2-01-016",
+   "title": "Remember and use people's names",
+   "claim": "Treat remembering a name as a priority at the moment of introduction, anchor it with a vivid private association, and use it later in the conversation.",
+   "mechanism": "Most forgetting is failure to encode because attention was on your own introduction; a clear reason to remember, repetition and vivid associations give memory something to hold. Using someone's name is a subtle compliment and makes them feel seen; forgetting it costs you.",
+   "how": "Decide in advance why you want to remember; be fully present when the name is said; say it once or twice right away; attach a weird image, wordplay or alliteration; use it at the end.",
+   "limits": "Saying the name three or more times sounds like a technique; never share the association aloud; covering a forgotten name with 'mate' or 'buddy' gets noticed.",
+   "staff_eng": "Remembering the names of the engineers on a partner team after one meeting makes the next cross-team ask feel personal rather than transactional.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "new-role",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01932",
+    "P08091",
+    "P08093",
+    "P08610",
+    "P08695",
+    "P09797",
+    "P11844",
+    "P12071",
+    "P12167",
+    "P12683"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12167",
+    "P01932"
+   ]
+  },
+  {
+   "tid": "D2-01-017",
+   "title": "Help people remember your name",
+   "claim": "Make your own name easy to remember with a hook, and reintroduce yourself rather than quizzing people.",
+   "mechanism": "Common names give memory nothing distinctive and unusual ones nothing familiar; extra cues, humor and story make names stick and spare others the embarrassment of forgetting.",
+   "how": "Give your full name if it's common; sound out an uncommon one with a hook; reintroduce yourself at the next meeting; weave it into a story rather than testing people.",
+   "limits": "Quizzing people on your name puts them on the spot.",
+   "staff_eng": "Reintroducing yourself with name and team at the start of a cross-org review saves senior people the awkwardness and helps them attach your work to you.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "new-role"
+   ],
+   "domain": "D2",
+   "members": [
+    "P09799",
+    "P11845"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09799"
+   ]
+  },
+  {
+   "tid": "D2-01-018",
+   "title": "Match their pace and volume",
+   "claim": "Make small adjustments to match the other person's volume, pace, posture and energy, without imitating them.",
+   "mechanism": "People feel connected to those who seem similar; matching signals common ground and shared understanding, while flat or mismatched energy creates distance and makes them feel less important.",
+   "how": "Adjust your volume and pace toward theirs; meet excitement or frustration with similar vocal energy; keep it subtle.",
+   "limits": "Overt mimicry or using it as a manipulative tactic backfires; matching anger with someone who escalates when met with force makes things worse.",
+   "staff_eng": "With a quiet, deliberate principal engineer, slowing down and lowering your energy in a design discussion keeps them engaged instead of overwhelmed.",
+   "terms": [
+    "communication accommodation"
+   ],
+   "situations": [
+    "1on1-manager",
+    "conflict-with-peer",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11118",
+    "P11152",
+    "P11355",
+    "P11797",
+    "P12353",
+    "P12614"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11152"
+   ]
+  },
+  {
+   "tid": "D2-01-019",
+   "title": "Match first, then lead",
+   "claim": "Meet the other person's or room's energy first to get into rapport, then gradually shift toward the tone the conversation needs.",
+   "mechanism": "Meeting people where they are feels safe and harmonious; once in rapport they trust you and follow a gradual shift, whereas jumping straight to your energy alienates them. With a dominant person, asking a question after matching lets you steer without talking over them.",
+   "how": "Read the room, match its volume and pace, then move your voice step by step toward the energy you want; with a loud, dominant person, match then take direction by asking a question.",
+   "limits": "Staying at their level forever means you never lead; jumping in at full energy with a calm or nervous group overwhelms them.",
+   "staff_eng": "Opening an incident call by matching the urgency, then deliberately slowing your voice, lets you move a panicked channel toward calm, structured work.",
+   "terms": [
+    "pacing and leading"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "team-crisis",
+    "presenting",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11412",
+    "P11879",
+    "P12029",
+    "P12062",
+    "P12433",
+    "P12488",
+    "P12555",
+    "P12651",
+    "P12687"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 7
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12062",
+    "P11879"
+   ]
+  },
+  {
+   "tid": "D2-01-020",
+   "title": "Say 'yes, and', not 'yes, but'",
+   "claim": "Respond to objections, complaints and criticism by acknowledging them and building with 'and', instead of negating with 'but' or contradicting.",
+   "mechanism": "'But' erases what came before and makes the other side feel unheard, defensive and eager to prove their point; 'and' acknowledges their view, whether or not you agree, and moves the conversation forward. Affirming and building also forces you to listen.",
+   "how": "Restate their point, then add yours with 'and'. Replace 'but' with 'and' when adding to a positive statement.",
+   "limits": "It requires setting your ego aside; the aim is not to win the exchange.",
+   "staff_eng": "When a reviewer says 'this design is too complex', replying 'yes, and the complexity buys us X; which part would you simplify first?' keeps the review collaborative.",
+   "terms": [
+    "yes, and"
+   ],
+   "situations": [
+    "design-review",
+    "receiving-criticism",
+    "pushback-from-senior",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04257",
+    "P07459",
+    "P08023",
+    "P12028",
+    "P12354",
+    "P12404",
+    "P12461",
+    "P12546",
+    "P12584",
+    "P12661",
+    "P12738"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12461",
+    "P08023"
+   ]
+  },
+  {
+   "tid": "D2-01-021",
+   "title": "Do favors first, lightly",
+   "claim": "Do genuine favors for people whose support you want before you need anything, without fuss, and return help promptly.",
+   "mechanism": "Reciprocity is trained into everyone: people avoid being seen as freeloaders and don't calculate exactly what they owe, so small help creates a general obligation that can outweigh liking. Favors done indirectly avoid making the recipient feel burdened.",
+   "how": "Help early and unprompted; keep it low-key; ask for reciprocation while the favor is fresh, since obligation from small favors fades.",
+   "limits": "For small favors the urge to repay fades with time; significant, memorable ones last longer. Don't expect gratitude: people want to feel they earned success and can resent benefactors.",
+   "staff_eng": "Unblocking another team's review or lending a few hours to their launch builds the goodwill you will draw on when you need them to prioritise your migration.",
+   "terms": [
+    "reciprocity"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02021",
+    "P02198",
+    "P02764",
+    "P00185",
+    "P00010"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P00010 says people resent benefactors and don't feel grateful, which sits against P02021/P02764 on the outsized pull of favors.",
+   "quote_ids": [
+    "P02021"
+   ]
+  },
+  {
+   "tid": "D2-01-022",
+   "title": "Recognise favors used as hooks",
+   "claim": "Recognise when gifts or favors are offered to create obligation, and judge the later request on its merits rather than on what you feel you owe.",
+   "mechanism": "Owing feels unpleasant and being seen as ungrateful has a social cost, so people over-repay; the giver picks both the gift and the form of repayment. 'First they give, then they take.'",
+   "how": "Accept favors without feeling obligated, or decline them from people you don't want to be beholden to; pay your own way; when a request follows a favor, separate the two and evaluate the request alone.",
+   "limits": null,
+   "staff_eng": "If a vendor or another team's lead offers help right before asking you to back their platform, evaluate the platform decision as if the help had never happened.",
+   "terms": [
+    "reciprocity trap"
+   ],
+   "situations": [
+    "saying-no",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00123",
+    "P00315",
+    "P02027",
+    "P02028",
+    "P09119"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02028"
+   ]
+  },
+  {
+   "tid": "D2-01-023",
+   "title": "Give hooks: stories and details",
+   "claim": "When a conversation isn't connecting, stop pulling with questions and offer stories and detail-rich answers the other person can pick up.",
+   "mechanism": "Stories are easier to respond to than back-and-forth small talk, and concrete details give several natural hooks; a bare fact gives nothing to build on.",
+   "how": "Answer with a few specific details instead of a one-word fact; tell a short story when questions aren't landing.",
+   "limits": "Too many threads at once is also a problem; it takes practice to find the right amount.",
+   "staff_eng": "In a stilted first sync with a new partner team, a short story about how a past rollout went wrong often gets them sharing their own war stories.",
+   "terms": [],
+   "situations": [
+    "small-talk",
+    "networking",
+    "new-role"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07797",
+    "P08329",
+    "P11567",
+    "P12118"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08329"
+   ]
+  },
+  {
+   "tid": "D2-01-024",
+   "title": "Pull on the threads they offer",
+   "claim": "Notice the details, words and cues people drop and ask follow-up questions about one of them instead of changing the topic.",
+   "mechanism": "People float topics that matter to them and hope you pick them up; a relevant follow-up shows you listened and cared, which drives liking and leads quickly to deeper subjects. Once in rapport, they ask about you in return.",
+   "how": "Listen for words, vocal changes, emotion or body language; pick one thread and ask several follow-ups; bring in your own experience only after.",
+   "limits": null,
+   "staff_eng": "If a peer mentions in passing that on-call 'has been rough', asking about it can surface the real reason they're resisting your proposal.",
+   "terms": [
+    "conversational threads"
+   ],
+   "situations": [
+    "1on1-manager",
+    "small-talk",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11836",
+    "P11851",
+    "P12719",
+    "P12751",
+    "P09205"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12751"
+   ]
+  },
+  {
+   "tid": "D2-01-025",
+   "title": "Follow up on what they told you last time",
+   "claim": "Remember what people told you and follow up on it next time.",
+   "mechanism": "Most people are distracted and forgetful, so remembering a concern proves your interest was genuine and amplifies other rapport; follow-ups are by definition about what they want to talk about.",
+   "how": "Note key details after conversations and open the next one by asking about them; mix in your own statements.",
+   "limits": "Only firing questions turns into an interrogation.",
+   "staff_eng": "Asking a skip-level about the reorg concern they raised last month shows you listened, and builds trust faster than any new pitch.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "skip-level",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10092",
+    "P10827",
+    "P10842"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10092"
+   ]
+  },
+  {
+   "tid": "D2-01-026",
+   "title": "Understand the reasons behind their position first",
+   "claim": "Before answering or persuading, ask what lies behind the other person's position, assuming there are good reasons, and make clear you want to understand rather than make them justify it.",
+   "mechanism": "Each side usually knows something the other doesn't; different views come from different information and experiences. Questions make people volunteer information that tells you what will and won't work; asking for justification triggers defense, while asking about needs and fears gets real information and shows respect.",
+   "how": "Ask 'why' about needs and fears in an understanding tone; in a contentious meeting ask three genuine questions before giving your view. Beforehand, work through how they might see it and what you contributed, and let it shake your certainty.",
+   "limits": "If the question comes across as a demand to justify, it provokes defensiveness; used to counter rather than understand, it becomes manipulation.",
+   "staff_eng": "When another team rejects your API proposal, asking what problem they're protecting against often reveals a constraint (compliance, on-call load) that changes the design.",
+   "terms": [
+    "interests vs positions"
+   ],
+   "situations": [
+    "design-review",
+    "cross-team-alignment",
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00926",
+    "P01398",
+    "P01464",
+    "P03644",
+    "P06470",
+    "P13182",
+    "P00937"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01398",
+    "P03644"
+   ]
+  },
+  {
+   "tid": "D2-01-027",
+   "title": "Empty their glass before you pour",
+   "claim": "To change a mind, ask questions until the other person has fully explained their view, and only then offer yours, softening approach but keeping your belief.",
+   "mechanism": "A mind full of its own reasoning has no room for new ideas and arguing makes it overflow into defensiveness; once people feel completely heard they tend to reciprocate by asking what you think. Assertive types especially cannot listen until they know you understood them.",
+   "how": "Ask curious how/where/when questions about how they came to their belief; let them say everything; acknowledge; then share your view.",
+   "limits": "Opening with 'you're wrong, why are you doing it this way?' makes it fail.",
+   "staff_eng": "Before pitching a rewrite to a principal who built the current system, let them walk through why it was built that way; they will be far more open to your proposal after.",
+   "terms": [
+    "full glass"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00667",
+    "P06841",
+    "P06931",
+    "P07255",
+    "P07294",
+    "P07594",
+    "P02577"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06931",
+    "P00667"
+   ]
+  },
+  {
+   "tid": "D2-01-028",
+   "title": "Aim for understanding; minds move over many conversations",
+   "claim": "Don't try to convert someone in one exchange; aim for mutual understanding and expect to move them a few notches over repeated, respectful conversations.",
+   "mechanism": "Trying to convert someone triggers resistance and stops listening; people defend ideas like territory and don't drop beliefs in two sentences, least of all when belittled. Repeated low-threat contact lets them move while staying free to choose.",
+   "how": "Set the goal as understanding plus a small shift; leave a real choice; return to the topic over weeks or months; never belittle.",
+   "limits": "Listeners may simply not be convinced.",
+   "staff_eng": "Shifting an org off a legacy framework is a months-long series of conversations with each holdout, not one decisive RFC debate.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "pushback-from-senior",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00953",
+    "P07357",
+    "P08461",
+    "P10207"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07357",
+    "P00953"
+   ]
+  },
+  {
+   "tid": "D2-01-029",
+   "title": "Test whether persuasion is possible",
+   "claim": "When someone keeps pushing or is never wrong, ask what, if anything, would change their mind, and disengage if the answer is nothing.",
+   "mechanism": "The answer exposes hidden concerns or shows the position no longer rests on evidence or reasons, so you can stop spending effort where one conversation won't help.",
+   "how": "Ask 'is there a reason I haven't heard?' and 'what would you need to hear to change your mind?'. If nothing could, say so and exit calmly.",
+   "limits": null,
+   "staff_eng": "In an endless design-doc comment thread, asking 'what evidence would change your view?' either surfaces a testable criterion or tells you to escalate for a decision instead.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "conflict-with-peer",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07657",
+    "P08619",
+    "P08653",
+    "P00930"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07657",
+    "P00930"
+   ]
+  },
+  {
+   "tid": "D2-01-030",
+   "title": "Remove the threat: grant permission to disagree",
+   "claim": "Lower defensiveness up front by saying the goal is understanding rather than converting them, and explicitly give them permission to say no.",
+   "mechanism": "People need autonomy and will fight to keep the right to refuse; removing the threat of being converted takes them out of fight-or-flight so they can actually hear and examine your proposal. Knowing their view has a place makes the conversation less threatening.",
+   "how": "Open with what the conversation is for and invite them in; say 'I'm not trying to change your mind, just to be understood' or 'it's fine to say no to this'.",
+   "limits": "Demanding compliance instead of granting autonomy prolongs standoffs.",
+   "staff_eng": "Opening a contentious alignment meeting with 'I want to understand your concerns, and no is a fine answer' gets a more honest discussion than a hard pitch.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02506",
+    "P07252",
+    "P00869"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02506",
+    "P07252"
+   ]
+  },
+  {
+   "tid": "D2-01-031",
+   "title": "Let them reach the conclusion",
+   "claim": "Persuade by asking a sequence of narrowing questions that lead the other person to the realization themselves, rather than telling them.",
+   "mechanism": "People act only on conclusions they feel they own; telling turns it into an argument, and winning the argument for them produces a counterfeit yes. A conclusion they reach themselves sticks.",
+   "how": "Plan a few questions that walk from their current view toward the insight; let them think; if they credit you, you did too much.",
+   "limits": "An insecure or immature person may refuse the realization even with all the information in front of them.",
+   "staff_eng": "Instead of telling a team their service won't scale, ask what happens to latency at peak and how they'd shard it; they own the redesign.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "giving-feedback",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P13136",
+    "P02509"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02509",
+    "P13136"
+   ]
+  },
+  {
+   "tid": "D2-01-032",
+   "title": "Tell a story that leads to the point",
+   "claim": "To change how someone thinks, tell a concrete story that leads to your point instead of just telling them what to do.",
+   "mechanism": "A bare instruction rarely changes beliefs or behavior; a vivid personal story works on thinking, feeling, behavior and belief at once.",
+   "how": "Pick a concrete experience that illustrates the consequence, tell it, then land the point.",
+   "limits": null,
+   "staff_eng": "Telling the story of the outage caused by skipped canaries persuades a team to adopt staged rollouts more than a policy memo does.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11862"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11862"
+   ]
+  },
+  {
+   "tid": "D2-01-033",
+   "title": "Persuade, don't coerce",
+   "claim": "Get durable cooperation by making people want to do the thing, through merit, trust and their own stake, not through force or invoked authority.",
+   "mechanism": "Coercion yields compliance only while you watch, breeds resentment and can lead to sabotage; someone persuaded becomes a loyal supporter. Attaching a reward they care about replaces a power struggle with self-interest.",
+   "how": "Show your work and earn trust instead of citing rank or someone else's name; where a task is unwanted, make the stake that benefits them explicit.",
+   "limits": "Incentives can be gamed. Letting go of control can slide into abdication: you still have to break ties and make unpopular decisions.",
+   "staff_eng": "Saying 'the VP wants this' gets grudging compliance from another team; showing the data and what they gain gets real effort.",
+   "terms": [
+    "influence without authority"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00341",
+    "P01897",
+    "P02008",
+    "P03108"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01897",
+    "P03108"
+   ]
+  },
+  {
+   "tid": "D2-01-034",
+   "title": "Anchor on their standards and evidence, not your will",
+   "claim": "Base your proposal on standards, data, or what the other side has already said or chosen, and yield only to principle, not pressure.",
+   "mechanism": "People want to stay consistent with their past statements, decisions and self-image, and are swayed by what seems fair; once they affirm a standard, your request becomes their principle. Shared evidence turns 'my opinion vs yours' into 'what the data shows' and lets them agree without losing face.",
+   "how": "Open with a question about a standard they can't say no to, then show what it requires; frame proposals as consistent with their principles and prior decisions; when support wavers, remind them they chose it; use data to push back; refuse to move without good reasons.",
+   "limits": null,
+   "staff_eng": "Pointing out that the proposed rollout violates the reliability SLO the org itself adopted is far more persuasive than arguing it's risky in your opinion.",
+   "terms": [
+    "objective criteria",
+    "consistency"
+   ],
+   "situations": [
+    "saying-no",
+    "pushback-from-senior",
+    "scope-negotiation",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01536",
+    "P01427",
+    "P01378",
+    "P00521",
+    "P05912",
+    "P01437"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01427",
+    "P05912"
+   ]
+  },
+  {
+   "tid": "D2-01-035",
+   "title": "Map the decision as they see it",
+   "claim": "Before trying to change a decision, map it from the decision-maker's side: who decides, what they think you're asking, and what yes or no would cost them; then offer options that address those costs.",
+   "mechanism": "People refuse because of the personal consequences they see (political support, criticism, precedent). A new option that addresses their doubts changes the decision without them conceding they were wrong; walking through what would happen if a demand were accepted exposes its costs without arguing.",
+   "how": "List their perceived consequences of yes and no; design options that make yes cheaper; when facing a powerful 'no', propose a new option instead of re-arguing; ask them to imagine concretely what accepting an unrealistic demand would mean.",
+   "limits": "Don't aim for great precision; it is a human choice, not a calculation.",
+   "staff_eng": "If a director keeps rejecting your migration, realising they fear a quarter of missed feature work lets you propose a phased plan that protects their roadmap.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "pushback-from-senior",
+    "scope-negotiation",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01399",
+    "P00981",
+    "P01452"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01399"
+   ]
+  },
+  {
+   "tid": "D2-01-036",
+   "title": "Co-create proposals so others own them",
+   "claim": "Involve stakeholders, especially likely opponents, early in shaping a proposal and offer your framing as an invitation, not a finished verdict.",
+   "mechanism": "People defend what they helped build and attack what they were shut out of; an invitation can be modified rather than resisted, and co-defining the problem gives ownership. Framing a request as exploration fits the fact that the other side may know things you don't.",
+   "how": "Share early drafts with likely critics; present the problem framing as a proposal open to change; frame asks as 'let's see whether this makes sense'.",
+   "limits": "Exploring may show you are wrong, or that you deserve more than you thought.",
+   "staff_eng": "Pre-wiring an RFC with the team most likely to object, and folding in their changes, turns them from blocker into co-author.",
+   "terms": [
+    "pre-wiring",
+    "IKEA effect"
+   ],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment",
+    "design-review",
+    "comp-negotiation"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01376",
+    "P02007",
+    "P00870",
+    "P00875"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02007",
+    "P01376"
+   ]
+  },
+  {
+   "tid": "D2-01-037",
+   "title": "Invite criticism and stay firm on interests, not solutions",
+   "claim": "Instead of defending your proposal, invite objections, address the practical obstacles to adoption, and when challenged restate the underlying interest rather than the specific solution.",
+   "mechanism": "Criticism reveals the other side's interests and real constraints; reworking the idea around them turns resistance into ingredients and gives ownership. Separating interests from means lets you stay firm without becoming positional. Ignoring adoption barriers seems insensitive and costs credibility.",
+   "how": "Ask 'what would stop you from adopting this?'; fold objections in; repeat the goal, not the design; accept that 'don't do this at all' may be right for the business and isn't personal.",
+   "limits": null,
+   "staff_eng": "When your platform proposal is attacked in review, saying 'the goal is cutting deploy time in half; what would get us there for your team?' keeps the goal alive while the design changes.",
+   "terms": [
+    "interests vs positions"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal",
+    "receiving-criticism",
+    "pushback-from-senior"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01453",
+    "P01520",
+    "P03420",
+    "P04339"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01520",
+    "P01453"
+   ]
+  },
+  {
+   "tid": "D2-01-038",
+   "title": "Build on ideas instead of rejecting them",
+   "claim": "Turn disagreement into collaboration: build on the other person's idea, offer a way around problems rather than a bare no, and keep debate on ideas rather than egos.",
+   "mechanism": "People defend their own ideas even against better ones; direct rejection triggers that defense, while 'what if we try' and acknowledge-then-add keep it from becoming a contest. Bare rejection also kills ideas that look bad at first but are good.",
+   "how": "Use 'what if we try...', acknowledge then add with 'and', ask permission before sharing your view; when poking holes, propose a path around them; don't let debate become 'my idea vs your idea' or people argue for absent parties.",
+   "limits": "Bad ideas still need to be recognised as bad; this is not a rule against negativity.",
+   "staff_eng": "In a design review, 'what if we keep your queue approach and add idempotency keys?' gets further than 'that won't work'.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "conflict-with-peer",
+    "meeting-facilitation"
+   ],
+   "domain": "D2",
+   "members": [
+    "P08482",
+    "P08594",
+    "P08669",
+    "P03083",
+    "P03085"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08594",
+    "P03083"
+   ]
+  },
+  {
+   "tid": "D2-01-039",
+   "title": "Frame asks around their interests",
+   "claim": "When asking for something, talk about what the other person wants and how your request gets it for them, after first understanding their problem.",
+   "mechanism": "Everyone is mainly interested in their own wants; requests framed around your needs meet friction and signal insecurity. Preparing from their motives lets you anticipate objections, and understanding the cost of their unsolved problem lets you fit the solution. Making agreeing cheap removes the main reason to refuse.",
+   "how": "Before the ask, list what they care about and predict their answer; listen until you understand their pain; frame the request around their interests and importance; make saying yes low-effort.",
+   "limits": "If it slides into manipulating someone toward something that benefits only you, it is no longer legitimate.",
+   "staff_eng": "Asking a partner team to adopt your library works better framed as 'this removes your on-call pages for X' than 'we need adoption numbers for our roadmap'.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request",
+    "1on1-manager",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01911",
+    "P01982",
+    "P06943",
+    "P01942",
+    "P02751",
+    "P10435"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01911",
+    "P06943"
+   ]
+  },
+  {
+   "tid": "D2-01-040",
+   "title": "State your view as your view",
+   "claim": "State conclusions clearly and concretely, but as your opinion rather than as fact, and genuinely ask for the other view.",
+   "mechanism": "The more absolute you sound, the more others resist; opinions stated as fact provoke 'says who?'. Owning the view invites consideration, keeps it two-way, and shows you're not threatened. Committing to a concrete position surfaces disagreement early instead of hiding it.",
+   "how": "Use 'I think' or 'my view is'; be clear enough to leave no room for interpretation; after sharing, ask for their view and be ready to reshape your story; commit to a position in writing rather than staying vague.",
+   "limits": "Never fake uncertainty (or certainty) to manipulate.",
+   "staff_eng": "In a design doc, 'I recommend Postgres over Dynamo because...; I'd like to hear if I'm missing something' is both decisive and open.",
+   "terms": [
+    "tentative language"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal",
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00659",
+    "P00911",
+    "P03010",
+    "P08716",
+    "P09349",
+    "P09603",
+    "P00658",
+    "P04042"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00659",
+    "P03010"
+   ]
+  },
+  {
+   "tid": "D2-01-041",
+   "title": "Keep credibility inside your domain",
+   "claim": "Expert credibility only carries weight where people see you as an expert; outside it, say your view is uninformed and defer to practitioners.",
+   "mechanism": "People defer to experts without fully understanding why, but only on topics where they trust that person's knowledge; confident opinions without direct experience add noise and cost credibility.",
+   "how": "Notice when you leave your hands-on area; say so plainly and cite trusted practitioners instead of predicting.",
+   "limits": "Stretching authority into other areas gets you ignored and erodes trust in your core expertise.",
+   "staff_eng": "A backend Staff engineer weighing in on mobile UX should say 'outside my area, I'd defer to the mobile leads' to keep weight on the backend calls that matter.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04961",
+    "P10075"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10075"
+   ]
+  },
+  {
+   "tid": "D2-01-042",
+   "title": "Use multiple, impartial experts",
+   "claim": "Back recommendations with several independent experts, judge experts by what they gain from your agreement, and test your own view against disagreeing experts.",
+   "mechanism": "Agreement among multiple authorities reads as more reliable than one idiosyncratic opinion; impartial experts persuade more, and a conceded minor drawback can buy credibility for a bigger claim. A 'fact' three sources agree on can collapse with a fifth.",
+   "how": "Cite several independent sources; watch for small concessions used to sell big claims; seek out experts who disagree and don't trust your opinion until it has survived refutation.",
+   "limits": "People with long-standing commitment to their current approach move only modestly even then.",
+   "staff_eng": "Citing benchmarks from three independent teams supports a database choice better than one vendor's whitepaper.",
+   "terms": [
+    "social proof",
+    "authority"
+   ],
+   "situations": [
+    "written-proposal",
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02100",
+    "P02107",
+    "P09073"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02100"
+   ]
+  },
+  {
+   "tid": "D2-01-043",
+   "title": "Handle challenges to your expertise without defensiveness",
+   "claim": "When your expertise is challenged in front of others, acknowledge the apparent contradiction instead of getting defensive or condescending.",
+   "mechanism": "Observers judge credibility by how you handle the challenge; defensiveness and jargon read as ego, while conceding what is valid makes your view more believable.",
+   "how": "Acknowledge the point plainly, explain without jargon, and stay calm.",
+   "limits": null,
+   "staff_eng": "When a VP questions your estimate in a planning review, 'fair, that does look inconsistent with the last project; here's the difference' strengthens your standing.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "receiving-criticism",
+    "exec-update",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02691"
+   ],
+   "sources": [
+    {
+     "source": "The Next Conversation",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02691"
+   ]
+  },
+  {
+   "tid": "D2-01-044",
+   "title": "Establish credibility before you speak",
+   "claim": "Make your relevant expertise visible at the start, ideally via someone introducing you, and use your background to build common ground.",
+   "mechanism": "Audiences decide early whether you're worth listening to and start judging as soon as you are visible; most people lack a public reputation, so expertise must be shown. A third party stating it avoids boasting, and relatable background builds connection.",
+   "how": "Brief whoever introduces you with a few credentials relevant to this audience; otherwise mention your experience with the topic yourself; speak on what you actually know; manage your presence while being introduced.",
+   "limits": null,
+   "staff_eng": "Before presenting to another org, ask the host to mention you led the last migration; it buys attention you'd otherwise spend the first minutes earning.",
+   "terms": [
+    "ethos"
+   ],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D6",
+   "members": [
+    "P09930",
+    "P10051",
+    "P10311",
+    "P10313",
+    "P11463"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10311"
+   ]
+  },
+  {
+   "tid": "D2-01-045",
+   "title": "Find and mention genuine common ground",
+   "claim": "Actively look for genuine similarities with the other person and mention them, especially when they seem very different.",
+   "mechanism": "People like and trust those like them, but we register differences before commonalities, so available rapport goes untapped and we expect worse interactions than we get.",
+   "how": "Before meeting, focus on what you share; keep your intro brief; listen for shared interests and amplify them; reveal a bit about yourself at your own pace.",
+   "limits": "Fabricated similarities are unethical.",
+   "staff_eng": "With a skeptical security lead, noticing you both care about reducing alert fatigue gives a shared starting point for a contentious policy discussion.",
+   "terms": [
+    "similarity",
+    "unity"
+   ],
+   "situations": [
+    "networking",
+    "new-role",
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02047",
+    "P02050",
+    "P02603",
+    "P10475",
+    "P12485"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02047"
+   ]
+  },
+  {
+   "tid": "D2-01-046",
+   "title": "Name a good quality they have",
+   "claim": "Before a request or hard conversation, say aloud a genuine positive quality you know the person has and want them to show.",
+   "mechanism": "It removes their fear of being judged as a bad person, so they don't spend the conversation defending their character, and people tend to live up to the trait you credit them with. Positive recognition is rare, so noticing it makes you stand out.",
+   "how": "Say 'I know you care about doing this right' based on something you have observed, then raise the issue or request.",
+   "limits": "It's a fine line: overdoing it weakens your position, claims not grounded in what you know cost credibility.",
+   "staff_eng": "Opening feedback to a peer with 'I know you hold a high bar on reliability' before raising missed alerts lets them hear it without defending themselves.",
+   "terms": [
+    "altercasting"
+   ],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06589",
+    "P06762",
+    "P07128",
+    "P07406",
+    "P08298",
+    "P08429",
+    "P09049"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 6
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07128",
+    "P06762"
+   ]
+  },
+  {
+   "tid": "D2-01-047",
+   "title": "Lead with genuine goodwill",
+   "claim": "Get into a state of genuine goodwill toward people and show it, including to those with no power over you.",
+   "mechanism": "People weigh perceived intentions heavily and goodwill shows on your face, so they read you charitably; it also lowers your neediness. Audiences reciprocate the care they sense and judge your character by how you treat helpers.",
+   "how": "Find three things you like about the person; speak to add value, not to win applause; treat support staff respectfully.",
+   "limits": "With a cantankerous or remote person goodwill may not be enough; move to empathy and compassion.",
+   "staff_eng": "Treating the junior on-call engineer with the same respect as the VP during an incident is noticed and shapes how leadership trusts you.",
+   "terms": [
+    "warmth"
+   ],
+   "situations": [
+    "presenting",
+    "conflict-with-peer",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00447",
+    "P00476",
+    "P10053",
+    "P10123"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00476"
+   ]
+  },
+  {
+   "tid": "D2-01-048",
+   "title": "Be generous with energy",
+   "claim": "Go first with warm, positive energy in everyday interactions, and keep doing it.",
+   "mechanism": "People feel the energy behind words and most mirror it back; giving people a sense of being cared for creates reciprocity.",
+   "how": "Bring enthusiasm and warmth to routine interactions; don't let the occasional rebuff stop you.",
+   "limits": "A small minority will brush you off regardless.",
+   "staff_eng": "Showing up energised to a dull cross-team sync makes others more willing to engage and help.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P09027",
+    "P12233",
+    "P12447",
+    "P12579",
+    "P12660"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09027"
+   ]
+  },
+  {
+   "tid": "D2-01-049",
+   "title": "Appeal to their self-image and reputation",
+   "claim": "To change someone's behavior, appeal to the noble motive they want to see in themselves or to how their position looks to others, not to your own interest or feelings.",
+   "mechanism": "People like to see themselves as fair and unselfish and act on a good-sounding motive; ego-driven people care little about your feelings but a lot about their reputation, so invoking an outside audience lets them change course while saving face.",
+   "how": "Frame the ask around fairness, keeping their word, or protecting others; with a self-focused person, show how the change makes them look better.",
+   "limits": "Nothing works with everyone.",
+   "staff_eng": "Moving a territorial tech lead is easier framed as 'this will make your team look great at the platform review' than 'this is blocking me'.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01989",
+    "P06869",
+    "P08564"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01989",
+    "P08564"
+   ]
+  },
+  {
+   "tid": "D2-01-050",
+   "title": "Change perceptions with surprising action",
+   "claim": "To change how someone sees you, act in a way that contradicts what they expect.",
+   "mechanism": "A surprising action that breaks their stereotype persuades more than words.",
+   "how": "Identify what they expect from you and deliberately do the opposite in a visible way.",
+   "limits": null,
+   "staff_eng": "If a product team sees platform as the 'department of no', proactively unblocking their launch does more than any reassurance.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01375"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01375"
+   ]
+  },
+  {
+   "tid": "D2-01-051",
+   "title": "Make the ask explicit",
+   "claim": "State the action you want explicitly, at the end of a persuasive message and as the destination at the start of a conversation.",
+   "mechanism": "Audiences won't pick up hints; information alone gets heard and forgotten, and persuasion is defined by the shift in the audience. Setting the destination sets the direction.",
+   "how": "End every work talk with a concrete next step; say up front how you want the conversation to end.",
+   "limits": "Recapping all the main points tends to slow a persuasive talk down.",
+   "staff_eng": "Ending an architecture presentation with 'I need a decision on X by Friday' gets action; a summary slide alone does not.",
+   "terms": [
+    "call to action"
+   ],
+   "situations": [
+    "presenting",
+    "decision-request",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P09859",
+    "P10081",
+    "P10686",
+    "P08714"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10081"
+   ]
+  },
+  {
+   "tid": "D2-01-052",
+   "title": "Let evidence appear incidentally",
+   "claim": "Information persuades more when people don't think it is meant to persuade them.",
+   "mechanism": "Overt persuasion triggers resistance; information met in a non-persuasive context is taken at face value.",
+   "how": "Let evidence of demand or success surface naturally (in a status update, a demo) rather than as a pitch.",
+   "limits": null,
+   "staff_eng": "Mentioning in a weekly update that three teams already adopted your tool persuades more than a dedicated pitch deck.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02071"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02071"
+   ]
+  },
+  {
+   "tid": "D2-01-053",
+   "title": "Frame around what is lost",
+   "claim": "Frame proposals around the concrete loss of not acting, choosing words deliberately, since loss looms larger than equal gain.",
+   "mechanism": "Loss aversion: people take bigger risks to avoid a loss than to get an equal gain, and decision-makers weigh potential losses heavily, especially under uncertainty; small word choices like 'keep' vs 'not lose' change decisions.",
+   "how": "Spell out what the organisation concretely loses without the change; test alternative wordings.",
+   "limits": "Highlighting risk or loss can also turn people away from a solution; the same fact stated as success can be more appealing.",
+   "staff_eng": "'Without this investment we lose the ability to ship to EU customers' moves an exec more than 'this unlocks EU growth'.",
+   "terms": [
+    "loss aversion",
+    "framing"
+   ],
+   "situations": [
+    "exec-update",
+    "decision-request",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02112",
+    "P02533",
+    "P02563",
+    "P09123",
+    "P04338"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": "P04338 (Think Faster, Talk Smarter) says frame benefits as gains because loss framing can turn people off, against P02112, P02533, P09123.",
+   "quote_ids": [
+    "P02112"
+   ]
+  },
+  {
+   "tid": "D2-01-054",
+   "title": "Get active, public, freely chosen commitments",
+   "claim": "Commitments change behavior most when they are active, public, effortful and freely chosen; recognise when commitment is used to lock you in.",
+   "mechanism": "Each feature makes the act harder to deny, so people align self-image and behavior with it; after committing they generate their own reasons, which can outlast the original incentive. External rewards weaken ownership.",
+   "how": "Ask people to write down and share their commitment; let them choose freely; don't rely on outside rewards. To change yourself, commit in writing to people whose respect you care about. Watch for low-ball moves where the original reason is withdrawn after you commit.",
+   "limits": "Used deceptively (low-ball) it exploits people; harsh effort requirements can cause harm.",
+   "staff_eng": "Having each team lead state their migration date in the planning doc gets far more follow-through than a verbal 'we'll try'.",
+   "terms": [
+    "commitment and consistency",
+    "low-ball"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02138",
+    "P02146",
+    "P02148",
+    "P02152",
+    "P02153"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 4
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02138"
+   ]
+  },
+  {
+   "tid": "D2-01-055",
+   "title": "Pose the hard problem before the solution",
+   "claim": "When presenting your work or a proposal, state the hard problem and why it has stayed unsolved before revealing your solution.",
+   "mechanism": "Showing why a problem is hard raises its perceived difficulty, so the solution looks more valuable; experienced engineers instinctively try to solve a posed problem and, when they can't, credit whoever did. Solutions alone are often underwhelming.",
+   "how": "Describe the problem and the barriers; say you solved it; hold back the how unless asked.",
+   "limits": null,
+   "staff_eng": "In a promo packet or demo, framing 'cross-region consistency without a global lock, which three teams had failed at' makes the solution land.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "presenting",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04333",
+    "P05057",
+    "P05325"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05325"
+   ]
+  },
+  {
+   "tid": "D2-01-056",
+   "title": "Broadcast a precisely defined problem",
+   "claim": "Once you've pinned down a hard problem precisely, share it with the wider expert community instead of solving it alone.",
+   "mechanism": "Defining the problem turns unknown unknowns into known unknowns, and a precisely stated problem draws useful answers.",
+   "how": "Write the problem crisply and post it to the relevant experts.",
+   "limits": null,
+   "staff_eng": "Writing up an unexplained latency issue precisely and posting it to the infra forum often gets the answer faster than a solo investigation.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P05011"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05011"
+   ]
+  },
+  {
+   "tid": "D2-01-057",
+   "title": "Listen as if you'll be tested",
+   "claim": "Listen as if you'll be examined on everything said, put your next question aside, and follow up using the speaker's own words.",
+   "mechanism": "Expecting a test turns passive listening into active attention; planning your reply makes you miss what they give you, while follow-ups in their words show you took it in and bring out details.",
+   "how": "Put notes and scripts away; mirror their last words; ask follow-ups built on their phrasing.",
+   "limits": null,
+   "staff_eng": "In stakeholder interviews for a technical strategy, repeating their exact phrase ('you said onboarding is \"brutal\"?') surfaces the real pain points.",
+   "terms": [
+    "mirroring"
+   ],
+   "situations": [
+    "1on1-manager",
+    "cross-team-alignment",
+    "interview"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06407",
+    "P06747",
+    "P08470",
+    "P08762"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06747"
+   ]
+  },
+  {
+   "tid": "D2-01-058",
+   "title": "Ask the audience silent questions",
+   "claim": "In talks, ask questions the audience answers silently in their heads, and pause for them.",
+   "mechanism": "Even unspoken answers turn passive listeners into active participants.",
+   "how": "Pose a question, pause a beat, then continue.",
+   "limits": "Overusing it becomes a gimmick.",
+   "staff_eng": "Opening an architecture talk with 'think of the last time a deploy scared you' and pausing gets the room engaged.",
+   "terms": [
+    "rhetorical questions"
+   ],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P11948"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11948"
+   ]
+  },
+  {
+   "tid": "D2-01-059",
+   "title": "Join unfamiliar topics with a question",
+   "claim": "When a discussion moves to a topic you know little about, contribute by naming what you know and asking a genuine question, rather than faking expertise or going silent.",
+   "mechanism": "A good question counts as a contribution: it engages the experts, opens new angles and includes you without requiring knowledge.",
+   "how": "Say what you know, what you're still working out, then ask a question that moves the discussion forward (e.g. what got them interested).",
+   "limits": "Done too often it annoys people; if you're not interested at all, it may be better to leave.",
+   "staff_eng": "In a cross-functional meeting about billing, 'I know the data side but not the pricing rules; how do you handle mid-cycle upgrades?' keeps you credible and useful.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11666",
+    "P12161",
+    "P12192",
+    "P12487"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12161"
+   ]
+  },
+  {
+   "tid": "D2-01-060",
+   "title": "Join group conversations gracefully",
+   "claim": "Join a group by asking or building on what was just said, keep a short self-introduction ready, then hand the floor back and mostly listen.",
+   "mechanism": "Fear of rejection is overblown: most groups welcome a polite request; referencing their topic makes entry relevant, and listening afterwards shows you're not taking over.",
+   "how": "Pick an open, fun-looking group; acknowledge their topic and ask to join; have a 30-60 second intro ready; hand back with a question; read faces and leave gracefully if unwelcome.",
+   "limits": "A small minority will refuse; jumping in with a monologue makes you the conversation hog.",
+   "staff_eng": "At a conference or internal summit, joining a hallway cluster of another org's engineers this way is a cheap start to cross-team relationships.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P12616",
+    "P12634",
+    "P12710",
+    "P12756",
+    "P12560"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12634"
+   ]
+  },
+  {
+   "tid": "D2-01-061",
+   "title": "Build assertiveness in low-risk steps",
+   "claim": "Build the habit of speaking up by practising in low-stakes situations, accepting you'll sometimes get it wrong, and starting by agreeing with and extending someone else's point.",
+   "mechanism": "Small safe repetitions show your brain that stating preferences is survivable; demanding perfection makes every attempt feel too risky; being the second voice gives safety in numbers.",
+   "how": "Pick low-stakes moments to state preferences; expect mistakes; if hesitant to go first, say 'I agree with X, and here's why'.",
+   "limits": null,
+   "staff_eng": "A newly promoted Staff engineer reluctant to challenge directors can start by building on a peer's concern in a review, then graduate to raising their own.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09729",
+    "P09751",
+    "P10907"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09751",
+    "P10907"
+   ]
+  },
+  {
+   "tid": "D2-01-062",
+   "title": "Don't let a fast proposal railroad the room",
+   "claim": "Don't let a vocal minority push a decision by proposing fast and treating dissent as 'raising a problem'; open the floor by asking for alternatives.",
+   "mechanism": "Asking 'any objections?' before people have processed a proposal makes speaking up feel negative, so the decision passes but leaves most people resentful.",
+   "how": "Instead of 'any objections?', ask 'what alternatives should we consider?' and give people time.",
+   "limits": null,
+   "staff_eng": "When facilitating an architecture decision, asking for alternatives before a vote prevents a loud senior from steamrolling quieter teams who then quietly don't comply.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10245"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10245"
+   ]
+  },
+  {
+   "tid": "D2-01-063",
+   "title": "Repeat the boundary instead of explaining",
+   "claim": "After you say no, if asked why, repeat the boundary rather than explaining, and let them ask rather than pre-empting.",
+   "mechanism": "Explanations given in response to 'why' become negotiating material; they can handle their own feelings.",
+   "how": "State the no; if pushed, restate it calmly without adding reasons.",
+   "limits": null,
+   "staff_eng": "When asked again to take on a third on-call rotation, restating 'I can't take that on this quarter' avoids debating each reason.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P07268"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07268"
+   ]
+  },
+  {
+   "tid": "D2-01-064",
+   "title": "Each statement should answer the question it raises",
+   "claim": "Treat communication as a question-and-answer dialogue: each statement raises a question and the next part must answer exactly that one.",
+   "mechanism": "Telling someone something new triggers 'why?' or 'how?'; answering it holds attention, while answering questions not yet raised loses them.",
+   "how": "After each point, ask what question it raises in the reader and answer that next.",
+   "limits": null,
+   "staff_eng": "In a design doc, after 'we should move to event sourcing' the next paragraph must answer 'why?', not describe the schema.",
+   "terms": [
+    "Pyramid Principle"
+   ],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P02870"
+   ],
+   "sources": [
+    {
+     "source": "The Minto Pyramid Principle: Logic in Wr",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02870"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00091",
+   "reason": "dubious"
+  },
+  {
+   "id": "P11421",
+   "reason": "platitude"
+  }
+ ],
+ "notes": "P00091 (48 Laws: mine people for info in casual talk) dropped as dubious. Several entries moved: D6 (credibility intro, silent audience questions), D12 (assertiveness practice, boundary repeat), D8 (broadcast problem), D5 (Minto Q&A)."
+}

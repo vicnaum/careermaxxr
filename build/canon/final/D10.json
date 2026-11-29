@@ -1,0 +1,2653 @@
+{
+ "domain": "D10",
+ "title": "Leading people and feedback",
+ "intro": "This domain is about leading the people around you, with or without a reporting line: getting honest feedback and giving it, praising and crediting people, listening and supporting them when things are hard, running 1:1s, setting expectations and dealing with performance problems, delegating and mentoring, shaping team culture, leading through crises and bad news, and taking part in reviews, calibration and hiring. For a Staff Engineer most of it applies through influence rather than formal authority: mentees, project teams, design reviews, calibration rooms and hiring panels. Seniority also makes your words weigh more than you think.\n\nA few big ideas organise it. First, care and challenge go together: people accept hard feedback from someone they believe is on their side, so build the relationship, then say the hard thing early, privately, live and specifically, about the work rather than the person. Second, information doesn't flow up by itself. Ask for criticism of yourself first, thank whoever brings bad news, and build deliberate channels, because a quiet team is usually a warning sign, not consensus. Third, leaders scale by growing others: hand people stretching problems with clear goals and escalation signals, coach with questions instead of giving the fix, and judge yourself by how your people grow. Fourth, culture is copied from what you do, tolerate and reward, not from what you say.\n\nThe sources pull against each other in a few places. Get-to-the-point directness and 'skip the sandwich' (Radical Candor, Hard Thing, Jefferson Fisher) clash with framing criticism with care and genuine praise first (How to Win Friends, Charisma Myth, askvinh). Use a one-line caring frame, then state the point; save the praise for another moment. Hiding your stress from reports clashes with sharing doubts and hard problems openly: be open about problems with the work, and process your personal stress with peers. Close monitoring (High Output Management) clashes with letting go of control: match how closely you check to the person's record on that task. 'Don't give unsolicited advice' fits a Staff engineer outside the reporting line, but direct managers are expected to advise.",
+ "sections": [
+  {
+   "title": "Inviting criticism and bad news",
+   "summary": "Receive criticism without defending, go looking for honest feedback, and make it safe and worthwhile for people to bring you problems early.",
+   "items": [
+    {
+     "tid": "D10-01-001",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-007",
+      "D10-03-007"
+     ],
+     "tier": "core",
+     "title": "Ask for criticism of yourself before giving it",
+     "claim": "Build candor by first visibly inviting criticism of yourself and reacting well, and only then stepping up the criticism you give; then get people giving each other feedback.",
+     "mechanism": "When the leader invites and accepts criticism, speaking up becomes safe and earns trust for your own criticism. Asking first shows you know you're often wrong, teaches you how criticism feels and surfaces blind spots. Public asks scale and set the norm; future-facing questions make candor feel constructive, so people answer honestly instead of with polite praise. Peer feedback scales beyond what one person can give.",
+     "how": "Ask for criticism first, then praise, then criticise. Persist past the initial silence and react well in public. Ask collaborators 'what would you want me to do differently if we worked together again?'; before reviewing someone, ask them to review you. Regularly check how your feedback is landing. Make upward feedback advisory, not a symmetric review, and encourage peer-to-peer candor.",
+     "limits": "Expect a false start; silence doesn't mean approval. Public tracking devices can cause pile-on, and moving away from being too soft may require overcorrecting for a while.",
+     "staff_eng": "Open your team's retro by asking what you did that slowed them down and act visibly on one item; before giving a peer feedback on their review style, ask what you should do differently in reviews.",
+     "situations": [
+      "receiving-criticism",
+      "giving-feedback",
+      "meeting-facilitation",
+      "1on1-manager"
+     ],
+     "terms": [
+      "Radical Candor"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-065",
+      "D10-03-001",
+      "D3-01-034",
+      "D12-02-043",
+      "D10-04-012"
+     ],
+     "tier": "core",
+     "title": "Thank the messenger so bad news keeps coming",
+     "claim": "When someone brings you bad news, a mistake, a risk or a struggle, respond first with thanks or calm, never with a hit, so people keep surfacing problems early.",
+     "mechanism": "Each reaction, even a flash of frustration in the first seconds, teaches the messenger and everyone they tell whether bringing things to you is safe; being shot down once makes people hide problems until they are expensive. Failed companies usually had employees who knew of fatal problems early but the culture punished messengers. A remorseful person has already absorbed the lesson, so scolding only adds humiliation. Explicit backing before a risky attempt gives people the safety to try.",
+     "how": "Control your first reaction; say 'thanks for telling me', acknowledging they could have told someone else, then deal with the content. If they already feel terrible, show confidence in them instead of lecturing. Thank and credit whoever raises a risk early, and say 'I have your back' before a risky attempt. Periodically check whether your manner reads as short-tempered, judgmental or uninterested.",
+     "limits": "Being a safe space does not mean faking positivity, which is dishonest. With people you don't know well, asking 'are you upset?' can backfire.",
+     "staff_eng": "When an engineer flags that your design will miss the SLO, or tells you mid-incident that they caused it, your first sentence decides whether the next person speaks up in five minutes or five hours.",
+     "situations": [
+      "incident-postmortem",
+      "team-crisis",
+      "1on1-manager",
+      "receiving-criticism"
+     ],
+     "terms": [
+      "shoot the messenger",
+      "psychological safety"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-031",
+      "D10-03-003",
+      "D2-03-023",
+      "D7-01-031"
+     ],
+     "tier": "core",
+     "title": "Build deliberate channels to pull bad news upward",
+     "claim": "Assume people won't bring you bad news; go looking for it through structured channels and visibly act on what you hear, instead of relying on an open door.",
+     "mechanism": "Information flows down but not up: people hint and soften, fear being labelled troublemakers, assume invitations from authority are traps, and only escalate what they think is important, so the boss is often last to know. Without deliberate channels you get gossip, squeaky wheels and factions forming unseen. Requiring a solution with every problem makes people bury problems they lack the scope to fix.",
+     "how": "Devote every third or fourth 1:1 to what should change and how you could lead better. Walk around and talk to people you don't usually hear from; hold one-off private 1:1s once you've earned trust; use short surveys, focus groups and listening-heavy 1:1s. Keep inviting dissent until your motive is obvious, accept problems without solutions, and fix small issues yourself where you can.",
+     "limits": "Collecting feedback and shelving it destroys the channel; office hours alone attract the same few complainers.",
+     "staff_eng": "Across teams you don't manage, regular coffees with engineers on dependent teams, and directly asking what is wrong with the plan, are how you learn the real blockers before they surface in a design review.",
+     "situations": [
+      "1on1-manager",
+      "skip-level",
+      "cross-team-alignment",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "management by walking around"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-01-005",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D10-02-076",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-03-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-008",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-063",
+      "D10-03-050"
+     ],
+     "tier": "standard",
+     "title": "Go first with openness and small admissions",
+     "claim": "To make it safe for others to open up or admit mistakes, share a small mistake or something you're still learning first, and never demand openness you haven't shown.",
+     "mechanism": "People reciprocate disclosure: your admission gives permission, while staying closed asks them to take a risk you won't. Scared people hide risks that become outages. Juniors need to see that senior knowledge was learned, which makes learning openly safe. Small, tested disclosures let trust build at a comfortable pace.",
+     "how": "Admit a past mistake or something you're still figuring out; share how you reached conclusions; watch the response before sharing more, and keep modelling patiently with guarded people.",
+     "limits": "Getting too personal too fast; expecting immediate reciprocity or pushing.",
+     "staff_eng": "Opening a postmortem with a production mistake you once made, or saying 'I didn't know this, here's how I figured it out' in a design review, gives everyone else permission.",
+     "situations": [
+      "incident-postmortem",
+      "design-review",
+      "1on1-manager",
+      "new-role"
+     ],
+     "terms": [
+      "psychological safety"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-005",
+      "D5-02-084"
+     ],
+     "tier": "standard",
+     "title": "Visibly act on a share of the issues raised",
+     "claim": "Give questions, ideas and complaints one organised channel; fix some quickly, explain publicly why not for others, and be honest about what sits with people above you.",
+     "mechanism": "Saying people 'should feel free' does nothing; a concrete system with visible, non-defensive answers proves you fix problems instead of shooting the messenger. Nobody expects you to fix everything, but fixing nothing destroys credibility, and an explicit rejection with reasons is a clearer signal than silence.",
+     "how": "Collect items in one place, answer respectfully in public, and sort them into fix / explain / escalate (roughly a third each), reporting back on every bucket including the declined items.",
+     "limits": "Voting alone is not the best way to pick ideas; combine votes with judgment and talking to the people who raised them.",
+     "staff_eng": "After a dev-experience survey or tech-debt intake, ship fixes for the top pain points, explain why others won't change, and say which need leadership decisions.",
+     "situations": [
+      "meeting-facilitation",
+      "cross-team-alignment",
+      "team-crisis",
+      "skip-level"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-030",
+      "D8-01-077"
+     ],
+     "tier": "standard",
+     "title": "Hold regular skip-levels for unfiltered signal",
+     "claim": "If you lead through other leads, hold regular skip-level conversations for every team, with the manager's consent, to hear information not filtered by the layers between.",
+     "mechanism": "Removing intermediate levels removes the filter. People are reluctant to criticise their own boss and new managers suppress criticism, so skip-levels surface it early and give people a low-cost channel for questions. Good systems keep redundant channels for bad news. Held only on troubled teams, skip-levels become a punishment signal.",
+     "how": "Make them universal, with consent and non-attributed notes; run short quarterly 1:1s with prepared prompts or group lunches. Treat them as a backup channel, not the primary one.",
+     "limits": "They can become gripe sessions, imply the manager is presumed guilty, or teach people to bypass their manager. Individual ones stop scaling as headcount grows; in groups people won't complain about their manager; expect pushback from middle managers who feel left out.",
+     "staff_eng": "Occasional chats with engineers two levels down, in your tech leads' teams or in teams that depend on your platform, show how a change is really landing before it surfaces in reviews.",
+     "situations": [
+      "skip-level"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-067",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-069",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-064",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-019",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-054",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-128",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-124",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-01-053",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-020",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Giving critical feedback",
+   "summary": "Care and challenge at once: say the hard thing early, privately, live and specifically, about the work rather than the person, and make the fix a joint job.",
+   "items": [
+    {
+     "tid": "D10-03-015",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-015",
+      "D10-02-024"
+     ],
+     "tier": "core",
+     "title": "Say it straight and early; don't dilute it or fix it quietly",
+     "claim": "Don't avoid, delay, water down or silently fix work that isn't good enough; state the concern clearly and soon, as facts and impact plus an invitation, directly but not meanly.",
+     "mechanism": "Softened feedback or false praise gives a false signal; people usually sense their work is weak, and vague reassurance lets them deceive themselves and denies them the chance to fix it. Delay leaves them unaware until they stall or get fired. Being 'too nice' protects your own comfort and builds resentment until you explode. Leading with hint-questions becomes a guessing game and implies the issue is unspeakable.",
+     "how": "Name the concern, then inquire. Keep it to a few specific points: what happened, its impact, and an invitation to discuss. When dreading it, picture telling someone their fly is down, and focus on saying it rather than polishing it.",
+     "limits": "Directness that becomes beating people up or showing superiority makes them defensive; honesty is not permission to be cruel.",
+     "staff_eng": "If a peer's design has a fatal scaling flaw, say so in the first minute of the review, not via Socratic hints, and don't quietly rewrite their flawed RFC section yourself.",
+     "situations": [
+      "giving-feedback",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": "P03396 (Software Engineer's Guidebook) suggests first asking a question that lets the person explain or self-correct; P00889 says not to lead with questions."
+    },
+    {
+     "merge": [
+      "D10-01-041",
+      "D10-03-016",
+      "D10-02-063"
+     ],
+     "tier": "core",
+     "title": "Give feedback soon, often and to everyone equally",
+     "claim": "Give praise and criticism soon after the event in short informal moments, make it a frequent routine rather than a rare verdict, and give the same directness to everyone.",
+     "mechanism": "Feedback has a short half-life: delay makes it vague, contested and daunting, and bottled-up criticism eventually explodes. When feedback is routine, people stop reading hidden judgments into it, and practising small conversations removes the awkwardness from hard ones. Escalating directness breaks through brush-offs. Sparing some groups (e.g. women) criticism looks down on them and starves their growth; veiled jokes are disrespectful.",
+     "how": "Use two minutes between meetings; if you're too emotional, flag that you want to talk soon. Start gently but directly and get more direct if it doesn't land. Comment often, starting with positive recognition. Deliver very personal feedback directly and kindly, never via jokes or nicknames, and audit whether you give the same directness across people.",
+     "limits": "Don't use 'a better moment' as an excuse, and don't nitpick trivia. Focusing mostly on weaknesses turns routine feedback into continuous criticism; some people dislike public praise.",
+     "staff_eng": "Right after a design review, DM the presenter one thing that worked and one to change; comment on drafts as a habit so your input on a big RFC doesn't feel like a rare verdict.",
+     "situations": [
+      "giving-feedback",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-009",
+      "D3-05-070",
+      "D10-03-014"
+     ],
+     "tier": "core",
+     "title": "Criticise in private, praise in public",
+     "claim": "Give person-level criticism privately and only for the person's benefit; keep public settings for praise, given after checking who actually did what, and for open debate of ideas.",
+     "mechanism": "Public criticism hits the ego and humiliates people and bystanders, so the person stops hearing the content and trust is damaged; unsolicited public correction is often driven by a wish to feel superior. Public praise carries weight and spreads good practice, but careless praise misassigns credit, making the praised person look like a credit-taker and alienating other contributors.",
+     "how": "Pull the person aside or DM them and let them correct the record themselves; no Reply-All criticism. Verify who did what before praising publicly. Argue ideas openly. If you must interrupt someone in front of a group, do it as politely as possible.",
+     "limits": "Some people find any public mention cruel, so it's a rule of thumb; wartime leaders sometimes deliberately break it. Telling someone to be quiet in front of a group is a last resort.",
+     "staff_eng": "If a colleague posts a wrong number in a launch thread or opens a bad PR, DM them rather than replying in the channel; before shouting out a project at all-hands, check the full contributor list.",
+     "situations": [
+      "giving-feedback",
+      "meeting-facilitation",
+      "design-review",
+      "credit-stolen"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-03-012",
+      "D3-05-036"
+     ],
+     "tier": "core",
+     "title": "Frame feedback as situation, behaviour and impact, then a request",
+     "claim": "Describe the concrete situation and observable behaviour, its impact on you and on the work, then ask for their view or make a specific request.",
+     "mechanism": "Objective facts are hard to dispute and avoid blanket judgments of intelligence or character, which trigger fight-or-flight and give nothing to fix. Owning the impact in the first person shows it matters and reduces the sense of blame; many people don't see how their work fits the bigger picture. Asking for their ideas makes them co-owner. Interrogating someone you know did wrong sets up a contest; stating facts keeps their dignity.",
+     "how": "Make clear you're on their side; state situation, behaviour and impact; then ask how they see it, as a 'we' question, or make a direct request if the issue is repeated or time is short, adding consequences if needed. Use the same structure for praise. Combine your observations with colleague input where available, and close on a constructive note.",
+     "limits": null,
+     "staff_eng": "'In Tuesday's review, the long tangent meant we didn't decide on the schema; how do you see it?' works better than 'you derail meetings', and beats asking a peer 'so what happened last night?' after a messy handoff.",
+     "situations": [
+      "giving-feedback",
+      "incident-postmortem",
+      "conflict-with-peer",
+      "1on1-manager"
+     ],
+     "terms": [
+      "SBI (situation-behavior-impact)",
+      "360 feedback"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-117",
+      "D3-06-026"
+     ],
+     "tier": "standard",
+     "title": "Deliver serious feedback live, not in writing",
+     "claim": "Give serious or constructive feedback in person or on video, at a moment the person can hear it, not by email, chat or feedback tools.",
+     "mechanism": "Written snippets strip out tone and relationship, so intent is easily misread; live, you see the reaction, adjust and clarify, which keeps trust intact. Public settings or bad days are nonteachable moments.",
+     "how": "Prefer in person, then video, then phone; choose the moment; use writing only as a follow-up summary.",
+     "limits": "Never deliver something big, like a firing, by text.",
+     "staff_eng": "Take serious concerns about a peer's design to a call rather than a long Slack thread or a harsh review comment, and write the summary afterwards.",
+     "situations": [
+      "giving-feedback",
+      "calibration"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-025",
+      "D3-03-012"
+     ],
+     "tier": "standard",
+     "title": "Make criticism specific, with the why and an example",
+     "claim": "Name the concrete behaviour, explain why it matters, and offer a concrete example or next step instead of vague adjectives.",
+     "mechanism": "Words like 'complicated' or 'make this clearer' leave people unable to change and can signal the topic is too shameful to discuss; a bare instruction fixes one instance but they won't know what to do next time. With hindsight, the gap between what they did and could have done shows how to improve, even for top performers. 'You' statements feel like an attack.",
+     "how": "Point to the specific thing, give the reason, and offer a concrete rewrite or next step; open with 'I noticed...'. Include improvement ideas in every review, however well the person did.",
+     "limits": null,
+     "staff_eng": "Replace 'unclear' on a design doc with 'I noticed the failure-modes section skips retries; on-call will need it, so a table like this would help'.",
+     "situations": [
+      "giving-feedback",
+      "design-review",
+      "calibration"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-03-011",
+      "D12-04-076"
+     ],
+     "tier": "standard",
+     "title": "Critique the work, not the person",
+     "claim": "Talk about 'the proposal', not 'your proposal'; say what is wrong with the work and why, replace labels with specific gaps, and help the person get back on track.",
+     "mechanism": "Making the artifact a third object puts you side by side looking at it, so the recipient doesn't feel attacked. Labels like 'not technical enough' describe who someone is rather than what they can change and offer no path; a bare verdict leaves no path either. Criticism lands when it is clear, reasoned and paired with investment in improvement.",
+     "how": "Refer to the work as a separate object; replace labels with specific missing experience, knowledge or skills; explain the reasoning, then help plan the fix. Use feedback categories to describe guidance, never a person.",
+     "limits": "With highly accomplished people you may need stronger language to break through their filters.",
+     "staff_eng": "In design review, 'the rollout plan doesn't cover rollback; let's work through options' lands better than 'you didn't think about rollback'; in calibration, ask what specific skill 'not technical enough' means.",
+     "situations": [
+      "giving-feedback",
+      "design-review",
+      "calibration"
+     ],
+     "terms": [
+      "depersonalized feedback"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-011",
+      "D10-03-013"
+     ],
+     "tier": "standard",
+     "title": "Make corrections a joint problem-solving conversation",
+     "claim": "Point out the problem, invite the person to challenge your view, and work out the fix together, phrasing requests as what you want rather than as a verdict.",
+     "mechanism": "The person doing the work usually has more data than the person giving feedback, and criticism without a workable path leaves people nowhere to go. Speaking as an authoritative judge puts people on the defensive; 'can we try' signals the same standard applies to everyone, and people accept conclusions they reach themselves. 'Don't' instructions plant the unwanted behaviour.",
+     "how": "State the problem, ask what they see, accept they may know more, and agree next steps together. Guide with questions, say 'can we try to…', and state the behaviour you want in positive terms. Calibrate bluntness to the trust you have.",
+     "limits": "Feedback that becomes discouraging, or bluntness beyond the trust in the relationship.",
+     "staff_eng": "'I think this sharding scheme will hot-spot; what am I missing?' or 'can we add a test for the retry path?' gets acted on faster than 'you need to test this'.",
+     "situations": [
+      "giving-feedback",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": "P01995 (How to Win Friends) advises pointing out mistakes indirectly by hinting; P00714 and P03021 (Crucial Conversations, Radical Candor) insist on direct delivery."
+    },
+    {
+     "tid": "D10-01-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-061",
+      "D10-04-008"
+     ],
+     "tier": "standard",
+     "title": "Skip the sandwich; get to the point",
+     "claim": "Don't wrap criticism or bad news in praise-criticism-praise or small talk; give a one-line warning, state it in the first sentences, and own it.",
+     "mechanism": "Experienced people see the sandwich coming: the 'but' cancels the praise, compliments read as untrue, and repeated use teaches people to brace whenever you praise them. A short heads-up prepares the listener, and getting to the point keeps discomfort intense but brief, while small talk prolongs dread. Shielding people from hearing no stunts their growth and implies they can't cope.",
+     "how": "Label it ('I have hard news'), state it, and own the decision in 'I' terms rather than reciting their failings; keep praise separate and genuine, at a different moment.",
+     "limits": "The sandwich can help beginners open up and keeps focus on behaviour, but fails with senior people or when repeated.",
+     "staff_eng": "When rejecting a senior peer's proposal, give a one-line heads-up and the decision instead of 'great doc, but... anyway, nice work'.",
+     "situations": [
+      "giving-feedback",
+      "saying-no",
+      "firing"
+     ],
+     "terms": [
+      "feedback sandwich"
+     ],
+     "tensions": "P00532 (The Charisma Myth) advises opening a critical conversation by affirming the person's value; D10-01-012 recommends a caring frame with genuine praise first."
+    },
+    {
+     "tid": "D10-01-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-04-052",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-05-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-033",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-01-031",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-036",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D10-02-035",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-04-007",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-02-049",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-01-019",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-122",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-070",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Praise, recognition and credit",
+   "summary": "Make appreciation specific, sincere and spoken; give credit and visibility away and sponsor people where career decisions are made.",
+   "items": [
+    {
+     "merge": [
+      "D10-01-020",
+      "D10-03-056",
+      "D12-02-024",
+      "D10-02-080",
+      "D10-01-024"
+     ],
+     "tier": "core",
+     "title": "Say specific, sincere praise out loud",
+     "claim": "Actually voice the appreciation you think, naming the exact thing someone did and why it mattered, not 'great job'.",
+     "mechanism": "Specific praise shows you paid attention, tells people what to keep doing and is believable; generic praise or labels read as flattery and carry no information. People only have access to what you say, and professionals skip compliments assuming they're awkward or unimportant. Naming the contribution is remembered for years. Comparisons to yourself make it about your insecurity, and appearance compliments often land wrong at work.",
+     "how": "When you notice a positive thought about someone, say or write it that day, in person or in a personal note. Name the concrete act, competence or trait and why it mattered to you. With people who deflect, describe the effect you saw or ask 'how did you come up with that?'. Get creative with rewards, including removing work people don't want. When praised yourself, say thank you rather than deflecting.",
+     "limits": "Generic, perfunctory or out-of-character praise reads as fake.",
+     "staff_eng": "In a launch thread, call out 'Priya's backfill script that let us cut over with zero downtime' instead of 'thanks team', or write a peer's manager a note naming what they did and what it saved.",
+     "situations": [
+      "giving-feedback",
+      "small-talk",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-04-011",
+      "D9-01-024"
+     ],
+     "tier": "core",
+     "title": "Give credit away and take the blame",
+     "claim": "Spread credit broadly and publicly to the people who made the wins, shield your team from blame, and show through decisions that you put them before your own credit.",
+     "mechanism": "Credit-stealing and blame-shifting come from insecurity; teams notice and stop going the extra mile. When people believe the leader puts them first, they treat the organisation as their own and enforce standards on each other; at senior levels success rides on others, and recognition creates momentum.",
+     "how": "Name contributors publicly; absorb criticism yourself; fight for their rewards and sacrifice your own when needed.",
+     "limits": "It can't be faked.",
+     "staff_eng": "In the exec update for a cross-team migration, name the engineers who did the work and push the shout-out to them; in the postmortem, own the gap yourself.",
+     "situations": [
+      "exec-update",
+      "incident-postmortem",
+      "credit-stolen",
+      "team-crisis"
+     ],
+     "terms": [
+      "sword and shield",
+      "trampoline effect"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-038",
+      "D7-01-068",
+      "D11-01-076"
+     ],
+     "tier": "core",
+     "title": "Sponsor people where it counts",
+     "claim": "Use your position to open doors: create visibility, pass on openings, make introductions, and speak up for people where career decisions are made, even if it means losing them to another team.",
+     "mechanism": "Access to audiences and senior people speeds careers. Staff engineers hear about venues and openings first and reach closed rooms others can't; sharing costs almost nothing. Helping valued people move keeps talent in the company, and other top performers watch how they are treated.",
+     "how": "Invite others to present your work, nominate them for programmes, forward opportunities, introduce mentees to people in your network, speak for people in calibration and staffing, and personally drive transfers for people who'd otherwise leave.",
+     "limits": null,
+     "staff_eng": "Speak for a senior engineer's promotion in a calibration you sit in, have the builder present at the architecture forum, and introduce a mentee to the Staff engineer leading the area they want to grow into.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "networking"
+     ],
+     "terms": [
+      "sponsorship"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-01-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-022",
+      "D12-04-049"
+     ],
+     "tier": "standard",
+     "title": "Praise the strength behind the act; give a reputation to live up to",
+     "claim": "Connect a specific moment of someone at their best to the underlying strength and its result, and treat a trait you want to develop as one they already have.",
+     "mechanism": "Compliments tell people how you see them and shape their identity; people live up, or down, to the reputation others give them, and focusing on strengths improves performance.",
+     "how": "Name the moment, the strength it shows, and the result; to grow a trait, say something like 'you're great at making things clear' to someone you want writing clearer docs.",
+     "limits": "Calculated compliments aren't sincere; negative labels ('troublemaker') make people live down to them.",
+     "staff_eng": "In a promo packet comment: 'her calm triage in the Q3 outage shows the judgment we need from Staff'; tell a mentee they're the person people trust to run incident reviews.",
+     "situations": [
+      "giving-feedback",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": "P09286 says praise effort and specifics rather than general traits; P02054 says praise the trait behind the behaviour."
+    },
+    {
+     "tid": "D10-01-023",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-04-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-077",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-087",
+      "D9-02-022"
+     ],
+     "tier": "standard",
+     "title": "Give people the stage and close the loop",
+     "claim": "Connect unglamorous work to team goals, let people present their own work, and tell them how it landed in rooms they weren't in.",
+     "mechanism": "Steady contributors feel invisible; understanding their contribution turns mundane work into pride, and public explanation earns recognition. Without the loop closed, work feels like it vanished into a black hole; first-hand reactions from senior people mean more than relayed ones.",
+     "how": "Explain how the work ties to goals and its cumulative impact; invite them to present; relay specific reactions after reviews.",
+     "limits": null,
+     "staff_eng": "Ask the engineer who quietly fixed build times to demo it at all-hands and say what it saved; when you present a teammate's design, tell them what the VP said, and have them present next time.",
+     "situations": [
+      "presenting",
+      "promo-case",
+      "giving-feedback",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-02-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-084",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-01-027",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-050",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Listening and supporting people",
+   "summary": "Find out what the person needs, listen until they feel heard, and turn care into presence or concrete help without taking their problem away from them.",
+   "items": [
+    {
+     "tid": "D10-01-016",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-017",
+      "D10-02-046",
+      "D3-02-056",
+      "D10-04-021"
+     ],
+     "tier": "core",
+     "title": "Listen until they feel heard",
+     "claim": "Treat listening as core work: hold back advice, reassurance and your own stories, show you're tracking, and keep inviting more until the person truly feels heard.",
+     "mechanism": "Talking clarifies people's thinking and they often already know what to do; early 'shoulds' and 'that happened to me too' feel dismissive and hijack the conversation. Visibly trying to understand, and tracking what they say, makes the speaker feel heard and builds safety. Senior leaders spend far more time listening; it surfaces problems early and prevents hard conversations later.",
+     "how": "Ask follow-ups, reflect briefly, echo their key word, notice the emotion, ask 'what else?', and pause longer before replying. Reflect back before solving. If they go quiet, drop the questions and stay present.",
+     "limits": null,
+     "staff_eng": "In mentoring 1:1s, let the mentee fully describe the conflict with their lead or a rough calibration before offering any playbook.",
+     "situations": [
+      "1on1-manager",
+      "receiving-criticism",
+      "team-crisis"
+     ],
+     "terms": [
+      "mirroring",
+      "holding space"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-018",
+      "D8-02-091",
+      "D10-03-053"
+     ],
+     "tier": "standard",
+     "title": "Ask before advising, and keep the spotlight on them",
+     "claim": "Check that advice is welcome and ask permission before giving it; listen and probe before sharing your own experience, and offer options rather than 'shoulds'.",
+     "mechanism": "Unrequested advice is heard as criticism or a power move, especially from someone who isn't the person's manager; it ignores context and makes you responsible for their problem. 'I know what you're going through' turns attention to you, and similar-looking problems may need different approaches. People are more receptive to lessons you learned than to instructions, and encouragement builds influence.",
+     "how": "Ask 'Can I offer a thought?' or 'Can I share what worked for me?'; offer observations and options; otherwise offer help and recognise good work.",
+     "limits": "Giving advice is part of a direct manager's job; staged indirect advice can seem disingenuous.",
+     "staff_eng": "Before rewriting another team's design in comments, ask their lead if they want input; praise what works and offer to pair on the tricky section.",
+     "situations": [
+      "giving-feedback",
+      "1on1-manager",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "P10815 exempts direct managers; others apply the rule universally."
+    },
+    {
+     "tid": "D10-01-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-077",
+      "D3-02-048"
+     ],
+     "tier": "standard",
+     "title": "Check in with a neutral, open question",
+     "claim": "When someone seems different or reacts unexpectedly, describe what you see and ask a low-key open question instead of guessing or leading.",
+     "mechanism": "People often don't say what they're going through; leading questions put words in their mouth and suppress honesty, while neutral ones let them name things without defensiveness and show you take their emotions seriously.",
+     "how": "'You seem quieter than usual. How are you doing?' or 'That wasn't the reaction I expected. What am I missing?'; avoid 'You're not angry about the reassignment, are you?'.",
+     "limits": "Treating the person as a project to fix adds pressure.",
+     "staff_eng": "If a usually vocal engineer has gone quiet in reviews, a neutral 'how are things going?' surfaces more than guessing at burnout.",
+     "situations": [
+      "1on1-manager",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-094",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-031",
+      "D10-02-087"
+     ],
+     "tier": "standard",
+     "title": "Be present for someone in pain rather than fixing it",
+     "claim": "When someone is struggling or shares something painful, offer quiet presence, a few supportive words and your time rather than fixes, probing questions or perfect answers.",
+     "mechanism": "Holding space says you're with them more than advice does, and supportive words are remembered for years. Advice, 'I know how you feel', forced positivity or questions like 'how are you holding up?' centre you, rush them or make them perform strength.",
+     "how": "Sit with them; say brief things like 'I'm here'; validate; ask whether they want encouragement; follow up later.",
+     "limits": null,
+     "staff_eng": "When a report shares a family loss, skip the workload-reshuffle talk in the moment; be present and follow up later.",
+     "situations": [
+      "1on1-manager",
+      "team-crisis"
+     ],
+     "terms": [
+      "holding space"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-04-004",
+      "D12-03-064",
+      "D10-01-053"
+     ],
+     "tier": "standard",
+     "title": "Turn care into concrete help",
+     "claim": "Channel empathy into specific helping actions: do a concrete thing, offer at most two choices, or relieve the actual load, instead of 'let me know if you need anything' or sitting in shared distress.",
+     "mechanism": "'Let me know if' passes the work of naming needs to someone with no capacity for it. Compassion engages different processes than empathic distress and builds resilience; removing the source of distress lets people recover. Policy language feels cold.",
+     "how": "Ask what the person needs or offer two options; take an item off their plate, redistribute responsibilities or adjust schedules; send low-burden check-ins that need no reply.",
+     "limits": "Ask before fixing; if they ask you to stop messaging, respect it.",
+     "staff_eng": "When a teammate is drowning in on-call or has a family emergency, rebalance the rotation or take a specific task rather than telling them they're doing great.",
+     "situations": [
+      "team-crisis",
+      "1on1-manager"
+     ],
+     "terms": [
+      "compassion vs empathic distress"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-03-048",
+      "D12-06-123"
+     ],
+     "tier": "standard",
+     "title": "Reach out one-on-one after hard moments",
+     "claim": "When someone is struggling, or after a stressful event, reach out to each person individually, listen, then offer concrete help or one sincere piece of advice.",
+     "mechanism": "Often nobody else steps in; individual contact breaks the sense of being alone and reconnects people to the leader. Encouragement lands only after you understand what they're going through.",
+     "how": "Message or meet each person one-on-one; listen deeply; offer one fitting encouragement or practical support.",
+     "limits": null,
+     "staff_eng": "After a gnarly outage, a quick DM to each engineer who was on the call matters more than the group thank-you.",
+     "situations": [
+      "team-crisis",
+      "incident-postmortem",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-052",
+      "D3-03-028"
+     ],
+     "tier": "standard",
+     "title": "Let them vent, then hand the problem back",
+     "claim": "Let people empty out their complaint, then ask what the main problem is and what they'll do or how you can help, without taking the problem off their hands.",
+     "mechanism": "The first complaint is usually a symptom of something bigger, and cutting venting off makes people feel you don't care. Rescuing reinforces the belief that life happens to them; naming the core problem moves them into thinking, and asking for their solution builds self-reliance. An introduction helps even without a solution.",
+     "how": "Ask 'What else?' until they're done, then 'What's the main problem?', then 'What would you suggest?' or 'How can I help?'; connect them to someone who can help. If the same complaint repeats, name it and ask how you can help.",
+     "limits": "Jumping to action before they've vented leaves them feeling dismissed; don't solve it 100% for them.",
+     "staff_eng": "When a senior keeps bringing you on-call complaints or blockers, let them list everything, ask which part hurts most, and introduce them to the right owner instead of fixing it yourself.",
+     "situations": [
+      "1on1-manager",
+      "team-crisis"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-01-035",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-047",
+      "D10-02-086"
+     ],
+     "tier": "standard",
+     "title": "Acknowledge the person before the logistics",
+     "claim": "When someone brings bad news, a concern or a heavy moment, open with a short honest acknowledgment and how you can help before work logistics or explanations.",
+     "mechanism": "Making your first message about your own needs shows you care about the work, not the person. Empathy doesn't require agreement; a brief acknowledgment makes the practical follow-up land without resentment. When people raise concerns they're really asking 'do you care?', so leading with leadership's good intentions looks performative.",
+     "how": "One sentence of acknowledgment, then one small concrete step. On complaints about fairness, explore their experience thoroughly before explaining intentions.",
+     "limits": "Leading with a challenge alone, without the empathic part, backfires.",
+     "staff_eng": "When a key engineer says they need leave mid-launch, ask how they are before handover; when a team says the promo process is unfair, hear their experience before explaining calibration.",
+     "situations": [
+      "team-crisis",
+      "receiving-criticism",
+      "1on1-manager",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D7-01-017",
+      "D10-04-005"
+     ],
+     "tier": "standard",
+     "title": "Give grace on personal needs and crises",
+     "claim": "When someone you lead has an emergency, is on leave or makes an honest request, acknowledge it, protect them from work even in crunch time, and give more than asked when you can.",
+     "mechanism": "People remember how they were treated at their worst moments: grace earns years of loyalty, while pressure or refusing reasonable flexibility costs their discretionary effort and sends them job-hunting. Repeated follow-ups feel like pressure, and gaps during planned leave reflect your own planning.",
+     "how": "For an unexpected absence, make one consolidated handover request, then truly leave them alone; make no requests during planned leave. Accept a 'no' to optional work without pressure, and acknowledge the feeling before the logistics.",
+     "limits": "Not every business can grant every request, but the acknowledgement still matters.",
+     "staff_eng": "If a key engineer goes out mid-launch, ask once for a handover note, sort the on-call swap yourself, and reroute work rather than pinging them.",
+     "situations": [
+      "team-crisis",
+      "deadline-pressure",
+      "saying-no"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D3-05-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-02-034",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D4-01-058",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-061",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-066",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Knowing each person: relationships and 1:1s",
+   "summary": "Build a real one-to-one relationship with each person, protect regular 1:1s that belong to them, and learn what each wants from work and career.",
+   "items": [
+    {
+     "tid": "D10-03-044",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D10-03-009",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-077",
+      "D10-04-013"
+     ],
+     "tier": "standard",
+     "title": "Know people as whole humans",
+     "claim": "Get to know colleagues' lives and context with no hidden agenda, and let that shape timing, expectations and the work you give them.",
+     "mechanism": "Genuine interest builds relatedness and the safety to take risks; knowing someone's season of life produces empathy automatically, and knowing strengths makes the team more effective. For most people life outside work ranks higher, and the job stays chosen only while it fits that.",
+     "how": "Learn family details and current pressures; make some non-work time together; use what you learn when scheduling and assigning work.",
+     "limits": "'Culture fit' hiring for friendliness can slide into discrimination, and bonding won't fix active people problems.",
+     "staff_eng": "Knowing a teammate has a newborn changes how you schedule on-call handoffs; knowing what each engineer enjoys shapes who gets which workstream.",
+     "situations": [
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-068",
+      "D10-04-006"
+     ],
+     "tier": "standard",
+     "title": "Learn what drives each person and fit your approach",
+     "claim": "Find out what motivates each person, how they process and where they're strong, and adjust how you involve and place them instead of assuming one lever works for all.",
+     "mechanism": "People are driven by different things and experience leadership one-on-one; values show most clearly at moments of change and in what stings when missing. Some react aloud while others need to process first, and treating slowness as reluctance loses their contribution. People forced into their weak areas give less.",
+     "how": "Ask for their career story and why they made each change; give processors time before asking for input; move people toward work that matches their strengths.",
+     "limits": "Only in an atmosphere of trust; guessing values from what hurts isn't fully accurate.",
+     "staff_eng": "Send the design doc ahead so quieter engineers can comment, and steer the exploration-loving engineer to the prototype rather than maintenance.",
+     "situations": [
+      "1on1-manager",
+      "new-role",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-108",
+      "D10-03-010"
+     ],
+     "tier": "standard",
+     "title": "Let the 1:1 belong to the other person",
+     "claim": "Let the report or mentee own the agenda and do most of the talking; come with questions rather than answers, and leave room for the serious issue raised at the end.",
+     "mechanism": "Half-formed ideas and blockers flow up in listener-led 1:1s, and questions keep ownership of decisions with them; manager-driven 1:1s feel useless. People often raise deep frustrations in the last minutes. Criticism belongs in short timely conversations, not stockpiled for the 1:1.",
+     "how": "Ask them to bring an outline; prepare questions, not answers; watch for anything dropped near the end; don't unload saved-up criticism.",
+     "limits": null,
+     "staff_eng": "In mentoring 1:1s, let the mentee drive and arrive with questions about their decision, not a solution.",
+     "situations": [
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-008",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-043",
+      "D9-01-083"
+     ],
+     "tier": "standard",
+     "title": "Ask people what they want from their career",
+     "claim": "Ask directly and regularly what people want from the job and their trajectory, through stories and long-term dreams, rather than assuming or judging 'potential'.",
+     "mechanism": "Managers assume others want what they or a predecessor wanted, and 'potential' devalues people who are great and want to keep doing what they do. Career-aspiration questions from a boss draw guarded, ladder-focused answers, while stories reveal what abstract goals really mean; mismatches often hide the most important context. Goals change, so one conversation goes stale.",
+     "how": "Ask for stories about what matters and several 'dreams' for their career peak; question inconsistencies gently; revisit yearly; end 1:1s by asking how you can support them better.",
+     "limits": "Some want more money or recognition without changing how they contribute; you must discern that.",
+     "staff_eng": "Ask mentees each quarter whether they want broader scope, deeper specialty or a steady pace, instead of 'do you want to be Staff?'.",
+     "situations": [
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-03-045",
+      "D10-02-070",
+      "D10-01-039"
+     ],
+     "tier": "standard",
+     "title": "Don't neglect your strongest people",
+     "claim": "Give regular time, attention and reasoned feedback to top performers and independent seniors, especially when things are on fire.",
+     "mechanism": "Stars produce a disproportionate share of output, so small gains matter most, yet because they need little they're easy to deprioritise. Smoothness from your side doesn't mean they agree, and not knowing how they're doing is stressful.",
+     "how": "Keep their 1:1s during crises; give feedback with reasons, including when they pick the wrong battle; be a hands-on partner without micromanaging.",
+     "limits": null,
+     "staff_eng": "Keep meeting the senior who 'just handles things' and give them specific notes on which fights to skip; they may be quietly frustrated.",
+     "situations": [
+      "1on1-manager",
+      "team-crisis",
+      "giving-feedback"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-075",
+      "D10-03-039"
+     ],
+     "tier": "standard",
+     "title": "When someone wants to leave, stop and ask why",
+     "claim": "When a valued person resigns or hints they want to leave, make time immediately, ask what's driving it, and listen fully before any counter or escalation.",
+     "mechanism": "Valued people usually quit because they feel unimportant to you, and postponing confirms it. They may not leave, and the reason (for example burnout from firefighting) may be fixable for them and the team.",
+     "how": "Put the conversation above the day's meetings; ask about the root cause; see what you can change.",
+     "limits": "There's little to do when the motive is purely money or perks.",
+     "staff_eng": "If a strong engineer on your project hints they're interviewing, ask what's wearing them down; it may be on-call load you can fix.",
+     "situations": [
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-04-017",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-069",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-052",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-01-074",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Using your authority well",
+   "summary": "Seniority amplifies everything you say; use it to ask more than pronounce, back your people fairly, and handle the awkwardness of leading former peers and friends.",
+   "items": [
+    {
+     "merge": [
+      "D10-01-046",
+      "D10-03-064"
+     ],
+     "tier": "core",
+     "title": "Your words carry the weight of your position",
+     "claim": "Assume your positional power weighs on everyone below you and that casual suggestions land as orders: label opinions, check how direction was received, and still give clear direction when it's your call.",
+     "mechanism": "Authority makes offhand opinions weighty and honesty hard; about 90% of supervisors rated their style as more delegating than their subordinates did. A sense of superiority makes people resist, while leaders uncomfortable with power leave people lost.",
+     "how": "Mark suggestions as optional explicitly; watch casual remarks; check how direction was received; decide clearly when it's your call.",
+     "limits": null,
+     "staff_eng": "A Staff engineer's offhand 'maybe use X' in a review can redirect a team's quarter; say when it's just a thought, and decide plainly when it is your call.",
+     "situations": [
+      "design-review",
+      "giving-feedback",
+      "1on1-manager"
+     ],
+     "terms": [
+      "legitimate power"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-060",
+      "D8-03-093",
+      "D10-04-026"
+     ],
+     "tier": "standard",
+     "title": "Be strong on both task and relationship",
+     "claim": "Be clear about priorities, deadlines and owners and also connect, listen and show consideration, switching between modes as the moment needs.",
+     "mechanism": "Task focus and people focus are independent dimensions, not a trade-off; the most effective leaders are high on both, and adaptability sets the best apart. Task-only leaders drive turnover.",
+     "how": "Assess yourself on both axes; after an interaction check whether people left knowing what to do and whether they felt heard; be direct when correction is needed and social when that is what people need.",
+     "limits": "No style should become permanent, and you can't bring full energy to everything all the time.",
+     "staff_eng": "Be crisp in the incident bridge and warm in the retro; a tech plan with crisp owners still fails if partner teams feel steamrolled.",
+     "situations": [
+      "meeting-facilitation",
+      "cross-team-alignment",
+      "incident-postmortem"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-044",
+      "D10-02-058"
+     ],
+     "tier": "standard",
+     "title": "Verify complaints before acting on them",
+     "claim": "When someone complains about one of your people or claims 'everybody thinks this', check the evidence, other voices and the complainer's own part before acting, and back your person visibly if they were right.",
+     "mechanism": "Complainants reconstruct events in their favour, and one person may dress up their own interest as a group concern. Compensating every complaint teaches that escalation works; people only hold boundaries if they trust you won't sacrifice them.",
+     "how": "Go to notes, logs, recordings and data; talk to a few others; review together with the complainant; back your report publicly when cleared.",
+     "limits": null,
+     "staff_eng": "When another team's lead says your engineer 'blocked them', read the PR thread before apologising; if one engineer says 'the whole team hates on-call', check with others and the page data.",
+     "situations": [
+      "being-blamed",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-01-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-089",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-001",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-055",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-06-038",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-059",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-093",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-030",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-051",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-104",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-090",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-055",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Expectations, accountability and performance problems",
+   "summary": "Say expectations out loud, define success before judging, raise problems early with no surprises, diagnose before pushing, and make the hard people call when it's due.",
+   "items": [
+    {
+     "merge": [
+      "D10-03-049",
+      "D10-02-048"
+     ],
+     "tier": "core",
+     "title": "Say expectations out loud, both ways, from the start",
+     "claim": "At the start of a working relationship and in regular check-ins, state your expectations, non-negotiables and appreciation, and ask what the other person expects and how they like to work.",
+     "mechanism": "Unspoken expectations become silent resentment people can't see coming. Proactive boundaries are the most assertive yet least harsh, and people appreciate knowing the rules first. Asking what they expect from you creates a mutual bargain, prevents friction and signals care; naming the alignment mechanisms reduces ambiguity and avoids a micromanagement feel.",
+     "how": "Cover meeting cadence, information sharing, review timing and how long to struggle before asking; ask their preferences on praise, feedback and pet peeves; agree how involved you'll be; in check-ins ask how they feel and say what you're grateful for.",
+     "limits": "A list of demands delivered with a superior tone makes people stop listening; if you can't imagine not previewing everyone's work, that signals micromanagement.",
+     "staff_eng": "When kicking off a cross-team project, agree how decisions, reviews and escalations will work, and tell a tech lead you expect slips flagged a week early, not on the deadline.",
+     "situations": [
+      "new-role",
+      "1on1-manager",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-038",
+      "D10-02-049",
+      "D10-03-029"
+     ],
+     "tier": "core",
+     "title": "Define success before holding people accountable",
+     "claim": "Make clear upfront what success looks like, with milestones and a regular feedback rhythm, and before calling out a miss, check that you defined it, equipped them and fed back along the way.",
+     "mechanism": "People can't hit targets they don't know; without defined milestones assessment drifts into impressions, and weaknesses build silently until a review-time surprise. Failures often stem from unclear measures, missing capabilities or absent feedback. Prosecuting every miss teaches people to protect themselves; never holding anyone accountable demoralises those who deliver.",
+     "how": "Write expectations as outcomes on a timeline, break work into milestones, and schedule follow-ups. Always hold people to effort and simple commitments; judge missed results by seniority, difficulty and whether the risks were reasonable.",
+     "limits": "Enforcing unnecessary expectations pushes people out; too strict kills innovation, too lenient demoralises the people who deliver.",
+     "staff_eng": "Before a project, agree what 'done' means at each milestone so reviews are objective; when it slips, first ask whether the success criteria you set were clear.",
+     "situations": [
+      "giving-feedback",
+      "calibration",
+      "new-role",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-042",
+      "D10-03-025"
+     ],
+     "tier": "core",
+     "title": "No surprises: raise performance problems early",
+     "claim": "Raise performance problems as you see them, specifically, repeatedly and in writing, so no review, rating or firing ever surprises anyone.",
+     "mechanism": "Surprise criticism at review time destroys trust and shows you weren't paying attention, and feedback held until a boiling point meets a pile of believable excuses. Acting early gives the person time to fix it, reduces shock and legal risk, and protects your credibility: a good rating followed by firing destroys trust.",
+     "how": "Give frequent informal feedback and set expectations beforehand; name the gap with specifics, in writing, and repeat it; share the written review before the meeting and use it to improve future performance.",
+     "limits": null,
+     "staff_eng": "If you give calibration input on someone, or a contributor keeps missing commitments, make sure they've already heard the critical points from you.",
+     "situations": [
+      "calibration",
+      "giving-feedback",
+      "firing",
+      "promo-case"
+     ],
+     "terms": [
+      "no surprises"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-008",
+      "D9-01-038"
+     ],
+     "tier": "core",
+     "title": "Diagnose can't versus won't before pushing harder",
+     "claim": "When someone underperforms, work out whether it's capability or motivation and check your own part (wrong role, too much too fast, unclear expectations, something in their life) before repeating orders or deciding they don't care.",
+     "mechanism": "'They just don't care' is rarely true. Capability and motivation are the only two levers on output, with different remedies. A strong person doing poorly is often a mismatch the manager created, and repeating commands is like pressing the gas on a stalled car.",
+     "how": "Ask what is going on; ask 'could they do it if their life depended on it?'; review role fit and the expectations you set; then train or motivate, or both for a big change.",
+     "limits": "If the person genuinely doesn't care, one source says to let them go quickly rather than keep diagnosing.",
+     "staff_eng": "If a mentee keeps missing design-doc deadlines, check whether you handed them too much ambiguity too fast or a skill gap you can coach before escalating.",
+     "situations": [
+      "giving-feedback",
+      "1on1-manager"
+     ],
+     "terms": [
+      "can't vs won't"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-04-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-040",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-034",
+      "D10-03-035"
+     ],
+     "tier": "standard",
+     "title": "Deal with brilliant jerks early",
+     "claim": "Act quickly on vocal negativity or on a powerful person who bites when issues are raised: give direct feedback with concrete examples, and escalate or act if it continues.",
+     "mechanism": "One chronically negative person's attitude spreads and drains the team; a respected senior who attacks people silently shuts topics down because the bite comes from someone powerful. Often nobody has told them. Exceptions for everyone produce anarchy; at most one can be tolerated, and only if the leader shields the culture from it.",
+     "how": "Raise specific examples promptly (peers can give feedback first); name the pattern; escalate to their manager or limit their influence if it continues.",
+     "limits": "Managers may protect a jerk for their expertise; isolating someone without standing can provoke retaliation; occasional dramatic impoliteness to make a point is not the problem.",
+     "staff_eng": "If a principal engineer savages anyone who questions their system, tell them directly with examples, then raise it with their manager rather than routing around them.",
+     "situations": [
+      "conflict-with-peer",
+      "design-review",
+      "toxic-boss"
+     ],
+     "terms": [
+      "brilliant jerk"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-027",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-033",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-085",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-086",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-03-048",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-016",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-027",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-002",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Delegating and growing people",
+   "summary": "Scale by handing others the important, stretching work with clear goals and escalation signals, matching your style to their maturity, and staying the backstop without hovering.",
+   "items": [
+    {
+     "tid": "D10-02-015",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-014",
+      "D10-03-094"
+     ],
+     "tier": "core",
+     "title": "Delegate stretch problems, then step back",
+     "claim": "Hand people whole, ambiguous problems just beyond their current ability and matched to their growth area; back them with support, then trust them and act as a guardrail rather than a pre-scoper.",
+     "mechanism": "Growth comes from uncomfortable work people don't yet know how to do; pre-scoped tasks teach little and route everything back through you. Hovering removes the ambiguity they need, and taking work back for style differences signals distrust. Owning decisions builds confidence in a way reassurance doesn't, and a well-timed probing question lets the owner see a cliff edge and keep ownership.",
+     "how": "Pick a stretch just past their level; say specifically how and when you'll help; ask probing questions instead of taking over; don't project your own capacity onto them or dump too much at once.",
+     "limits": "Don't give bigger scope to people you don't yet trust to work independently; the wrong difficulty (organisational chaos for a new grad) backfires.",
+     "staff_eng": "Give a senior engineer the unscoped cross-team migration plan you could write in a day, coach them on the hard parts, and resist rewriting their doc in your own style.",
+     "situations": [
+      "1on1-manager",
+      "cross-team-alignment",
+      "promo-case"
+     ],
+     "terms": [
+      "stretch project"
+     ],
+     "tensions": "P06432 (YT JeffersonFisher) stresses telling people directly you believe in them; P09325 says responsibility builds confidence more than reassurance."
+    },
+    {
+     "merge": [
+      "D10-01-057",
+      "D7-01-019"
+     ],
+     "tier": "core",
+     "title": "Replace hovering with clear goals and escalation signals",
+     "claim": "Make goals, decision rights and the signals that should pull you in explicit, stay available as backup, and don't take over the problem with detailed instructions.",
+     "mechanism": "Micromanagement starts when there's no clear way to show risk; it removes the autonomy that drives motivation, and meddling teaches owners to narrow their role and escalate instead of solving. Goals and decision rights give a principled trigger for involvement and let a trusted team move fast. Delegation isn't abdication.",
+     "how": "Agree goals and escalation triggers up front; have the team make its success measure visible; wait a week or two before digging in; stay curious rather than telling them how.",
+     "limits": "Juniors who want specific direction, or projects going off the rails, may need closer oversight.",
+     "staff_eng": "Leading a cross-team project, agree which calls each tech lead owns and what triggers escalation, instead of reviewing every PR or dictating fixes in their channel.",
+     "situations": [
+      "cross-team-alignment",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-109",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-017",
+      "D10-03-096"
+     ],
+     "tier": "standard",
+     "title": "Stay the backstop through sampling and questions",
+     "claim": "After delegating, check in at a cadence matched to the person's record on the task, spot-check work and ask how it was validated, rather than inspecting everything.",
+     "mechanism": "You stay responsible for delegated outcomes, so walking away is abdication; but checking everything is costly, makes you the bottleneck and teaches people they aren't responsible for their work. People vary widely, so a fixed cadence smothers or abandons them. Asking for information you could find yourself taxes people and signals distrust.",
+     "how": "Check tickets, metrics and alerts first; ask how it was tested; sample work and adjust frequency to recent quality; learn each person's cadence in the first weeks; write principles that scale your direction.",
+     "limits": "Monitoring that turns into prescribing details is meddling; taking work back too early defeats delegation; some bad work slips through sampling.",
+     "staff_eng": "When a senior owns a migration you scoped, a short weekly check plus occasional deep dives into one PR or the rollout criteria beats reviewing every change.",
+     "situations": [
+      "deadline-pressure",
+      "design-review",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "P01834 (High Output Management) stresses close monitoring to avoid surprises; P04976 (YT ALifeEngineered) stresses giving up direct control."
+    },
+    {
+     "tid": "D10-02-016",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-095",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-097",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-110",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-093",
+      "D10-04-024"
+     ],
+     "tier": "standard",
+     "title": "Judge your leadership by how your people grow",
+     "claim": "Measure yourself by how the people around you are doing, and invest in their growth, esteem and room to lead rather than settling for compliance.",
+     "mechanism": "People who are developed and treated well contribute more fully; engaging higher needs such as esteem and self-actualisation taps personal motivation, while a boss-centred approach leaves people feeling used.",
+     "how": "Share the vision; invest through training, stretch projects and leadership opportunities; support people as whole people.",
+     "limits": "It can be vague and hard to train, and charisma can be abused.",
+     "staff_eng": "Measure your year partly by how many engineers you helped level up, and give a senior ownership of part of the technical strategy so they grow toward Staff.",
+     "situations": [
+      "1on1-manager",
+      "promo-case"
+     ],
+     "terms": [
+      "servant leadership",
+      "transformational leadership"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-01-058",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-019",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-098",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-01-075",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Mentoring and teaching",
+   "summary": "Coach with questions, hand skills over in phases, set explicit mentoring goals, and teach through realistic practice rather than lectures.",
+   "items": [
+    {
+     "merge": [
+      "D10-01-074",
+      "D10-02-040",
+      "D10-03-099"
+     ],
+     "tier": "core",
+     "title": "Coach with questions instead of handing over the fix",
+     "claim": "When helping a stuck or less experienced colleague, ask open questions, reflect, leave silence and make them reason it through, pointing out the key moment they missed and the general pattern rather than the fix.",
+     "mechanism": "Solving it guarantees they come back with every variation; self-generated solutions carry ownership, and expertise comes from struggle. Reflection makes people feel understood and reframes the problem, and one more question gets to the bottom of it. Once someone sees the concept they missed at the critical moment, they can't unsee it.",
+     "how": "Ask what they've thought about doing; reflect, wait, then probe once more; point out the missed moment and debrief; pair past scary first steps; coach a team's message and let them deliver it.",
+     "limits": "Under real time pressure such as a live outage, take the lead, narrate, and teach afterwards; this assumes they asked for help.",
+     "staff_eng": "When a mentee's design misses a failure mode, ask 'what happens if this queue backs up?' instead of rewriting it; when a team asks you to pitch for them, coach them and stay silent while they present.",
+     "situations": [
+      "1on1-manager",
+      "design-review",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-083",
+      "D10-02-081"
+     ],
+     "tier": "standard",
+     "title": "Hand over a skill in phases",
+     "claim": "Teach by moving from them watching you, to doing it together, to them doing it while you watch, and stop jumping in once they lead.",
+     "mechanism": "Each step shifts ownership to the learner while you can still catch mistakes; letting the learner drive takes longer but levels them up, while a mentor who takes over stalls them.",
+     "how": "Pick the point on the spectrum that fits; let the less experienced person drive; move from doer to helper to observer and feedback-giver.",
+     "limits": "Only mentor where you have real experience; it's hard for people who fear the mentee's mistakes.",
+     "staff_eng": "Teach incident command: run one while they shadow, co-run one, then let them run one while you only debrief.",
+     "situations": [
+      "incident-postmortem",
+      "1on1-manager"
+     ],
+     "terms": [
+      "I do, we do, you do"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-044",
+      "D10-04-029"
+     ],
+     "tier": "standard",
+     "title": "Your advice may not transfer",
+     "claim": "Understand the person's stage, history and constraints before advising; don't assume what worked for you will work for them, and say plainly when you don't know.",
+     "mechanism": "Identity, seniority and context change outcomes, and underrepresented people are judged differently; lessons from a later stage often can't be applied earlier. Expertise doesn't transfer across fields, and seniority tempts false authority.",
+     "how": "Ask about their context first; admit gaps; match mentors on job skills.",
+     "limits": "Diversity-focused programmes are a legitimate exception to skills-based matching.",
+     "staff_eng": "Before telling a mentee to push back hard in reviews or to follow your own promo path, check whether that works for someone in their position and org.",
+     "situations": [
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-04-031",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-082",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-082",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-100",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-106",
+      "D8-03-017"
+     ],
+     "tier": "standard",
+     "title": "Train your people yourself, continuously",
+     "claim": "Teach your team yourself, with training that matches how work is actually done here, delivered by practitioners as a recurring series.",
+     "mechanism": "A few hours of teaching multiplied across many people yields outsized gains. People learn from and emulate someone they see doing the work; canned outside courses that contradict practice demoralise, and sporadic efforts give nothing reliable.",
+     "how": "Have senior practitioners teach real needs; schedule sessions as a recurring series tied to real practices.",
+     "limits": "Generic outside courses underwhelm.",
+     "staff_eng": "A monthly Staff-led session on the team's incident-handling practice or design docs beats sending people to a generic course.",
+     "situations": [
+      "giving-feedback",
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-018",
+      "D10-04-015"
+     ],
+     "tier": "standard",
+     "title": "Teach skills through realistic practice and quick feedback",
+     "claim": "Teach one skill at a time by explaining, demonstrating and giving everyone realistic reps, with two or three positives and one tip followed by a retry; ship the first session fast.",
+     "mechanism": "A lecture alone doesn't build skill; realistic repeated practice carries over to real work, and watching one person practise gives others no reps. One tip is easy to act on and a successful retry locks it in. A deadline and a forgiving first audience break the paralysis of explaining long-held skills.",
+     "how": "Outline the course, prepare only the first session and deliver it; spend most of the time on practice and feedback; finish each round on a success.",
+     "limits": "Don't teach several skills at once; feedback will split between too detailed and too shallow, so use judgment.",
+     "staff_eng": "Run incident-commander drills where every on-call engineer takes a turn, with brief targeted feedback and a rerun.",
+     "situations": [
+      "giving-feedback",
+      "presenting",
+      "incident-postmortem"
+     ],
+     "terms": [],
+     "tensions": "P08326 rejects the compliment sandwich for criticism; this positive-heavy format is for skill practice, not bad news."
+    },
+    {
+     "tid": "D7-01-070",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-06-011",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-020",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-102",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-042",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-01-075",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Culture, motivation and team norms",
+   "summary": "Culture is copied from what you do and tolerate and from what gets rewarded; build a shared 'we', apply standards fairly, and motivate by removing friction and connecting work to purpose.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-063",
+      "D3-07-003",
+      "D10-03-078",
+      "D10-04-009"
+     ],
+     "tier": "core",
+     "title": "Model the culture; people copy what they see",
+     "claim": "Lead by visibly doing what you want others to do, in your words, your time and small concrete acts, because norms are copied from behaviour, not from memos.",
+     "mechanism": "Values transmit poorly through talk but are copied readily from observed behaviour, by reports, peers and even bosses. Unexplained inconsistencies teach the opposite of what you preach, and a leader's habitual vocabulary tells the team what matters. A visible act plus a crisp line becomes a story that outlasts you.",
+     "how": "Decide the norm and make it visible in your calendar and conduct; audit what your habits signal; explain exceptions; publicly change course when an experiment fails; pair actions with a short phrase.",
+     "limits": "Small visible lapses set norms too; forcing people to share values invites lying, and an all-agreeing circle becomes an echo chamber.",
+     "staff_eng": "If you want design docs before code or blameless incident reviews, do yours that way visibly; if you champion review rigour but rubber-stamp friends' PRs, people notice.",
+     "situations": [
+      "team-crisis",
+      "meeting-facilitation",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-04-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-002",
+      "D10-03-108"
+     ],
+     "tier": "standard",
+     "title": "Look at what gets rewarded before blaming people",
+     "claim": "When people keep behaving badly, read the dysfunction from what the group rewards, and reward the real outcome rather than a gameable proxy.",
+     "mechanism": "Incentives predict behaviour: firefighting signals lack of focus, fiefdoms lack of teamwork, rewarding stability lack of innovation; rewarding a proxy can produce more of the problem (the cobra bounty). Individual rewards for interdependent work, or vice versa, send people after the wrong goals.",
+     "how": "Before blaming, ask what current rewards make rational and what gets praised and promoted. Weight individual versus group rewards by interdependence, fixed versus performance pay by how observable contributions are, and reward outcomes.",
+     "limits": null,
+     "staff_eng": "If two teams keep fighting over an API boundary, or incident heroics get people promoted, check what their goals reward before escalating about attitudes; propose a shared metric.",
+     "situations": [
+      "cross-team-alignment",
+      "conflict-with-peer",
+      "new-role",
+      "team-crisis"
+     ],
+     "terms": [
+      "cobra effect"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-064",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-066",
+      "D12-05-029"
+     ],
+     "tier": "standard",
+     "title": "Connect work to purpose, on the person's terms",
+     "claim": "Explain why each piece of work matters and what it enables, and learn how each person finds meaning, rather than imposing slogans.",
+     "mechanism": "People who can't see what their work contributes disengage, apathy spreads, and the motivated leave; a larger story gives meaning to small tasks. But motivations are personal, and lofty save-the-world slogans ring hollow and add pressure.",
+     "how": "Give the why when assigning or reviewing work (what it enables and for whom); ask each person what makes work meaningful for them.",
+     "limits": null,
+     "staff_eng": "When asking a team to do migration toil, explain what it unblocks for the product and ask the engineer which part interests them.",
+     "situations": [
+      "1on1-manager",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "P03047 (Radical Candor) warns against imposing purpose; P11560/P12454 (YT askvinh) say to give people a purpose bigger than their job."
+    },
+    {
+     "tid": "D8-02-099",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-079",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-081",
+      "D10-02-114"
+     ],
+     "tier": "standard",
+     "title": "Build a shared 'we' through interdependence",
+     "claim": "Strengthen team identity through common goals, interdependent work and shared hardship, and treat newcomers as members rather than guests.",
+     "mechanism": "Interdependence makes allies and coordinated action builds unity; belonging makes people loyal and generous, shared hardship fuses identities, and guest status marks people as separate.",
+     "how": "Give each person a needed piece; emphasise collective responsibility; include newcomers in real tasks.",
+     "limits": "Recognise when family language is used to extract sacrifice; lab effects can be short-lived.",
+     "staff_eng": "Structure a cross-team project so each team owns a needed piece, and pull partner engineers into planning and on-call, not just demos.",
+     "situations": [
+      "cross-team-alignment",
+      "new-role"
+     ],
+     "terms": [
+      "unity"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-052",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-041",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-115",
+      "D10-03-058"
+     ],
+     "tier": "standard",
+     "title": "Apply standards consistently and fairly",
+     "claim": "Back firmness with consistency, visible reasons and fairness; grant privileges carefully, and do what you say.",
+     "mechanism": "Losing a freedom provokes backlash; firm and flip-floppy can't coexist; people who feel seen accept high demands. Saying one thing and doing another destroys credibility and informal authority.",
+     "how": "Apply standards the same way each time; give reasons for exceptions; show you know what each person contributes; match actions to words.",
+     "limits": "Without firmness you get walked over; firmness without fairness and understanding doesn't bring people along.",
+     "staff_eng": "Don't let one team skip review and then enforce it on another; hold your own team to the design standards you require of others.",
+     "situations": [
+      "design-review",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-093",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-088",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-078",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-083",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-065",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-04-026",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-022",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-023",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-075",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-036",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-001",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-016",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-055",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-082",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-106",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-032",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-01-003",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-123",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-127",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Leading through crisis, change and bad news",
+   "summary": "Be the calm anchor, deliver bad news and departures personally and with dignity, give the team air cover and context, and help people recover from setbacks.",
+   "items": [
+    {
+     "tid": "D10-01-028",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-067",
+      "D10-03-034"
+     ],
+     "tier": "core",
+     "title": "Deliver bad news personally, straight, and stay visible",
+     "claim": "Tell your team bad news yourself, in person, plainly and with the why first; own the real cause instead of spinning it, then stay around and let people react.",
+     "mechanism": "If people hear it elsewhere or in big rooms, they sense something hidden and a few upset people can rile everyone; spin breaks the trust leaders rely on. People watch whether you care, and absence reads as indifference. Leveling with people and making a bounded ask you share in earns commitment.",
+     "how": "Process your own feelings first; tell people individually or brief managers with talking points to cascade; lead with why; admit the failure; accept reactions, even at you; state stakes with a specific, time-limited ask you share; remain visible afterwards.",
+     "limits": null,
+     "staff_eng": "When your project is cancelled, tell the team yourself before the announcement, give the real reason ('we misjudged demand') rather than 'strategic pivot', and be around the next days.",
+     "situations": [
+      "layoffs",
+      "team-crisis",
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-005",
+      "D10-03-031"
+     ],
+     "tier": "standard",
+     "title": "Let people go yourself, with dignity",
+     "claim": "When you fire someone or take something away, do it yourself, state it clearly, stay emotionally present, protect their dignity, help them see next steps, and check in later.",
+     "mechanism": "People remember every detail of the day they were let go; facing them yourself honours their effort and protects your reputation, while distancing yourself makes you handle it badly. Humiliating procedures provoke the reaction they aim to prevent. Validating the pain earns trust, talking about next steps moves them from panic toward planning, and following up shows the care was real.",
+     "how": "Prepare thoroughly; never hand it to HR or a tougher peer. State the news plainly, validate the pain, frame it as a bad fit with this job, and brainstorm next steps. Let them control how colleagues are told. Push back on needlessly humiliating process, and check in about a month later.",
+     "limits": "Untrained managers sent into these conversations mostly fail; 'a better job awaits' sounds hollow unless you've thought it through.",
+     "staff_eng": "If you must tell an engineer their project is cancelled or they're moving teams, do it yourself and let them decide how it's announced; when a mentee is laid off, reach out afterwards with referrals.",
+     "situations": [
+      "firing",
+      "layoffs"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-029",
+      "D10-01-036"
+     ],
+     "tier": "standard",
+     "title": "Your mood is contagious; don't vent downward",
+     "claim": "Manage the emotions you show, name an off mood aloud, and process stress and frustrations with peers or mentors outside your team rather than with the people who report to you.",
+     "mechanism": "A leader's mood is disproportionately contagious, even in brief encounters, and unexplained crabbiness is taken personally. Worries people can't mitigate undermine their confidence and turn your problem into theirs; transparency harmless at junior levels becomes damaging when senior.",
+     "how": "Say 'I'm distracted by something unrelated to you today'; take heavy issues to peers, your manager or a mentor.",
+     "limits": "Serious ongoing issues need processing outside the team, not just a public explanation.",
+     "staff_eng": "After a bruising exec review, tell standup you're frustrated with the meeting, not with them, and complain about the roadmap to Staff peers, not the engineers building it.",
+     "situations": [
+      "team-crisis",
+      "1on1-manager"
+     ],
+     "terms": [
+      "emotional contagion"
+     ],
+     "tensions": "D3-04-042 and D10-02-006 urge sharing doubts and hard problems with people close to the work rather than projecting certainty."
+    },
+    {
+     "tid": "D3-04-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-120",
+      "D8-04-103"
+     ],
+     "tier": "standard",
+     "title": "Give air cover without hiding context",
+     "claim": "Absorb organisational noise and overhead for your team and back important work under pressure, while passing through the context behind goals and making no empty promises.",
+     "mechanism": "Time freed from meetings and politics is time to execute, and a named decider with a deadline ends drag. Without the 'why', people can't decide well. Promises of later interesting work disappoint because the roadmap isn't written.",
+     "how": "Absorb collaboration overhead, cut meetings, name deciders; defend time for root-cause work; share uncomfortable consequences; filter requests, and get important work scheduled or be honest that it competes.",
+     "limits": "Total shielding leaves the team without context and can make you a black hole that blocks needed information.",
+     "staff_eng": "Absorb cross-team meeting load so your team can build, share why the deadline matters, and don't promise 'you'll get the rewrite next quarter' unless it's on the roadmap.",
+     "situations": [
+      "deadline-pressure",
+      "meeting-facilitation",
+      "1on1-manager"
+     ],
+     "terms": [
+      "shit umbrella"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-119",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-021",
+      "D12-02-062"
+     ],
+     "tier": "standard",
+     "title": "After a mistake, help fix it, then affirm their strengths",
+     "claim": "When someone is down about a mistake or setback, work the problem with them, then say you believe in them and name their strengths instead of lecturing.",
+     "mechanism": "A person who already feels the failure doesn't need the lesson repeated; a setback attacks their sense of competence, and authentic belief from a leader at that moment helps them recover and is remembered for years. Making the fault seem easy to correct gives hope.",
+     "how": "Solve it together first; then say directly 'I'm on your side and I think you can do this' and name specific strengths you've seen.",
+     "limits": "It must be authentic.",
+     "staff_eng": "After a junior's change causes an outage, help them through the fix, then tell them you trust their judgment; the postmortem will cover the lessons.",
+     "situations": [
+      "incident-postmortem",
+      "giving-feedback",
+      "team-crisis"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-02-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-101",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-102",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-01-082",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-103",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-051",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-121",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-06-062",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D4-01-084",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-074",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-04-028",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-090",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-122",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Reviews, calibration, promotion and pay",
+   "summary": "Write evidence-based reviews, rate real performance, keep evaluation language free of bias, reward without forcing promotion, and make levels and criteria explicit.",
+   "items": [
+    {
+     "merge": [
+      "D9-01-034",
+      "D10-03-040"
+     ],
+     "tier": "core",
+     "title": "Reward top performers without forcing promotion",
+     "claim": "Give strong performers top ratings and the recognition they actually value, honour steady masters as much as climbers, and never make promotion the only or mandatory reward.",
+     "mechanism": "Who you promote signals your values. Rationing top ratings for promotion candidates underpays steady top performers; promoting people who don't want the next job (Peter principle) or labelling them 'B-player' or 'capped out' drives them away. Teams need stability as well as growth, and steady masters become the people you rely on most.",
+     "how": "Promote on performance; give every top performer a top rating; ask what they want (stability, time, mastery) and tailor recognition; praise specific work publicly instead of announcing promotions.",
+     "limits": "If someone ends up far over their head, recycle them back to a job they did well; avoid grade inflation.",
+     "staff_eng": "Argue in calibration that the steady expert who wants to stay hands-on on a critical service deserves a top rating, not promotion pressure.",
+     "situations": [
+      "calibration",
+      "promo-case",
+      "1on1-manager"
+     ],
+     "terms": [
+      "Peter principle",
+      "rock stars vs superstars"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D9-02-017",
+      "D9-01-082"
+     ],
+     "tier": "core",
+     "title": "Check evaluation language for bias",
+     "claim": "Before writing 'abrasive' or similar labels, swap the person in your head and replace loaded words with concrete, counted incidents; if you get the label yourself, check honestly whether you were harsh without dropping direct challenge.",
+     "mechanism": "Identical behaviour gets labelled differently by who does it, labels follow people, and in-group bias acts even on trained evaluators. Competent women who challenge directly are penalised, and small rating biases compound into large gaps. Yet the label is sometimes earned, especially in how people treat those below versus above them.",
+     "how": "Ask for specific examples; replace 'often', 'aggressive', 'complains' with counts, time frames and actions; design evaluation processes that counter in-group bias; don't be candid downward but aggressive upward.",
+     "limits": "The research doesn't prove the person wasn't actually out of line.",
+     "staff_eng": "If calibration notes call a senior engineer 'abrasive in reviews', ask for concrete examples and whether the same behaviour from someone else would earn that word.",
+     "situations": [
+      "calibration",
+      "giving-feedback",
+      "receiving-criticism"
+     ],
+     "terms": [
+      "implicit bias",
+      "in-group bias"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-041",
+      "D10-02-092"
+     ],
+     "tier": "standard",
+     "title": "Don't label people; reassess them",
+     "claim": "Describe what people did instead of labelling them, even positively, and expect ambitions and performance to change, revisiting your view each cycle.",
+     "mechanism": "People live up to labels and labels blind you to the actual person; life events shift ambition in either direction and performance varies quarter to quarter.",
+     "how": "Use factual observations rather than identities; revisit each person's trajectory regularly; treat outside commitments as possibly adding value.",
+     "limits": null,
+     "staff_eng": "Don't call someone 'the frontend person' in planning; a mentee who coasted during a family event may be ready for a big stretch next year.",
+     "situations": [
+      "calibration",
+      "giving-feedback",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-01-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-02-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-048",
+      "D9-02-019",
+      "D10-04-033"
+     ],
+     "tier": "standard",
+     "title": "Make levels, criteria and growth paths explicit",
+     "claim": "Write clear, self-assessable career levels and promotion criteria, share them in advance, and decide through a cross-group review, so advancement looks earned rather than political.",
+     "mechanism": "Vague criteria invite level arguments and make people guard access and hoard knowledge. Peers judge every promotion and copy the politics if it looks political; people benchmark against the weakest person at the next level, so levels drift down. Single-boss control makes careers depend on loyalty. People perform better when they know the questions.",
+     "how": "Keep levels distinct and self-contained with a side-by-side summary plus long descriptions tied to bands; share evaluation criteria in advance; run a cross-group review; publish how opportunities are decided.",
+     "limits": "Ladders that need deep knowledge of precedent, or levels too close together, fail; rigid gatekeeping rules drive ambitious people out.",
+     "staff_eng": "When helping define the Staff ladder or promo rubric, make each level distinguishable by concrete behaviours and push for a cross-org committee.",
+     "situations": [
+      "calibration",
+      "promo-case"
+     ],
+     "terms": [
+      "career ladder"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D9-02-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-071",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-039",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-067",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-068",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-038",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-054",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Hiring and onboarding",
+   "summary": "Define the role, test real work against a rubric, hire on strengths and a strong yes, judge fit against written criteria, and ramp newcomers with structured early work.",
+   "items": [
+    {
+     "merge": [
+      "D10-02-104",
+      "D10-03-111",
+      "D11-01-017"
+     ],
+     "tier": "core",
+     "title": "Interview on realistic work against a rubric",
+     "claim": "Have candidates do job-like work (debugging, code review, design evolution, work samples) against a written rubric, one signal per slot, and write feedback before discussing.",
+     "mechanism": "Describing work tests polish, not skill; puzzle scores don't predict performance and senior candidates get diplomatic in self-reports. Work samples catch good-on-paper candidates and surface strong ones with weak résumés. Writing first limits anchoring, and consistent panels make comparison possible.",
+     "how": "Prepare from the rubric; one signal per slot with two interviewers per skill; role-play 1:1s for managers; a consistent panel including an outsider; ask only questions you could answer well yourself; block writing time.",
+     "limits": "Role-plays need interviewer buy-in; fully blind assessments are costly; at very high volume a cheap filter may be justified; don't overvalue presentation skill.",
+     "staff_eng": "When designing your team's Staff loop, replace the algorithm round with a debugging or design exercise on a realistic past incident.",
+     "situations": [
+      "hiring",
+      "interview"
+     ],
+     "terms": [
+      "work-sample test"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-109",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-02-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-02-052",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-01-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-01-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-105",
+      "D10-03-114"
+     ],
+     "tier": "standard",
+     "title": "Hire for real strengths, not absence of weakness",
+     "claim": "Favour candidates with world-class strength where you need it and vocal advocates over uniformly average ones, and watch how they treat people with less power.",
+     "mechanism": "Consensus processes undervalue strengths; strong advocates saw something real, uniform average often means nothing exceptional, and unguarded moments show how people treat those with less power.",
+     "how": "Define the strengths you need; in debriefs ask who would fight for the candidate; note how they treat coordinators.",
+     "limits": null,
+     "staff_eng": "In a hiring committee, champion the candidate with exceptional distributed-systems depth despite rough edges rather than averaging scores.",
+     "situations": [
+      "hiring"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D4-01-060",
+      "D2-02-092"
+     ],
+     "tier": "standard",
+     "title": "Hire only on a strong yes, then sell honestly",
+     "claim": "Make an offer only if you're eager to hire and let strong objections overrule you; then close personally, describing the role accurately in its best light and saying you're excited about them.",
+     "mechanism": "A bias toward no guards against the high cost of a bad hire. Candidates decide on the role and on feeling wanted, and few companies show enthusiasm on purpose, so personal notes while they weigh an offer matter a lot.",
+     "how": "Treat lukewarm consensus as a no; spend personal time with candidates you want and tell them directly; have several engineers send notes after the offer.",
+     "limits": null,
+     "staff_eng": "As a Staff interviewer, hold the line on a weak signal; for a candidate you want, offer a call about the technical problems they'd own.",
+     "situations": [
+      "hiring"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-03-088",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-112",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-113",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-03-103",
+      "D11-02-053"
+     ],
+     "tier": "standard",
+     "title": "Ramp newcomers with structured early work",
+     "claim": "Give new people clear, low-ambiguity first work and a realistic 30/60/90-day plan, with set introductions and question time, co-created more the more senior they are.",
+     "mechanism": "Newcomers lack shared experience and are judged by early visible contribution; low-ambiguity work builds trust before complex multi-boss work. Clear early milestones show whether they're learning the right things and expose mishires quickly.",
+     "how": "Write the plan together and check milestones; assign a well-scoped first project; schedule daily Q&A and structured stakeholder meetings for senior hires.",
+     "limits": "A senior hire with no questions or not up to speed in about thirty days is likely the wrong hire.",
+     "staff_eng": "When a new Staff peer joins your area, hand them a contained first problem and a list of people to meet, not the gnarliest cross-org mess.",
+     "situations": [
+      "new-role",
+      "hiring"
+     ],
+     "terms": [
+      "30/60/90-day plan"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D11-01-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-03-107",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-04-018",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-110",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-115",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-116",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-104",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-105",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  }
+ ],
+ "cross_domain": [
+  {
+   "tids": [
+    "D10-03-038"
+   ],
+   "note": "'Counteroffers leak' (matching outside offers teaches threats work) sits against D4/D11 comp-negotiation advice to use outside offers as leverage; reconcile the manager-side and employee-side views."
+  },
+  {
+   "tids": [
+    "D10-02-028",
+    "D10-03-088"
+   ],
+   "note": "'Take your share of the grungy work' and 'don't let glue work land on the same person' vs D9 visibility/promotion advice warning against becoming the expert in low-value work (YT theseriouscto tensions noted in D10-02-028)."
+  },
+  {
+   "tids": [
+    "D10-01-018",
+    "D8-02-091",
+    "D10-03-053"
+   ],
+   "note": "Ask-before-advising guidance overlaps D8 influence-without-authority entries; P10815 exempts direct managers, so the coach should frame it for a Staff engineer outside the reporting line."
+  },
+  {
+   "tids": [
+    "D10-01-001",
+    "D10-01-002"
+   ],
+   "note": "Receiving-criticism entries overlap D3 hard-conversations (being blamed, receiving criticism) and D12 self-management (staying calm under criticism); pick one home or cross-reference."
+  },
+  {
+   "tids": [
+    "D10-01-029",
+    "D10-01-036",
+    "D3-04-042",
+    "D10-02-006"
+   ],
+   "note": "Hide your stress from reports vs share doubts and hard problems openly; also touches D12 emotional self-management. Reconcile as: share problems and uncertainty about the work, process your personal stress elsewhere."
+  },
+  {
+   "tids": [
+    "D10-02-001"
+   ],
+   "note": "Promotion over former peers overlaps D11 new-role/first-90-days entries."
+  },
+  {
+   "tids": [
+    "D9-01-082",
+    "D9-02-017"
+   ],
+   "note": "Bias checks on 'abrasive' labels overlap D9 calibration/promo entries and D12 confidence entries on being labelled; consider cross-referencing."
+  },
+  {
+   "tids": [
+    "D10-03-080",
+    "D12-03-088"
+   ],
+   "note": "Within-domain tension also relevant to D11 interviewing: 'define fit as written values, not friendship' vs 'take cultural fit seriously and don't let a strong résumé override doubts'."
+  },
+  {
+   "tids": [
+    "D10-04-008",
+    "D10-02-061",
+    "D10-01-012"
+   ],
+   "note": "Get-to-the-point/no-sandwich vs frame-with-care-and-genuine-praise also appears in D3 hard conversations and D5 structuring; reconcile once (brief caring frame, then the point in the first sentences)."
+  }
+ ],
+ "notes": "Thirteen sections, one over the typical 12, because the domain spans feedback, care, delegation, culture, crisis, reviews and hiring."
+}

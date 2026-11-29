@@ -1,0 +1,3179 @@
+{
+ "batch": "D7-01",
+ "domain": "D7",
+ "entries": [
+  {
+   "tid": "D7-01-001",
+   "title": "Tell your manager you want the promotion",
+   "claim": "Tell your manager plainly what you want from your career, including the promotion, and ask what it would take for them to back you.",
+   "mechanism": "Your manager controls which projects you get and has to stick their neck out for your case; sponsors cannot help with goals they don't know about, and telling them what you think they want to hear points them the wrong way.",
+   "how": "Raise promotion explicitly; ask what it would take for them to support you; in 1:1s say what you actually think and want, and when projects are in trouble.",
+   "limits": null,
+   "staff_eng": "Say 'I want to be recognised as Staff in the next cycle - what would you need to see to champion that?' in a 1:1 rather than hoping your manager infers it.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03294",
+    "P04616",
+    "P03686",
+    "P03769"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03686",
+    "P03294"
+   ]
+  },
+  {
+   "tid": "D7-01-002",
+   "title": "Judge manager support by deeds, not words",
+   "claim": "Measure your manager's backing by ratings, project assignment and scope, not by promises; repeated 'you're up next' that never lands means the promotion has stalled.",
+   "mechanism": "A real champion shows it through top ratings, visible projects and more scope when you ask; a manager who says yes but never acts is unsupportive, lacks political savvy, or is using promises to retain you. People say anything to gain power and reveal intent through concrete moves.",
+   "how": "Watch what happens after you ask for scope or a rating; count promises that fell through; treat words without matching actions as the signal.",
+   "limits": null,
+   "staff_eng": "If two cycles of 'next half for sure' bring no Staff-scope project and no strong calibration, treat it as a no and act on it.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04450",
+    "P04568",
+    "P05320",
+    "P02842"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04450",
+    "P05320"
+   ]
+  },
+  {
+   "tid": "D7-01-003",
+   "title": "If the manager relationship can't be fixed, move",
+   "claim": "When your manager won't or can't support your growth and you can't repair it, change teams or companies instead of trying to work around them.",
+   "mechanism": "Promotion needs someone in your chain to initiate and champion it; no amount of performance gets past an unsupportive manager, structural blockers don't yield to effort, and the lost years compound. Your strengths may simply not be valued by this team and manager right now. A manager who rates you and sets your pay, or is too busy to see your work, can't weigh your priorities fairly.",
+   "how": "Try to win the manager over first; if they repeatedly fail at basics (e.g. never submit your packet) or your skills don't match what they value, move rather than wait it out; consider pushing to change who you report to.",
+   "limits": "Rare cases where the work exists in only a few places make it a real trade-off (P05101).",
+   "staff_eng": "If your EM keeps pulling you toward team-local work and won't take your Staff case forward, ask to report into a director or move to an org that needs your kind of impact.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "toxic-boss",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04593",
+    "P05257",
+    "P05101",
+    "P04995",
+    "P03754",
+    "P05228",
+    "P05317",
+    "P03879"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05257",
+    "P04995"
+   ]
+  },
+  {
+   "tid": "D7-01-004",
+   "title": "Win the skip-level and know who approves",
+   "claim": "For Staff-and-above promotions, build a relationship with your skip-level and other executives, and find out who judges the evidence and who actually approves.",
+   "mechanism": "Promotions above senior get heavy input from the whole chain and approvers rarely back someone whose work they don't know; a manager may be able to nominate but not grant the level, and one who would lose you on promotion may not see it as in their interest.",
+   "how": "Make sure your skip-level remembers your impact; clarify who decides; lean harder on skip-level support and explicit expectations when promotion would move you out from under your manager.",
+   "limits": null,
+   "staff_eng": "Before a Staff push, ask your manager 'who in the committee needs to know my work?' and get time with your director to walk through your biggest project.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03295",
+    "P03296",
+    "P03688",
+    "P13078"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03295",
+    "P13078"
+   ]
+  },
+  {
+   "tid": "D7-01-005",
+   "title": "Frame your ask around the boss's goals",
+   "claim": "Pitch issues and ideas to your boss in terms of outcomes they already care about or pains they already own, not what you want.",
+   "mechanism": "If your only reason is your own benefit, the boss hears criticism and selfishness; linking to their deadlines, costs, metrics or status makes them want to listen and back rather than block. Leaders buy solutions to problems they are already worried about, not engineering-internal improvements.",
+   "how": "Open with what's in it for them; tie the initiative to a metric on their report card or a worry in the management chain; for sponsors, frame how it reflects on them rather than technical merit.",
+   "limits": null,
+   "staff_eng": "Pitch a migration as 'cuts the on-call pages your director reports on' rather than 'cleaner architecture'.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "decision-request",
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D7",
+   "members": [
+    "P00636",
+    "P00978",
+    "P04464",
+    "P12905",
+    "P00007"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00636",
+    "P04464"
+   ]
+  },
+  {
+   "tid": "D7-01-006",
+   "title": "Say plainly what you need from your boss",
+   "claim": "Tell your boss directly what matters to you, what you need from the relationship and where it isn't working, and ask what they need, without threats.",
+   "mechanism": "Bosses usually don't see their impact and can't change without a signal; people are more open to influence from someone they know cares; naming needs opens a negotiation toward middle ground, while threats turn it into a sales job. A question leaves room for a generous yes.",
+   "how": "State that it matters and why; ask as a question with your honest need; book dedicated time rather than a hit-and-run, and show you've tried other options.",
+   "limits": "It may not persuade - outcome still depends on argument strength (P00979); not for a boss you've concluded is an unchangeable jerk (P08394).",
+   "staff_eng": "In a 1:1 say 'I need earlier notice before you commit me to other teams' deadlines - what do you need from me to make that work?'",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "toxic-boss"
+   ],
+   "domain": "D7",
+   "members": [
+    "P00979",
+    "P08394",
+    "P13186",
+    "P08252",
+    "P00986"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13186",
+    "P00979"
+   ]
+  },
+  {
+   "tid": "D7-01-007",
+   "title": "Help your manager hit what they're measured on",
+   "claim": "Find out what your manager and their boss are judged on, ask them outright, and aim your work at it so your manager looks good one level up.",
+   "mechanism": "Your manager picks your projects, writes your review and advocates for you; when your work advances their goals they feel ownership of your success, gain capital to spend on you, and remember who helped. What your boss cares about may differ from what you assume.",
+   "how": "Ask regularly what they consider most important; tie early wins to it and mention it every meeting; do enough of the work your chain expects at your level.",
+   "limits": "People who only optimize for looking good to leadership lose their peers' respect (P04002).",
+   "staff_eng": "Ask your manager 'what is your director pushing you on this half?' and shape your Staff project so it shows up in that update.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "skip-level",
+    "promo-case"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04892",
+    "P04766",
+    "P05151",
+    "P05229",
+    "P01228",
+    "P02712",
+    "P04002",
+    "P00006",
+    "P00163"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04892",
+    "P05229"
+   ]
+  },
+  {
+   "tid": "D7-01-008",
+   "title": "Take items off your manager's worry list",
+   "claim": "Learn your manager's biggest worries and challenges and offer to take some off their plate.",
+   "mechanism": "Every manager has a worry list and is overloaded; someone who removes an item lets them worry less, so even a manager who doesn't like you supports you in their own interest. 'Am I doing a good job?' gets polite reassurance, while questions about their week reveal problems worth solving.",
+   "how": "In 1:1s ask about their frustrations and upcoming challenges and how you can help; explicitly offer to take part of their workload; be the person who takes problems off their desk.",
+   "limits": "Some managers are simply rotten or incompatible; then move on (P05104).",
+   "staff_eng": "Ask 'what's the thing on your list you'd love to stop worrying about?' and take the cross-team RFC or hiring loop off it.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04819",
+    "P01110",
+    "P03258",
+    "P05112",
+    "P05104",
+    "P03533"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05112",
+    "P04819"
+   ]
+  },
+  {
+   "tid": "D7-01-009",
+   "title": "Earn trust to get stretch scope",
+   "claim": "Build your manager's trust by delivering assigned work fast and well, then use it to ask for high-impact, promotion-worthy projects.",
+   "mechanism": "Promotions and raises are discretionary and need the manager to stick their neck out; a manager who doesn't trust you only assigns work you will certainly deliver, which keeps you out of the growth zone, while one who trusts you steers high-impact projects your way.",
+   "how": "Deliver reliably; take work off their plate; tell them openly what you want; lead the high-impact project they advocate for and let its impact make the case.",
+   "limits": "Luck and timing matter: the manager may leave or your area may get no interesting projects (P03753).",
+   "staff_eng": "Ship your current commitments cleanly for a quarter, then ask to lead the cross-team initiative your manager is championing.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03753",
+    "P04654",
+    "P05278"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04654"
+   ]
+  },
+  {
+   "tid": "D7-01-010",
+   "title": "Being liked by your manager matters as much as being good",
+   "claim": "Invest deliberately in your relationship with your manager and be pleasant to work with even when you are right, because it colours ratings, projects, promotion and layoffs.",
+   "mechanism": "People prefer those who make them feel good; a manager tolerates a brilliant but thorny engineer but won't rush to promote them, and in cut-line discussions people the manager doesn't care for get slotted out early. Many talented people lose position through social blunders.",
+   "how": "Tend the relationship as carefully as your performance; stay on your manager's good side even if you don't like them; avoid being good but difficult.",
+   "limits": null,
+   "staff_eng": "Win the design argument without making your manager pay for it socially; how they feel about working with you shows up in calibration and cut lists.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "layoffs",
+    "calibration"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04761",
+    "P05089",
+    "P02713",
+    "P04507",
+    "P05248"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05089",
+    "P04507"
+   ]
+  },
+  {
+   "tid": "D7-01-011",
+   "title": "Insecure bosses punish being outshone",
+   "claim": "Recognise that some superiors feel threatened when you visibly outshine or upstage them; keep wins in proportion and let them decide.",
+   "mechanism": "People in high positions want to feel secure; a subordinate who outshines them, competes for the spotlight, acts over-familiar or freelances to prove dedication can be seen as a rival or uncontrollable and pushed down. An insecure superior is offended if you appear to decide for them.",
+   "how": "Avoid upstaging in public; don't act chummy unless they set that tone; frame your role as helping them; with an insecure boss, offer options rather than telling them what to do; a pattern of reliability earns more than solo triumphs. With a very insecure boss, consider not working under them.",
+   "limits": "Little to fear from a weak or departing superior (P00001); over-applied, this becomes hiding your work, which conflicts with visibility advice.",
+   "staff_eng": "When your director presents the architecture you drove, back them up in the meeting rather than correcting the framing in front of their peers.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "toxic-boss"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00001",
+    "P00002",
+    "P09212",
+    "P00059",
+    "P02839",
+    "P00384",
+    "P00153",
+    "P00233"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 5
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P04887 (YT ALifeEngineered) says to report contributions actively; staying quiet makes you invisible.",
+   "quote_ids": [
+    "P00233",
+    "P02839"
+   ]
+  },
+  {
+   "tid": "D7-01-012",
+   "title": "Share credit upward",
+   "claim": "Give your boss generous credit, including for ideas you shaped, rather than hogging the limelight.",
+   "mechanism": "Superiors want to appear as the source; letting them own the idea removes the threat and makes them champion it, and hogging credit tends to come out later and jeopardises your standing. Ceded credit is short-term and buys long-term advancement.",
+   "how": "Credit your boss publicly; frame advice as building on their thinking; use your talent in service of their goals.",
+   "limits": null,
+   "staff_eng": "Let your manager present the reliability plan you drafted to their peers; make sure they champion it and that your name is on the doc.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00005",
+    "P00064",
+    "P00166"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00064"
+   ]
+  },
+  {
+   "tid": "D7-01-013",
+   "title": "Raise problems with seniors without threatening them",
+   "claim": "When you must flag an error or disagreement to someone senior, frame it as a neutral difference, acknowledge they own the decision, and keep it from implicating their competence.",
+   "mechanism": "Criticism threatens a boss's self-concept and people retaliate against threats to their insecurities; framing them as out of touch triggers identity defence, while acknowledging their authority lets them stop defending turf. A powerful person hearing criticism focuses on the critic, so depersonalised signals land better. Pushing on a boss's pet project or ally damages the relationship regardless of merit.",
+   "how": "Find out what they are protective of first; acknowledge the decision is theirs before giving input; present it as differing priorities with them as partner; remove yourself as the source where you can; frame follow-ups as a check-in, not a check-up.",
+   "limits": "Too indirect and the warning is ignored (P00155).",
+   "staff_eng": "Instead of 'your rollout plan is wrong', say 'it's your call - I see a different risk profile on the data migration, can we look at it together?'",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P02714",
+    "P00976",
+    "P00977",
+    "P00155",
+    "P01231",
+    "P00705"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00977",
+    "P02714"
+   ]
+  },
+  {
+   "tid": "D7-01-014",
+   "title": "Disagree privately, then commit",
+   "claim": "Take disagreement with a senior leader to them privately, learn their rationale, then commit and explain the decision honestly; never criticise them in front of others.",
+   "mechanism": "Public criticism of a superior is embarrassing, often missing context and personal; private inquiry surfaces the reasoning so you can relay it authentically without pretending to agree or looking insubordinate. A boss runs their own meeting, so direct tactics there depend on rapport.",
+   "how": "Ask privately about the rationale; argue upward in that setting; then relay the decision to the team; when a boss dominates a meeting, shift channel instead of fighting it live.",
+   "limits": "Interrupting a boss without a relationship that tolerates it (P06319).",
+   "staff_eng": "After a director overrules your design choice in a review, ask for 15 minutes to understand why, then present the decision to your team with the real reasoning.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "meeting-facilitation"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03029",
+    "P03153",
+    "P10287",
+    "P06319"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03153",
+    "P03029"
+   ]
+  },
+  {
+   "tid": "D7-01-015",
+   "title": "Recap verbal agreements in writing",
+   "claim": "After an important or sensitive verbal conversation or approval from your manager or a senior leader, send a short written recap that invites corrections.",
+   "mechanism": "Spoken approvals are easy to forget, reinterpret or deny; a dated recap fixes the shared understanding, surfaces misunderstandings on the spot, and stops anyone claiming they didn't know how you understood it. With an ambiguous or passive-aggressive boss, written artifacts remove the room for 'fine' to act as a private veto.",
+   "how": "Send the recap right away; keep it short and frame it as 'here's my understanding - correct me'; move work with an ambiguous boss into written artifacts.",
+   "limits": "Recapping every trivial exchange, or using it as a weapon, reads as distrust (P05445, P05517, P05585).",
+   "staff_eng": "After your VP okays the deprecation in a hallway chat, send a three-line 'confirming we agreed X by Q3, Y out of scope' note.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "decision-request",
+    "toxic-boss"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04858",
+    "P05344",
+    "P05386",
+    "P05443",
+    "P05445",
+    "P05508",
+    "P05517",
+    "P05539",
+    "P05585",
+    "P05622",
+    "P13133"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 6
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04858",
+    "P13133"
+   ]
+  },
+  {
+   "tid": "D7-01-016",
+   "title": "Flexibility should be reciprocal",
+   "claim": "Treat optional favours to your manager as reciprocal: if they refused your reasonable need 'for business reasons', you may decline their discretionary ask and say why.",
+   "mechanism": "'Family' and 'team player' appeals borrow loyalty the organisation hasn't earned; one-way flexibility trains it to take, and naming a specific past refusal shows the double standard and removes the guilt lever.",
+   "how": "Treat out-of-hours or unpaid asks as requests, not obligations; point to how your own past need was handled; keep track of the balance.",
+   "limits": "Visible tit-for-tat can sour the relationship; in the skits it led to disciplinary meetings, a 'difficult' reputation and an exit (P05416, P05493, P05590).",
+   "staff_eng": "When asked to cover a weekend launch after your leave request was refused, you can decline and reference that refusal calmly.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "toxic-boss"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05349",
+    "P05400",
+    "P05416",
+    "P05493",
+    "P05561",
+    "P05590",
+    "P05629"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05493",
+    "P05629"
+   ]
+  },
+  {
+   "tid": "D7-01-017",
+   "title": "Be generous with people's personal needs",
+   "claim": "When someone you lead has an emergency or makes an honest request, acknowledge it, accept a 'no' to optional work without pressure, and give more than asked when you can.",
+   "mechanism": "People remember how they were treated at their most vulnerable; refusing reasonable flexibility costs their discretionary effort permanently, while generosity builds trust and loyalty.",
+   "how": "Make the exception; tell people they don't need to cancel plans; acknowledge the feeling before the logistics.",
+   "limits": "Not every business can grant every request; the acknowledgement still matters (P08253).",
+   "staff_eng": "When a mentee asks to skip an on-call week for a family issue, sort the swap yourself rather than making them justify it.",
+   "terms": [],
+   "situations": [
+    "team-crisis",
+    "saying-no"
+   ],
+   "domain": "D10",
+   "members": [
+    "P05417",
+    "P05511",
+    "P05418",
+    "P08253"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05511"
+   ]
+  },
+  {
+   "tid": "D7-01-018",
+   "title": "Calm a micromanager with predictable updates",
+   "claim": "Handle a micromanaging boss by sending short updates before they ask and owning one small thing fully, then negotiating for more autonomy in stages.",
+   "mechanism": "Micromanaging comes from the manager's own fear and uncertainty, not your performance; pushing back reads as a threat and increases control, while reliable updates and small proven wins reduce the fear. Each time they have to chase you, you teach them chasing works. Visible distrust also erodes your reputation with others.",
+   "how": "Agree a structured update schedule; send one high-signal update unprompted; ask for full ownership of something small, deliver, ask for a bit more; don't take it as proof your work is bad.",
+   "limits": "Immediately pushing back is perceived as a threat (P08494).",
+   "staff_eng": "With a director who pings daily on your migration, send a Friday status note with risks and next steps, then propose moving to biweekly once it's been reliable for a month.",
+   "terms": [],
+   "situations": [
+    "toxic-boss",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P06936",
+    "P07300",
+    "P07647",
+    "P08494",
+    "P13032",
+    "P08396"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13032",
+    "P07647"
+   ]
+  },
+  {
+   "tid": "D7-01-019",
+   "title": "Replace micromanaging with clear signals",
+   "claim": "Instead of monitoring, make explicit what success looks like, what the team can decide, and which signals mean they must pull you in.",
+   "mechanism": "Micromanagement starts when there's no clear way to show risk; it takes away autonomy and leaves the manager anxious, while goals and decision rights give a principled trigger for involvement and let a trusted team move fast. Partners stay informed by listening and asking why rather than dictating.",
+   "how": "Ask how the team measures success and have them make it visible; wait a week or two before digging in; map decision rights and escalation signals; stay curious rather than telling them how.",
+   "limits": null,
+   "staff_eng": "When leading a cross-team project, agree which calls each tech lead owns and what triggers an escalation to you, instead of reviewing every PR.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P02287",
+    "P13042",
+    "P08906",
+    "P03206"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13042"
+   ]
+  },
+  {
+   "tid": "D7-01-020",
+   "title": "Hold managers to promises you acted on",
+   "claim": "If a manager promised you something you acted on and it turns out they lacked authority, keep it their problem to honour rather than accepting a worse substitute.",
+   "mechanism": "You acted in good faith; absorbing the cost rewards their carelessness and teaches that promises are free, while holding firm pushes the fix upward where it belongs. Promises beyond someone's authority set anchors that make any later correction feel like a loss.",
+   "how": "Restate what was promised; decline the downgraded swap; leave resolving it with their bosses or HR to them; if you manage people, correct overselling by your managers early.",
+   "limits": null,
+   "staff_eng": "If your manager promised a level bump with the reorg and HR says no, ask them to resolve it rather than quietly accepting a title-only change.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05361",
+    "P05389",
+    "P05473",
+    "P05525",
+    "P05540",
+    "P05588",
+    "P01552"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 4
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05389",
+    "P05588"
+   ]
+  },
+  {
+   "tid": "D7-01-021",
+   "title": "Ask senior people for advice to build the relationship",
+   "claim": "Build relationships with senior people and resistant stakeholders by asking for their advice or input, especially on unfinished work in their area of expertise.",
+   "mechanism": "Being asked for advice is flattering, gives a superior the gratification of sharing experience, and turns them into co-creators who sell themselves on the result; a stakeholder's real need is often reassurance or a sense of contribution. Nobody reviews your non-code work unless you ask.",
+   "how": "Ask how they got where they are and what they'd do in your place before asking for something; bring drafts, not finished products; ask your manager to review docs and presentations; get improvement plans vetted by someone experienced; if a powerful stakeholder insists on a harmless change, make it.",
+   "limits": "Overt flattery is obvious and looks bad to peers (P00004).",
+   "staff_eng": "Share a rough design doc with the principal engineer who owns the adjacent system and ask what they'd change, before the formal review.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "networking",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P02750",
+    "P06398",
+    "P00004",
+    "P01927",
+    "P01976",
+    "P02221",
+    "P05729",
+    "P03369",
+    "P00073"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01976",
+    "P02750"
+   ]
+  },
+  {
+   "tid": "D7-01-022",
+   "title": "Do your homework before taking a senior's time",
+   "claim": "Before asking a senior or high-calibre person for help, show a connection, explain why them, and arrive prepared with a specific, bounded question.",
+   "mechanism": "Busy senior people guard their time; generic or unprepared requests signal poor understanding and get ignored, while a deep first question and a bounded ask make yes easy. Mentors invest more in people who come prepared and visibly apply their advice.",
+   "how": "Research first; never ask what they could answer for anyone; bound the request (goal, behaviour or skill); stay calm and act on what they say.",
+   "limits": null,
+   "staff_eng": "Before asking a VP to sponsor your platform proposal, read their last strategy doc and open with how your proposal fits its second priority.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "skip-level"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02727",
+    "P11676",
+    "P04491",
+    "P11592"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11676"
+   ]
+  },
+  {
+   "tid": "D7-01-023",
+   "title": "Don't let seniority freeze you",
+   "claim": "Ask senior people questions even when it feels intimidating, remembering they share the same fears and insecurities.",
+   "mechanism": "Seniors hold experience you lack and fear of looking stupid blocks the fastest route to learning; seeing them as fallible removes the status gap that freezes you.",
+   "how": "Treat questions as learning rather than exposure; remind yourself of their ordinary fears before the conversation.",
+   "limits": null,
+   "staff_eng": "Ask the CTO the clarifying question in the architecture forum rather than guessing afterwards.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "presenting"
+   ],
+   "domain": "D12",
+   "members": [
+    "P12376",
+    "P08885"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08885"
+   ]
+  },
+  {
+   "tid": "D7-01-024",
+   "title": "Make it easy for your manager to advocate for you",
+   "claim": "Agree written goals with your manager until they endorse them, report progress against them, and build your promo case with them.",
+   "mechanism": "A manager who signed off on your goals is invested in your success at review time; your recognition is also their win. They must defend your goals in calibration, so pushback that goals aren't ambitious enough often predicts what their peers will say. They know what the committee wants; you know the details.",
+   "how": "Come prepared with goals and a work log; iterate goals until explicitly endorsed and record them; help build the case for why goals are hard enough; write the packet together; make open, mutually beneficial deals such as extra effort in exchange for explicit backing at calibration.",
+   "limits": "A responsible manager can't promise a rating for hitting goals because ratings are calibrated (P03267); unethical deals are out (P05092).",
+   "staff_eng": "Keep a shared doc of Staff-level goals your manager signed off on, update it monthly, and draft the packet with them before calibration.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration",
+    "1on1-manager"
+   ],
+   "domain": "D9",
+   "members": [
+    "P03260",
+    "P03297",
+    "P03787",
+    "P03267",
+    "P01146",
+    "P05092"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03260",
+    "P01146"
+   ]
+  },
+  {
+   "tid": "D7-01-025",
+   "title": "Bring a draft growth plan",
+   "claim": "Own your growth by writing your career goals and plan yourself and bringing the draft to your manager to react to and map onto business needs.",
+   "mechanism": "Managers are busy and invest in people who ask; a draft lets them edit in minutes, and without it they default to steering you toward contested paths. Good work alone doesn't guarantee advancement; an explicit plan makes growth a shared agenda.",
+   "how": "Pre-announce the conversation; bring a one-page plan; set 1-, 3- and 5-year goals reviewed quarterly; be specific about the next one or two years and broader beyond, without fixating on a title.",
+   "limits": "Blurting 'what do I need to get promoted?' at the end of a 1:1 gets a vague answer (P05190).",
+   "staff_eng": "Bring your manager a one-page 'path to Staff' draft listing the scope you want next year and ask them to mark it up.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "interview"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01066",
+    "P05190",
+    "P04649",
+    "P05673"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05190"
+   ]
+  },
+  {
+   "tid": "D7-01-026",
+   "title": "Propose your own high-impact scope",
+   "claim": "Find high-impact work and propose it, or a new role, to your manager instead of waiting to be assigned.",
+   "mechanism": "At Staff+ nobody hands you a backlog of high-impact work; framing your strengths around value to the company makes it a shared design problem, and a working thing proves you more convincingly than a pitch.",
+   "how": "Tell your manager what you think is important and what you're good at; ask where you can add most value; build something real in the space you want.",
+   "limits": "The company may not need the role, and the path depends on privilege and risk appetite (P04203).",
+   "staff_eng": "Write a one-pager on the platform gap you see, prototype the fix, and ask your manager to make it your next charter.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "new-role",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03875",
+    "P04203",
+    "P04898"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03875"
+   ]
+  },
+  {
+   "tid": "D7-01-027",
+   "title": "Never make your manager ask for status",
+   "claim": "Push short, filtered status to your manager and skip-level before they ask: accomplishments, blockers and priorities that matter to them.",
+   "mechanism": "Overloaded managers can't see ground-level work and assume you have none if you don't surface it; if they have to ask, you've lost the chance to frame your progress. Raw activity summaries get ignored; only impact that matters to each audience helps. Managers can only staff and grow you with accurate information.",
+   "how": "Send a regular short note; filter to what they care about; report contributions rather than letting work speak for itself; keep a shared doc of progress, load and goals.",
+   "limits": "Empty check-in noise rather than impact (P04535).",
+   "staff_eng": "Send a weekly five-line update to your manager and director on the migration: shipped, risk, ask - before anyone has to ping you.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "skip-level",
+    "exec-update"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04840",
+    "P04889",
+    "P05186",
+    "P04535",
+    "P04536",
+    "P04887",
+    "P01109"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04889",
+    "P04887"
+   ]
+  },
+  {
+   "tid": "D7-01-028",
+   "title": "Bring problems with a proposed solution",
+   "claim": "When you raise a problem with your manager or a leader, bring options and a recommendation, or at least a path forward, and ask for their advice rather than demanding a fix.",
+   "mechanism": "Managers are overloaded and critiquing a proposal is far easier than inventing one; problems alone get you known as the person with problems and make the manager feel stuck, while a proposal opens discussion and shows ownership. Pressing a leader with complaints signals a low-level IC.",
+   "how": "Structure it as problem, impact, options, recommendation; bring a proposal even if it might be wrong; ask 'how would you approach it?'; don't delay to polish a full solution.",
+   "limits": "Spending so long crafting a solution that the boss hears late (P01223).",
+   "staff_eng": "Raise the flaky deploy pipeline as 'costs us ~6 hours a week; options A/B/C; I recommend B, need two weeks of one engineer'.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "decision-request",
+    "exec-update"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03494",
+    "P03744",
+    "P04765",
+    "P05796",
+    "P01223",
+    "P04655",
+    "P02228",
+    "P02411",
+    "P04618"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04765",
+    "P03744"
+   ]
+  },
+  {
+   "tid": "D7-01-029",
+   "title": "Raise risks and bad news early",
+   "claim": "Flag problems, blockers, likely slips and even vague worries the moment you see them, with trade-off options, instead of pushing through alone.",
+   "mechanism": "Bad news gets worse with time; early warning lets people cut scope or add help and reads as information, while late surprises damage your reputation and become blame. Teams burn out building what the PM would have compromised on; engineers who struggle alone look unreliable. Senior people are expected to handle issues before they become urgent for their boss.",
+   "how": "Report a likely miss as soon as you know; bring trade-off options, not just a delay; say what you need; mention nagging intuitions too; when you must let the boss down, acknowledge the impact on them and offer a small fix.",
+   "limits": "Some organisations punish raising issues early (P02257).",
+   "staff_eng": "Tell your manager in week 2, not week 8, that the dependency team's API will slip, with a 'ship without feature X' option.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "1on1-manager",
+    "scope-negotiation"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01767",
+    "P02257",
+    "P03344",
+    "P03429",
+    "P05153",
+    "P12963",
+    "P13050",
+    "P02340",
+    "P08400"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13050",
+    "P05153"
+   ]
+  },
+  {
+   "tid": "D7-01-030",
+   "title": "Pull your manager into people problems",
+   "claim": "Make major people problems and hidden conflicts your manager's problem too, and expect to raise them more than once.",
+   "mechanism": "Your boss tends to defer problems that affect you more than them, sees a toxic high performer's output rather than the damage, and lets many issues resolve on their own; repeating signals that it persists.",
+   "how": "Actively involve your manager in the solution; plan for a series of conversations; repeat important issues that seem forgotten (often about three times); also try to clear the air with the people involved yourself.",
+   "limits": "The three-times pattern isn't a deliberate policy, it just tends to happen (P02401).",
+   "staff_eng": "If a senior engineer is steamrolling juniors in reviews, raise it with your manager with examples, and again a few weeks later if nothing changes.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "conflict-with-peer"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01873",
+    "P02309",
+    "P03487",
+    "P02401"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01873",
+    "P02401"
+   ]
+  },
+  {
+   "tid": "D7-01-031",
+   "title": "Go looking for problems",
+   "claim": "Don't rely on an open door; walk around and talk to people you don't usually hear from to find small problems early.",
+   "mechanism": "People only escalate what they think is important and telling a boss is risky, so the boss is often last to know; noticing small problems early keeps them from growing.",
+   "how": "Seek out people you don't normally talk to; fix small issues yourself where you can.",
+   "limits": "Office hours alone attract the same few complainers (P03220).",
+   "staff_eng": "Do occasional coffee chats with engineers on teams that depend on your platform rather than waiting for tickets.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D10",
+   "members": [
+    "P02357",
+    "P03220"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02357"
+   ]
+  },
+  {
+   "tid": "D7-01-032",
+   "title": "No surprises: agree how you'll stay aligned",
+   "claim": "Agree with your manager which decisions you make alone, inform them of, consult on, or leave to them, and treat a surprise as an incident.",
+   "mechanism": "Surprises break a busy manager's rhythm and make them question your ownership; bosses' comfort zone for delegation starts small and widens with confidence. Some surprise means real delegation; frequent surprise means unclear controls. Once trusted, quietly solving unknown problems makes you invaluable.",
+   "how": "Map decision zones explicitly; use surprise frequency as the gauge; once trust exists, handle obvious things and inform afterwards.",
+   "limits": "Before trust is built, big independent bets scare managers (P05106).",
+   "staff_eng": "Agree that you can pick libraries and approve designs in your area but must loop in your manager before committing other teams' time.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03632",
+    "P03852",
+    "P01237",
+    "P05106"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03852",
+    "P03632"
+   ]
+  },
+  {
+   "tid": "D7-01-033",
+   "title": "Executives want a time-boxed plan",
+   "claim": "With executives, bring a scoped, time-boxed plan with a clear payoff and an update time, and don't hide bad news.",
+   "mechanism": "Executives dislike vague problems and failures; a concrete plan turns a complaint into a decision and, in a crisis, shifts them from 'should we replace this person' to 'does this next step make sense'. Hiding problems always goes badly; agreeing when they spot an issue and following up with data builds credibility.",
+   "how": "Send short plans with a committed next update; state ROI; tell them problems openly; don't argue when they spot one, follow up with data.",
+   "limits": null,
+   "staff_eng": "During a sev-1 with a VP watching, post 'next 60 min: roll back X, verify Y; next update 14:30' rather than a stream of findings.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "incident-postmortem",
+    "decision-request"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04777",
+    "P12841",
+    "P02410",
+    "P03675"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04777"
+   ]
+  },
+  {
+   "tid": "D7-01-034",
+   "title": "Negotiate load instead of absorbing it",
+   "claim": "When you're at capacity, tell your manager and propose moving lower-priority work off your plate, backed by data on where your time goes.",
+   "mechanism": "Managers give work to busy effective people, underestimate tasks and assume you have time as long as you say yes; they see output, not its cost. Framing it as a shared capacity problem with your own ideas makes it a joint optimisation. Small 'quick favours' survive because nobody names their cost.",
+   "how": "Track your time and show it; propose to drop, automate or hand off low-value work; name the cost of quick-favour requests and route them through a queue; agree with your manager which problems you'll fix well and which you'll do poorly.",
+   "limits": "A manager who answers 'you still have Sunday morning' reveals character (P05107).",
+   "staff_eng": "Show your manager that 40% of your week goes to ad-hoc support pings and propose an intake queue so you can focus on the Staff project.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "saying-no",
+    "deadline-pressure",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04972",
+    "P05107",
+    "P05108",
+    "P05313",
+    "P12998",
+    "P04893",
+    "P13129",
+    "P01040"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05108",
+    "P12998"
+   ]
+  },
+  {
+   "tid": "D7-01-035",
+   "title": "Agree with your manager what kind of Staff engineer you are",
+   "claim": "Work through your manager's expectations and fears of the Staff role and agree how you'll work, including staying visibly hands-on.",
+   "mechanism": "Many managers have never worked with an effective Staff+ engineer and fear the 'tyrannical architect'; overloaded managers offload management work onto Staff engineers; a pure support role can hurt evaluation. Engineers who understand the manager's job and clearly don't want their seat become trusted partners.",
+   "how": "Learn their priorities and pressures and address the fear explicitly; keep absorbed management work a temporary overflow; agree how much direct delivery is expected; if you've managed before, say you don't want their job.",
+   "limits": null,
+   "staff_eng": "Early with a new EM, say 'I'm not here to override your team's decisions - here's how I'll weigh in on design' and agree what you'll ship yourself.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03839",
+    "P03855",
+    "P04179",
+    "P04686"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03839"
+   ]
+  },
+  {
+   "tid": "D7-01-036",
+   "title": "Staff is the full leadership role",
+   "claim": "At Staff and above, behaviour, communication and reaching beyond your lane matter as much as technical skill.",
+   "mechanism": "From senior level up the bottleneck shifts to communication, reputation and growing others; Staff engineers with leadership gaps get labelled expensive to involve and sidelined; part of the value is stepping outside your lane in a crisis and considering long-term impact.",
+   "how": "Work deliberately on communication and reputation; help wherever needed in a crisis; think about recurrence and maintainability, not just the fix.",
+   "limits": "Technical ability never stops mattering (P04581).",
+   "staff_eng": "During an incident outside your area, jump in to coordinate; afterwards drive the fix that prevents recurrence.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03860",
+    "P03882",
+    "P04581",
+    "P03363"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03860"
+   ]
+  },
+  {
+   "tid": "D7-01-037",
+   "title": "Hold skip-levels and leadership 1:1s",
+   "claim": "Meet regularly with your skip-level and other leaders to learn what they care about and give them a candid front-line view.",
+   "mechanism": "Reporting chains filter information to your team; leaders reveal priorities and pain points in 1:1s, rarely hear front-line stories, and are more honest with people they trust. Few people approach executives directly, so a candid, prepared view stands out. Your boss can shortcut months of mapping the influence network.",
+   "how": "Hold regular skip-levels; bring a safe update, a front-line story or process feedback you've already acted on; ask your boss for key people to meet; build trust with senior people.",
+   "limits": "Where skip-levels are unusual they can look like undermining your manager - say why (P03878); don't raise process feedback you haven't helped fix (P05955).",
+   "staff_eng": "Book a monthly 30-minute skip-level with your director and bring one customer pain story plus what you've done about it.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "networking",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03878",
+    "P03512",
+    "P05955",
+    "P04934",
+    "P05117",
+    "P01313"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03512",
+    "P05955"
+   ]
+  },
+  {
+   "tid": "D7-01-038",
+   "title": "Most managers are untrained, not malicious",
+   "claim": "Assume a manager's damaging behaviour is usually ignorance of your constraints or collateral from their own goals, and give them room to make mistakes.",
+   "mechanism": "Most engineering managers learned on the job and are lonelier than before; they don't live inside your head. Assuming bad intent changes your behaviour and can make it come true; feeling targeted leads to the wrong response.",
+   "how": "Assume good intent when they put you in a bad spot; don't expect perfect judgment; tell them your constraints.",
+   "limits": null,
+   "staff_eng": "When your manager commits you to a deadline without asking, explain the constraint they didn't know about rather than treating it as an attack.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "toxic-boss"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04688",
+    "P05296",
+    "P05109",
+    "P00776",
+    "P01106"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05109",
+    "P00776"
+   ]
+  },
+  {
+   "tid": "D7-01-039",
+   "title": "Diagnose a bad boss, then repair or exit",
+   "claim": "Work out whether a bad boss is overwhelmed, untrained or truly toxic; if it's unchangeable, focus on your own actions and plan your exit - and check you aren't the toxic one.",
+   "mechanism": "Most bad bosses are overloaded or untrained and can be reached; a genuinely toxic person rarely changes, staying lets the habits rub off, and lasting resentment poisons you. You're judged by actions, not intentions.",
+   "how": "Check with your skip-level whether the behaviour is acceptable; set your own standard of good enough and your limits; if you resent every manager, look at yourself.",
+   "limits": "Leaving is hard when bills depend on the job (P08393); people can change, it's just unlikely (P04584).",
+   "staff_eng": "If your manager belittles people in reviews, ask your director whether that's acceptable here; if yes, start looking.",
+   "terms": [],
+   "situations": [
+    "toxic-boss"
+   ],
+   "domain": "D7",
+   "members": [
+    "P08393",
+    "P04584",
+    "P04592",
+    "P02229",
+    "P08998"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08393"
+   ]
+  },
+  {
+   "tid": "D7-01-040",
+   "title": "Be straight with powerful people",
+   "claim": "Give senior people your clear, honest opinion, stay transparent rather than vague, and refuse to lie for or to your boss.",
+   "mechanism": "They come to you for judgment, so mirroring their wishes makes you useless; silence and ambiguity arouse suspicion in superiors; someone who won't lie for a superior can be trusted not to lie to them. Early transparency with a new manager invites reciprocity.",
+   "how": "Give a clear view and hold it; keep talking to your boss rather than going quiet; say plainly when asked to shade the truth.",
+   "limits": "Brutal honesty isn't always right (P07957); integrity can cost you (P10334); depends on the manager reciprocating (P03261).",
+   "staff_eng": "When your VP asks whether the date is realistic, say 'no, here's why' rather than what they hope to hear.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "pushback-from-senior",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P07957",
+    "P10334",
+    "P00047",
+    "P03261"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07957",
+    "P10334"
+   ]
+  },
+  {
+   "tid": "D7-01-041",
+   "title": "Own mistakes to your boss quickly",
+   "claim": "When you make a mistake, own it to your boss promptly and lightly, refuse alibis even when offered, and repair it in the present.",
+   "mechanism": "Owning it defuses anger and moves to fixing; treating it as minor without grovelling invites the superior to be generous; citing your track record reads as dismissive because people react to how they're treated now. A record of wins and failures keeps self-assessment honest.",
+   "how": "State it, own it, propose the fix; don't over-apologise; don't defend with past successes.",
+   "limits": "Among equals, lightness can seem callous (P00288).",
+   "staff_eng": "In the postmortem, say 'my config change caused it; here's the guardrail I'm adding' before anyone asks.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "being-blamed",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01966",
+    "P00288",
+    "P08836",
+    "P09327"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01966"
+   ]
+  },
+  {
+   "tid": "D7-01-042",
+   "title": "Act as a trusted proxy for a leader",
+   "claim": "When speaking on an executive's behalf, absorb their worldview so you'd give their answer, advocate only what you believe, and use their name sparingly.",
+   "mechanism": "People trust a proxy only if confident you'd answer as the leader would; consistency keeps that trust, genuine belief keeps advocacy honest, and overusing the exec's authority weakens it.",
+   "how": "Learn how they reason; say what they would say; invoke them rarely.",
+   "limits": null,
+   "staff_eng": "When driving your VP's platform strategy across teams, explain the reasoning in your own words rather than saying 'the VP wants this'.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03630",
+    "P03771"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03771"
+   ]
+  },
+  {
+   "tid": "D7-01-043",
+   "title": "Keep your sponsor aligned",
+   "claim": "Check in with your sponsor at major checkpoints with short prepared summaries, keep confirming their support, and agree up front who breaks ties.",
+   "mechanism": "Sponsorship quietly wanes as circumstances change and is harder to regain than maintain; sponsors have little time and need highlights; deadlocks need a decider, and a distant sponsor deciding may pick a path nobody likes. Favourites who forget their position depends on a sponsor lose it.",
+   "how": "Summarise at milestones, not raw drafts; reconfirm support; set the tie-breaker early and use the sponsor as last resort; don't take your position for granted.",
+   "limits": "Some sponsors want work in progress (P03969).",
+   "staff_eng": "For a multi-team migration, send your VP sponsor a one-page checkpoint each phase and agree early that the two tech leads decide before escalating.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03945",
+    "P03964",
+    "P03969",
+    "P00003"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03969"
+   ]
+  },
+  {
+   "tid": "D7-01-044",
+   "title": "Don't become the indispensable bottleneck",
+   "claim": "Avoid making yourself the only person who can run something; be legible and transferable, and steer change through others.",
+   "mechanism": "From leadership's seat a single point of failure is risk, not leverage, so the indispensable person is kept in place; being 'too good at your current role' can block promotion because it leaves a gap. Trying to be involved in everything spreads you thin.",
+   "how": "Document and hand off; trust others and flag issues rather than doing it all; if told you're too valuable where you are, name it.",
+   "limits": "Resigning on the spot, as in the skit, is drastic without another offer (P05454).",
+   "staff_eng": "Write the runbooks and train a second owner for the system only you understand before your Staff case.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13022",
+    "P03836",
+    "P05454"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13022"
+   ]
+  },
+  {
+   "tid": "D7-01-045",
+   "title": "Speak their language to build rapport",
+   "claim": "Adopt the other person's vocabulary, use inclusive 'we' language, and find something real you share to build rapport.",
+   "mechanism": "Shared language and common bonds signal you're one of their people, which builds trust, identification and support; a shared reference lowers people's guard.",
+   "how": "Borrow their metaphors and terms; use 'we'; find a genuine common thing.",
+   "limits": "Faking a shared interest backfires (P07795).",
+   "staff_eng": "With a product VP, talk in their terms (activation, churn) rather than in latency percentiles.",
+   "terms": [],
+   "situations": [
+    "small-talk",
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00483",
+    "P02797",
+    "P07795"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00483"
+   ]
+  },
+  {
+   "tid": "D7-01-046",
+   "title": "Lead with the bottom line to seniors",
+   "claim": "With senior people, lead with the conclusion, know your material, cover at most a few things, and keep turns short so it becomes a dialogue.",
+   "mechanism": "Building up loses busy listeners; monologues invite interruption and signal poor judgment. Bosses want the important issues and how they can help, not activity lists. Open questions reveal their level so you can pitch it right.",
+   "how": "Conclusion first; one or two sentences per turn; at most three items per meeting; probe their level first.",
+   "limits": "Sometimes a checklist run-through is appropriate, rarely (P01224).",
+   "staff_eng": "Open the exec review with 'we recommend delaying launch two weeks; here's the one risk driving it' and then pause.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "1on1-manager"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05276",
+    "P10664",
+    "P10679",
+    "P12211",
+    "P01224"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10679",
+    "P05276"
+   ]
+  },
+  {
+   "tid": "D7-01-047",
+   "title": "Minimise your manager's effort",
+   "claim": "Hand your manager finished results and make anything you need them to review one click away.",
+   "mechanism": "Every extra click or step is friction that delays busy reviewers; removing effort saves their time and signals competence.",
+   "how": "Send the result, not instructions to find it; link directly; make it easy to read.",
+   "limits": null,
+   "staff_eng": "Paste the decision and the doc link in the message instead of 'it's somewhere in the RFC folder'.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "decision-request"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05726",
+    "P05736"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05736"
+   ]
+  },
+  {
+   "tid": "D7-01-048",
+   "title": "Send pre-reads for heavy topics",
+   "claim": "For high-stakes or context-heavy conversations, send a written pre-read beforehand; when handed a last-minute one, distil it into takeaways.",
+   "mechanism": "Advance context lets the meeting go to deciding instead of briefing, and lets people digest and react privately rather than blowing up over phrases; last-minute pre-reads are often sent to make a point.",
+   "how": "Email the pre-read ahead; when receiving one late, pull out key points and talking points before you walk in.",
+   "limits": null,
+   "staff_eng": "Send your manager the org-design proposal two days before the 1:1 so the time is spent on the decision.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "decision-request",
+    "giving-feedback"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05794",
+    "P06124",
+    "P01862"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05794"
+   ]
+  },
+  {
+   "tid": "D7-01-049",
+   "title": "Own the 1:1 agenda",
+   "claim": "Drive your 1:1s with your manager: keep a running doc with an open-items list, add topics ahead of time, and push for a stable slot.",
+   "mechanism": "Busy managers treat 1:1s as optional unless you show they matter and won't bring topics; at senior levels personal feedback dries up unless you pull it. Writing a hard topic down commits you to raise it; batching non-urgent items cuts interruptions.",
+   "how": "Keep one shared doc with project links and an 'outstanding' list; send topics in advance; confirm the day before if they keep cancelling; batch non-urgent items for the next 1:1; ask for feedback explicitly.",
+   "limits": "Some managers expect immediate responsiveness (P08871).",
+   "staff_eng": "Keep a 1:1 doc with 'open questions' at the top and add 'comp review' a week ahead so you prepare instead of improvising.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "comp-negotiation"
+   ],
+   "domain": "D7",
+   "members": [
+    "P02217",
+    "P02409",
+    "P06129",
+    "P02224",
+    "P02363",
+    "P01770",
+    "P08871",
+    "P06070",
+    "P06088"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02217",
+    "P06088"
+   ]
+  },
+  {
+   "tid": "D7-01-050",
+   "title": "Keep status out of 1:1s",
+   "claim": "Move status to email or chat and reserve 1:1s for topics with nuance.",
+   "mechanism": "Status repeats what's already known and crowds out the one private channel you have.",
+   "how": "Send status asynchronously; bring the nuanced topics live.",
+   "limits": "If you report on critical or nascent projects to senior management, status in the 1:1 can make sense (P02218, P02282).",
+   "staff_eng": "Send your weekly update before the 1:1 and use the time for the reorg concern.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P02218",
+    "P02282"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02282"
+   ]
+  },
+  {
+   "tid": "D7-01-051",
+   "title": "Run 1:1s reliably and follow through",
+   "claim": "Anchor 1:1s to agreed expectations and blockers, then schedule time to do the action items before the next one.",
+   "mechanism": "Anchoring to expectations keeps you aligned instead of discovering a gap at review; a manager who sees you prepare, track and follow through trusts you with more autonomy. Cues in your workflow keep prep from slipping.",
+   "how": "Review notes right after; prioritise actions and block calendar time; put prep reminders in the 1:1 doc.",
+   "limits": null,
+   "staff_eng": "End each 1:1 by noting two actions in the doc and blocking time for them that week.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04518",
+    "P05789",
+    "P05798",
+    "P06123"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05789"
+   ]
+  },
+  {
+   "tid": "D7-01-052",
+   "title": "Negotiate and re-confirm expectations",
+   "claim": "Proactively negotiate your mandate and expectations with your boss, check them again after you start, and keep re-confirming.",
+   "mechanism": "Bosses judge you against their expectations, not your output; they often express what they want poorly and expectations shift, and in a later dispute the boss wins. Recruiting talk is optimistic, so newcomers overestimate their latitude. Ambiguous ownership causes anxiety and misdirected effort.",
+   "how": "In week one re-check the mandate; share emerging findings repeatedly; state your understanding of your responsibilities and ask if they agree; educate a boss whose view differs, carefully; with multiple bosses, get them in one room.",
+   "limits": "Care if the boss is invested in the status quo or partly responsible for the problems (P01232).",
+   "staff_eng": "In your first month as Staff on a new org, write 'here's what I think you need from me' and get your director to edit it.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01219",
+    "P01226",
+    "P01202",
+    "P01190",
+    "P04027",
+    "P01232",
+    "P01201",
+    "P01241",
+    "P08410"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01226",
+    "P04027"
+   ]
+  },
+  {
+   "tid": "D7-01-053",
+   "title": "Make an agreed plan your contract",
+   "claim": "Write a plan with your boss covering what you will and won't do, including time for diagnosis, and treat it as a contract.",
+   "mechanism": "A written, agreed plan turns vague expectations into commitments with checkpoints, reframes early restraint as following the plan, and means known gaps aren't counted as failures.",
+   "how": "Draft a 90-day plan and get buy-in; negotiate diagnosis time and hold to it under pressure; pick a few problems to fix well and agree to do the rest poorly.",
+   "limits": null,
+   "staff_eng": "On joining a new org, agree a 60-day listening period and three priority problems with your director in writing.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "scope-negotiation"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01243",
+    "P01227"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01243"
+   ]
+  },
+  {
+   "tid": "D7-01-054",
+   "title": "Cover the key conversations with a new boss",
+   "claim": "With a new boss, deliberately work through situation, expectations, resources, working style and your development, and own keeping in contact.",
+   "mechanism": "Each thread addresses a different source of misalignment; distance or autonomy creates gaps where expectations shift unnoticed, and each situation has a bottleneck only the boss can unblock.",
+   "how": "Sequence the conversations roughly in that order; ask for the help your situation needs; stay in regular contact even with autonomy; with a remote boss, add communication discipline, clear metrics and early face time.",
+   "limits": null,
+   "staff_eng": "With a new remote director, schedule an in-person kickoff and a weekly written update with agreed metrics.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01230",
+    "P04393",
+    "P01221",
+    "P01242"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "The First 90 Days (Updated and Expanded)",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01230"
+   ]
+  },
+  {
+   "tid": "D7-01-055",
+   "title": "Negotiate working styles openly",
+   "claim": "Adapt to your boss's working style, and raise serious differences explicitly once you've built credibility, framing them around results.",
+   "mechanism": "Style mismatches create friction the boss attributes to you; unspoken differences read as disrespect. Good managers want you to manage up ethically; giving them useful org context reduces friction.",
+   "how": "Agree on information preferences, feedback and emergencies; share wider-org context as useful information, not a problem for them; raise differences early but after credibility.",
+   "limits": "Never adapt in ways that compromise results (P01225); managing up turns destructive when it means controlling information (P03634).",
+   "staff_eng": "Ask your new manager 'do you want Slack pings or a daily digest, and what counts as an emergency?'",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "new-role"
+   ],
+   "domain": "D7",
+   "members": [
+    "P01225",
+    "P01238",
+    "P05103",
+    "P03634"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05103"
+   ]
+  },
+  {
+   "tid": "D7-01-056",
+   "title": "Be reliable without being chased",
+   "claim": "Deliver what you commit by the agreed date, warn early when you'll be late, and avoid commitments you can't keep.",
+   "mechanism": "Managers sort people into those who need chasing and those who don't; reliability is what people remember and trust what they can predict.",
+   "how": "Commit carefully; act with urgency on actions; flag slips before the date.",
+   "limits": "Urgency is not always-on hustle (P08864).",
+   "staff_eng": "Only commit to the API review date you can hit, and tell the requester early if it moves.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure"
+   ],
+   "domain": "D7",
+   "members": [
+    "P03259",
+    "P08864",
+    "P10027"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03259"
+   ]
+  },
+  {
+   "tid": "D7-01-057",
+   "title": "Follow through after you listen",
+   "claim": "Say what you'll do after a conversation, do it, and ask about it next time.",
+   "mechanism": "People judge whether you listened by what you do afterward; when nothing happens they conclude you didn't listen, while follow-up earns a lot of credit.",
+   "how": "Close the loop explicitly; act; check back later.",
+   "limits": null,
+   "staff_eng": "After a team raises build-time pain, report back two weeks later on what you changed.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "1on1-manager"
+   ],
+   "domain": "D2",
+   "members": [
+    "P09954",
+    "P10186",
+    "P10741"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10186"
+   ]
+  },
+  {
+   "tid": "D7-01-058",
+   "title": "Correct credit theft privately",
+   "claim": "If someone takes credit for your idea in front of the boss, don't fight it on the spot; raise it privately with a 'did you mean to...?' question and ask them to fix it.",
+   "mechanism": "Claiming it in the moment makes you look needy; a private, face-saving question lets them say they forgot and makes giving credit back easy.",
+   "how": "Wait; ask privately and non-accusingly; request they correct the record.",
+   "limits": null,
+   "staff_eng": "If a peer presents your design to the director as theirs, ask them afterwards to credit you in the follow-up note.",
+   "terms": [],
+   "situations": [
+    "credit-stolen",
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06935",
+    "P07299"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07299"
+   ]
+  },
+  {
+   "tid": "D7-01-059",
+   "title": "Ask superiors for favours sparingly",
+   "claim": "Ask superiors for favours rarely, accept them graciously, and don't immediately ask for more.",
+   "mechanism": "Rejecting a request creates guilt and resentment in the superior; asking again right after a favour signals grabbiness and spoils goodwill.",
+   "how": "Prefer earning rewards over asking; don't ask on others' behalf too often; say thanks and wait.",
+   "limits": null,
+   "staff_eng": "After your director approves the conference budget, don't follow with a headcount ask the same week.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00156",
+    "P00385"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00385"
+   ]
+  },
+  {
+   "tid": "D7-01-060",
+   "title": "Give first, unconditionally",
+   "claim": "Approach powerful people as someone who gives, offering value up front rather than a reward afterwards.",
+   "mechanism": "A gift given first creates felt obligation and implies equality; a conditional reward is just a transaction.",
+   "how": "Offer help or value before asking for anything.",
+   "limits": null,
+   "staff_eng": "Offer a busy VP's team a review of their reliability plan before asking them to adopt your platform.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00318",
+    "P02023"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02023"
+   ]
+  },
+  {
+   "tid": "D7-01-061",
+   "title": "Build status through brokering and missions",
+   "claim": "If you lack status, create it by brokering access you control or by starting a compelling initiative that recruits high-status people.",
+   "mechanism": "Granting things others want creates obligation; a socially important cause attracts prestigious participants and a network you couldn't reach on your own credentials.",
+   "how": "Use the venues you belong to (speaking slots, introductions); launch a mission-driven initiative and invite senior people in.",
+   "limits": null,
+   "staff_eng": "Start an internal reliability guild and invite principal engineers to speak, building ties beyond your org.",
+   "terms": [],
+   "situations": [
+    "networking"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02769",
+    "P02776"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02776"
+   ]
+  },
+  {
+   "tid": "D7-01-062",
+   "title": "Look for fear behind a boss's rigidity",
+   "claim": "When a boss turns rigid or aggressive about your proposal, ask what they're worried about - and notice when your own fear is making you over-explain.",
+   "mechanism": "Aggression often comes from fear of losing face or failing; surfacing the concern lets you design it away. On your side, fear of losing status pushes you to defend too hard, hedge and over-explain.",
+   "how": "Ask about their worries instead of pushing harder; recognise your defensiveness as fear and slow down.",
+   "limits": "Standing up harder or naming the dynamic may escalate with a fearful boss (P00969).",
+   "staff_eng": "When your director stonewalls the rewrite proposal, ask 'what would worry you most if we did this?'",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "decision-request"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00969",
+    "P02633"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Next Conversation: Argue Less, Talk",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00969"
+   ]
+  },
+  {
+   "tid": "D7-01-063",
+   "title": "When a lower manager overrides a senior approval",
+   "claim": "If a manager tries to reverse something a more senior leader approved for you, cite the approval, use the formal process and escalate only if refused.",
+   "mechanism": "A manager acting outside a senior approval relies on you not wanting to escalate; the formal process creates a record and puts the burden on the person overreaching.",
+   "how": "Name the approval; ask why you're treated differently; file the formal request; escalate after a refusal.",
+   "limits": null,
+   "staff_eng": "If your EM tries to cancel the conference trip your director signed off, point to the approval and submit it through the normal channel.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05420",
+    "P05435",
+    "P05509"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05435"
+   ]
+  },
+  {
+   "tid": "D7-01-064",
+   "title": "Reset a 'difficult' reputation with a new manager",
+   "claim": "If a new manager has heard you're difficult, briefly explain the boundary behind it and readily cooperate on their reasonable requests.",
+   "mechanism": "Such reputations often come from refusing unreasonable demands from one bad manager; quick cooperation on a fair ask gives first-hand evidence that outweighs hearsay.",
+   "how": "Give short context; say yes to the fair request; let behaviour do the rest.",
+   "limits": null,
+   "staff_eng": "If a new director has heard you 'block everything' in design reviews, explain the standards you held and approve their reasonable proposal promptly.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05492",
+    "P05514",
+    "P05607"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05514"
+   ]
+  },
+  {
+   "tid": "D7-01-065",
+   "title": "Your boss hears about you from others",
+   "claim": "Remember your boss's view of you is shaped by people they already trust, and watch for those who may be undermining you.",
+   "mechanism": "Bosses form opinions partly from trusted peers and reports; when you hold a coveted position some will quietly work against you while others flatter.",
+   "how": "Invest in relationships with those your boss trusts; don't over-trust any single person.",
+   "limits": null,
+   "staff_eng": "Keep good working relationships with the EMs your director listens to; they shape how your Staff impact is described.",
+   "terms": [],
+   "situations": [
+    "calibration",
+    "promo-case"
+   ],
+   "domain": "D1",
+   "members": [
+    "P01229",
+    "P02836"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01229"
+   ]
+  },
+  {
+   "tid": "D7-01-066",
+   "title": "Resolve cross-team blockers peer to peer first",
+   "claim": "When you or teammates are blocked by another team, try engineer-to-engineer conversation and self-help first, and escalate for roadmap priority only after.",
+   "mechanism": "Peer contact is faster and preserves the relationship; senior engineers have more reach, and stepping in builds a cross-company network that makes future asks easier.",
+   "how": "Reach out directly; offer to do the work; escalate to managers once direct options are exhausted.",
+   "limits": "Doing the work yourself takes longer than expected because you need their context (P03450).",
+   "staff_eng": "Before escalating a blocked API change to directors, pair with the owning team's engineer on a PR.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03360",
+    "P03450"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03450"
+   ]
+  },
+  {
+   "tid": "D7-01-067",
+   "title": "Leave on good terms",
+   "claim": "When leaving, frame it as a step in your career path, agree in writing what you'll finish, and see whether your manager fights for you before talking money.",
+   "mechanism": "Career-path language makes the boss an ally rather than someone being left; old bosses may keep pulling you back, so a written close-out list protects your transition; a manager's reaction to your resignation shows how much they value you.",
+   "how": "Use words like path and trajectory; write a close-out list; tell your manager you're leaving and watch the reaction before asking for a retention offer.",
+   "limits": "Retention offers often lead to leaving within six months anyway (P05134).",
+   "staff_eng": "When moving to another org, agree with your current manager which two projects you'll hand off and by when.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "comp-negotiation"
+   ],
+   "domain": "D11",
+   "members": [
+    "P06396",
+    "P01206",
+    "P05134"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06396"
+   ]
+  },
+  {
+   "tid": "D7-01-068",
+   "title": "Advocate for others' careers",
+   "claim": "Use your position to sponsor others where decisions about their careers are made, even if it means losing them to another team.",
+   "mechanism": "Staff+ influence reaches closed rooms others can't access; helping valued people move keeps talent in the company, and other top performers watch how they're treated.",
+   "how": "Speak up for people in calibration and staffing; personally drive transfers for people who'd otherwise leave.",
+   "limits": null,
+   "staff_eng": "Speak for a senior engineer's promotion in a calibration you sit in on, and help a strong engineer move teams rather than quit.",
+   "terms": [],
+   "situations": [
+    "calibration",
+    "promo-case"
+   ],
+   "domain": "D10",
+   "members": [
+    "P03540",
+    "P01874"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03540"
+   ]
+  },
+  {
+   "tid": "D7-01-069",
+   "title": "Clarify the question before answering",
+   "claim": "Confirm the objective or rephrase the question back before starting work or answering.",
+   "mechanism": "Brief clarification is cheaper than days on the wrong deliverable; confirmation-style questions let the other side correct you and buy thinking time.",
+   "how": "Ask 'so the goal is X, right?'; restate the question; use a genuine clarifying question for extra time.",
+   "limits": "It must be a real request, not stalling (P12058).",
+   "staff_eng": "When a VP asks for 'a plan for reliability', confirm whether they want a budget ask or an incident-reduction roadmap.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "interview",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05693",
+    "P05819",
+    "P12058"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05693"
+   ]
+  },
+  {
+   "tid": "D7-01-070",
+   "title": "Match mentoring method to the need",
+   "claim": "Use probing questions for goals, stories plus awareness for behaviour, and direct observation with actionable feedback for skills.",
+   "mechanism": "What someone wants must come from within; behaviour change depends on awareness; skills improve only from feedback on actual work.",
+   "how": "Diagnose which kind of need it is, then pick the method and follow up.",
+   "limits": "Feedback across companies is limited by sharing internal artifacts (P04511).",
+   "staff_eng": "Mentoring a senior engineer: ask questions about their goals, but review their actual design doc for skill feedback.",
+   "terms": [],
+   "situations": [
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P04511"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04511"
+   ]
+  },
+  {
+   "tid": "D7-01-071",
+   "title": "Command respect situationally",
+   "claim": "Combine assertive body language, short declarative sentences ending on a low pitch, and no repetition when you need authority.",
+   "mechanism": "Respect is signalled through what people see, hear and the words chosen; consistency across all three reads as authority.",
+   "how": "Turn it on in moments that need it.",
+   "limits": "Used all the time it comes across as bossy (P12502).",
+   "staff_eng": "Use it when stating the decision at the end of a contentious design review.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "meeting-facilitation"
+   ],
+   "domain": "D6",
+   "members": [
+    "P12502"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12502"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00082",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00145",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00259",
+   "reason": "dubious"
+  },
+  {
+   "id": "P03659",
+   "reason": "platitude"
+  },
+  {
+   "id": "P03189",
+   "reason": "off-topic"
+  },
+  {
+   "id": "P05940",
+   "reason": "off-topic"
+  },
+  {
+   "id": "P05486",
+   "reason": "context-bound"
+  },
+  {
+   "id": "P05553",
+   "reason": "context-bound"
+  }
+ ],
+ "notes": "Several entries reassigned to other domains (D1, D2, D3, D5, D6, D8, D9, D10, D11, D12). Greene 'don't outshine' entry kept as recognition and carries a tension with visibility advice."
+}

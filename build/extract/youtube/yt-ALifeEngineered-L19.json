@@ -1,0 +1,203 @@
+{
+  "unit": "yt-ALifeEngineered-L19",
+  "source": {"type": "youtube", "title": "A Life Engineered", "author": "Steve Huynh", "year": 2026},
+  "principles": [
+    {
+      "claim": "Make a deliberate career bet on how AI will change your job, either augmenting it or replacing it, and act on that bet now; assuming your job will stay the same is the one call that is almost certainly wrong.",
+      "mechanism": "Software jobs are changing faster each year than ever before. People who wait for clarity get left behind whichever future arrives, while people who commit early build the right skills before the shift is obvious.",
+      "how": "Choose a camp explicitly. If you bet on augmentation, go deep on AI tooling now: run several agents in parallel, build custom subagents, pay for the top tool tiers. If you bet on replacement, start moving your skills toward what replacement will create (second- and third-order effects) as if your current job is going away.",
+      "backfires_when": null,
+      "term": "augment vs. replace bet",
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": ["D12", "D8"],
+      "situations": [],
+      "quote": "So, regardless of which side you believe, if you think your job is going to stay the same by this time next year, you are almost definitely wrong.",
+      "where": "HLxA1Gh-x3g [35:20]"
+    },
+    {
+      "claim": "When you judge whether some part of your work is safe from AI, ask whether its limitation is temporary or fundamental, and stop moving the goalposts to the next temporary one.",
+      "mechanism": "People defend their relevance by naming whatever AI cannot do yet. Those gaps keep closing, and AI does not have to beat the best human, only most of them, before it disrupts a role.",
+      "how": "List the things you believe protect your role (taste, requirements refinement, review). For each one, ask whether it is a gap that better models will close or a structural barrier such as accountability or regulation. Plan around the structural barriers. Also judge AI against the average practitioner, not the best one.",
+      "backfires_when": "A temporary limitation that will outlast your working career can be treated as fundamental for planning purposes.",
+      "term": "temporary vs. fundamental limitations",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": ["D11", "D8"],
+      "situations": [],
+      "quote": "And I realized that there are two types of limitations. There are temporary limitations and there are fundamental limitations. Every time I move the goal",
+      "where": "HLxA1Gh-x3g [06:03]"
+    },
+    {
+      "claim": "Move toward work where a human has to own the outcome and put their name on the decision; accountability is one of the hardest things to hand to AI.",
+      "mechanism": "Organizations and society need someone who can suffer consequences, be fired or be held liable. An AI cannot be punished, so roles built around signing off on high-stakes judgments stay with humans longer, and regulation often enforces this.",
+      "how": "Look for responsibilities where you are the accountable decision-maker (sign-off on designs, incident ownership, risk calls). Make your ownership of outcomes visible, rather than only your production of artifacts.",
+      "backfires_when": "Accountability could weaken if law grants AI systems some form of legal personhood, the way corporations got it; the speakers flag this as possible.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": ["D11"],
+      "situations": [],
+      "quote": "there's an accountability aspect associated with the job. He has to put his good name on the MRI that he's reading, and if he says it's cancer and it's not, uh or vice versa, that's on him.",
+      "where": "HLxA1Gh-x3g [08:04]"
+    },
+    {
+      "claim": "Treat AI-era engineering as meta work: prioritizing, delegating, arbitrating and planning are now core IC skills, not only management skills.",
+      "mechanism": "With coding agents doing most of the implementation, an engineer's time goes into the work managers have always done: choosing between agents' outputs, deciding priorities and reviewing delegated work.",
+      "how": "Deliberately practice delegation (writing clear specs for agents), arbitration (deciding when two models disagree), review, and planning the week's work across parallel workstreams.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": ["D11"],
+      "situations": [],
+      "quote": "So, I think the work has now become meta work in the same way that most managers' jobs are meta work.",
+      "where": "HLxA1Gh-x3g [03:02]"
+    },
+    {
+      "claim": "Judge what people really believe by what they do, not by what they say.",
+      "mechanism": "Opinions cost nothing. Behavior shows real conviction: the commentators who urge others into the trades are not going into plumbing themselves.",
+      "how": "When someone pushes a forecast or strategy, check whether they are acting on it with their own time, money or career. Weigh their advice by that.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": ["D12"],
+      "situations": [],
+      "quote": "many people are opining about this, but even people holding certain opinions are clearly behaviorally not acting like they actually believe that is what's happening.",
+      "where": "HLxA1Gh-x3g [38:23]"
+    },
+    {
+      "claim": "Do not expect productivity tools to buy you free time by default; unless you deliberately set limits, you will spend the gains chasing more output.",
+      "mechanism": "Appetites ratchet up and are effectively limitless. Doctors were promised more patient time from IT tools and instead see more patients. Keynes's 15-hour workweek never came even though his productivity forecasts were right.",
+      "how": "Decide in advance what the reclaimed time is for, for example family time or a lifestyle-sized scope, and set explicit caps on hours or scope before you adopt the tool. Otherwise the default is to max it out.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "I guarantee you what will happen in your personal life is what happened with doctors is you swear to yourself this is going to buy you freedom. It's not. You are going to max it out",
+      "where": "HLxA1Gh-x3g [47:29]"
+    },
+    {
+      "claim": "Expect your role to change every few years, and build the habit of exploiting change instead of trying to keep the old way working.",
+      "mechanism": "Static jobs with fixed roles are disappearing. People high in openness to new experience will thrive as the work environment shifts, while those who keep forcing the old approach find out slowly that it no longer works.",
+      "how": "Treat each role as temporary. Regularly look for new opportunities that the shift creates, and switch early rather than defending the current setup.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": ["D12"],
+      "situations": ["new-role"],
+      "quote": "you're going to be the type of person who keeps trying to make the old thing work, and you're going to find out very slowly that the old thing's not working again.",
+      "where": "HLxA1Gh-x3g [57:34]"
+    },
+    {
+      "claim": "Anchor your value in original, first-hand information gathering, such as talking to people and finding the real story, which AI trained on existing content cannot reproduce.",
+      "mechanism": "AI mostly serves back what already exists, including your own past output. Work whose value comes from new information obtained by human contact stays hard to automate.",
+      "how": "Build a practice of primary research: interview users and colleagues, get on calls, dig into details others have not written down. Make that research the visible core of your output.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": ["D11"],
+      "situations": [],
+      "quote": "Literally, he's he's created a newsletter where the value comes from original research. Like, getting on the phone and or getting on Zoom calls and talking with people and like trying to find the story there.",
+      "where": "HLxA1Gh-x3g [1:03:37]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Philip Su reached E9 (very senior) at Meta, then chose to drop to E7 so he could be an individual contributor and write code again.",
+      "roles": ["Philip Su: former E9 at Meta, ex-OpenAI", "Steve Huynh: host, ex-Amazon principal engineer"],
+      "what_happened": "Su says he has switched between managing and IC work about six times in his career. He now argues that the traditional IC role (heads-down solving a technical problem) is probably over, because working with AI is itself manager-like meta work.",
+      "lesson": "Senior careers can move back and forth between management and IC tracks. With AI, the line between the two is blurring toward delegation and review work.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [3, 6],
+      "domain": "D11",
+      "situations": [],
+      "where": "HLxA1Gh-x3g [02:02]"
+    },
+    {
+      "situation": "For 20 years Steve told a radiologist friend from college that his job would disappear, since radiology has rich training data and codified diagnoses.",
+      "roles": ["Steve Huynh: host", "radiologist friend"],
+      "what_happened": "Radiologists have not been replaced. Steve concluded the reason is accountability: the radiologist puts his name on each reading and bears the consequences if he is wrong, and an AI cannot. Philip adds regulation and union-like protections as further reasons.",
+      "lesson": "Jobs anchored in personal accountability and regulation survive automation longer than their technical difficulty would suggest.",
+      "mistake": "Predicting job loss from the availability of training data alone.",
+      "better_move": "Also check who carries accountability and what regulation requires.",
+      "workplace_analog": "An engineer who owns the sign-off on production changes or architecture decisions is harder to replace than one who only produces code.",
+      "principle_refs": [2, 1],
+      "domain": "D8",
+      "situations": [],
+      "where": "HLxA1Gh-x3g [08:04]"
+    },
+    {
+      "situation": "London cab drivers who had driven for minicab companies moved to Uber.",
+      "roles": ["minicab drivers", "human dispatchers", "Philip Su: asked the drivers why"],
+      "what_happened": "A top reason drivers gave was that human dispatchers handed better jobs to drivers they liked and worse jobs to those they didn't. Drivers valued Uber's sense of objective, algorithmic assignment.",
+      "lesson": "Perceived favoritism in how work is handed out pushes people toward any system they see as impartial.",
+      "mistake": "Dispatchers allocating good jobs by personal liking.",
+      "better_move": "Allocate work by transparent, objective criteria.",
+      "workplace_analog": "A tech lead who gives the best projects to favorites will lose good engineers to teams with transparent staffing; make project assignment criteria visible.",
+      "principle_refs": [],
+      "domain": "D10",
+      "situations": [],
+      "where": "HLxA1Gh-x3g [16:06]"
+    },
+    {
+      "situation": "Philip tells of a woman who withdrew all her cash just before the 1929 crash.",
+      "roles": ["woman investor", "interviewer, decades later"],
+      "what_happened": "Decades later an interviewer praised her insight and asked what she had done with the money. She said, \"I still have that money.\"",
+      "lesson": "One correct defensive call is not a strategy; you still have to make an active bet about the future, as with AI and your career.",
+      "mistake": "Making one good call and then doing nothing.",
+      "better_move": "Commit to a forward bet and keep acting on it.",
+      "workplace_analog": "An engineer who correctly doubted one overhyped AI tool, then refused to adopt any, falls behind peers who kept experimenting.",
+      "principle_refs": [0],
+      "domain": "D11",
+      "situations": [],
+      "where": "HLxA1Gh-x3g [36:21]"
+    },
+    {
+      "situation": "A dermatologist on a salary subreddit reported grossing about $2M a year.",
+      "roles": ["dermatologist", "Steve Huynh: retelling"],
+      "what_happened": "He explained that he runs the practice like a business, focuses on elective treatments, and invested in a scribe, which lets him see as many patients as he wants. The tool raised his throughput; it did not give him more time per patient.",
+      "lesson": "Productivity tools tend to be spent on more volume, not more slack.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "AI coding agents will likely raise expectations of your output rather than shorten your week, unless you set limits deliberately.",
+      "principle_refs": [5],
+      "domain": "D12",
+      "situations": [],
+      "where": "HLxA1Gh-x3g [48:29]"
+    },
+    {
+      "situation": "Gergely Orosz (Pragmatic Engineer newsletter) posted on LinkedIn that he was hiring a researcher-writer for tech deep dives.",
+      "roles": ["Gergely Orosz: newsletter author, hiring", "LinkedIn commenters"],
+      "what_happened": "Commenters suggested he use an AI agent instead. He replied that he had tried it, and the AI just served back his own previously published writing, while the newsletter's value comes from original research such as calls and interviews.",
+      "lesson": "Work whose value is new first-hand information resists AI substitution.",
+      "mistake": "Assuming AI can do original research because it can produce text.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [7],
+      "domain": "D8",
+      "situations": ["hiring"],
+      "where": "HLxA1Gh-x3g [1:03:37]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "assessing whether a skill or role you rely on is safe from AI",
+      "line": "Is taste a temporary or a fundamental limitation of AI?",
+      "avoid": false,
+      "instead": null,
+      "why": "Splitting gaps into temporary and fundamental keeps you from relying on a moat that is about to close.",
+      "domain": "D12",
+      "situations": [],
+      "where": "HLxA1Gh-x3g [24:08]"
+    }
+  ],
+  "notes": ""
+}

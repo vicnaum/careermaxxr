@@ -1,0 +1,540 @@
+{
+  "unit": "influence--10",
+  "source": {
+    "type": "book",
+    "title": "Influence: The Psychology of Persuasion (New and Expanded)",
+    "author": "Robert Cialdini",
+    "year": 2021
+  },
+  "principles": [
+    {
+      "claim": "Do favors and return help promptly, and ask for reciprocation while the favor is fresh, because the felt obligation from everyday favors fades over time.",
+      "mechanism": "Recipients feel most indebted before or just after a favor is done; for small, ordinary help the sense of obligation decays as time passes.",
+      "how": "When you help a peer team, raise your related ask soon after, not months later. When someone helps you, acknowledge and repay quickly rather than letting it go cold.",
+      "backfires_when": "Highly consequential, memorable first acts of help can create lasting obligation, so the decay applies mainly to everyday favors.",
+      "term": "rule of the bagel",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "networking"
+      ],
+      "quote": "Small acts of help conform to the “rule of the bagel”: People appreciate them more when they are warm and fresh than cold and old.",
+      "where": "Notes: Chapter 2: Reciprocation"
+    },
+    {
+      "claim": "Build relationships on gratitude as well as obligation: appreciation, not only a sense of debt, deepens relationships over time.",
+      "mechanism": "Obligation and gratitude both drive giving back, but gratitude is tied to intensifying relationships, while obligation mostly starts or maintains them.",
+      "how": "Give help in a way that reads as real care rather than a transaction to be repaid, and openly express gratitude when others help you, so the relationship grows instead of just squaring accounts.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "networking",
+        "cross-team-alignment"
+      ],
+      "quote": "gratitude appears to be related to the intensification of relationships rather than just the instigation or maintenance of them.",
+      "where": "Notes: Chapter 2: Reciprocation"
+    },
+    {
+      "claim": "To shift attitudes on a belief-laden topic, use messengers the audience likes rather than relying on credentialed experts.",
+      "mechanism": "On contested, identity-linked topics, liking for a source moves attitudes in either direction, while expert authority can have no measurable effect.",
+      "how": "When pushing a contested technical change, recruit respected and well-liked engineers in the target group to endorse it, rather than only citing authorities or an architect's title.",
+      "backfires_when": "Liking works both ways: a liked messenger who backs the opposing view pulls people away just as strongly, and a disliked source (an 'ex') is trusted less than a stranger.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "design-review"
+      ],
+      "quote": "A second experimental procedure reinforced the wisdom of using liked (rather than authoritative) communicators to create change on the topic.",
+      "where": "Notes: Chapter 3: Liking"
+    },
+    {
+      "claim": "Repeat your core message: people come to believe the claims they hear most often.",
+      "mechanism": "Repetition makes an idea easier to retrieve, picture and process (fluency) and more salient, which gives it the feel of truth, even for implausible claims.",
+      "how": "State your key point consistently across docs, meetings and updates using the same wording. Also watch for false claims that seem true to people only because they keep circulating, and correct them early.",
+      "backfires_when": "The same effect makes repeated misinformation stick, so it can work against you.",
+      "term": "truth-by-repetition",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "Evidence that people come to believe the communications they are exposed to most frequently is both disturbing and compelling",
+      "where": "Notes: Chapter 3: Liking"
+    },
+    {
+      "claim": "Use social proof (what peers chose) where people are unsure what they want; don't expect it to move people with settled preferences.",
+      "mechanism": "Uncertainty, whether from an unfamiliar situation or low confidence in one's own preferences, makes people lean on others' choices; confident people largely ignore them.",
+      "how": "Cite adoption by other teams ('six teams already migrated') for new or unfamiliar options. For areas where engineers have strong existing opinions, bring other arguments instead.",
+      "backfires_when": "People who already have confident preferences, such as experienced burger buyers in the McDonald's study, are not moved by 'most popular' information.",
+      "term": "social proof",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "written-proposal"
+      ],
+      "quote": "Besides a lack of familiarity with a particular situation, another kind of uncertainty occurs when we don’t have much confidence in our existing preferences on an issue. In that case, we are again especially influenced by social proof.",
+      "where": "Notes: Chapter 4: Social Proof"
+    },
+    {
+      "claim": "Be the first to disclose a weakness in your case, then follow with a strength that outweighs it, to gain credibility.",
+      "mechanism": "Admitting a drawback, or arguing against your own interest, signals trustworthiness, so the strengths that follow are believed more.",
+      "how": "Open a proposal with its main downside ('This will slow us down for one quarter'), then pivot to the offsetting benefit ('and it removes our top source of incidents'). Lead with the negative, not the positive.",
+      "backfires_when": "Acknowledging a negative works only when the negative comes first. Mentioned after the positives, it loses the effect.",
+      "term": "stealing thunder",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D5",
+        "D8"
+      ],
+      "situations": [
+        "written-proposal",
+        "design-review",
+        "decision-request"
+      ],
+      "quote": "Ward & Brenner (2006) confirmed that an acknowledge-a-negative strategy is effective only when the negative occurs first.",
+      "where": "Notes: Chapter 5: Authority"
+    },
+    {
+      "claim": "With people who see themselves as autonomous adults, persuade and share preferences instead of prohibiting or punishing; heavy-handed control pushes the behavior underground and strengthens it.",
+      "mechanism": "Restricting a valued freedom triggers psychological reactance, which makes the forbidden option more attractive (the Romeo and Juliet effect).",
+      "how": "When you disagree with a team's or report's choice, explain your reasoning and state your preference rather than banning it outright. Transfer from the source's parenting example: treat senior engineers as adults whose buy-in you need.",
+      "backfires_when": "Direction is still valuable for people new to an area. The point is to deliver guidance through persuasion, not to give up on guiding.",
+      "term": "reactance",
+      "evidence": "research",
+      "domain": "D10",
+      "domains2": [
+        "D2",
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback",
+        "conflict-with-peer"
+      ],
+      "quote": "Especially in the adult arena of mating, adult tools of influence (preference and persuasion) will be more effective than traditional forms of parental control (prohibitions and punishments).",
+      "where": "Notes: Chapter 6: Scarcity"
+    },
+    {
+      "claim": "Apply rules and exceptions consistently and give a visible reason for any exception; granting freedoms arbitrarily creates expectations that provoke revolt when they are withdrawn.",
+      "mechanism": "An exception with a clear reason doesn't set up a general freedom. Arbitrary, inconsistent permissions do, and later taking them away feels like a loss of freedom, which drives rebellion.",
+      "how": "If you bend a process rule (skipping review, a deadline extension), tie it explicitly to the unusual circumstance so it doesn't become an assumed entitlement. Transferred from the source's parenting example.",
+      "backfires_when": null,
+      "term": "reimposed deprivation",
+      "evidence": "research",
+      "domain": "D10",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "team-crisis",
+        "saying-no"
+      ],
+      "quote": "The difficulty comes when the child is capriciously allowed a treat on some days but not on others and can see no good reason for the difference.",
+      "where": "Notes: Chapter 6: Scarcity"
+    },
+    {
+      "claim": "Making a commitment public strengthens follow-through, but don't turn it into an external approval gate on a goal the person cares about.",
+      "mechanism": "Public commitments create pressure toward consistency. When an outside party must approve a person's plan for an important goal, the pressure triggers reactance and lowers follow-through.",
+      "how": "Ask people to state their plans openly (in a planning doc or standup), but don't make your sign-off a condition for them to proceed on goals they own.",
+      "backfires_when": "In the Gollwitzer study, public commitment reduced goal pursuit only when the goal was important and the participant's steps needed an evaluator's approval.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D10",
+      "domains2": [
+        "D12",
+        "D2"
+      ],
+      "situations": [
+        "1on1-manager",
+        "giving-feedback"
+      ],
+      "quote": "participants to become less likely to take the specified steps toward their goal only if both (1) the goal was important to them and (2) they experienced the external barrier of having the steps permitted by the experimenter",
+      "where": "Notes: Chapter 7: Commitment and Consistency"
+    },
+    {
+      "claim": "Start with a small, active commitment: even trivial commitments can change how people see themselves and make bigger asks easier.",
+      "mechanism": "People infer who they are from their own actions, so a small step taken actively shifts their self-concept toward consistency with larger related requests (foot-in-the-door).",
+      "how": "Ask a stakeholder for a small, easy first step (a two-field form, a quick review comment, joining one sync) before the larger ask. Have them do something actively instead of passively agreeing.",
+      "backfires_when": null,
+      "term": "foot-in-the-door",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "Burger and Caldwell (2003) show how even trivial commitments can lead to self-concept change.",
+      "where": "Notes: Chapter 7: Commitment and Consistency"
+    },
+    {
+      "claim": "When you are re-examining a past commitment, check your gut feeling as well as your reasons, because rationalizations build up behind commitments.",
+      "mechanism": "Feelings about an issue register before cognitions do. After a commitment, people generate supporting reasons that can mask the truth, which feelings may still reflect.",
+      "how": "Before doubling down on a project or decision you championed, ask yourself how you honestly feel about it now, especially when the question is about satisfaction or happiness.",
+      "backfires_when": "Feelings are not always more trustworthy than thoughts. The advantage applies mainly to commitments likely to have produced rationalizations, and to questions about emotion.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "Therefore, in situations involving a commitment likely to have generated supporting rationalizations, feelings may well provide the truer counsel.",
+      "where": "Notes: Chapter 7: Commitment and Consistency"
+    },
+    {
+      "claim": "Ask people for their advice to build a shared sense of 'we', but don't turn it into a transaction by paying or over-rewarding them for it.",
+      "mechanism": "Giving advice makes people feel like co-creators and merges their identity with the project. An unexpected large payment shifts them toward an individual economic exchange and wipes out the effect.",
+      "how": "Involve stakeholders early by asking for their input on a design ('What would you change?'), and frame it as collaboration rather than a paid or traded service.",
+      "backfires_when": "Paying consumers an unexpectedly high amount for their advice eliminated the increased favoritism.",
+      "term": "cocreation",
+      "evidence": "research",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "written-proposal",
+        "design-review"
+      ],
+      "quote": "paying consumers an unexpectedly high amount for their advice eliminated any increased favoritism toward the brand",
+      "where": "Notes: Chapter 8: Unity"
+    },
+    {
+      "claim": "Visibly take the other side's perspective: when people recognize you have done so, they feel more solidarity with you.",
+      "mechanism": "Perspective-taking increases self-other overlap, and being on the receiving end of it creates a feeling of being on the same side.",
+      "how": "In a disagreement, show your understanding of the other team's constraints out loud before you make your case, so they can see you took their view seriously.",
+      "backfires_when": "The unity-building effects of perspective-taking are often only temporary, and they are undercut when the other side feels threatened.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D3",
+      "domains2": [
+        "D2",
+        "D8"
+      ],
+      "situations": [
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "quote": "The finding that recognizing that another has taken our perspective prompts us to feel greater solidarity with that person was obtained in six separate experiments by Goldstein, Vezich, & Shapiro (2014).",
+      "where": "Notes: Chapter 8: Unity"
+    },
+    {
+      "claim": "When you feel threatened, affirm something you value about yourself to replace defensiveness with openness and self-control.",
+      "mechanism": "Self-affirmation shifts attention from the threatened parts of the self, and the defensive reactions they bring (combativeness, self-promotion), to valued parts that support equanimity.",
+      "how": "Before a tense meeting or after harsh criticism, take a moment to recall a relationship you value or a trait you prize (your creativity, your sense of humor), then go in.",
+      "backfires_when": null,
+      "term": "self-affirmation",
+      "evidence": "research",
+      "domain": "D12",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "receiving-criticism",
+        "pushback-from-senior",
+        "conflict-with-peer"
+      ],
+      "quote": "When we experience these sorts of threats, the key is to engage in “self-affirmations” that channel attention to something about ourselves we value",
+      "where": "Notes: Chapter 8: Unity"
+    },
+    {
+      "claim": "Don't tolerate proven unethical or deceptive conduct inside a team; tolerated dishonesty spreads and erodes performance, retention and integrity.",
+      "mechanism": "An organization that allows deceitful tactics suffers declining performance, high turnover and widespread fraud, and these effects grow and spread like tumors.",
+      "how": "Treat proven deception toward coworkers, customers or partners as a firing-level offense, especially in tight-knit teams, rather than giving repeated second chances.",
+      "backfires_when": "The author acknowledges the counterarguments for forbearance and second chances, and limits the claim to proven unethical conduct in workforce units.",
+      "term": "triple-tumor structure of organizational dishonesty",
+      "evidence": "research",
+      "domain": "D10",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "firing",
+        "team-crisis"
+      ],
+      "quote": "will experience a trio of costly internal outcomes: declining employee performance, high employee turnover, and prevalent employee fraud and malfeasance.",
+      "where": "Notes: Chapter 8: Unity"
+    },
+    {
+      "claim": "Subordinates may act on what they think a high-status leader wants, even against their own judgment, so leaders must make their intent explicit and juniors must voice clear doubts.",
+      "mechanism": "Deferring to authority is a mental shortcut. A junior who is in awe of a leader reads ambiguous signals as orders and overrides obvious evidence.",
+      "how": "As the senior person, say explicitly what you want and invite challenge. As the junior, when an apparent instruction clearly contradicts the facts, ask before acting.",
+      "backfires_when": null,
+      "term": "Captainitis",
+      "evidence": "anecdote",
+      "domain": "D1",
+      "domains2": [
+        "D7",
+        "D10"
+      ],
+      "situations": [
+        "pushback-from-senior",
+        "incident-postmortem"
+      ],
+      "quote": "He said, “I thought the general wanted me to. He was stupid.”",
+      "where": "Notes: Chapter 1: Levers of Influence"
+    },
+    {
+      "claim": "Set a high reference point before naming your number: a stated higher 'original' makes the real figure feel like a bargain.",
+      "mechanism": "People link price to quality and judge an offer against an anchor, so 'reduced from' a high number makes the actual offer look more valuable.",
+      "how": "In negotiations over scope or resources, state the full or higher figure first, then present your actual ask as a reduction from it.",
+      "backfires_when": null,
+      "term": "expensive = good",
+      "evidence": "research",
+      "domain": "D4",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "comp-negotiation",
+        "scope-negotiation"
+      ],
+      "quote": "Thirty years of research indicates that the strategy of marking an item as “Reduced from . . .” works extremely well (Kan et al., 2014).",
+      "where": "Notes: Chapter 1: Levers of Influence"
+    },
+    {
+      "claim": "Have requests come from people in the target group's own community; local voices persuade more than distant ones.",
+      "mechanism": "The local dominance effect: people are especially responsive to members of their own community, who feel like 'us'.",
+      "how": "To drive an org-wide change, recruit a champion inside each team to make the ask instead of broadcasting it from a central group.",
+      "backfires_when": null,
+      "term": "local dominance effect",
+      "evidence": "research",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "citizens are more likely to comply with the voter-turnout requests of members of their own communities (Nickerson & Feller, 2008).",
+      "where": "Notes: Chapter 8: Unity"
+    },
+    {
+      "claim": "Don't rely on people's answers to hypothetical questions about how they would behave; prefer data from experiments on actual behavior.",
+      "mechanism": "People mispredict how messages will affect them, but decision-makers often trust these self-reports more than experimental evidence.",
+      "how": "When a stakeholder cites a survey of what users say they would do, put it beside real behavioral or A/B results and explain why the latter deserve more weight.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "decision-request",
+        "written-proposal"
+      ],
+      "quote": "park officials weighted visitors’ subjective responses to hypothetical questions more heavily than our experimentally based empirical evidence",
+      "where": "Notes: Chapter 4: Social Proof"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "During World War II, Thomas Watson, Jr. (later IBM chairman) investigated a crash involving General Uzal Girard Ent, who flew with a replacement copilot honored to be alongside the legendary general.",
+      "roles": [
+        "General Ent: famous high-ranking pilot",
+        "replacement copilot: in awe of the general",
+        "Thomas Watson, Jr.: investigator"
+      ],
+      "what_happened": "During takeoff, Ent nodded in time to a song in his head. The copilot took it as a signal to raise the landing gear and did so although they were far too slow to fly. The plane dropped onto its belly, and Ent was left paraplegic. Asked why, the copilot said: “I thought the general wanted me to.”",
+      "lesson": "Deference to authority can override obvious evidence; people act on perceived wishes of high-status figures as a shortcut.",
+      "mistake": "The copilot followed an imagined instruction instead of his own knowledge that the plane couldn't fly.",
+      "better_move": "Question an ambiguous signal from authority when it contradicts the facts; leaders should make intent explicit.",
+      "workplace_analog": "A junior engineer pushes a risky change because a principal engineer seemed to approve in passing, despite tests showing it is unsafe.",
+      "principle_refs": [
+        15
+      ],
+      "domain": "D1",
+      "situations": [
+        "pushback-from-senior",
+        "incident-postmortem"
+      ],
+      "where": "Notes: Chapter 1: Levers of Influence"
+    },
+    {
+      "situation": "In the 1930s, the Drubeck brothers, Sid and Harry, ran a men's tailor shop. Sid served customers while Harry worked as head tailor at the back.",
+      "roles": [
+        "Sid: salesman faking a hearing problem",
+        "Harry: head tailor",
+        "customer"
+      ],
+      "what_happened": "When a customer asked the price, Sid called back to Harry, who loudly quoted an exaggerated price: “forty-two dollars.” Sid pretended to mishear and told the customer, “He says twenty-two dollars.” Customers hurried to buy before the 'mistake' was found.",
+      "lesson": "A high anchor makes the real price feel like a bargain.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "In a resourcing negotiation, a manager first shows a full-scope estimate, so the trimmed plan looks cheap by comparison.",
+      "principle_refs": [
+        16
+      ],
+      "domain": "D4",
+      "situations": [
+        "scope-negotiation"
+      ],
+      "where": "Notes: Chapter 1: Levers of Influence"
+    },
+    {
+      "situation": "Researchers tested whether celebrities (George Clooney, Emma Watson) or a biology professor commenting on books would shift people's acceptance of evolution.",
+      "roles": [
+        "liked celebrities",
+        "prestigious biology professor",
+        "study participants"
+      ],
+      "what_happened": "The celebrities' positive comments on a pro-evolution book raised acceptance, and their praise for an anti-evolution book lowered it. The expert's opinion, for or against, had no significant effect.",
+      "lesson": "On contested topics, liked communicators move attitudes and experts may not; science communicators who relied on authority 'chose the wrong battlefield.'",
+      "mistake": "Relying on expert authority to change entrenched beliefs.",
+      "better_move": "Use liked messengers.",
+      "workplace_analog": "A well-liked senior engineer's endorsement may win over skeptical teams better than a formal mandate from the architecture group.",
+      "principle_refs": [
+        2
+      ],
+      "domain": "D2",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "Notes: Chapter 3: Liking"
+    },
+    {
+      "situation": "In Latin American McDonald's restaurants, Cialdini's colleagues tested labeling a menu item as the favorite.",
+      "roles": [
+        "researchers: Steve J. Martin and Helen Mankin",
+        "customers"
+      ],
+      "what_happened": "Calling the McFlurry the favorite dessert raised its sales significantly, since most customers rarely buy dessert and have weak preferences. Calling a burger the favorite didn't change burger choices, because customers already knew what they liked.",
+      "lesson": "Social proof works where preferences are uncertain, not where they are confident.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "Mentioning that other teams adopted a new tool persuades teams with no strong opinion, but not teams wedded to their current stack.",
+      "principle_refs": [
+        4
+      ],
+      "domain": "D2",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "Notes: Chapter 4: Social Proof"
+    },
+    {
+      "situation": "Cialdini's team gave park administrators experimental evidence that signs emphasizing how much wood was stolen increased theft.",
+      "roles": [
+        "narrator: researcher",
+        "park administrators",
+        "park visitors surveyed"
+      ],
+      "what_happened": "Park staff then surveyed visitors, who said the signs would reduce their stealing. The officials kept the signage, trusting the hypothetical self-reports over the experimental data.",
+      "lesson": "Decision-makers often fail to understand what makes research results trustworthy and will favor intuitive self-reports.",
+      "mistake": "Weighting people's predictions about their own behavior over measured behavior.",
+      "better_move": "Base decisions on behavioral experiments, and explain why they are more reliable when presenting them.",
+      "workplace_analog": "Leadership trusts a user survey saying a feature is wanted over A/B data showing it hurts engagement.",
+      "principle_refs": [
+        18
+      ],
+      "domain": "D5",
+      "situations": [
+        "decision-request"
+      ],
+      "where": "Notes: Chapter 4: Social Proof"
+    },
+    {
+      "situation": "In an unpublished variation of Milgram's obedience study, the Teacher was told to shock a Learner he believed was a friend or neighbor.",
+      "roles": [
+        "Milgram: experimenter",
+        "Teacher: subject",
+        "Learner: friend or neighbor"
+      ],
+      "what_happened": "Only 15 percent obeyed to the end, compared with the usual 65 percent.",
+      "lesson": "A sense of unity ('we') with someone sharply reduces willingness to follow authority against them.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "Engineers are far less likely to follow a directive that harms colleagues they feel close to than one that harms another team.",
+      "principle_refs": [],
+      "domain": "D1",
+      "situations": [],
+      "where": "Notes: Chapter 5: Authority"
+    },
+    {
+      "situation": "The widely publicized Gollwitzer et al. (2009) study claimed that making goals public reduces the chance of reaching them.",
+      "roles": [
+        "narrator: Cialdini, reinterpreting",
+        "participants",
+        "experimenter acting as evaluator"
+      ],
+      "what_happened": "In the 'public' condition, participants had to get an experimenter's approval of their plans before continuing. The drop in follow-through appeared only when the goal was important to them and they faced this approval barrier, which fits reactance theory.",
+      "lesson": "Public commitment usually helps. What hurts is external pressure or gatekeeping on goals people care about.",
+      "mistake": "Requiring outside approval of someone's plan for a goal they own.",
+      "better_move": "Have them commit openly without making approval a gate.",
+      "workplace_analog": "Making an engineer get a manager's sign-off on their own growth plan can sap motivation, while letting them share it openly strengthens it.",
+      "principle_refs": [
+        8
+      ],
+      "domain": "D10",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "Notes: Chapter 7: Commitment and Consistency"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "presenting something with an obvious flaw that you want to defuse",
+      "line": "We're #2. We try harder",
+      "avoid": false,
+      "instead": null,
+      "why": "Admitting the weakness first and countering it with a strength builds credibility.",
+      "domain": "D2",
+      "situations": [
+        "written-proposal",
+        "presenting"
+      ],
+      "where": "Notes: Chapter 5: Authority"
+    },
+    {
+      "use_when": "a proposal has a real downside alongside a decisive benefit",
+      "line": "It Tastes Awful. And It Works",
+      "avoid": false,
+      "instead": null,
+      "why": "Leading with the negative makes the following strength more believable.",
+      "domain": "D2",
+      "situations": [
+        "written-proposal",
+        "decision-request"
+      ],
+      "where": "Notes: Chapter 5: Authority"
+    },
+    {
+      "use_when": "framing a problem statistic to an audience whose trust you need",
+      "line": "15% are unemployed",
+      "avoid": false,
+      "instead": null,
+      "why": "Negative framing (vs. '85% are employed') is seen as more trustworthy and so more persuasive.",
+      "domain": "D5",
+      "situations": [
+        "exec-update"
+      ],
+      "where": "Notes: Chapter 5: Authority"
+    }
+  ],
+  "notes": "Unit is almost entirely bibliography (S–Z), endnotes and the index; items come only from the substantive endnotes."
+}

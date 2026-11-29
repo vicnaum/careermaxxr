@@ -1,0 +1,3450 @@
+{
+ "batch": "D2-03",
+ "domain": "D2",
+ "entries": [
+  {
+   "tid": "D2-03-001",
+   "title": "Establish the problem before the solution",
+   "claim": "Before recommending anything, make the audience feel the specific problem your idea solves.",
+   "mechanism": "The problem creates the motivation to adopt the solution; a recommendation without it has no pull. Naming a challenge or surprising fact first raises questions in listeners' minds so the answer feels relevant and urgent. People commit to fixing problems they already acknowledge, and appeal grows out of relief from a frustration that actually weighs on them.",
+   "how": "Open with the felt need: a pain point people have already voiced, a surprising fact, or the everyday frustration they live with. Contrast what the system looks like now, what it must be doing to produce the bad result, and what it should look like. Only then present the recommendation.",
+   "limits": "Arguments from purity or elegance sound like personal preference rather than a shared problem.",
+   "staff_eng": "In a design doc or RFC, open with the incident data or the complaints teams already raised, not the architecture you like; reviewers then read the proposal as the fix to their problem.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "design-review",
+    "presenting",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10682",
+    "P10706",
+    "P10514",
+    "P04302",
+    "P00248",
+    "P03749",
+    "P02940"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Minto Pyramid Principle (3rd ed.)",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10682",
+    "P03749"
+   ]
+  },
+  {
+   "tid": "D2-03-002",
+   "title": "Pitch as problem, solution, benefit, with spoken labels",
+   "claim": "Structure an on-the-spot pitch as problem, solution, benefit, label each part out loud, and lead with your biggest benefit.",
+   "mechanism": "A simple structure frees attention to read the listener and adjust in real time. Labels ('the problem is', 'the risk we run is', 'my suggestion is') tell the listener what kind of point is coming, so the structure is obvious. The highest-value benefit captures attention while it is freshest.",
+   "how": "Use problem-solution-benefit as a skeleton; put a verbal label before each point; rank benefits biggest first; adapt as you learn what the listener cares about.",
+   "limits": null,
+   "staff_eng": "When a director catches you in the hallway about your migration, say 'The problem is…, my suggestion is…, the payoff is…' instead of narrating the technical history.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04331",
+    "P10212",
+    "P04334"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04331"
+   ]
+  },
+  {
+   "tid": "D2-03-003",
+   "title": "Wrap the facts in a story",
+   "claim": "When you need to convince, tell a story with a problem, tension and resolution rather than stacking facts.",
+   "mechanism": "Memory is episodic and fades to gist; stories engage emotion and attention, so they are remembered far better than data points, and a bare instruction moves no one. The opening narrative frames how everything after it is interpreted. When perception lags reality, a crisp story grounded in facts lets people update their view.",
+   "how": "Put the key facts inside a narrative with a clear problem, rising tension and a memorable resolution. Invest in the opening framing. When you or your team are undervalued, tell a simple concrete story about your actual assets.",
+   "limits": "When time is short and a direct answer is needed, give the answer instead of a story.",
+   "staff_eng": "In a promo packet or exec readout, tell the story of the outage you prevented with numbers inside it, rather than a list of metrics.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "promo-case",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04286",
+    "P11921",
+    "P10136",
+    "P12562",
+    "P02895",
+    "P01563"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Minto Pyramid Principle (3rd ed.)",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": "P11921 (YT askvinh) notes a direct answer beats a story when time is short.",
+   "quote_ids": [
+    "P04286",
+    "P12562"
+   ]
+  },
+  {
+   "tid": "D2-03-004",
+   "title": "Teach through your own experience, not lectures",
+   "claim": "To influence or correct someone, share what you learned and struggled with, or make someone else the hero, instead of lecturing.",
+   "mechanism": "Lecturing and repeating feel preachy and create resistance; 'you don't know everything' points at them. 'You know what I've learned?' invites curiosity. Being the hero of your own story feels assertive; crediting someone else softens it. An indirect analogy lets people accept an uncomfortable conclusion before realising it is about them. Lived experience gives communication credibility that generated content cannot fake.",
+   "how": "Tell how you struggled and figured it out, tied to the listener's situation; cast someone else as the hero; deliver uncomfortable messages through an analogy or story; keep a weekly log of real work moments (mistakes, hard conversations, trust earned) to draw stories from.",
+   "limits": null,
+   "staff_eng": "When a senior peer insists on a pattern that bit you before, say 'Here's what I learned when we tried that on X' rather than telling them they're wrong.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback",
+    "pushback-from-senior"
+   ],
+   "domain": "D2",
+   "members": [
+    "P12011",
+    "P12142",
+    "P07572",
+    "P10413",
+    "P12069"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07572",
+    "P12011"
+   ]
+  },
+  {
+   "tid": "D2-03-005",
+   "title": "Humanize data and alternate it with human material",
+   "claim": "Put a named, concrete example behind your numbers and alternate data with human material instead of stacking statistics.",
+   "mechanism": "Specifics (a person, an action, a place) let listeners picture the situation and engage emotionally in a way raw numbers do not. Consecutive facts lose impact; switching keeps the message fresh. Material that appeals to both head and heart, with credited sources, builds credibility.",
+   "how": "For each key number add a short example of a real person in the situation; alternate stats with stories; gather a mix of head-and-heart material, credit sources, and save the most striking item for the opener or close.",
+   "limits": null,
+   "staff_eng": "When arguing for reliability investment, pair the p99 latency chart with 'Last Tuesday a support engineer in Dublin spent four hours…'.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10695",
+    "P10708",
+    "P10696",
+    "P10350"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10708"
+   ]
+  },
+  {
+   "tid": "D2-03-006",
+   "title": "Translate technical asks into business consequences",
+   "claim": "Make the business case, not only the technical one: state technical work as money, dates, risk and customer impact.",
+   "mechanism": "Executives and product decide on cost, risk and value and are choosing between your investment and revenue features; 'refactor' means nothing to them. Numbers in business units make an engineering concern comparable with other investments, and aspirational arguments collapse when someone asks what the business gets. Finance analogies map onto concepts execs already reason about.",
+   "how": "Measure time lost to workarounds and firefighting and convert it to money; quantify a feature's value against its operating cost; show that fixing late costs far more than building it in; prepare concrete answers to 'why'; bring engineering data (delivery time, outages, bugs) into business decisions; use analogies like maxed-out credit cards and cite companies that paid down debt.",
+   "limits": "Overdone, quantification turns into testing every trivial variation and losing the bigger goal.",
+   "staff_eng": "When a VP asks what the platform rewrite buys, answer '3% fleet cost, roughly $X a year, and two fewer Sev1s a quarter', not 'it's the right thing to do'.",
+   "terms": [
+    "technical debt"
+   ],
+   "situations": [
+    "exec-update",
+    "decision-request",
+    "written-proposal",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P12952",
+    "P13057",
+    "P05219",
+    "P12838",
+    "P04699",
+    "P02318",
+    "P04170",
+    "P12840",
+    "P12823"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13057",
+    "P12952"
+   ]
+  },
+  {
+   "tid": "D2-03-007",
+   "title": "Use data on problem size and real incidents to fund prevention",
+   "claim": "Win support for proactive work by showing data on the size of the problem, and use a real incident to turn 'we could fail' into 'we did fail'.",
+   "mechanism": "'We've got a problem' leaves leaders unable to judge size; concrete data makes the case credible. Before a disaster, perceived likelihood and impact are low; a real outage gets an emotional response and makes the cost-versus-prevention trade-off obvious.",
+   "how": "Dig into data showing the scope of the problem before asking; after an incident, connect it explicitly to the investment you already believed in as an ROI story.",
+   "limits": "Without data, even a correct argument may not land until something actually breaks.",
+   "staff_eng": "In the postmortem for a cascading failure, tie the action items to the load-shedding project you proposed last quarter, with the cost of the outage beside its price.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "exec-update",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04807",
+    "P04806"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04807"
+   ]
+  },
+  {
+   "tid": "D2-03-008",
+   "title": "Roll out new technology a bit behind the curve",
+   "claim": "Deploy new technology only at the level it can reliably handle, rather than pushing past it for a bigger promised gain.",
+   "mechanism": "Orgs with a move-fast culture tend to deploy past the safe point, and the outage then comes from overreach, not from the technology lacking value.",
+   "how": "Set rollout scope to proven reliability; resist pressure to stretch for the headline gain.",
+   "limits": null,
+   "staff_eng": "When leadership wants the new inference stack serving all traffic this quarter, propose the tier it has proven it can handle and show why overreach is the real outage risk.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "deadline-pressure"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04957"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04957"
+   ]
+  },
+  {
+   "tid": "D2-03-009",
+   "title": "Fit the proposal to the company's current priorities and pace",
+   "claim": "Tie proposals to what the company needs right now and to how it moves: frame cleanup as customer impact, and match incremental vs fully-planned framing to the org's pace.",
+   "mechanism": "Priorities shift with company stage; a proposal that ignores the current crisis or the always-on goals (staying alive, keeping the product working) looks out of touch. Product owners respond to customer needs, not hygiene. Fast orgs are repelled by two-year migrations; deliberate ones distrust proposals that haven't considered the whole plan.",
+   "how": "Link foundational work to user stories, upcoming features, bug reports or outage actions; check what the company is worried about this quarter; in fast orgs offer an incremental path with immediate value, in slow ones a complete plan.",
+   "limits": null,
+   "staff_eng": "Pitch the build-system migration to a fast-moving org as 'week one cuts CI time 30%' with later phases optional, rather than a full two-year roadmap.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "scope-negotiation",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04094",
+    "P03894",
+    "P03908"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03908",
+    "P04094"
+   ]
+  },
+  {
+   "tid": "D2-03-010",
+   "title": "Show them what's in it for them",
+   "claim": "Spell out, as simply and concretely as possible, how your request benefits the other side, and only push for outcomes where both sides gain.",
+   "mechanism": "Colleagues have their own priorities and see many similar requests; a quantified impact signals importance and gives them something to cite. Enthusiasm for a cause fades; tangible self-interest secures commitment. Decision-makers back what serves their own goals and visibility, and people buy emotionally, so framing your offer as the answer to their pain moves them. Expensive asks need an obviously valuable payoff, or they lose support. One-sided proposals are manipulation and fail over time.",
+   "how": "Name the benefit to the other team, ideally in business numbers; turn data into a story about why it matters to the decision-maker and how it makes them look good; find out what they are really 'buying' emotionally; scale the promised payoff to the cost you are asking of others.",
+   "limits": "Used to steer someone into something that only benefits you, it becomes manipulation.",
+   "staff_eng": "When asking the payments team to adopt your new API, lead with 'this removes your on-call pages for X and gives you a metric for your OKR', not with your own deadline.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P05809",
+    "P00346",
+    "P01919",
+    "P06142",
+    "P02531",
+    "P03956"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05809",
+    "P06142"
+   ]
+  },
+  {
+   "tid": "D2-03-011",
+   "title": "Position your ask inside their worldview and fairness standards",
+   "claim": "Learn what the other person treats as authoritative and fair, and frame your request in those terms rather than arguing them into your values.",
+   "mechanism": "What a person's worldview deems fair (the market, experts, precedent) carries authority over them; showing you understand it signals respect. Individuals and institutions want to be and appear fair, so legitimate criteria (norms, precedent, best practice, fair process) make agreement easier. Requiring agreement on worldview before working together produces artificial relationships; people whose views are mocked feel negated.",
+   "how": "Identify their reference points of fairness and authority; cite precedent and norms they accept; build working relationships across differing worldviews using the shared work as the bond.",
+   "limits": "Existing criteria may themselves be unjust and need challenging. Trying to convince colleagues their values are wrong backfires.",
+   "staff_eng": "With an SRE org that worships error budgets, frame your launch-gate exception in error-budget terms and cite the precedent they set, not your team's velocity values.",
+   "terms": [
+    "objective criteria"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02601",
+    "P00982",
+    "P03114"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02601",
+    "P00982"
+   ]
+  },
+  {
+   "tid": "D2-03-012",
+   "title": "Open on common ground before the contested part",
+   "claim": "If you expect resistance, start with a goal or belief the audience already holds and build your thesis on it.",
+   "mechanism": "Opening with a desirable outcome gets agreement on the goal before the contested framing comes up. A thesis framed as 'I believe what you believe' is hard to argue with, because rejecting it means rejecting the audience's own commitments.",
+   "how": "Lead with the shared benefit or value; anchor your central claim in something they already believe; introduce the contested solution after agreement on the goal.",
+   "limits": null,
+   "staff_eng": "In a contentious design review, open with 'we all want on-call to stop being miserable' before introducing the service-ownership change.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "pushback-from-senior",
+    "presenting"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04335",
+    "P10336"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04335"
+   ]
+  },
+  {
+   "tid": "D2-03-013",
+   "title": "Introduce process with the why, framed in values people hold",
+   "claim": "Explain why when introducing new process, frame it in values people already like (learning, transparency), and don't impose many at once.",
+   "mechanism": "Process imposed without explanation feels like bureaucracy and breeds resentment, even among people who would accept each practice individually. Engineers who hate 'structure' accept it when it connects to learning from failure and sharing lessons.",
+   "how": "State the purpose; call it learning and transparency, not structure; introduce changes one or two at a time.",
+   "limits": null,
+   "staff_eng": "Roll out design-review templates as 'so we stop relearning the same lessons', one practice per quarter, not as a governance framework.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P02432",
+    "P02454"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02432"
+   ]
+  },
+  {
+   "tid": "D2-03-014",
+   "title": "Volunteer downsides, risks and alternatives",
+   "claim": "When asking for approval, lay out the downsides and alternatives with the upsides before you're asked, and never claim zero risk.",
+   "mechanism": "Most people argue only benefits; decision-makers will ask about costs anyway, so volunteering them shows critical thinking and earns credit as a careful thinker. Experienced risk reviewers treat 'no risk' as a lie and discount everything after it; transparency with a plan marks you as seasoned.",
+   "how": "Present options A and B or upsides and downsides, then your recommendation; with risk or compliance reviewers name realistic risks and a simple plan for each.",
+   "limits": null,
+   "staff_eng": "In a launch review with security, list the three real risks and mitigations up front instead of saying the change is safe.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "design-review",
+    "1on1-manager"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10535",
+    "P11282",
+    "P12777"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10535",
+    "P12777"
+   ]
+  },
+  {
+   "tid": "D2-03-015",
+   "title": "Admit imperfections and concede the obvious",
+   "claim": "Don't present yourself or your case as flawless; acknowledge weaknesses and unfavourable facts, then reframe what matters.",
+   "mechanism": "Nobody relates to or trusts perfection; a claim of total correctness sets off skepticism, while admitting flaws reads as real. Overclaiming is not believed by a skeptical audience; conceding the obvious earns trust and makes the reframe credible.",
+   "how": "Name the bruises and lessons learned; when facts are against you, say so openly, then explain what actually matters; ask for what's fair instead of claiming you got everything right.",
+   "limits": null,
+   "staff_eng": "In a postmortem readout, open with what your team got wrong before explaining why the rollback plan still worked.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "being-blamed",
+    "presenting"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06855",
+    "P08315",
+    "P10523"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08315",
+    "P10523"
+   ]
+  },
+  {
+   "tid": "D2-03-016",
+   "title": "Keep claims within your evidence",
+   "claim": "Never stretch, round up or exaggerate a claim beyond what your evidence supports, and only promise what you can deliver.",
+   "mechanism": "Listeners notice when evidence doesn't support the claim and stop being persuadable; once they catch even a small falsehood, they distrust everything else. Calling 40% 'about half' is the move of manipulative marketers. Selling something subpar creates hesitation in you and a bad deal for them. Judge others' claims the same way: by the evidence, not by who says them or how confidently.",
+   "how": "Report statistics exactly; size the claim to the data; redesign an offering that won't deliver rather than sell it; ask others for the basis of their claims.",
+   "limits": null,
+   "staff_eng": "Say 'p50 improved 18% in staging' rather than 'roughly 20% faster', and don't promise a migration date the plan can't support.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "design-review",
+    "promo-case"
+   ],
+   "domain": "D2",
+   "members": [
+    "P09932",
+    "P10430",
+    "P09851",
+    "P10436",
+    "P00951"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10430",
+    "P09851"
+   ]
+  },
+  {
+   "tid": "D2-03-017",
+   "title": "Argue cleanly: no straw men or debate tricks",
+   "claim": "Avoid debate tricks (straw men, exaggeration, appeals to authority, personal attacks) and counter them by restating what was actually said.",
+   "mechanism": "Feeling righteous justifies dirty tactics, but each one increases resistance and damages relationships. A straw man attacks an exaggerated version of a position; pointing back to the real position exposes it, while using one undermines you.",
+   "how": "When someone misrepresents your argument, quote what you actually said; check your own advocacy for stacked decks and generalizations.",
+   "limits": null,
+   "staff_eng": "When a peer in an architecture debate says 'so you want to rewrite everything', calmly restate the scoped proposal you actually made.",
+   "terms": [
+    "straw man"
+   ],
+   "situations": [
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00666",
+    "P10725"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00666"
+   ]
+  },
+  {
+   "tid": "D2-03-018",
+   "title": "Prove it with a pilot or results before arguing",
+   "claim": "Instead of persuading everyone up front, pilot the change with one or two teams and use the results as proof.",
+   "mechanism": "A small trial is cheaper than an org-wide persuasion campaign; real data convinces the wider org and surfaces what people actually need to understand. Risk-averse stakeholders discount enthusiasm; tangible results are the antidote to fear, and an abstract radical plan triggers dismissal. Agreeing once to a demand as a bounded pilot preserves the relationship while creating evidence for your terms.",
+   "how": "Pick a pilot team with high-touch support, collect data, then design the org-wide messaging; with skeptics, get results first and present them as proof; when a demand conflicts with your constraints, offer a bounded trial.",
+   "limits": "Don't pilot solutions that don't address an actual top bottleneck. Even after proof, deep fear may persist and stakeholders may attach conditions.",
+   "staff_eng": "Before proposing org-wide trunk-based development, run it with one willing team for a quarter and bring their deploy-frequency numbers to the eng staff meeting.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal",
+    "pushback-from-senior"
+   ],
+   "domain": "D2",
+   "members": [
+    "P03548",
+    "P03825",
+    "P12151",
+    "P11521",
+    "P12319"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03548",
+    "P11521"
+   ]
+  },
+  {
+   "tid": "D2-03-019",
+   "title": "Lower the cost of saying yes",
+   "claim": "Make the change or request as easy as possible: do the extra work yourself, make the first step trivial, and package it ready to act on.",
+   "mechanism": "The key to convincing people is making it easy; friction and ambiguity stall adoption. A pre-scoped proposal fits straight into a backlog. Reducing the effort of a request raises the chance and speed of a response. Completing an easy first step creates a sense of commitment that carries people through heavier later steps.",
+   "how": "Have the pushing team automate, specify exactly what each team must do, and make the new way the default; package proposals with engineering and product work outlined; link people to the exact place to give input; make step one very easy to start and finish.",
+   "limits": "If the new way only works by forcing teams through hoops, it won't stick. Make suggestions only once you understand the business, product and stakeholders.",
+   "staff_eng": "For a library deprecation, ship codemods and auto-generated PRs to each team instead of a wiki page asking them to migrate.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04079",
+    "P03308",
+    "P05745",
+    "P02140"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04079"
+   ]
+  },
+  {
+   "tid": "D2-03-020",
+   "title": "Pull before you push",
+   "claim": "Motivate with incentives and a shared vision first, and add pressure or mandated structure only where pull isn't enough.",
+   "mechanism": "Pull tools (shared vision, teamwork, incentives) create intrinsic desire and preserve goodwill; push tools (reporting, procedures, mandates) create accountability. Starting with the carrot keeps the stick available as an escalation.",
+   "how": "Combine push and pull deliberately, weighted to the situation; try incentives first and escalate to pressure only if they fail.",
+   "limits": "Push alone fails in a realignment where people see no problem.",
+   "staff_eng": "To get teams onto the new observability stack, first offer better dashboards and free migration help; only then ask the VP to set a deadline.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04386",
+    "P13169"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days (Updated and Expanded)",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04386"
+   ]
+  },
+  {
+   "tid": "D2-03-021",
+   "title": "Pre-wire executive presentations",
+   "claim": "Before presenting to executives, get feedback from peers, stakeholders and one attending executive so nothing surprises the room.",
+   "mechanism": "Aligning stakeholders beforehand removes surprises; peers who have presented to these execs know what works. An early draft to an attending exec surfaces their preferences and objections and makes them a co-owner. The person who invited you knows the audience and is motivated because your talk reflects on them.",
+   "how": "Circulate the doc to peers and stakeholders; send an early draft to one attending exec and ask what to change; ask the inviter or team lead for audience intelligence and draft review.",
+   "limits": null,
+   "staff_eng": "Send your platform-strategy doc to the VP's chief of staff and one director a week before the staff meeting, and fold in their objections.",
+   "terms": [
+    "pre-wiring"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P03672",
+    "P03679",
+    "P10418"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03679"
+   ]
+  },
+  {
+   "tid": "D2-03-022",
+   "title": "Give your boss material to carry upward",
+   "claim": "When your contacts answer to people you can't reach, hand them talking points and numbers in the format those higher-ups need.",
+   "mechanism": "Equipping your contact removes friction in a chain you can't access. A busy exec gets the headline instantly, context to understand it, hard numbers to repeat upward, and shared credit builds goodwill with partner teams.",
+   "how": "Write the update as TL;DR, why the work exists, quantified results, thanks to contributing teams; format talking points for your boss's boss.",
+   "limits": null,
+   "staff_eng": "After a launch, send your director a five-line summary with the revenue number and partner-team thanks that they can paste into their VP update.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04062",
+    "P06024"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06024"
+   ]
+  },
+  {
+   "tid": "D2-03-023",
+   "title": "Build deliberate channels for upward feedback",
+   "claim": "If you lead people, build systematic upward channels (surveys, focus groups, listening-heavy 1:1s) instead of relying on hallway signals.",
+   "mechanism": "Organisations naturally carry communication downward; without deliberate upward channels you get gossip, squeaky wheels and a sense nobody listens.",
+   "how": "Set up regular listening mechanisms and gather the input systematically.",
+   "limits": null,
+   "staff_eng": "As the tech lead of a multi-team initiative, run a short anonymous pulse every month rather than waiting for complaints to reach you.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09995"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09995"
+   ]
+  },
+  {
+   "tid": "D2-03-024",
+   "title": "Treat getting agreement as the work",
+   "claim": "Being right about a change is less than half the battle; plan who will care, who sponsors it and how it gets over the line.",
+   "mechanism": "Ideas only become real through momentum built by other people; an insight the organisation won't adopt is worthless, like a design that ignores physics. Technical correctness alone creates no momentum.",
+   "how": "For each idea, plan how to make people care, who can sponsor it, and how to finish; budget time for alignment as core work.",
+   "limits": null,
+   "staff_eng": "Before writing the RFC for a new data platform, map the sponsors and skeptics and plan the conversations; the doc is the smaller part.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03900",
+    "P03939"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03900"
+   ]
+  },
+  {
+   "tid": "D2-03-025",
+   "title": "Technical excellence alone doesn't get you promoted",
+   "claim": "Don't let deep specialization or ticket work crowd out business context, influence, visibility and mentoring.",
+   "mechanism": "Work and promotion are judged on different criteria; the best person at the work doesn't naturally become the one in charge. Avoiding broader work feels safe while you're busy and praised, but builds into 'we need to see broader impact' and leaves you hard to redeploy.",
+   "how": "Audit your time for business context, vision, influence and mentoring; build visibility and be seen as someone who belongs in the room.",
+   "limits": null,
+   "staff_eng": "If your last two quarters were all heads-down performance tickets, expect the promo committee to say 'scope'; deliberately take on a cross-team design.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P13024",
+    "P13020"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13024"
+   ]
+  },
+  {
+   "tid": "D2-03-026",
+   "title": "Invest in depth of relationships over reach",
+   "claim": "Aim for deep impact on specific people and use real conversations, not broad reach or likes, when a relationship matters.",
+   "mechanism": "Attention is not influence; people who change careers take time to understand someone's specific situation. Spoken conversation carries nuance and builds empathy; text and likes give an illusion of connection.",
+   "how": "Pick people to invest in deeply; call or meet in person for things that matter.",
+   "limits": null,
+   "staff_eng": "Rather than broadcasting in big channels, spend focused 1:1 time with the three engineers you mentor and the two partner leads you depend on.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "1on1-manager"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04640",
+    "P08954"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04640"
+   ]
+  },
+  {
+   "tid": "D2-03-027",
+   "title": "Present ideas to seniors as an invitation, leaving room for input",
+   "claim": "Bring ideas to senior leaders collaboratively and slightly unfinished, inviting them to explore and weigh in.",
+   "mechanism": "An 'I've got it all figured out' delivery is off-putting and triggers resistance even for good ideas. Highly polished pitches invite fault-finding because listeners want to add value; an opening for input turns critics into collaborators. Resistance is mostly defensiveness, reduced by an open, question-asking stance. Asking an exec which risks to prioritise gives them ownership and turns a complaint into collaboration.",
+   "how": "Frame the idea as 'want to explore this together?'; show you are thinking about the wider system; leave deliberate gaps for their contribution; ask questions instead of pushing harder; ask execs to help prioritise risks.",
+   "limits": "Too much polish backfires; a little imperfection helps.",
+   "staff_eng": "Bring the CTO a half-page 'three options for the storage problem — which risks matter most to you?' instead of a finished 30-page plan.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "pushback-from-senior",
+    "decision-request",
+    "skip-level"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04769",
+    "P05299",
+    "P04340",
+    "P04303",
+    "P12842"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04769",
+    "P04340"
+   ]
+  },
+  {
+   "tid": "D2-03-028",
+   "title": "Make alignment two-way and build shared ownership",
+   "claim": "Interview widely, test a straw man, and change your plan based on what stakeholders say, so they own the result.",
+   "mechanism": "Your own group only knows its own experiences; interviews uncover unseen problems and make interviewees feel part of the plan. Listening improves the plan, and dropping points nobody cares about removes friction. Consultation on the negotiable parts creates ownership; inconsistent leader behaviour destroys credibility.",
+   "how": "Interview many people beyond your friends, start broad, then test a straw man; drop what doesn't resonate and reinforce what does; consult on negotiable parts; carry the vision with stories and live it yourself.",
+   "limits": "A vision undercut by your own inconsistent behaviour is worse than none.",
+   "staff_eng": "For a technical strategy, run 20 short interviews across teams, share a straw-man doc, and visibly revise it with their input before asking for sign-off.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03960",
+    "P03972",
+    "P01300"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03972",
+    "P03960"
+   ]
+  },
+  {
+   "tid": "D2-03-029",
+   "title": "Use interviewing as a communication gym",
+   "claim": "Conduct interviews regularly as low-stakes practice for listening, real-time communication and judgment-backed writing.",
+   "mechanism": "As an interviewer you must notice whether a question was answered, pull people out of detail, probe for missing detail, then write up a judgment.",
+   "how": "Do a moderate, steady volume of interviews and treat each as deliberate practice.",
+   "limits": "Past a moderate volume (100+ a year) it stops being leverage.",
+   "staff_eng": "Take a regular interview loop slot and practise steering candidates out of the weeds — the same skill you need in design reviews.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "hiring"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04480"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04480"
+   ]
+  },
+  {
+   "tid": "D2-03-030",
+   "title": "Frame dissent as finding a balance",
+   "claim": "When challenging a leadership proposal, use concrete facts about who carries the cost and frame it as balancing the company's and people's interests, with an alternative.",
+   "mechanism": "Leaders often hear advocacy as opposition; concrete numbers make the harm hard to wave away, and naming the company's interest alongside the affected people's recasts you as a problem-solver rather than disloyal.",
+   "how": "Bring specific figures; name who loses; offer a balanced alternative; explicitly state it serves the company's goal too.",
+   "limits": "Leadership that has already decided may still label you as 'against the company' and end the discussion.",
+   "staff_eng": "When leadership proposes cutting on-call compensation, show what it means per engineer per incident week and offer an alternative that hits the same savings.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "exec-update"
+   ],
+   "domain": "D1",
+   "members": [
+    "P05402",
+    "P05606",
+    "P05490",
+    "P05556"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05606"
+   ]
+  },
+  {
+   "tid": "D2-03-031",
+   "title": "Ask about alternatives instead of silently deferring",
+   "claim": "When a senior colleague prescribes an approach you don't understand, ask what alternatives were considered.",
+   "mechanism": "Assuming the senior knows best skips evaluation; a quick question can avoid a costly rewrite.",
+   "how": "Ask 'what alternatives did you consider, and why this one?' early.",
+   "limits": null,
+   "staff_eng": "When a principal engineer says 'just use Kafka here', ask what else they weighed before you build on it.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03583"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03583"
+   ]
+  },
+  {
+   "tid": "D2-03-032",
+   "title": "Decline with a timeline and an alternative",
+   "claim": "When at capacity, say when your current work finishes, offer help after that, and point to a resource they can use now.",
+   "mechanism": "A flat no damages relationships, especially with seniors; a concrete alternative shows you have their interests at heart.",
+   "how": "State finish date, offer later help, name an alternative person or resource.",
+   "limits": null,
+   "staff_eng": "'I'm on the migration until the 15th; I can review it after that, and meanwhile Priya owns that service.'",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05756"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05756"
+   ]
+  },
+  {
+   "tid": "D2-03-033",
+   "title": "Ask busy seniors directly, with the business need and a go/no-go date",
+   "claim": "Don't hesitate to ask senior people for help; explain what's blocked, ask them to say early if they can't deliver, and agree a go/no-go date.",
+   "mechanism": "Senior people routinely triage requests and will say no if they must, so the cost of asking is low. Showing what is blocked lets them rank you correctly, and a go/no-go date turns silent slippage into an explicit decision.",
+   "how": "Ask; state the business need; request early warning; set a check date before the real deadline.",
+   "limits": null,
+   "staff_eng": "Ask the overloaded principal for a design review, explain the launch it blocks, and agree to check in Friday on whether they can make it.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "cross-team-alignment"
+   ],
+   "domain": "D7",
+   "members": [
+    "P04012",
+    "P04069"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04069"
+   ]
+  },
+  {
+   "tid": "D2-03-034",
+   "title": "Wrap asks in courtesy and thank people visibly",
+   "claim": "Make requests politely, apologise when you impose, and thank people personally and publicly afterwards.",
+   "mechanism": "Polite phrasing signals respect, so people are glad to help rather than feeling ordered. Apology and visible gratitude turn a last-minute imposition into goodwill, so you're remembered as a bridge-builder. Specific thanks makes people feel valued and turns one-off helpers into supporters.",
+   "how": "Use small courtesies in requests; if you must skip another team's queue, ask apologetically; afterwards thank them visibly and say what their help meant.",
+   "limits": null,
+   "staff_eng": "After the infra team expedites your quota request, thank them in the launch channel and to their manager.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "deadline-pressure"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01948",
+    "P04065",
+    "P01910"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04065"
+   ]
+  },
+  {
+   "tid": "D2-03-035",
+   "title": "Redirect ramblers and dominators gracefully",
+   "claim": "Redirect a rambler by summarising them and invoking their time, set that expectation up front, and hand the floor to someone specific rather than competing.",
+   "mechanism": "Summarising shows you listened; framing the redirect as respect for their time removes the sting. Permission set in advance makes later redirects feel allowed; impatient 'yeah yeah' signals feel rude. Offering your own story reads as competing; inviting a specific person redistributes airtime without seeming passive-aggressive.",
+   "how": "At the start, say you may move people along; summarise, mention their time, steer to the topic; segue on a breath; praise the dominant speaker's point and invite a named person to share.",
+   "limits": null,
+   "staff_eng": "In a design review where one engineer keeps going, say 'Great point on caching — Ana, how does this look from the client side?'",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "being-interrupted"
+   ],
+   "domain": "D6",
+   "members": [
+    "P05689",
+    "P12716",
+    "P12722"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05689",
+    "P12716"
+   ]
+  },
+  {
+   "tid": "D2-03-036",
+   "title": "Let a peer's experience carry your point in a group",
+   "claim": "In a group, draw out one person's experience that supports your position, let it set the theme, and keep returning to it.",
+   "mechanism": "A peer's lived experience voiced in front of others persuades better than your own assertion and gets others relating to it.",
+   "how": "Ask a specific person to share their relevant experience; reference that theme repeatedly.",
+   "limits": null,
+   "staff_eng": "In a planning meeting, ask the engineer who was paged three times last week to describe it before you propose the reliability sprint.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06377"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06377"
+   ]
+  },
+  {
+   "tid": "D2-03-037",
+   "title": "Don't brag; quiet confidence reads as strength",
+   "claim": "Don't try to prove yourself by name-dropping or listing accolades.",
+   "mechanism": "Bragging and name-dropping signal insecurity; confidence looks like having power you don't need to show.",
+   "how": "Let the work and others speak; skip credential lists.",
+   "limits": null,
+   "staff_eng": "In a new cross-team forum, skip 'when I was at Google' and contribute a sharp question instead.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "networking"
+   ],
+   "domain": "D6",
+   "members": [
+    "P07787"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07787"
+   ]
+  },
+  {
+   "tid": "D2-03-038",
+   "title": "Satisfy people's need to feel important",
+   "claim": "Make people feel recognised: be genuinely impressed when they boast, grant importance to a stubborn gatekeeper, and get their name right.",
+   "mechanism": "The need for recognition is almost universal and whoever reliably meets it is valued. Bragging comes from insecurity; sincere grace makes people feel seen and they trust you. A gatekeeper digging in often gets importance from asserting authority; once it is granted they no longer need to win. Getting a hard name right signals rare respect.",
+   "how": "Respond to boasts with sincere interest; when someone digs in on authority, stop arguing and acknowledge their expertise; learn to pronounce difficult names.",
+   "limits": "Recognition can create a demand larger than you want to meet; the appreciation must be meant.",
+   "staff_eng": "When a change-advisory-board owner blocks you on procedure, acknowledge their expertise in what has broken before, then ask what would satisfy them.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "conflict-with-peer",
+    "small-talk"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00256",
+    "P01955",
+    "P07333",
+    "P01933"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01955",
+    "P07333"
+   ]
+  },
+  {
+   "tid": "D2-03-039",
+   "title": "Adapt your style to the person",
+   "claim": "Tailor style, tone and approach to each person rather than treating everyone the same, and keep adapting until they understand you.",
+   "mechanism": "Uniform behaviour reads as condescension downward and disrespect upward. People project their own style, but odds are the other person differs, so default behaviour misfires. People signal whether they want information, connection, harmony or fun; a mismatched register creates friction. Lecturing shuts people down. Individuals vary within groups, so don't stereotype.",
+   "how": "Identify whether the person is analytical, accommodating or assertive, and what they want from the exchange; respond in that style; respect group customs but check assumptions about the individual; rephrase rather than debate when they don't understand.",
+   "limits": null,
+   "staff_eng": "Give the analytical staff engineer the full benchmark doc, the director the one-line impact, and the conflict-averse peer a private heads-up.",
+   "terms": [
+    "Analyst / Accommodator / Assertive"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "1on1-manager",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07521",
+    "P00151",
+    "P02249",
+    "P02573",
+    "P11880",
+    "P01508"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path: A Guide for Tech Lea",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02573",
+    "P02249"
+   ]
+  },
+  {
+   "tid": "D2-03-040",
+   "title": "With analytical people, bring data and invite scrutiny",
+   "claim": "With detail-oriented, data-driven people, come fully prepared with facts and a step-by-step plan, avoid surprises, and invite them to check it.",
+   "mechanism": "They value accuracy and thoroughness, hate surprises and are skeptical; inviting scrutiny earns trust while hand-waving destroys it. Very literal people don't respond to imaginative appeals at all.",
+   "how": "Lead with facts; share the plan; give time to think (silence means thinking); never ask them to just trust you; skip elaborate imaginative pitches with literal thinkers.",
+   "limits": null,
+   "staff_eng": "Send the skeptical database lead the load-test data a day before the review and ask them to poke holes in it.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02575",
+    "P11905",
+    "P00118"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11905"
+   ]
+  },
+  {
+   "tid": "D2-03-041",
+   "title": "Show the full range of who you are",
+   "claim": "To avoid being boxed into one perception, let people see different sides of you.",
+   "mechanism": "People pigeonhole you when you behave in a single register; showing serious, fun and deep sides widens how others see you.",
+   "how": "Deliberately vary register across contexts.",
+   "limits": null,
+   "staff_eng": "If you're seen only as 'the database person', share strategy thinking and run the team retro to widen how leadership sees you.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "networking"
+   ],
+   "domain": "D9",
+   "members": [
+    "P12392"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12392"
+   ]
+  },
+  {
+   "tid": "D2-03-042",
+   "title": "Act on generous impulses right away",
+   "claim": "When you feel like thanking or helping someone, do it immediately instead of postponing.",
+   "mechanism": "Generous impulses fade if postponed, and 'after this busy week' never comes; small spontaneous gestures cost little and are remembered.",
+   "how": "Send the appreciative message or make the call as soon as you think of it.",
+   "limits": null,
+   "staff_eng": "When a junior's PR description impresses you, message them and their manager now, not at review time.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "giving-feedback"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07522",
+    "P08896"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07522"
+   ]
+  },
+  {
+   "tid": "D2-03-043",
+   "title": "Make favours personal, unexpected and sentimental",
+   "claim": "Make gifts and favours tailored to the person, occasional and emotionally meaningful, and meet unspoken preferences before being asked.",
+   "mechanism": "A personalised favour signals attention and creates more reciprocity than a generic one of equal value. Unexpected, infrequent gestures hit harder; routine giving is taken for granted. Sentiment matters more than cost. Unrequested attention feels like being truly seen. Generosity where harshness was expected softens resistance.",
+   "how": "Fit the favour to their current needs; keep it occasional; choose something with emotional meaning; notice and meet unspoken preferences; respond to expected conflict with generosity.",
+   "limits": "Frequent giving blunts the effect, and anything resembling a bribe provokes resentment.",
+   "staff_eng": "Instead of generic swag, send the partner-team lead the benchmark script they mentioned wanting.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02024",
+    "P00321",
+    "P00322",
+    "P00359",
+    "P00348"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 4
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02024"
+   ]
+  },
+  {
+   "tid": "D2-03-044",
+   "title": "Make asks over food",
+   "claim": "Bring snacks to buy-in meetings and make important asks during or after a shared meal.",
+   "mechanism": "Good feeling from food attaches to ideas and people encountered at the same time; reciprocity makes participants more inclined to back your ideas.",
+   "how": "Schedule key asks over lunch; bring coffee to meetings where you need support.",
+   "limits": "It can look try-hard; unpleasant surroundings reverse the effect.",
+   "staff_eng": "Pitch the cross-team on-call rotation over a team lunch rather than in a cold calendar slot.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02065",
+    "P05904"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02065"
+   ]
+  },
+  {
+   "tid": "D2-03-045",
+   "title": "Research the person before a high-stakes meeting",
+   "claim": "Before an important conversation, research the person's priorities, accomplishments and recent news from primary sources, and prepare informed questions.",
+   "mechanism": "Detailed knowledge lets you anticipate what they care about and pick the right moment. Quick searches miss material facts. Experts guard their time; informed questions signal respect and get deeper answers. Successful people enjoy telling the story of how they started.",
+   "how": "Read primary sources; prepare questions assuming 30 minutes; never ask what you could look up; open with questions showing you know their work; invite them to tell their origin story.",
+   "limits": "Deep research for every routine question wastes time; save it for high-stakes cases.",
+   "staff_eng": "Before your first skip-level with a new CTO, read their past talks and the latest board update and ask about a decision they made.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "networking",
+    "interview"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00090",
+    "P01950",
+    "P06171",
+    "P09072"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09072",
+    "P06171"
+   ]
+  },
+  {
+   "tid": "D2-03-046",
+   "title": "Anchor your ask to a positive identity",
+   "claim": "Tie a request to a positive quality or identity the person holds ('because I know I can count on you', 'be a reviewer') and let them be first to hear it.",
+   "mechanism": "People act to live up to a valued trait or self-image, so a noun identity motivates more than a verb. Being first to hear something makes people attentive and willing.",
+   "how": "Name the quality you rely on in them; frame the request as an identity; tell key people first.",
+   "limits": "The identity study was done on young children, so apply it to adults with care.",
+   "staff_eng": "Ask a senior engineer to 'be the steward of the API guidelines' and tell them before the announcement.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P08515",
+    "P08664",
+    "P09451"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08664"
+   ]
+  },
+  {
+   "tid": "D2-03-047",
+   "title": "Use 'we' and shared identity",
+   "claim": "Frame goals and wins as 'we', place yourself inside the audience's in-group, and rally people around a shared external challenge.",
+   "mechanism": "Collective framing makes people feel part of something bigger and owners of success. A family-style frame signals you're putting them inside your 'we', so arguments are trusted. Shifting which identity is salient changes whose side people take. An external threat strengthens solidarity.",
+   "how": "Use 'we did it'; frame recommendations as what you'd advise your own team; redefine the in-group to include you when a powerful audience leans to an opponent; name a common competitor.",
+   "limits": "A family frame works only when believable given what they know about you.",
+   "staff_eng": "In the all-hands, frame the migration as 'we beat the latency target' and 'our competitors ship in hours'.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "cross-team-alignment",
+    "team-crisis"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10785",
+    "P10805",
+    "P02172",
+    "P02175",
+    "P02798"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10805"
+   ]
+  },
+  {
+   "tid": "D2-03-048",
+   "title": "Ask a skeptic for their opinion",
+   "claim": "Win over an opponent by asking for a small favour, ideally their opinion, rather than doing favours for them.",
+   "mechanism": "Having helped you, they resolve the inconsistency by deciding they like you; an opinion costs nothing to give.",
+   "how": "Ask the skeptic for input on a specific part of your plan.",
+   "limits": null,
+   "staff_eng": "Ask the staff engineer who opposed your RFC to review the failure-modes section.",
+   "terms": [
+    "Ben Franklin effect"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00518"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00518"
+   ]
+  },
+  {
+   "tid": "D2-03-049",
+   "title": "Get commitments written and public",
+   "claim": "Ask people to write down and publicly state commitments, and get respected people to commit visibly.",
+   "mechanism": "People live up to what they've put on paper; public stands are defended to avoid looking inconsistent; a signed displayed pledge changes behaviour where information fails. People follow respected others and want to stay consistent.",
+   "how": "Have people write their own commitments; make them visible; recruit respected people to commit publicly; avoid asks that clash with someone's values, prior commitments or reputation.",
+   "limits": "Public stands harden people even when accuracy should beat consistency; asking people to reverse themselves triggers resistance. Know that consistency tactics work especially on older and individualistic people, so be wary of requests that start with a small step.",
+   "staff_eng": "Have each team lead write their migration date into the shared tracker themselves during the planning meeting.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02141",
+    "P02144",
+    "P02155",
+    "P01327",
+    "P02162"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 3
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02141"
+   ]
+  },
+  {
+   "tid": "D2-03-050",
+   "title": "Show momentum, not how common the problem is",
+   "claim": "Use social proof that pulls the right way: show progress and growing adoption, match examples to the audience, and never complain about how many people do the wrong thing.",
+   "mechanism": "A lament about frequency normalises the behaviour. A rising minority signals where the majority is heading. People don't want to be the holdout when a progress chart heads to zero. A mismatched example implies a different decision process they then copy.",
+   "how": "Publish burn-down graphs; cite honest growth trends; pick examples from similar teams.",
+   "limits": "A graph showing nobody is doing the work backfires; without honest growth evidence, rethink the idea.",
+   "staff_eng": "Post a weekly chart of services migrated, not 'only 12 of 80 teams have bothered'.",
+   "terms": [
+    "social proof"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "presenting"
+   ],
+   "domain": "D2",
+   "members": [
+    "P04080",
+    "P02087",
+    "P02089",
+    "P02081"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02087"
+   ]
+  },
+  {
+   "tid": "D2-03-051",
+   "title": "Sequence coalition building",
+   "claim": "Secure the right ally first, use 1:1s to learn and shape positions and convert fence-sitters, then lock in commitment in the group.",
+   "mechanism": "Each respected ally makes the next easier; prominent early supporters make later invitations flattering. Writing scales but targeted conversations convert the undecided. Different reasons for neutrality need different levers. Bruised skeptics stop undermining when their earlier work is used and credited. Articulate people shape what others think.",
+   "how": "Circulate a written proposal, then talk 1:1 with those on the fence and update; trade with the indifferent, educate the undecided, show momentum to fence-sitters; credit skeptics' prior work; keep expressive people on side.",
+   "limits": null,
+   "staff_eng": "Before the architecture council, get the most respected principal on board, meet each undecided lead 1:1, then use the council only to confirm.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01330",
+    "P02753",
+    "P03418",
+    "P01318",
+    "P03983",
+    "P00349"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01330",
+    "P03418"
+   ]
+  },
+  {
+   "tid": "D2-03-052",
+   "title": "Make your key consideration salient at decision time",
+   "claim": "Busy people decide on whatever cue is most prominent in the moment, so make your strongest genuine consideration visible when the decision is made.",
+   "mechanism": "Under overload people fall back on one usually-reliable cue (authority, social proof, price); known facts drop out when other considerations compete. Pricing or positioning something low can make it look worse.",
+   "how": "Restate the key fact at the decision point; make your best real cue easy to see; avoid under-positioning valuable work.",
+   "limits": "Experts judge on features, not cues; fabricated cues become exploitation and invite retaliation.",
+   "staff_eng": "When the steering committee chooses between projects, put the one-line reliability risk at the top of the decision slide.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02170",
+    "P02196",
+    "P02015"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02170"
+   ]
+  },
+  {
+   "tid": "D2-03-053",
+   "title": "Use only genuine influence levers and spot manipulation",
+   "claim": "Influence is fair when it reflects real features of the situation and serves the other person; learn to detect when someone fabricates cues or hides self-interest behind noble gestures.",
+   "mechanism": "Shortcuts only work if cues are trustworthy; fake ones damage everyone's shortcuts. Motive is the test: influence persuades for their good, manipulation for yours. People rarely scrutinise what an apparently noble gesture also achieves for its author.",
+   "how": "Check your motive; use only true cues; ask what a generous-looking move also gains its author.",
+   "limits": "Manipulators exist, though fewer than people imagine.",
+   "staff_eng": "When a peer team generously offers to 'take over' your service, ask what headcount or scope it brings them.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02197",
+    "P05090",
+    "P00037"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05090"
+   ]
+  },
+  {
+   "tid": "D2-03-054",
+   "title": "Build trust capital and credibility",
+   "claim": "People listen to you in proportion to trust; build it through consistent, honest, competent track record, and be both in authority and an authority.",
+   "mechanism": "Trust comes from title, tenure, expertise, track record and visibility. Repeated hits make you trustworthy enough that an unwelcome message still gets considered. Positional power and demonstrated knowledge are distinct reasons to comply and stack. First impressions of honesty are hard to overturn.",
+   "how": "Be visibly right and caring repeatedly; show your expertise when making requests; establish honesty early.",
+   "limits": "Honesty displayed as a tactic turns into distrust if seen through.",
+   "staff_eng": "Months of accurate incident calls are what let you say 'this launch date is unsafe' and be heard.",
+   "terms": [
+    "trust capital"
+   ],
+   "situations": [
+    "exec-update",
+    "new-role",
+    "pushback-from-senior"
+   ],
+   "domain": "D2",
+   "members": [
+    "P03523",
+    "P07886",
+    "P02092",
+    "P00085"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03523",
+    "P07886"
+   ]
+  },
+  {
+   "tid": "D2-03-055",
+   "title": "Use the larger request first",
+   "claim": "A fallback request only has to be smaller than the first ask, not small.",
+   "mechanism": "Compliance is driven by the appearance of a concession, so even a substantial request benefits from following a bigger one.",
+   "how": "Open with the larger ask; retreat to the one you need.",
+   "limits": null,
+   "staff_eng": "Ask for two engineers for a quarter; the fallback of one engineer for six weeks is still substantial.",
+   "terms": [
+    "door-in-the-face"
+   ],
+   "situations": [
+    "scope-negotiation",
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02036"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02036"
+   ]
+  },
+  {
+   "tid": "D2-03-056",
+   "title": "Recognise seductive vague visions and simple cures",
+   "claim": "Be wary of pitches that promise sudden transformation, simple cures for complex problems, or vague trendy benefits; they win crowds but fail on delivery.",
+   "mechanism": "People rally to compelling transformation over sober plans because reality is ugly; vague promises let listeners project hopes while dodging accountability; simple answers relieve people of complexity; hype plus a noble cause lets people attribute more than was claimed; whoever is seen as the agent of change gains devotion.",
+   "how": "When you hear such a pitch, ask for specifics, delivery plan and accountability; when you pitch, include enough specificity to be believed.",
+   "limits": "Where results are expected, unmet grand promises destroy credibility once patience runs out.",
+   "staff_eng": "When a vendor or internal team promises an AI platform will 'transform engineering productivity', ask what will measurably change in which quarter.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "design-review"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00191",
+    "P00192",
+    "P00246",
+    "P00250",
+    "P00201",
+    "P00199"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 4
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00246",
+    "P00191"
+   ]
+  },
+  {
+   "tid": "D2-03-057",
+   "title": "Define your idea by contrast",
+   "claim": "Make your idea stand out by setting it against the prevailing or opposing view: 'not X, but Y'.",
+   "mechanism": "People grasp what something means when it is set against what it is not; the first half sets a reference point and the second presents your idea as the improved alternative.",
+   "how": "Write one balanced sentence contrasting the status quo with your proposal.",
+   "limits": null,
+   "staff_eng": "'Not another platform team, but a paved road teams opt into.'",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "written-proposal"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00016",
+    "P10169"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10169"
+   ]
+  },
+  {
+   "tid": "D2-03-058",
+   "title": "Make the core message memorable",
+   "claim": "Use one vivid theme word, a single strong image and catchy phrasing instead of clutter.",
+   "mechanism": "A vivid word transports listeners into your picture; an abstract one is forgotten. A single strong image attracts associations, extra effects dilute it. Sticky phrasing feels more correct; humour makes points gently.",
+   "how": "Pick one emotionally loaded theme word; keep demos and images simple; phrase key points catchily; use humour only if skilled.",
+   "limits": "Humour is advanced; use it only if you are skilful.",
+   "staff_eng": "Name the reliability initiative with one vivid word people repeat, rather than 'Q3 platform improvement goals'.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10337",
+    "P00294",
+    "P08779"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10337"
+   ]
+  },
+  {
+   "tid": "D2-03-059",
+   "title": "End with a left hook",
+   "claim": "Close a persuasive talk by broadening to what it means for the listeners and what they should do, or with an unexpected parallel or quote.",
+   "mechanism": "Turning your story into the audience's call to action builds momentum; a surprise at the close re-engages attention and frames the message in a larger story.",
+   "how": "Finish with 'what this means for you' and a next step, or a fitting unexpected element.",
+   "limits": null,
+   "staff_eng": "End the tech-strategy talk with what each team should change next sprint.",
+   "terms": [
+    "left hook"
+   ],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P09922",
+    "P10281"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09922"
+   ]
+  },
+  {
+   "tid": "D2-03-060",
+   "title": "Bring genuine enthusiasm and energy",
+   "claim": "Deliver proposals with real enthusiasm and treat how you make people feel as part of what you deliver.",
+   "mechanism": "Visible excitement is contagious; lukewarm mentions don't create desire. Personal enthusiasm convinces more than a pitch. People remember how you made them feel more than facts; inspiration makes people want to learn and help.",
+   "how": "Say why you personally are excited; bring energy and encouragement deliberately; explain the process and leave time for questions when moving someone to commit.",
+   "limits": null,
+   "staff_eng": "When recruiting engineers to your initiative, say what personally excites you about it rather than reciting the roadmap.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "hiring"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01918",
+    "P01138",
+    "P11571",
+    "P11856",
+    "P11898"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11856",
+    "P01918"
+   ]
+  },
+  {
+   "tid": "D2-03-061",
+   "title": "Meet people where they are emotionally and surface their fears",
+   "claim": "Before pushing your agenda, acknowledge the other person's current emotional state and name their fears about your proposal.",
+   "mechanism": "Pushing an agenda on someone in a different state makes them feel unseen. The reasons people won't agree outweigh the reasons they will; labelling fears drains their power and creates safety.",
+   "how": "Read the room; acknowledge their state first; label fears ('it seems you're worried that…') before pitching.",
+   "limits": "Fears can be layered and take several rounds to clear.",
+   "staff_eng": "When a team is exhausted after an incident, acknowledge it before asking them to take on the follow-up project.",
+   "terms": [
+    "labeling"
+   ],
+   "situations": [
+    "team-crisis",
+    "cross-team-alignment",
+    "1on1-manager"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11976",
+    "P12116",
+    "P02500"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12116",
+    "P02500"
+   ]
+  },
+  {
+   "tid": "D2-03-062",
+   "title": "Understand what drives a person",
+   "claim": "Read people's behaviour through their goals and situational pressures, not just personality, and look beneath obvious traits.",
+   "mechanism": "Emotions arise from how events affect a person's goals; where they invest time and energy reveals those goals. We overestimate personality and underestimate incentives and peer opinion. Overt traits often hide the opposite need.",
+   "how": "Ask what the person is prioritising; watch where they spend effort; change the pressures rather than blaming character.",
+   "limits": null,
+   "staff_eng": "If a peer lead keeps blocking your change, look at their OKRs and on-call load before concluding they're difficult.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01319",
+    "P09030",
+    "P09415",
+    "P00254"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01319"
+   ]
+  },
+  {
+   "tid": "D2-03-063",
+   "title": "Move people one step at a time",
+   "claim": "Aim to move someone a step or two toward your view and get each step accepted before pitching the next.",
+   "mechanism": "Attitudes sit on a scale; a story from A to B lands only with people already at A. On topics people care about, the range they'll accept is narrow. Each accepted step becomes a new reference point.",
+   "how": "Pitch the first step only; set realistic goals; start with shared diagnosis, then options, then criteria; recognise your own hot buttons.",
+   "limits": null,
+   "staff_eng": "Get agreement that the monolith's deploy times are a problem before you mention microservices.",
+   "terms": [
+    "latitude of acceptance"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P03975",
+    "P10858",
+    "P10115"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03975"
+   ]
+  },
+  {
+   "tid": "D2-03-064",
+   "title": "Use shared diagnosis when people don't see the problem",
+   "claim": "If people don't yet accept the problem, run a collective learning process instead of imposing a plan.",
+   "mechanism": "Imposing a plan on people who don't see the problem triggers silence or resistance; shared discovery erodes denial and makes it hard to refuse tough decisions.",
+   "how": "Involve people in diagnosing the problem, then options, then evaluation criteria; use plan-and-implement only when awareness, vision and alliances exist.",
+   "limits": "Unnecessary when people already accept the problem and fixes are technical.",
+   "staff_eng": "Run a joint review of six months of incidents with the affected teams before proposing ownership changes.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "team-crisis"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01258",
+    "P01328"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01258"
+   ]
+  },
+  {
+   "tid": "D2-03-065",
+   "title": "Make the status quo not an option",
+   "claim": "Convince opponents that standing still isn't possible, so the debate shifts to what kind of change.",
+   "mechanism": "People who think resistance can preserve the status quo resist; once change looks inevitable, they compete to shape it.",
+   "how": "Show why the current state can't continue before discussing solutions.",
+   "limits": null,
+   "staff_eng": "Show the end-of-life date for the current database version before debating which replacement to pick.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01320"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01320"
+   ]
+  },
+  {
+   "tid": "D2-03-066",
+   "title": "Tweak inherited strategy early, change it later",
+   "claim": "If an inherited strategy is too modest rather than wrong, adjust it early and save fundamental changes for when you've learned more.",
+   "mechanism": "Small early adjustments are low-risk; fundamental changes need knowledge and allies you don't have yet.",
+   "how": "Make small fixes now; defer big redesigns.",
+   "limits": null,
+   "staff_eng": "In a new Staff role, tune the existing roadmap rather than rewriting the tech strategy in month one.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P01273"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01273"
+   ]
+  },
+  {
+   "tid": "D2-03-067",
+   "title": "Ask for the decision explicitly",
+   "claim": "When presenting to people who can approve, ask for their support or decision explicitly and make most slides drive an ask.",
+   "mechanism": "Without a direct ask, decision-makers assume you're informing them and nothing moves; raw data leaves them asking 'so what?'.",
+   "how": "End with a clear ask that defines what yes looks like; organise data around an action; keep pure-update slides minimal.",
+   "limits": "Don't word it to create artificial pressure or put people on the spot.",
+   "staff_eng": "End the quarterly review with 'We need your approval for two more engineers on X by Friday'.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10710",
+    "P06064"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10710"
+   ]
+  },
+  {
+   "tid": "D2-03-068",
+   "title": "Choose confident or conditional framing deliberately",
+   "claim": "Frame a headline confidently to build trust, or conditionally ('success depends on X') to set up a resource request.",
+   "mechanism": "The same data can generate confidence or make a dependency explicit; naming the dependency makes the resource ask feel necessary.",
+   "how": "Decide what you want from the audience, then pick the framing.",
+   "limits": null,
+   "staff_eng": "'We'll hit the launch if we get the second SRE' makes the headcount ask part of the plan.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P06060"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06060"
+   ]
+  },
+  {
+   "tid": "D2-03-069",
+   "title": "Red-team your proposal from the toughest reader's view",
+   "claim": "Critique your own proposal from the specific viewpoint of its toughest reader before they see it.",
+   "mechanism": "Adopting a concrete opposing persona surfaces objections early so you can strengthen the work.",
+   "how": "Define the reader's motivations and concerns, then review as them.",
+   "limits": "Generic critic personas give weak feedback.",
+   "staff_eng": "Before the review, reread the RFC as the security lead who blocked the last one.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "design-review"
+   ],
+   "domain": "D5",
+   "members": [
+    "P06130"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06130"
+   ]
+  },
+  {
+   "tid": "D2-03-070",
+   "title": "Show, don't tell",
+   "claim": "Demonstrate what you mean with short live examples, before/after demos or realistic mock-ups instead of only describing it.",
+   "mechanism": "Seeing a concrete demonstration is more powerful and memorable than an abstract description; visuals help others picture what's in your head.",
+   "how": "Use quick demos or role plays; show designs in realistic frames.",
+   "limits": "Long demos lose the benefit; harder for a solo speaker.",
+   "staff_eng": "Demo the new CLI on a real repo in the review instead of describing its flags.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "design-review"
+   ],
+   "domain": "D6",
+   "members": [
+    "P11001",
+    "P11024",
+    "P05806"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11024"
+   ]
+  },
+  {
+   "tid": "D2-03-071",
+   "title": "Say plainly 'this is important to me'",
+   "claim": "When you need someone to trust you on an unusual request, say explicitly that it matters to you.",
+   "mechanism": "Explicitly marking something as personally important is rare and taken seriously.",
+   "how": "Use the phrase sparingly for the asks that matter.",
+   "limits": null,
+   "staff_eng": "Tell your manager 'this mentoring program is important to me' when asking for time to run it.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07518"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07518"
+   ]
+  },
+  {
+   "tid": "D2-03-072",
+   "title": "Make requests, not demands",
+   "claim": "Make genuine requests; the test is how you react when the answer is no.",
+   "mechanism": "If a no is met with blame or 'why not?', it was a demand; people who expect punishment for declining resent and avoid you.",
+   "how": "Accept no gracefully; follow up with curiosity, not criticism.",
+   "limits": null,
+   "staff_eng": "When a peer team declines your feature request, thank them and ask what would make it feasible later.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "saying-no"
+   ],
+   "domain": "D3",
+   "members": [
+    "P09357"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09357"
+   ]
+  },
+  {
+   "tid": "D2-03-073",
+   "title": "Offer fewer options",
+   "claim": "Give decision-makers a small number of options to get a decision.",
+   "mechanism": "Choice overload leads to inaction; six options sold ten times more than twenty in the jam study.",
+   "how": "Narrow to two or three options before asking.",
+   "limits": null,
+   "staff_eng": "Bring the VP two vendor options with a recommendation, not a ten-row comparison.",
+   "terms": [
+    "choice overload"
+   ],
+   "situations": [
+    "decision-request",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P09122"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09122"
+   ]
+  },
+  {
+   "tid": "D2-03-074",
+   "title": "State evidence in the present tense",
+   "claim": "Describe findings and evaluations in the present tense ('the data shows') rather than the past.",
+   "mechanism": "Past tense sounds like a one-off subjective result; present tense implies a lasting truth.",
+   "how": "Write 'the benchmark shows' instead of 'the benchmark showed'.",
+   "limits": null,
+   "staff_eng": "In the design doc, 'the load test shows headroom of 3x' rather than 'showed'.",
+   "terms": [],
+   "situations": [
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P09181"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09181"
+   ]
+  },
+  {
+   "tid": "D2-03-075",
+   "title": "Connect before you persuade, and pair competence with warmth",
+   "claim": "Build connection before trying to influence; if you're very competent, add warmth cues or your ideas won't be believed.",
+   "mechanism": "Connection grants permission to influence and makes it feel sincere; tactics without it read as manipulation. Messages land better once people feel positively toward the messenger; then they want proof, then a push. Competence without warmth reads as cold and makes people suspicious.",
+   "how": "Invest in relationship first, then reduce uncertainty, then motivate action; show warmth alongside data.",
+   "limits": null,
+   "staff_eng": "Have coffee with the new partner-team lead before sending them the RFC that changes their service.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "new-role"
+   ],
+   "domain": "D2",
+   "members": [
+    "P12419",
+    "P02020",
+    "P06554"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06554",
+    "P12419"
+   ]
+  },
+  {
+   "tid": "D2-03-076",
+   "title": "Relationships rest on how you treat people, and fast recovery",
+   "claim": "Long-term relationships depend more on how you treat people while delivering than on the deliverable; when something goes wrong, fix it fast and personally.",
+   "mechanism": "People return for rapport and accountability, not brilliance. A mistake quickly and personally put right is felt as special service and can earn more loyalty than no mistake.",
+   "how": "Keep the other person's real motivation central; respond to failures with a fast, personal fix.",
+   "limits": null,
+   "staff_eng": "When your change breaks a partner team's pipeline, call their lead, fix it the same day and explain what you changed.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P07967",
+    "P02025"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02025"
+   ]
+  },
+  {
+   "tid": "D2-03-077",
+   "title": "Be easy to work with and a giver",
+   "claim": "Be low-maintenance and approachable, give attention without expecting return, and look for value to add rather than what you can get.",
+   "mechanism": "Fussy, controlling people create friction others avoid. People who only show up to extract commitments are recognised as takers. Expecting reciprocity breeds disappointment.",
+   "how": "Be patient, flexible and generous with time; enter interactions asking how to help.",
+   "limits": null,
+   "staff_eng": "Answer the other team's questions in your area without keeping score; it's why they'll review your design quickly later.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10004",
+    "P10089",
+    "P10029",
+    "P10844"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10029"
+   ]
+  },
+  {
+   "tid": "D2-03-078",
+   "title": "Follow up specifically after a meeting",
+   "claim": "Within a day of an important interaction, send a short, specific, no-ask follow-up that frames what it meant.",
+   "mechanism": "A specific detail proves you listened and turns a transaction into a shared memory; giving first with no strings triggers reciprocity.",
+   "how": "Reference a concrete detail; offer help before asking for anything.",
+   "limits": "Generic or transactional follow-ups ('I helped you, now help me') backfire.",
+   "staff_eng": "After a skip-level, send a two-line note referencing the problem they mentioned and a link that helps.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "skip-level"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06872",
+    "P12074"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12074"
+   ]
+  },
+  {
+   "tid": "D2-03-079",
+   "title": "Break small talk with high, low and interesting",
+   "claim": "Replace dead-end small talk with an exchange of something going well, something not, and something interesting about each of you.",
+   "mechanism": "Job questions yield one thread; three prompts from each side create six threads, and the 'low' adds vulnerability that drives depth.",
+   "how": "Propose the exchange, go first, and pull on threads.",
+   "limits": "It only feels weird if you make it weird; it takes some courage.",
+   "staff_eng": "Use it to start a 1:1 with a new peer lead you'll be working with on a cross-team project.",
+   "terms": [],
+   "situations": [
+    "small-talk",
+    "networking",
+    "new-role"
+   ],
+   "domain": "D6",
+   "members": [
+    "P12026",
+    "P12075",
+    "P12119",
+    "P12595"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12075"
+   ]
+  },
+  {
+   "tid": "D2-03-080",
+   "title": "Open new relationships with light, playful energy",
+   "claim": "Start relationships with light, optimistic energy and describe what you do playfully rather than with a dry title.",
+   "mechanism": "First-interaction energy carries through the relationship; playfulness invites rapport faster than formal talk.",
+   "how": "Bring optimism; have a playful one-line description of your work.",
+   "limits": null,
+   "staff_eng": "At an offsite, introduce yourself as 'the person who gets paged so you don't' rather than your title.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "small-talk"
+   ],
+   "domain": "D6",
+   "members": [
+    "P12648",
+    "P12655"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12648"
+   ]
+  },
+  {
+   "tid": "D2-03-081",
+   "title": "Find common ground beneath the surface",
+   "claim": "Look for shared interests and the emotions and values behind what people share, and move to informal settings with a personal disclosure.",
+   "mechanism": "Literal matching concludes 'nothing in common'; experiences have layers that reveal shared values. Shared interests give a reason to spend time together. Informal settings lower guards and disclosure invites disclosure.",
+   "how": "Ask what an activity means to them; share something personal; meet outside the meeting room.",
+   "limits": null,
+   "staff_eng": "With a peer lead you clash with, find the shared value (both care about on-call health) over lunch.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "conflict-with-peer"
+   ],
+   "domain": "D2",
+   "members": [
+    "P10091",
+    "P12170",
+    "P07524"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12170"
+   ]
+  },
+  {
+   "tid": "D2-03-082",
+   "title": "Keep the conversation on them with questions",
+   "claim": "Ask questions the other person enjoys answering, probe what makes them unique and celebrate their wins instead of turning talk to yourself.",
+   "mechanism": "People judge a conversation by how much they got to say; questions reliably get anyone talking. Ignored individuality is infuriating, and competing with someone's news damages trust.",
+   "how": "Listen with full attention; ask follow-ups; respond to their news with curiosity, not your own story.",
+   "limits": "Turned into a one-way interrogation it feels aggressive.",
+   "staff_eng": "In a first 1:1 with a new skip-level, spend most of it on their questions and interests.",
+   "terms": [],
+   "situations": [
+    "small-talk",
+    "networking",
+    "1on1-manager"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01937",
+    "P10836",
+    "P00343",
+    "P10151"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01937"
+   ]
+  },
+  {
+   "tid": "D2-03-083",
+   "title": "Draw people out with open questions, mirrors and summaries",
+   "claim": "Get information with open 'how/what' questions and mirrors, and show you've understood by summing it up in a metaphor.",
+   "mechanism": "A closed request puts you in their debt; an open question makes them volunteer it. Pressure makes people clam up; repeating their last words invites them to go deeper. A good metaphor proves you got it.",
+   "how": "Ask 'how' questions; repeat the last one to three key words; summarise with a metaphor or simile.",
+   "limits": null,
+   "staff_eng": "When a stakeholder is vague about requirements, mirror 'hard deadline?' and let them elaborate.",
+   "terms": [
+    "mirroring",
+    "calibrated questions"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "1on1-manager"
+   ],
+   "domain": "D3",
+   "members": [
+    "P02548",
+    "P08694",
+    "P12356"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08694"
+   ]
+  },
+  {
+   "tid": "D2-03-084",
+   "title": "Listen beyond the words",
+   "claim": "Watch faces and tone, notice unguarded moments, and debrief with a second listener after important conversations.",
+   "mechanism": "Close observation helps you grasp what people think and feel. People are most guarded in structured sessions; the first and last minutes, meals and interruptions reveal more. No one catches everything; a dedicated listener picks up subtext.",
+   "how": "Bring a colleague whose only job is to listen; compare notes afterwards; pay attention before and after the formal agenda.",
+   "limits": null,
+   "staff_eng": "In a contentious vendor or reorg meeting, bring a peer to take notes on reactions and compare impressions afterwards.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02493",
+    "P02602",
+    "P02611"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02611"
+   ]
+  },
+  {
+   "tid": "D2-03-085",
+   "title": "Sell cross-org change at two levels",
+   "claim": "Pitch an org-wide change with concrete how-to for engineers and worth-the-effort arguments for directors at the same time.",
+   "mechanism": "Engineers adopt when the change is usable; directors fund and mandate when they see value.",
+   "how": "Prepare two versions of the message and broker between the groups.",
+   "limits": null,
+   "staff_eng": "For a new testing standard, give engineers a migration guide and directors the reduced incident rate.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03826"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03826"
+   ]
+  },
+  {
+   "tid": "D2-03-086",
+   "title": "When you only need one yes, ignore the no's",
+   "claim": "When the outcome depends on a single acceptance, keep searching for the one sponsor who says yes.",
+   "mechanism": "In processes like job hunting or fundraising the count of rejections is irrelevant.",
+   "how": "Keep going through candidates.",
+   "limits": null,
+   "staff_eng": "When shopping an internal transfer or sponsor for your project, expect many no's before the one that matters.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P01551"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01551"
+   ]
+  },
+  {
+   "tid": "D2-03-087",
+   "title": "Change the criteria you're judged on",
+   "claim": "When you lack the usual track record, compete on a different, better kind of value and make it known.",
+   "mechanism": "Incumbents win on established measures; a different kind of value gets a newcomer past that barrier.",
+   "how": "Find where you are both better and different, and publicise it.",
+   "limits": null,
+   "staff_eng": "Moving into a Staff role without a long tenure, lead on cross-team reliability where you're strongest rather than on deep service history.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "new-role"
+   ],
+   "domain": "D9",
+   "members": [
+    "P01700"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01700"
+   ]
+  },
+  {
+   "tid": "D2-03-088",
+   "title": "Answer 'why will it be different this time?'",
+   "claim": "When asking for a second chance, show concrete changes you've made rather than promising to try harder.",
+   "mechanism": "From the decision-maker's side, nothing changed means nothing will change.",
+   "how": "List specific changes in process or behaviour.",
+   "limits": null,
+   "staff_eng": "After a failed launch, come back to your director with the new testing gate and rollout plan, not 'we'll be more careful'.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "incident-postmortem"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05009"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05009"
+   ]
+  },
+  {
+   "tid": "D2-03-089",
+   "title": "Cut someone's meeting by citing a neutral practice",
+   "claim": "To cancel or trim a meeting someone else owns, present it as a standard review that saves both of you time.",
+   "mechanism": "A neutral practice removes the personal sting, and shared time savings make it a gain for them.",
+   "how": "Propose a periodic recurring-meeting review; frame benefits as mutual.",
+   "limits": null,
+   "staff_eng": "Suggest to a peer 'I'm doing a quarterly cleanup of recurring meetings — could ours be async?'",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "meeting-facilitation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06049"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06049"
+   ]
+  },
+  {
+   "tid": "D2-03-090",
+   "title": "Match communication mode to the job",
+   "claim": "Be persuasive and inspirational when rallying people, directive and procedural when setting deadlines and accountability.",
+   "mechanism": "Story-backed confidence spreads commitment; clear directive communication creates accountability.",
+   "how": "Decide whether you're rallying or assigning, and switch register accordingly.",
+   "limits": null,
+   "staff_eng": "Kick off the migration with the why story, then send a crisp owner/date table.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10579"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10579"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00231",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00244",
+   "reason": "dubious"
+  }
+ ],
+ "notes": ""
+}

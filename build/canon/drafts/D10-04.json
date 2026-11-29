@@ -1,0 +1,1103 @@
+{
+ "batch": "D10-04",
+ "domain": "D10",
+ "entries": [
+  {
+   "tid": "D10-04-001",
+   "title": "Build belonging with rituals and shorthand",
+   "claim": "Use small shared rituals and short, memorable team sayings to turn values into a sense of belonging.",
+   "mechanism": "Saying something together creates a feeling of unison, like a team huddle. Coining a phrase signals the idea matters, and private shorthand makes people feel like insiders; the smaller the group, the stronger the effect.",
+   "how": "Pick a fixed opening or closing line the group repeats; compress the values you care about into short phrases the team can use as shorthand.",
+   "limits": null,
+   "staff_eng": "A recurring phrase for an engineering principle (e.g. a design-review mantra) spreads a standard across teams you don't manage.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07513",
+    "P07515"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07515"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-002",
+   "title": "Rebuild trust on evidence, not promises",
+   "claim": "Keep investing in a strained relationship only on evidence for hope, and after a breach ask what new structure will prevent a repeat, then verify it step by step.",
+   "mechanism": "A wish is wanting someone to be different; hope needs evidence. A promise alone doesn't give someone the ability to change; a new process plus a checkable track record gives real security.",
+   "how": "Don't accept 'sorry, it won't happen again' on its own: ask what will be different, check it happens, and restore trust in stages. Judge whether to continue by objective grounds, not by wishing.",
+   "limits": "Going straight back to how things were after a promise invites a repeat; if the other person still doesn't see a problem, staying on the current road just repeats it.",
+   "staff_eng": "When a partner team misses a commitment again, ask for the concrete process change (owner, check, alert) rather than accepting an apology, and track it before relying on them for the next launch.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment",
+    "incident-postmortem"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07705",
+    "P07706"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07706"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-003",
+   "title": "State expectations as what the role requires",
+   "claim": "Say expectations out loud, frame them as what the role requires and the outcome they serve, and let the person choose to meet them.",
+   "mechanism": "Unspoken expectations guarantee disappointment. Making the standard about the role takes it off the person's character and gives them ownership; 'I expect you' sets up a hierarchy, while shared-interest phrasing and 'I hope that's you' show goodwill and win buy-in.",
+   "how": "Describe the standard as what whoever holds the role must deliver, tie it to the positive outcome, use 'we'/shared-interest language, add 'I hope that's you', and leave the choice with them.",
+   "limits": "An expectation given in anger turns into resentment; it must be genuine.",
+   "staff_eng": "When mentoring a tech lead who isn't writing design docs, frame it as what the TL role on this project needs rather than a personal failing.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07707",
+    "P08509"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07707"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-004",
+   "title": "Offer concrete help in a crisis",
+   "claim": "When someone is grieving or in crisis, do a specific thing or offer at most two concrete choices instead of 'let me know if you need anything'.",
+   "mechanism": "'Let me know if' unburdens you and passes the work of naming needs to someone with no capacity for it. Concrete action shows who you are; doing a simple task alongside someone gives refuge from rumination so talking comes naturally. Policy language feels cold, and lines like 'let's talk when you're back' read as a summons.",
+   "how": "Act or offer two options; keep messages personal, not policy; avoid ominous or defensive lines; send low-burden check-ins that need no reply; don't rush to solve or distract.",
+   "limits": "If they ask you to stop messaging, respect it and send at most one short last message.",
+   "staff_eng": "When a teammate on your project has a family emergency, take a specific task off their plate rather than sending a generic offer.",
+   "terms": [],
+   "situations": [
+    "team-crisis"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07868",
+    "P08413",
+    "P12215"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07868"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-005",
+   "title": "Give full grace during personal crises and leave",
+   "claim": "When someone faces a personal crisis or is on leave, protect them from work even in crunch time.",
+   "mechanism": "People remember how they were treated at their worst moments: grace earns years of loyalty, while pressure sends them job-hunting. Repeated follow-ups feel like pressure, and gaps during planned leave reflect your own poor planning.",
+   "how": "For an unexpected absence, make one consolidated handover request framed as letting you leave them alone, then truly leave them alone. For planned leave, make no requests.",
+   "limits": null,
+   "staff_eng": "If a key engineer goes out mid-launch, ask once for a handover note, then reroute work rather than pinging them; plan coverage before planned leave.",
+   "terms": [],
+   "situations": [
+    "team-crisis",
+    "deadline-pressure"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08399",
+    "P08412"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08399"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-006",
+   "title": "Fit your approach to each person",
+   "claim": "Learn how each person processes, what they value and where they are strong, and adjust how you involve and place them.",
+   "mechanism": "Styles differ: some react aloud, some need to process first; treating slowness as reluctance loses their contribution. What stings most when missing reveals what someone values, and your default is your own style. People forced into their weak areas give less than when placed in their strengths.",
+   "how": "Give processors time to think before asking for input; notice what hurts someone when absent or simply ask, and keep a reminder; move people toward work that matches their strengths (e.g. discovery-minded people to R&D-type work).",
+   "limits": "Guessing values from what hurts is not fully accurate.",
+   "staff_eng": "Send the design doc ahead so quieter engineers can comment before the review, and steer an exploration-loving engineer to the prototype rather than maintenance.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07875",
+    "P11994",
+    "P13121"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07875"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-007",
+   "title": "Open corrections by removing the worst-case fear",
+   "claim": "Start a corrective conversation by naming it as uncomfortable, ruling out the worst-case fear, and positioning yourself on their side.",
+   "mechanism": "Removing the worst case (e.g. being fired) defuses anxiety so they can hear the content; 'side of the table' framing makes correction a joint project.",
+   "how": "Say this is uncomfortable, state what is not happening, then frame the issue as something you'll work on together.",
+   "limits": null,
+   "staff_eng": "Before telling a peer their service caused the outage pattern, say plainly this isn't about blame or their standing, then work the fix together.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "incident-postmortem"
+   ],
+   "domain": "D10",
+   "members": [
+    "P07891"
+   ],
+   "tensions": "P08326 says to get to the point fast after a one-line warning; this opening must stay short to fit that.",
+   "quote_ids": [
+    "P07891"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-008",
+   "title": "Deliver hard news fast and direct",
+   "claim": "Give bad news, criticism or a firing quickly after a one-line warning: no compliment sandwich, no small talk, owned in 'I' terms.",
+   "mechanism": "A short heads-up prepares the listener and getting to the point keeps discomfort intense but brief; small talk prolongs dread. 'I' framing avoids reciting their failings. Shielding people from hearing no out of care stunts their growth and implies they can't cope.",
+   "how": "Label it ('I have hard news'), state it in the first sentences, own the decision, skip the sandwich.",
+   "limits": null,
+   "staff_eng": "When rejecting a colleague's proposal in review, give a one-line heads-up and the decision, rather than burying it in praise.",
+   "terms": [
+    "compliment sandwich"
+   ],
+   "situations": [
+    "giving-feedback",
+    "firing",
+    "saying-no"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08326",
+    "P08751",
+    "P08083"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08326"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-009",
+   "title": "Model the culture with your words and actions",
+   "claim": "Model the communication and care you want, because people copy what they watch and hear.",
+   "mechanism": "Expression habits are learned by watching others; a stoic model teaches people to hide feelings. A leader's habitual vocabulary reveals motives and tells the team what matters. People treated well treat others well, spreading compassion.",
+   "how": "Watch the words you use most (profit only vs people's growth); show the reactions you want to see; back care with people-first actions and policies, not just words.",
+   "limits": null,
+   "staff_eng": "If you only talk about velocity in planning, teams learn quality doesn't matter; talk about reliability and growth too.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08392",
+    "P10095",
+    "P10096"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10095"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-010",
+   "title": "What you tolerate, you condone",
+   "claim": "Set explicit norms for how people treat each other, model them, and hold violators accountable privately.",
+   "mechanism": "Letting behaviour slide signals it is acceptable. Incivility measurably reduces effort, quality, performance and commitment, raises turnover, and spills over to customers.",
+   "how": "State expectations explicitly, lead by example, refuse to accept misrepresentation, and address violations privately.",
+   "limits": null,
+   "staff_eng": "If a senior engineer is dismissive in design reviews and you say nothing, the room learns that's the norm; address it one-on-one.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09784",
+    "P09828"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09828"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-011",
+   "title": "Give credit away, take the blame",
+   "claim": "Spread credit broadly and publicly to the people who made the wins, and shield your team from blame.",
+   "mechanism": "Credit-stealing and blame-shifting come from insecurity; teams notice and stop going the extra mile. At senior levels success rides on others, and recognition creates momentum and makes you the go-to person.",
+   "how": "Name contributors publicly; absorb criticism yourself; build authority through trust and lifting others rather than knowing everything.",
+   "limits": null,
+   "staff_eng": "In the exec update for a cross-team migration, name the engineers who did the work; in the postmortem, own the gap yourself.",
+   "terms": [
+    "sword and shield",
+    "trampoline effect"
+   ],
+   "situations": [
+    "exec-update",
+    "incident-postmortem",
+    "credit-stolen"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08398",
+    "P12863"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08398"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-012",
+   "title": "Make risk-taking and early warnings safe",
+   "claim": "Tell people you back them whatever the outcome of a risk, and reward early escalation with evidence instead of punishing the messenger.",
+   "mechanism": "Explicit backing gives safety to try things and builds loyalty. If escalation brings blame, people hide the next problem until it's expensive.",
+   "how": "Say 'I have your back' before a risky attempt; thank and credit whoever raises a risk early.",
+   "limits": null,
+   "staff_eng": "Publicly thank the engineer who flagged the migration risk in week one, even if it delays the plan.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "team-crisis"
+   ],
+   "domain": "D10",
+   "members": [
+    "P12516",
+    "P13043"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13043"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-013",
+   "title": "Know people as whole humans",
+   "claim": "Learn about colleagues' lives outside work, and don't expect them to care about the job like an owner.",
+   "mechanism": "Task focus makes work impersonal; knowing someone's context (family, season of life) produces empathy automatically. For most people life outside work ranks higher; the job stays chosen only while it fits that.",
+   "how": "Learn family details, kids' names, current pressures; let that shape timing (e.g. no 9pm pings during bedtime) and expectations.",
+   "limits": null,
+   "staff_eng": "Knowing a teammate has a newborn changes how you schedule on-call handoffs and late incident follow-ups.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08406",
+    "P08407",
+    "P10100"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08407"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-014",
+   "title": "Praise the specific behaviour, not heroics",
+   "claim": "Make praise sincere and specific about the action and its impact, and stop celebrating firefighting heroics.",
+   "mechanism": "Generic or insincere praise teaches nothing and is worse than none; naming the action shows you noticed. Praising weekend heroes teaches that the system doesn't need fixing and that preventable messes lead to promotion.",
+   "how": "Name the behaviour (the verb) and its effect; praise effort and prevention rather than rescue.",
+   "limits": "A fake compliment is worse than saying nothing.",
+   "staff_eng": "Recognise the engineer whose refactor stopped the pages, not only the one who stayed up fixing an incident.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "incident-postmortem"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08518",
+    "P13006"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13006"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-015",
+   "title": "Coach skills with realistic reps",
+   "claim": "Make practice realistic and give everyone repetitions; give two or three specific positives and one tip, then have them retry to finish on success.",
+   "mechanism": "Realistic repeated practice carries over to real work; watching one person practise gives others no reps. Positives reinforce what works, one tip is easy to act on, and a successful retry locks it in.",
+   "how": "Simulate the real situation, run everyone through it, give 2-3 positives plus one tip, and repeat immediately.",
+   "limits": null,
+   "staff_eng": "Run incident-commander drills where every on-call engineer takes a turn, with brief targeted feedback and a rerun.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "incident-postmortem"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10869",
+    "P10870"
+   ],
+   "tensions": "P08326 rejects the compliment sandwich for criticism; this positive-heavy format is for skill practice, not bad news.",
+   "quote_ids": [
+    "P10870"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-016",
+   "title": "Answer drama with positive attention",
+   "claim": "Defuse attention-seeking drama by pulling the person closer and voicing the strengths you want them to show.",
+   "mechanism": "Drama is a bid for attention; supplying positive attention as encouragement removes the need for it.",
+   "how": "Engage the person directly and name the strengths you want to see from them.",
+   "limits": null,
+   "staff_eng": "An engineer who escalates loudly in channels may calm down if you bring them into the design and publicly value their judgment.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08540"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08540"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-017",
+   "title": "Regular check-ins with self-assessment first",
+   "claim": "Hold regular check-ins with everyone where they self-assess first, then add your view and concrete next steps.",
+   "mechanism": "Regular meetings with everyone normalise feedback; self-assessment builds ownership; concrete actions turn awareness of weakness into a path forward.",
+   "how": "About every two weeks, ask them to assess themselves, then add your view supportively and agree specific next steps.",
+   "limits": "If people leave knowing only their weaknesses with no course of action, they'll just be discouraged.",
+   "staff_eng": "In mentoring 1:1s, ask the mentee how their last design review went before giving your view, then agree one concrete next step.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09775"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09775"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-018",
+   "title": "Hire for character and mission fit",
+   "claim": "When building a team, screen for character first, then competence, then chemistry, and favour people already connected to the mission.",
+   "mechanism": "Bad character seeps into the team and eventually must be confronted; chemistry prevents high-maintenance friction. Mission-aligned people need less management because you can trust their intentions.",
+   "how": "Treat bad character as a deal-breaker regardless of skill; probe for genuine connection to the mission.",
+   "limits": "Aligned people still need guidance, management and structure.",
+   "staff_eng": "In hiring loops, flag a brilliant candidate who dismissed the interviewer's questions; character problems cost the team more than skill gains.",
+   "terms": [],
+   "situations": [
+    "hiring"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09802",
+    "P11561"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09802"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-019",
+   "title": "Use tiny surveys to get unfiltered bad news",
+   "claim": "Run short surveys of one to four questions on a specific issue, with results coming straight to you.",
+   "mechanism": "As information moves up the chain each layer drops negatives and stresses what flatters it; a short direct survey goes around the filter.",
+   "how": "Ask a few targeted questions on one issue and read the raw answers yourself.",
+   "limits": "Long surveys give overwhelming results that need heavy interpretation.",
+   "staff_eng": "Before a platform roadmap review, send a three-question survey to consuming teams to hear the real pain rather than the managers' summary.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09941"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09941"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-020",
+   "title": "Surface early group conflict instead of suppressing it",
+   "claim": "Treat conflict early in a group's work as a normal, productive stage and bring disagreements into the open.",
+   "mechanism": "Groups go through orientation, conflict, emergence and reinforcement. Suppressed disagreements return at the wrong moment.",
+   "how": "Give the group an orientation phase, then invite disagreement openly rather than smoothing it over.",
+   "limits": "Skipping orientation and going straight to the task causes problems; stuffed conflict comes out late.",
+   "staff_eng": "At a new working group's kickoff, explicitly ask for objections to the proposed architecture before work starts.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P09959"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09959"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-021",
+   "title": "Listen visibly and make them the star",
+   "claim": "Show you're tracking with clarifying questions, short reflections or an echo of their last key word, and invite them to say more instead of offering solutions.",
+   "mechanism": "Visible tracking makes the speaker feel heard and energised; the echo slows the conversation and builds safety. Strong communicators tend to dominate; making space lets others shine. Often people need space, not solutions.",
+   "how": "Ask follow-ups, reflect briefly, repeat their key word, notice the emotion in their voice, hold back your fix.",
+   "limits": null,
+   "staff_eng": "When a junior engineer brings a problem, echo and ask before jumping to the architecture answer you already have.",
+   "terms": [
+    "mirroring"
+   ],
+   "situations": [
+    "1on1-manager",
+    "receiving-criticism"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10002",
+    "P11949",
+    "P12227"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11949"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-022",
+   "title": "Rewards for results: clear but limited",
+   "claim": "If you lead by exchanging rewards for performance, define criteria and rewards up front, apply them consistently, and only promise what you personally control.",
+   "mechanism": "A clear exchange meets basic needs, makes motivation and goals obvious, and is efficient. People discount incentives the promiser can't guarantee directly.",
+   "how": "Set criteria and rewards, monitor, reward and correct consistently; don't promise things that need your boss's boss's approval.",
+   "limits": "As the only mode it is rigid and uninspiring; people must find their own motivation and engagement stays limited.",
+   "staff_eng": "Don't promise a mentee a promotion you can't grant; promise what you control, like visible project ownership or sponsorship in calibration.",
+   "terms": [
+    "transactional leadership"
+   ],
+   "situations": [
+    "promo-case",
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10224",
+    "P10291",
+    "P10066"
+   ],
+   "tensions": "P10225 says developing people beyond compliance requires engaging higher needs and vision.",
+   "quote_ids": [
+    "P10224"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-023",
+   "title": "Consequences: certain, not severe, and short-term",
+   "claim": "If you use consequences, make them certain rather than harsh, and treat punishment-based influence as a short-term tool only.",
+   "mechanism": "People comply when sure they'll be caught and ignore big penalties they expect to dodge. Coercion requires constant monitoring, casts the leader as the bad guy and drives people away.",
+   "how": "Enforce small, consistent consequences reliably; switch to other influence as soon as possible.",
+   "limits": "A trivially small punishment has no effect at all.",
+   "staff_eng": "A CI gate that always blocks a missing test changes behaviour more than an occasional angry review comment.",
+   "terms": [],
+   "situations": [
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10067",
+    "P10068"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10067"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-024",
+   "title": "Develop people beyond compliance",
+   "claim": "Invest in people's self-esteem and growth, share a clear vision, and give them room to grow into leaders.",
+   "mechanism": "Engaging higher needs (esteem, self-actualisation) as well as basic ones taps personal motivation.",
+   "how": "Share the vision, support growth as whole people, hand over leadership opportunities.",
+   "limits": "It can be vague, hard to train, and charisma can be abused.",
+   "staff_eng": "Give a senior engineer ownership of a sub-area of the technical strategy so they grow toward Staff.",
+   "terms": [
+    "transformational leadership"
+   ],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10225"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10225"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-025",
+   "title": "Delegate outcomes and limits, not methods",
+   "claim": "Set the outcome and the limits, let the team choose the approach, and involve skilled-but-disengaged people in decisions.",
+   "mechanism": "Dictating every detail produces obedience, not ownership, and obedience never builds judgment. Skilled people gain nothing from more instruction; participation creates ownership and ownership supplies motivation.",
+   "how": "State goal and constraints; leave framework, breakdown and PR details to the team; bring the unmotivated expert into the decision.",
+   "limits": null,
+   "staff_eng": "Define the migration's success criteria and guardrails, and let the owning team design the plan instead of writing their tickets.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P13004",
+    "P10290"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13004"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-026",
+   "title": "Balance task and relationship communication",
+   "claim": "Be clear about priorities, goals, deadlines and responsibilities, and also connect, show consideration and listen.",
+   "mechanism": "Task clarity keeps everyone aligned on outcomes; relationship care keeps people connected; task-only leaders drive turnover.",
+   "how": "Check both: did people leave knowing what to do, and did they feel heard?",
+   "limits": null,
+   "staff_eng": "A tech plan with crisp owners still fails if partner teams feel steamrolled; budget time for the relationship side.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10271"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10271"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-027",
+   "title": "Redefine success to break a blame spiral",
+   "claim": "To move someone out of a self-defeating or blaming mindset, give them a new, clearly defined standard for success instead of arguing with their complaint.",
+   "mechanism": "Redefining the rules of the game offers a rational way out of the spin cycle, especially with credibility and genuine care.",
+   "how": "Acknowledge, don't debate; state a concrete new measure of success they can work toward.",
+   "limits": null,
+   "staff_eng": "When a team blames a dependency for every slip, set a new success metric they own (e.g. their own p99) rather than relitigating the dependency.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "being-blamed"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10529"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10529"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-028",
+   "title": "Use cautionary tales sparingly",
+   "claim": "Occasionally use a warning story about the cost of current behaviour to make a group face a problem.",
+   "mechanism": "A vivid warning, especially as an analogy, helps people take responsibility and not repeat mistakes.",
+   "how": "Tell a concrete story of what happened when this was ignored.",
+   "limits": "Don't overuse it; most of the time an inspirational approach should be the norm.",
+   "staff_eng": "Retell the outage caused by skipped load testing when a team wants to skip it again.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "incident-postmortem"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10530"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10530"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-029",
+   "title": "Fit advice to the person's situation",
+   "claim": "Only give advice once you understand the person's stage, history, resources and constraints.",
+   "mechanism": "No advice fits everyone; lessons from a later stage often can't be applied earlier in someone's journey.",
+   "how": "Ask about their context before advising.",
+   "limits": null,
+   "staff_eng": "Advice that worked for your own promo may not fit a mentee in a different org; ask about their situation first.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P11565"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11565"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-030",
+   "title": "Close the title gap with personal stories",
+   "claim": "If your title creates distance, humanise yourself with personal, vulnerable stories rather than speaking in commands.",
+   "mechanism": "Stories, especially of non-success, build connection; command-only communication widens the gap.",
+   "how": "Share a relevant failure or struggle when you set direction.",
+   "limits": null,
+   "staff_eng": "Telling juniors about a design you got wrong makes the Staff title less intimidating and invites pushback in reviews.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "design-review"
+   ],
+   "domain": "D10",
+   "members": [
+    "P12425"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12425"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-031",
+   "title": "Structure mentoring toward independence",
+   "claim": "Use mentoring roles deliberately: give newcomers a coach, involve juniors as reviewers, make withdrawn engineers mentors, and count mentoring as done when the mentee no longer needs you.",
+   "mechanism": "Juniors otherwise use reviews to be told what to do; reviewing signals their input is wanted. Being a newcomer's contact gives a reclusive person a reason to interact. Lasting dependence means the mentoring failed, and that failure is the leader's.",
+   "how": "Assign a coach who gates review requests; add juniors and mid-levels as reviewers; name a withdrawn engineer as a new hire's mentor; aim for independence within 3-6 months.",
+   "limits": null,
+   "staff_eng": "Set a target date by which your mentee runs design reviews without you, and pair a quiet senior with the next new hire.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "design-review"
+   ],
+   "domain": "D10",
+   "members": [
+    "P12790",
+    "P13150",
+    "P13152"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13150"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-032",
+   "title": "Retros must end in owned actions",
+   "claim": "Make retrospectives produce specific actions with named owners, not abstract observations.",
+   "mechanism": "Abstract findings make sure nobody is responsible; the same problems come back and top performers disengage.",
+   "how": "Turn each finding into an action, an owner and a date.",
+   "limits": null,
+   "staff_eng": "Reject 'communication could be better' in a postmortem; push for 'X adds a deploy-freeze check by Friday'.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "meeting-facilitation"
+   ],
+   "domain": "D10",
+   "members": [
+    "P13014"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13014"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "tid": "D10-04-033",
+   "title": "Make growth paths legible",
+   "claim": "Make recognition, decision rights and growth paths clear so one person's advancement doesn't look like everyone else's loss.",
+   "mechanism": "When these are vague, people guard access and hide knowledge; a fair-feeling system triggers learning instead of envy.",
+   "how": "Publish how opportunities and promotions are decided.",
+   "limits": null,
+   "staff_eng": "Help write clear Staff-level expectations so engineers share knowledge instead of hoarding high-visibility work.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D10",
+   "members": [
+    "P13055"
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13055"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P11639",
+   "reason": "platitude"
+  }
+ ],
+ "notes": ""
+}

@@ -1,0 +1,2896 @@
+{
+ "batch": "D12-02",
+ "domain": "D12",
+ "entries": [
+  {
+   "tid": "D12-02-001",
+   "title": "Know your own triggers",
+   "claim": "When someone pushes your buttons, first ask why that button exists in you instead of blaming them, and use what you learn to steer clear of predictable flashpoints.",
+   "mechanism": "Disproportionate reactions usually trace back to your own sensitivities (fear of judgment, threats to self-image, fear of loss, old wounds). Blaming the other person keeps you reactive; knowing the trigger turns the reaction into something to examine and removes the access others have to your reactions.",
+   "how": "Notice patterns in what knocks you off balance (blanking, interrupting, boiling over) and ask what it seems to say about you. Name the feeling when it arises so you can notice it without acting on it. Approach with something to learn rather than prove, and avoid setting yourself up in topics and situations that invite the trigger.",
+   "limits": null,
+   "staff_eng": "If a particular reviewer's dismissive comments on your design docs always set you off, work out what it threatens (your standing as the expert?) before the next review, so you respond to the content rather than the tone.",
+   "terms": [
+    "identity triggers"
+   ],
+   "situations": [
+    "design-review",
+    "pushback-from-senior",
+    "conflict-with-peer",
+    "receiving-criticism"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02632",
+    "P06238",
+    "P06851",
+    "P07009",
+    "P07061",
+    "P07258",
+    "P07631",
+    "P08022",
+    "P08062",
+    "P08318",
+    "P08683"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 7
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02632",
+    "P08318"
+   ]
+  },
+  {
+   "tid": "D12-02-002",
+   "title": "Don't show big overreactions",
+   "claim": "Avoid visible emotional overreactions; take a breath before responding in a heated moment.",
+   "mechanism": "A big visible reaction makes you predictable and shows people exactly where your button is, handing control to whoever knows it. A breath keeps you regulated instead of flooded.",
+   "how": "In a heated moment, take a breath before you say anything; keep the visible reaction small even when the internal one is large.",
+   "limits": "This is about everyday overreactions, not real trauma triggers that need a boundary (P06601).",
+   "staff_eng": "In a tense incident review or a cross-team escalation, a calm first response keeps others from learning which comments will rattle you.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "pushback-from-senior",
+    "being-blamed"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06601",
+    "P08244"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08244"
+   ]
+  },
+  {
+   "tid": "D12-02-003",
+   "title": "Ask what a hard conversation threatens about your self-image",
+   "claim": "Before or after a conversation that knocks you off balance, ask what it threatens about how you see yourself (competent, good, respected).",
+   "mechanism": "Much of the anxiety in a difficult conversation comes from an internal debate about what the outcome says about you. When this identity stake is unexamined, a challenge to it destabilizes you and drains your ability to communicate; naming it lets you spot it next time.",
+   "how": "Identify the specific identity in play (\"am I competent?\", \"am I a good person?\"). Look for patterns in what makes you blank out or boil over and ask what it seems to say about you.",
+   "limits": null,
+   "staff_eng": "Being told in calibration that your project lacked impact can land as \"I'm not really Staff material\"; naming that threat lets you discuss the evidence instead of defending your identity.",
+   "terms": [
+    "identity quake",
+    "identity conversation"
+   ],
+   "situations": [
+    "receiving-criticism",
+    "calibration",
+    "promo-case",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00754",
+    "P00834",
+    "P00837"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00754"
+   ]
+  },
+  {
+   "tid": "D12-02-004",
+   "title": "Pre-decide that your trigger does not threaten you",
+   "claim": "Name in advance the behaviour that most sets you off (dismissiveness, rudeness, condescension) and rehearse the sentence \"[that behaviour] does not threaten me.\"",
+   "mechanism": "Your body reacts to small social slights such as being dismissed, disagreed with or talked down to with the same fight-or-flight response as physical danger. Deciding ahead of time that they are not threats weakens the automatic reaction, so you can see the behaviour clearly and respond from calm, like a big animal unbothered by a small one.",
+   "how": "Pick your top trigger behaviour, label it explicitly, and rehearse \"that does not threaten me\" before situations where it is likely. In the moment, pair the sentence with a breath to reset the alarm.",
+   "limits": null,
+   "staff_eng": "If a senior architect habitually interrupts or talks down in design reviews, rehearse \"being talked over does not threaten me\" beforehand so you can calmly finish your point.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "being-interrupted",
+    "pushback-from-senior",
+    "toxic-boss"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06380",
+    "P06584",
+    "P06663",
+    "P06709",
+    "P06749",
+    "P06823",
+    "P07014",
+    "P07400",
+    "P07450",
+    "P07627",
+    "P08116",
+    "P08462"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 12
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07014",
+    "P07400"
+   ]
+  },
+  {
+   "tid": "D12-02-005",
+   "title": "Say yes-but and make the trade-off explicit",
+   "claim": "Instead of a flat refusal, answer requests with \"Yes, I'd like to help, but...\" and name what a yes would cost or displace.",
+   "mechanism": "Low-value requests survive by hiding their cost inside politeness (\"can you quickly help?\"). Naming what gets displaced, or putting a price on an unpaid favour, turns hidden cost into a choice the requester must make, while signalling willingness keeps goodwill. It also justifies the no to yourself; saying yes to everything breeds resentment.",
+   "how": "Signal willingness, name your top priority and what would slip, and hand the requester the choice. For favours or unpaid extras, offer a conditional yes with a price. Lay out workload and budget plainly so the no is about constraints, not the idea, and don't say \"not right now\" unless a later can really happen. Accept you aren't responsible for everyone who asks.",
+   "limits": "Don't turn down everything; reserve it for when your top priority is at risk (P03332). \"Not right now\" with no real later damages trust (P02348).",
+   "staff_eng": "When another team asks you to \"just review\" their migration plan during your launch week, reply \"Happy to, but it would push the launch checklist by two days; which matters more?\"",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation",
+    "deadline-pressure",
+    "cross-team-alignment"
+   ],
+   "domain": "D12",
+   "members": [
+    "P03332",
+    "P12995",
+    "P12286",
+    "P05631",
+    "P02348"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03332",
+    "P12995"
+   ]
+  },
+  {
+   "tid": "D12-02-006",
+   "title": "Default to no on optional requests",
+   "claim": "Treat optional requests as a default no and say yes only when clear criteria are met; a request that isn't an immediate, enthusiastic yes is a no.",
+   "mechanism": "Most work is undifferentiated and not impactful, and every yes takes time and attention from what you care about. Lukewarm commitments are executed half-heartedly. Requests from senior people are especially hard to refuse, so yes becomes a reflex unless you make it deliberate.",
+   "how": "Set criteria for yes (outsized benefit for the effort, a big favour for someone who matters). If your gut says no, treat the decision as made and put your effort into how you say it. Keep a 'no log' of requests, your answer and why, to see when you said yes out of deference. First check whether the request is actually optional: mandatory asks are often phrased as questions, and refusing them damages trust.",
+   "limits": "Small low-lift yeses add up (P04483). Gut filtering fails in gray areas where you can't know whether you like something until you try (P08838).",
+   "staff_eng": "Staff engineers get a steady stream of 'can you join this working group' asks; a no log reviewed monthly shows which yeses came from deference to directors rather than impact.",
+   "terms": [
+    "no log",
+    "hell yes or no"
+   ],
+   "situations": [
+    "saying-no",
+    "scope-negotiation",
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04483",
+    "P04484",
+    "P04431",
+    "P08838",
+    "P06722"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04431",
+    "P04483"
+   ]
+  },
+  {
+   "tid": "D12-02-007",
+   "title": "Settle your values in advance so standing firm is easy",
+   "claim": "Decide your convictions and values ahead of time, and anchor decisions to decline or speak up in them.",
+   "mechanism": "Values settled in advance give you deep roots, so pressure in the moment doesn't knock you over. With values explicit, declining a 'should' stops being a fresh emotional fight and becomes an obvious choice, and staying silent becomes a breach of your own values. Taking on everything that comes along speeds you up until something important crashes.",
+   "how": "Write down what you stand for and what you will and won't take on. When a request or opportunity arrives, check it against those values and turn down what doesn't fit.",
+   "limits": null,
+   "staff_eng": "If you've decided you won't sign off on launches without a rollback plan, saying so in the go/no-go meeting is a restatement of a known position rather than a confrontation.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "pushback-from-senior",
+    "decision-request"
+   ],
+   "domain": "D12",
+   "members": [
+    "P07788",
+    "P09219",
+    "P12440"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07788"
+   ]
+  },
+  {
+   "tid": "D12-02-008",
+   "title": "Say no briefly, without justification or apology",
+   "claim": "Decline in one sentence, with no reasons, apologies or hedges; if pushed for a reason, repeat the no.",
+   "mechanism": "Pushy people use your reasons against you (\"I thought you finished that project\"); giving reasons turns a decision into a negotiation. Short statements read as firm decisions, while long ones sound made up and open for discussion. Leading with 'I'm sorry but' or 'I could be wrong' invalidates your own boundary. Without a ready phrase, the default answer becomes yes.",
+   "how": "Have one go-to phrase such as \"That's not going to work for me\" and use it the same way every time. Keep it to one breath. If pressed, repeat the turndown rather than adding justification.",
+   "limits": "With someone you love and trust, explaining is fine (P02676).",
+   "staff_eng": "When a product manager pushes you to commit your team to a side project, \"That won't work for us this quarter\" holds better than a list of reasons they can rebut one by one.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02676",
+    "P07266",
+    "P10920",
+    "P10949",
+    "P08604",
+    "P08657",
+    "P07163"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10920",
+    "P07266"
+   ]
+  },
+  {
+   "tid": "D12-02-009",
+   "title": "Hold your no when they react",
+   "claim": "After you say no, name the other person's emotion without taking responsibility for it, repeat your position calmly, and don't move off centre however big the reaction gets.",
+   "mechanism": "Acknowledging a feeling shows you heard them without accepting an obligation. A reaction far bigger than a calm no warrants is itself a sign of a pressure tactic. Your boundary isn't conditional on their agreement. A downward inflection sounds serious; an upward one sounds desperate.",
+   "how": "Say something like \"I can see you're frustrated\" and then restate the decision. Speak slowly with a downward inflection. Separate their acceptance from your decision.",
+   "limits": "If you get angry or go personal you are in their territory: you may say something you regret and then give in to restore peace (P08127, P08442).",
+   "staff_eng": "When a senior stakeholder escalates after you decline an unrealistic deadline, acknowledge the pressure they're under and repeat the date without reopening the estimate.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "pushback-from-senior",
+    "deadline-pressure"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08127",
+    "P08442",
+    "P08595"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08127"
+   ]
+  },
+  {
+   "tid": "D12-02-010",
+   "title": "Don't answer requests on the spot",
+   "claim": "Build a default pause into your yeses: anything that isn't an immediate, enthusiastic yes gets \"let me think about it.\"",
+   "mechanism": "Spur-of-the-moment yeses, especially for far-off dates when your calendar looks open, become regrets. Going from no to yes later is easy; going from yes to no is costly. A default pause gives you time to decide on your own terms.",
+   "how": "Defer the answer; if forced to decide now, say no. But when you already know the answer is no, say it quickly rather than dragging it out, and apologise if you later find you were wrong.",
+   "limits": "High-risk, high-impact decisions warrant investigation rather than a fast answer (P02350).",
+   "staff_eng": "When a director asks in a hallway whether you can lead next quarter's re-architecture, \"Let me look at my commitments and get back to you Friday\" avoids a reflexive yes.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation",
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01342",
+    "P09222",
+    "P02350"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P01342 says defer and default to no; P02350 says that when you already know the answer is no, deliver it fast rather than deferring.",
+   "quote_ids": [
+    "P01342"
+   ]
+  },
+  {
+   "tid": "D12-02-011",
+   "title": "Make a no stick by writing it down",
+   "claim": "When you decline something, record the decision where the next person will see it, so the requester can't shop for a different answer.",
+   "mechanism": "People who push hard go from person to person until someone gives in. A documented decision that others can see removes the reason to keep asking.",
+   "how": "Write the decision and its reason in the shared ticket, doc or channel the requester's next target will check.",
+   "limits": null,
+   "staff_eng": "After declining a one-off exception to an API policy, note the decision in the design doc or team channel so the requester can't get a different answer from another engineer on the team.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "cross-team-alignment"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05438"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05438"
+   ]
+  },
+  {
+   "tid": "D12-02-012",
+   "title": "Don't accept undefined requests; dig into the why",
+   "claim": "When a requester can't say clearly what they want, say no until they can; when they ask for a specific solution, find out why they want it that way before deciding.",
+   "mechanism": "Agreeing to an undefined request leaves you holding the risk; a no makes the requester justify and clarify. Requesters often hold context they can't put into words, so without surfacing it your decision may be wrong.",
+   "how": "Ask what problem they are solving and why this particular solution. Hold off committing until the request is concrete.",
+   "limits": "Some requesters get emotional first, so you may have to wait out the reaction (P13140).",
+   "staff_eng": "When a team asks you to 'add a cache layer', ask what latency problem they are seeing before agreeing; the real need may be a different fix.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "saying-no",
+    "cross-team-alignment"
+   ],
+   "domain": "D12",
+   "members": [
+    "P13140",
+    "P13175"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13175"
+   ]
+  },
+  {
+   "tid": "D12-02-013",
+   "title": "Phrase requests so the agreeable answer is no",
+   "claim": "Ask \"Would it be unreasonable to...?\" so that saying no means agreeing with you.",
+   "mechanism": "People find no easier to say than yes, and framing the request as reasonable makes refusing it look unreasonable.",
+   "how": "Turn \"Can you...?\" into \"Would it be unreasonable to...?\" or \"Would you be opposed to...?\".",
+   "limits": null,
+   "staff_eng": "Asking a peer team \"Would it be unreasonable to add us as reviewers on schema changes?\" gets agreement more easily than a direct demand.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P08186"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08186"
+   ]
+  },
+  {
+   "tid": "D12-02-014",
+   "title": "Ask for help sooner than you think you should",
+   "claim": "Ask for help and admit when you are struggling; people say yes more often than you predict.",
+   "mechanism": "Requesters focus on the cost to the other person and underweight the social cost of refusing, which violates norms of benevolence and is awkward in person. If you never show you need support, people don't know to offer it, and you end up isolated and resentful of those who 'aren't there for you'.",
+   "how": "Make the ask, ideally in person. Say you are struggling before resentment builds.",
+   "limits": null,
+   "staff_eng": "Rather than silently carrying an overloaded quarter, ask your manager or a peer Staff engineer to take one workstream; they are more likely to agree than you expect.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "deadline-pressure",
+    "networking"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02749",
+    "P12179"
+   ],
+   "sources": [
+    {
+     "source": "Power",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02749"
+   ]
+  },
+  {
+   "tid": "D12-02-015",
+   "title": "Ask anyway and let the system say no",
+   "claim": "Put yourself up for promotions and make every pitch even when rejection seems likely; when you get a no, calmly ask why.",
+   "mechanism": "People judge themselves more harshly than the process does; deciding you don't deserve something tends to come true, while a no from the system costs little. A no now can become a yes later, and giving it everything lets you walk away without regret. The reason behind a no is usually useful feedback, and tells you whether it is about your work or someone's bias.",
+   "how": "Apply or pitch before you feel ready. After a rejection, ask what drove it, without arguing.",
+   "limits": null,
+   "staff_eng": "Ask your manager to put you up for Staff or Principal before you feel fully qualified; if the committee says no, ask for the specific gaps.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration",
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04849",
+    "P06430",
+    "P06815"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04849"
+   ]
+  },
+  {
+   "tid": "D12-02-016",
+   "title": "Impostor feelings are normal at a new level",
+   "claim": "Expect to feel like an impostor after a step up or at the start of a big project; nearly everyone at that table feels the same, and it is not evidence you don't belong.",
+   "mechanism": "Learning at a higher level feels like faking it, and big projects are ambiguous for anyone. The curse of knowledge makes what you don't know look impressive and what you've mastered look trivial. Polished peers hide the same fear. Unchecked, the feeling makes you avoid calculated risks and can become self-fulfilling.",
+   "how": "Recognise the feeling as a normal cost of the new level and give yourself a break. Don't compare your insides with others' curated outsides. Look up how role models handled their own struggles. Practise the things that scare you so they become ordinary.",
+   "limits": "Hearing that others feel it too doesn't help everyone (P04465), and because it is an emotion, facts and productivity alone don't cure it (P04559).",
+   "staff_eng": "In your first months as Staff, feeling out of depth in architecture forums is expected; the ambiguity is why the role exists, not a sign you were mis-levelled.",
+   "terms": [
+    "impostor syndrome",
+    "curse of knowledge"
+   ],
+   "situations": [
+    "new-role",
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04014",
+    "P04187",
+    "P04465",
+    "P04559",
+    "P05983",
+    "P06652",
+    "P09081",
+    "P12877"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12877",
+    "P04559"
+   ]
+  },
+  {
+   "tid": "D12-02-017",
+   "title": "Counter the impostor voice with evidence",
+   "claim": "When the voice says you don't belong, talk back with evidence: past wins, your distinct experience, and the qualities that let you learn what you lack.",
+   "mechanism": "The voice is often fear. Fixating on gaps makes them loom larger; recalling times you did hard things and the enduring qualities (grit, curiosity) that let you learn replaces it with evidence. Anchoring on your unique perspective restores a sense of belonging, which matters most for people who feel marginalised.",
+   "how": "Talk to yourself instead of listening to yourself: recall specific past successes. Map your enduring qualities against the skills you don't have yet. Remind yourself you are in the room for your experience, not your title.",
+   "limits": null,
+   "staff_eng": "Before presenting to a VP for the first time, list the past incidents and launches you led; the evidence counters the 'they'll find me out' voice.",
+   "terms": [
+    "impostor syndrome"
+   ],
+   "situations": [
+    "new-role",
+    "exec-update",
+    "presenting"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04244",
+    "P06423",
+    "P07436"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06423"
+   ]
+  },
+  {
+   "tid": "D12-02-018",
+   "title": "Use impostor doubt as fuel against complacency",
+   "claim": "Treat impostor feelings as a voice warning against complacency and a drive to seek feedback, not as a verdict on your worth.",
+   "mechanism": "Believing you are already the best removes the reason to improve. Redefining the voice from 'you're not worthy' to 'keep getting better' turns anxiety into motivation, and channeling self-doubt into seeking feedback builds listening and ownership.",
+   "how": "Reframe the voice; use doubt as a prompt to ask for feedback and fix things.",
+   "limits": "Impostor syndrome also causes fear and self-consciousness; building security can take years of positive reinforcement (P03773).",
+   "staff_eng": "Doubt about a design can be turned into asking two trusted peers to poke holes in it before the review, rather than avoiding the review.",
+   "terms": [
+    "impostor syndrome"
+   ],
+   "situations": [
+    "new-role",
+    "design-review"
+   ],
+   "domain": "D12",
+   "members": [
+    "P03773",
+    "P11395",
+    "P12380"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Staff Engineer",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12380"
+   ]
+  },
+  {
+   "tid": "D12-02-019",
+   "title": "Change your mind for reasons, not pressure",
+   "claim": "Hold strong opinions but be open to persuasion: yield only to reasons, never to anger or pressure, and when persuaded change openly and explain the logic.",
+   "mechanism": "Neither party can force the other to believe something; anger is not evidence. Yielding only to reasons keeps you credible and immune to pressure, and presenting your reasoning keeps a change from looking like a concession. Decisions are made with incomplete information, and people cling to decisions to avoid uncomfortable truths, confusing consistency with integrity.",
+   "how": "Form a clear position early to drive progress, then update it when new information appears. Say explicitly that you are open to being persuaded but you decide when. Watch for yourself and others locking in a decision just as reason starts to threaten it.",
+   "limits": "Changing your mind can genuinely inconvenience people who built plans around your yes (P09728).",
+   "staff_eng": "In a design review, \"I'm open to changing this if you can show the latency data, but not because the deadline is close\" keeps the discussion on evidence; if the data convinces you, say so and why.",
+   "terms": [
+    "strong opinions, loosely held",
+    "principled negotiation"
+   ],
+   "situations": [
+    "design-review",
+    "pushback-from-senior",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P00962",
+    "P01521",
+    "P05321",
+    "P09728",
+    "P02132"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00962",
+    "P01521"
+   ]
+  },
+  {
+   "tid": "D12-02-020",
+   "title": "Pick your battles and live to fight another day",
+   "claim": "Hold firm only on hills worth dying on that you can articulate as unacceptable for the organisation; otherwise voice your objection, then disagree and commit.",
+   "mechanism": "Resisting obvious signs you won't get your way wastes energy and credibility, and almost every decision is revisited within a couple of years. Not digging in defuses emotion and avoids enmity, so you can often get your decision later, and committing despite disagreement earns trust from the other side. Framing a concession as judgment (\"I weighed it and it wasn't worth it\") reads better than giving in.",
+   "how": "Separate preferences from genuinely unacceptable outcomes. When a meeting goes against you, state your view, then back off. If you tend to avoid conflict, describe concessions as evaluated choices. When the room isn't ready for your view, take the position that lets you act later.",
+   "limits": "Your own team may be exasperated if you don't fight for them (P02819); overtly trading support for a reward makes the decision-maker doubt your sincerity (P00023).",
+   "staff_eng": "When an architecture decision you disagreed with is made, log your concerns in the ADR and commit; you'll have credibility when it's revisited next year.",
+   "terms": [
+    "disagree and commit"
+   ],
+   "situations": [
+    "design-review",
+    "decision-request",
+    "pushback-from-senior",
+    "cross-team-alignment"
+   ],
+   "domain": "D1",
+   "members": [
+    "P04513",
+    "P02819",
+    "P03678",
+    "P05070",
+    "P00023"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04513",
+    "P03678"
+   ]
+  },
+  {
+   "tid": "D12-02-021",
+   "title": "Hear the real issues, then force a decision",
+   "claim": "Don't close a decision before the real issues have been aired; once they have, push for consensus and, failing that, have the senior person decide.",
+   "mechanism": "Early comments are superficial, so premature closure misses the real issues; endless searching for consensus lets a group drift away from a near-correct answer.",
+   "how": "Let discussion run until substantive issues surface, then call for consensus; if none emerges, escalate to the senior decision-maker.",
+   "limits": "Reluctance to use position power (it seems 'not nice' to give orders) prolongs discussion and delays the decision (P01789).",
+   "staff_eng": "In a contentious RFC thread, run one meeting to surface the real objections, then ask the accountable director to decide if consensus doesn't form.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "decision-request",
+    "design-review"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01789"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01789"
+   ]
+  },
+  {
+   "tid": "D12-02-022",
+   "title": "Accept compliments with a simple thank-you",
+   "claim": "Accept compliments with \"thank you\" and what it means to you, in words and body language, instead of deflecting, downplaying or self-criticising.",
+   "mechanism": "A sincere compliment is a gift; waving it away ('it was nothing', 'just doing my job') tells the giver they were wrong, makes them feel foolish and less likely to praise again, and signals low self-regard. Constant self-deprecation looks like anxious fishing for reassurance.",
+   "how": "Say \"Thank you, that means a lot\" and stop. Drop the push-away gestures.",
+   "limits": null,
+   "staff_eng": "When a VP praises your incident write-up in an all-hands, a plain thank-you lands better than 'oh, it was a team effort, nothing special'.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "1on1-manager"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00491",
+    "P06294",
+    "P07073",
+    "P08544",
+    "P09054",
+    "P12377",
+    "P12469",
+    "P12547",
+    "P12736"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P00558 (The Charisma Myth) recommends redirecting praise to named contributors to blunt envy.",
+   "quote_ids": [
+    "P00491",
+    "P06294"
+   ]
+  },
+  {
+   "tid": "D12-02-023",
+   "title": "Redirect public praise to named contributors",
+   "claim": "When visible success brings praise, pass credit on to the specific people who contributed instead of refusing the praise.",
+   "mechanism": "Visible success attracts envy and possible sabotage. Self-deprecation contradicts admirers and makes them feel wrong, while crediting named others lowers resentment.",
+   "how": "Accept the praise and name who helped and how.",
+   "limits": "Some people stay envious however much credit you share; then give them ownership of something (P00558).",
+   "staff_eng": "When your migration is celebrated, name the two engineers who did the hard cut-over; it reduces envy from peer teams and builds goodwill.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "credit-stolen"
+   ],
+   "domain": "D1",
+   "members": [
+    "P00558"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00558"
+   ]
+  },
+  {
+   "tid": "D12-02-024",
+   "title": "Voice genuine, specific appreciation",
+   "claim": "Say your sincere praise out loud, grounded in real strengths you've noticed; for people who deflect, end with a question or describe the effect.",
+   "mechanism": "Compliments reliably produce liking for the giver; unspoken admiration forfeits that goodwill. Deliberately studying others' strengths gives you real material, so you never need cheap flattery. A question about their work or an observed effect gets the compliment accepted without awkwardness.",
+   "how": "Notice something specific, then say it. With deflectors, say what you saw (\"the room was nodding and taking notes\") or ask \"How did you come up with that?\".",
+   "limits": null,
+   "staff_eng": "After a junior engineer's design review, tell them specifically what made the trade-off section strong and ask how they approached it.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P02051",
+    "P01904",
+    "P11597"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02051"
+   ]
+  },
+  {
+   "tid": "D12-02-025",
+   "title": "Practise a new communication style on strangers first",
+   "claim": "Try out a new way of speaking (louder, slower, more direct) first with 'neutral ears', people who have no expectations of how you sound.",
+   "mechanism": "People who know you read your voice as your personality, so a sudden change looks weird and they push back with a look or remark, pulling you into your old mould; you also hold yourself back. Strangers have no baseline, so the new behaviour draws no reaction and sticks.",
+   "how": "Use low-stakes settings with new people (meetups, shops, new contacts) as practice before using the behaviour with colleagues.",
+   "limits": "Turning up at work with an abrupt new style and no warning invites rejection (P12350).",
+   "staff_eng": "If you are working on speaking more decisively in meetings, practise at an external meetup or with a new cross-team group before your own team's standup.",
+   "terms": [
+    "neutral ears"
+   ],
+   "situations": [
+    "presenting",
+    "networking"
+   ],
+   "domain": "D6",
+   "members": [
+    "P08381",
+    "P11513",
+    "P11605",
+    "P11743",
+    "P12288",
+    "P12747",
+    "P12350"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11605"
+   ]
+  },
+  {
+   "tid": "D12-02-026",
+   "title": "Tell people before you change how you communicate",
+   "claim": "Before visibly changing how you communicate around people who know you, tell them what you are working on and ask for their support, then change gradually.",
+   "mechanism": "Without context, people invent their own explanation (you're being weird, trying too hard) and judge you. Explaining it warmly in advance reframes the change as intentional growth and turns potential critics into supporters.",
+   "how": "Tell close colleagues, e.g. \"I'm working on being more concise in meetings; tell me how it's going\", then shift gradually.",
+   "limits": "Changing dramatically and suddenly takes people by surprise and invites negative reactions (P11744).",
+   "staff_eng": "Let your manager and team know you're working on stating positions more directly in reviews, so it reads as growth rather than a sudden attitude.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "new-role"
+   ],
+   "domain": "D6",
+   "members": [
+    "P08382",
+    "P11606",
+    "P11744",
+    "P12475"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11744"
+   ]
+  },
+  {
+   "tid": "D12-02-027",
+   "title": "Stop trying to change people who work differently",
+   "claim": "Accept colleagues who work differently from you as they are, instead of trying to change them.",
+   "mechanism": "Much miscommunication comes from frustration at who people are; when you aren't trying to change them or bracing for their reaction, there is nothing to manage and communication opens up.",
+   "how": "Notice when you are bracing against someone's style; drop the goal of changing them and work with how they operate.",
+   "limits": null,
+   "staff_eng": "A peer tech lead who thinks out loud and rambles in meetings won't change; plan around it rather than fighting it each time.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06352"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06352"
+   ]
+  },
+  {
+   "tid": "D12-02-028",
+   "title": "You control the pace of your answers",
+   "claim": "Under pressure or hostile questioning, don't let anyone rush you: let them finish, pause, and say openly that you are taking time to think.",
+   "mechanism": "Stress speeds you up and emotional flooding replaces analytical thinking, which is when you blurt things you regret and become easy to steer. Questioners push for fast replies because rushed people say more than they mean. A conversation can't go faster than you respond; pausing signals composure and confidence, while rushing signals fear and insecurity.",
+   "how": "Let the other person finish, take a beat before each answer, and don't jump ahead of questions. You don't owe an instant reply, including by text. If you tend to freeze when someone crosses a line, prepare a few questions in advance to buy time.",
+   "limits": null,
+   "staff_eng": "When a VP grills you about an outage cause in a review, pause, say \"Let me think about that,\" and answer deliberately rather than speculating to fill the silence.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "pushback-from-senior",
+    "exec-update",
+    "being-blamed",
+    "interview"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02646",
+    "P06782",
+    "P06826",
+    "P07239",
+    "P07422",
+    "P07452",
+    "P07933",
+    "P08174",
+    "P08207",
+    "P08367",
+    "P13163"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 8
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07933",
+    "P02646"
+   ]
+  },
+  {
+   "tid": "D12-02-029",
+   "title": "Say what you need out loud",
+   "claim": "When emotions rise, voice your need with an 'I need...' statement (\"I need a moment\", \"I need to understand what you said\").",
+   "mechanism": "Naming a need releases tension that would otherwise build, stops others guessing, asserts your needs without people-pleasing, and adds time so your analytical side catches up with your emotional reaction. People often rush conversations; this slows them.",
+   "how": "Start with \"I need...\" and name the specific need, most often more time.",
+   "limits": null,
+   "staff_eng": "When a cross-team meeting suddenly turns into blame, \"I need a minute to look at the timeline before I respond\" buys time without looking evasive.",
+   "terms": [],
+   "situations": [
+    "being-blamed",
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06236",
+    "P07007",
+    "P07059",
+    "P07629",
+    "P08020"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 5
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07007"
+   ]
+  },
+  {
+   "tid": "D12-02-030",
+   "title": "Filter what you respond to and raise",
+   "claim": "Not every remark needs a response; before speaking up, ask: does it need to be said, does it need to be said now, and does it need to be said by me?",
+   "mechanism": "Many urges to speak come from ego, a wish to feel better, or to be heard rather than to help. Feeling obliged to answer everything pulls you into arguments that serve only your need to be heard. Filtering keeps your words for interventions that matter and lifts the burden of correcting everyone.",
+   "how": "Run the three filters before raising an issue or responding to a comment; let the rest go.",
+   "limits": null,
+   "staff_eng": "In a large RFC thread, skip the minor nitpicks someone else will raise and comment only on the one design flaw that is yours to flag.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "meeting-facilitation",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02694",
+    "P07138",
+    "P07843",
+    "P08800"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07843"
+   ]
+  },
+  {
+   "tid": "D12-02-031",
+   "title": "Apologise early for your part without flip-flopping",
+   "claim": "Apologise first and early for your part, even if you think you are mostly right, but apologise for your conduct without insincerely reversing your position.",
+   "mechanism": "No one objects to responsibility taken too early, and dropping pride lets the situation move on. A sudden, unexplained flip of position reads as political and fake and loses more respect than the original offence.",
+   "how": "Own the behaviour (\"I was too sharp in that meeting\"), keep your substantive view, then work to understand the other side and address both sets of concerns.",
+   "limits": null,
+   "staff_eng": "If you snapped at a peer in a design review, apologise for the tone the same day while keeping your technical objection on the table.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "design-review",
+    "incident-postmortem"
+   ],
+   "domain": "D3",
+   "members": [
+    "P08576",
+    "P03031"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03031"
+   ]
+  },
+  {
+   "tid": "D12-02-032",
+   "title": "Cut self-undermining preambles",
+   "claim": "When stakes are high, drop reflexive apologies and openers like \"Sorry, tell me if this is totally wrong.\"",
+   "mechanism": "Advance apologies undercut your contribution before anyone hears it and drag down how seriously you're taken; respect is earned in the serious moments.",
+   "how": "Keep your natural personality, but open with the point itself.",
+   "limits": "This is not about changing your personality or becoming more positive (P06454).",
+   "staff_eng": "In an exec review, open with \"I recommend we delay the launch a week\" rather than \"This might be dumb, but...\".",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "design-review",
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P06454",
+    "P08338"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08338"
+   ]
+  },
+  {
+   "tid": "D12-02-033",
+   "title": "Admit your nerves at the start of a hard conversation",
+   "claim": "Briefly name your nerves, or that your thoughts aren't fully formed, at the start of a hard conversation instead of masking them.",
+   "mechanism": "Perfection isn't relatable but struggle is: people root for someone who admits nerves and become protective and cooperative. Admitting incompleteness frames the talk as evolving, so you don't need a perfect script. Nervous small talk before bad news signals something is off; labelling the conversation as difficult lets the other person brace.",
+   "how": "Say \"I'm a bit nervous about this\" or \"My thoughts aren't fully formed, will you hear me out?\". Name a difficult conversation as difficult, and say you're raising it because you trust you can both handle it.",
+   "limits": "Fake 'vulnerability' used as a jab (\"I struggle to understand how you could possibly...\") fails (P06940, P07304).",
+   "staff_eng": "Opening a 1:1 with a peer whose design you need to block with \"This is awkward for me to bring up\" lowers defences more than a polished script.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06940",
+    "P07304",
+    "P07579",
+    "P08791",
+    "P09467",
+    "P08034"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07304"
+   ]
+  },
+  {
+   "tid": "D12-02-034",
+   "title": "Reinterpret nerves as excitement and a sign it matters",
+   "claim": "Relabel pre-speaking or pre-conversation nerves as excitement and as a sign you care, rather than trying to calm them away.",
+   "mechanism": "Anxiety and excitement produce nearly the same aroused body state; you can't stop the physiology but you can choose its label, and the label shapes the experience and how you use the energy. Nobody gets nervous about meaningless things, and nervousness doesn't determine performance; even experienced speakers keep feeling it.",
+   "how": "Tell yourself, aloud if possible, \"I'm excited\" when your heart races or hands shake. Read nerves before a hard conversation as investment in the person and outcome.",
+   "limits": null,
+   "staff_eng": "Before presenting a roadmap to the exec staff, reframe the racing heart as readiness rather than evidence you're out of your depth.",
+   "terms": [
+    "anxiety reappraisal"
+   ],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "interview"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04214",
+    "P09204",
+    "P09385",
+    "P09866",
+    "P10355",
+    "P11344",
+    "P11653",
+    "P11843",
+    "P12091",
+    "P12481",
+    "P06997",
+    "P07853"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04214",
+    "P10355"
+   ]
+  },
+  {
+   "tid": "D12-02-035",
+   "title": "Own your part; turn blame into action",
+   "claim": "Take responsibility for your response and your part in a situation, even when it isn't your fault, and rewrite each blame as something you can do.",
+   "mechanism": "Blame, even when justified, hands control to others, makes you look powerless and leaves you waiting for them to change. Fault is about the past; responsibility is about the present. If it's someone else's fault there is nothing for you to change; owning the outcome turns a grievance into a to-do list.",
+   "how": "Turn \"it's not my fault\" into \"here's what I will do about it\". Rewrite each blame as something you haven't yet figured out how to do. Describe problems in terms of what you can influence. Treat your career as an asset you own, not rent.",
+   "limits": null,
+   "staff_eng": "Instead of blaming a missed promo on your manager, ask what evidence you didn't yet produce and what you'll do differently this cycle.",
+   "terms": [
+    "radical responsibility",
+    "victim frame"
+   ],
+   "situations": [
+    "promo-case",
+    "incident-postmortem",
+    "being-blamed",
+    "toxic-boss"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02860",
+    "P04748",
+    "P09009",
+    "P09047",
+    "P09113",
+    "P11620",
+    "P12312",
+    "P12375",
+    "P12924",
+    "P12947"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12947",
+    "P09113"
+   ]
+  },
+  {
+   "tid": "D12-02-036",
+   "title": "Observe, don't absorb, hostile words",
+   "claim": "In a heated or hostile exchange, watch what the other person says like a spectator and ask what they are trying to achieve, instead of taking each jab in.",
+   "mechanism": "Taking every jab personally floods your nervous system until emotions drive what you say. Getting curious about intent (\"I wonder why they're asking this\") moves you from participant to observer, keeps you analytical, and lets your body settle.",
+   "how": "Treat their words as information about their intent, not a verdict on you. Ask yourself where it is coming from and respond to the source rather than the words.",
+   "limits": null,
+   "staff_eng": "When a peer attacks your proposal in front of the steering group, treat it as data (what are they protecting?) and answer the underlying concern.",
+   "terms": [
+    "observe vs absorb"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "pushback-from-senior",
+    "being-blamed",
+    "design-review"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06780",
+    "P07198",
+    "P07230",
+    "P07462",
+    "P07551",
+    "P07632",
+    "P07931",
+    "P08104",
+    "P08290",
+    "P08755"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 9
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07931"
+   ]
+  },
+  {
+   "tid": "D12-02-037",
+   "title": "Read belittling comments as status grabs",
+   "claim": "Treat belittling, condescending or backhanded comments as the speaker's attempt to put themselves above you, driven by their insecurity, not as a verdict on you.",
+   "mechanism": "Making someone feel small is a way to feel big; insecure people seek status outside themselves, and their jabs often project what they feel insecure about. Seeing this takes the sting out and lets you decode the intent calmly, which raises your standing without retaliation.",
+   "how": "When a remark belittles your job or ability, name to yourself what status move it is and respond calmly to it.",
+   "limits": null,
+   "staff_eng": "A senior engineer's \"must be nice to only work on internal tools\" is a pecking-order move; respond calmly instead of defending your work's importance.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "conflict-with-peer",
+    "toxic-boss"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06665",
+    "P07182",
+    "P07663",
+    "P08726"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07663"
+   ]
+  },
+  {
+   "tid": "D12-02-038",
+   "title": "Decline negativity like an unaccepted gift",
+   "claim": "Treat other people's hostility and criticism as a gift you are free to refuse: if you don't accept it, it stays with them.",
+   "mechanism": "Seeing hostility as an offer rather than a judgment you must absorb keeps it from becoming your burden and stops you carrying it home. What comes out of people under pressure reflects their state, not you; depersonalising it lets you respond with empathy instead of anger.",
+   "how": "Mentally decline the 'gift'. Interrupt the reaction with a small deliberate act of kindness so the negativity doesn't spread.",
+   "limits": null,
+   "staff_eng": "After a stakeholder vents at you about a delayed dependency, decline the hostility rather than carrying it into your next team meeting.",
+   "terms": [],
+   "situations": [
+    "toxic-boss",
+    "being-blamed",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P11866",
+    "P12006",
+    "P12316",
+    "P12542",
+    "P12619",
+    "P12511"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 5
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12006"
+   ]
+  },
+  {
+   "tid": "D12-02-039",
+   "title": "Focus on serving the audience, not on yourself",
+   "claim": "Once preparation is done, shift attention from how you look and sound to what the audience will walk away with; put the lessons on the pedestal, not yourself.",
+   "mechanism": "Self-monitoring invites self-criticism and keeps you in your head; focusing on the audience's needs puts ego and nerves in the back seat and produces a better talk. Framing yourself as the carrier of lessons rather than an innately brilliant person lowers the pressure to impress and the audience's distance from you. Genuine regard for the audience shows in delivery.",
+   "how": "Build the talk around the takeaway. Before going on, remind yourself you are grateful to the audience and there to give them your best.",
+   "limits": null,
+   "staff_eng": "Before an architecture talk to 200 engineers, frame it as 'what I want them to be able to do Monday' rather than 'how do I come across'.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00552",
+    "P01931",
+    "P10394",
+    "P11427",
+    "P12409",
+    "P11616",
+    "P12379"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11427",
+    "P12379"
+   ]
+  },
+  {
+   "tid": "D12-02-040",
+   "title": "Others are judging you far less than you fear",
+   "claim": "Remember that people think about you far less than you imagine and are mostly rooting for you, so don't let imagined judgment stop you speaking up.",
+   "mechanism": "The spotlight effect makes us overestimate how much others notice and remember; everyone is preoccupied with themselves, and critics move on in seconds. Few people enjoy watching others struggle, so listeners usually want a smooth interaction. Knowing this isn't enough: direct experience of acting and surviving the reaction is what removes the fear.",
+   "how": "Remind yourself of the spotlight effect, then prove it by sharing ideas and changing how you speak anyway.",
+   "limits": "In interviews, competitive pitches or debates, some people may genuinely be gunning for you (P04253).",
+   "staff_eng": "If you hesitate to challenge a point in a large planning meeting, remember most attendees are thinking about their own items and will forget the exchange quickly.",
+   "terms": [
+    "spotlight effect"
+   ],
+   "situations": [
+    "presenting",
+    "meeting-facilitation",
+    "networking"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04253",
+    "P11783",
+    "P11434",
+    "P11591",
+    "P11757",
+    "P11826",
+    "P12724"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11757",
+    "P04253"
+   ]
+  },
+  {
+   "tid": "D12-02-041",
+   "title": "Calm your body with a long exhale",
+   "claim": "Before or during a stressful conversation or talk, breathe slowly with the exhale longer than the inhale, and make a controlled breath the first 'word' of each response.",
+   "mechanism": "Under stress breathing speeds up or locks up, which degrades thinking and speech; anxiety makes you inhale more than you exhale and raises heart rate. Long exhalations calm the nervous system within seconds, and because speech rides on breath, slower breathing slows your speaking. A dysregulated body can't 'pause and plan', so calm the body before attempting self-control.",
+   "how": "Use belly or nasal breaths with the exhale about twice the inhale (a physiological sigh, or three box breaths before deciding). Do a structured breathing routine while waiting to speak. When things go wrong, stay calm and hold the silence rather than over-explaining. Reverse it (longer inhale) to energise.",
+   "limits": "One presenter notes he is not a physician and his physiological claims are hearsay and personal experience (P10362).",
+   "staff_eng": "Before joining an incident bridge where leadership is asking hard questions, take a few long-exhale breaths and use one before each answer.",
+   "terms": [
+    "physiological sigh",
+    "box breathing"
+   ],
+   "situations": [
+    "presenting",
+    "incident-postmortem",
+    "exec-update",
+    "interview"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02642",
+    "P04216",
+    "P09259",
+    "P09462",
+    "P09640",
+    "P09715",
+    "P10362",
+    "P11820",
+    "P11938"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02642",
+    "P04216"
+   ]
+  },
+  {
+   "tid": "D12-02-042",
+   "title": "Make critical relationships work despite feelings",
+   "claim": "Set aside personal feelings and deliberately make your critical working relationships work, even with people who resent you.",
+   "mechanism": "Above a certain level you depend on key people for resources, and feelings on either side don't change that dependency.",
+   "how": "Identify the relationships you depend on and invest in them regardless of liking.",
+   "limits": null,
+   "staff_eng": "If the platform team lead who opposed your last proposal controls infrastructure you need, schedule regular syncs with them anyway.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02820"
+   ],
+   "sources": [
+    {
+     "source": "Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02820"
+   ]
+  },
+  {
+   "tid": "D12-02-043",
+   "title": "Be a safe place to bring problems",
+   "claim": "Let the people close to you bring bad moods and problems without punishing them for it.",
+   "mechanism": "If coming to you while struggling earns disapproval, people stop bringing problems and go elsewhere to be honest.",
+   "how": "Respond to bad news and low moods with support, not judgment.",
+   "limits": "With people you don't know well, asking 'are you upset?' can backfire; don't assume their mood (P06729).",
+   "staff_eng": "If engineers you mentor get a sharp reaction when they flag a risk, they'll stop flagging risks to you; reward early bad news.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "team-crisis",
+    "giving-feedback"
+   ],
+   "domain": "D10",
+   "members": [
+    "P06729"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06729"
+   ]
+  },
+  {
+   "tid": "D12-02-044",
+   "title": "Get outside views on how you come across",
+   "claim": "Regularly look at yourself as others see you, and keep people around who will show you your blind spots.",
+   "mechanism": "Self-reflection alone can build a warped identity; others notice extremes and flaws you can't see, such as obsequiousness, trying too hard or neediness.",
+   "how": "Seek candid outside opinions, and periodically review your own behaviour from an observer's viewpoint.",
+   "limits": null,
+   "staff_eng": "Ask a trusted peer to tell you after a big review whether you came across as defensive or as needing the room's approval.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00159",
+    "P08919"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P00159 (The 48 Laws of Power) says others' feedback is unreliable, so self-observation is the main tool; P08919 says outside opinions beat isolated self-reflection.",
+   "quote_ids": [
+    "P08919"
+   ]
+  },
+  {
+   "tid": "D12-02-045",
+   "title": "Stop silently judging the people around you",
+   "claim": "Drop your inner commentary discounting others and look for their virtues instead.",
+   "mechanism": "Posture, expression and gestures broadcast your inner commentary; if you have already discounted someone, you engage poorly and seem unapproachable.",
+   "how": "Notice when you are mentally dismissing someone, and deliberately look for what's good in them.",
+   "limits": null,
+   "staff_eng": "If you've written off a product manager as non-technical, it shows in meetings; looking for what they do well changes how you show up.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "networking",
+    "small-talk"
+   ],
+   "domain": "D6",
+   "members": [
+    "P09166"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09166"
+   ]
+  },
+  {
+   "tid": "D12-02-046",
+   "title": "Don't make approval the condition of your worth",
+   "claim": "Ground your self-worth in yourself rather than in others' approval, aiming to be useful rather than appreciated.",
+   "mechanism": "Once you need approval rather than enjoy it, whoever gives it controls your well-being: anyone whose praise makes you happy can make you unhappy. Visibly needing to be seen as smart or liked comes across as needy, while someone who doesn't need the room's approval seems steady. People-pleasers worry about disappointing near-strangers who are far down their list.",
+   "how": "Treat praise and criticism as information, not verdicts. Don't wait for everyone's sign-off before acting. Count yourself among the people you are trying to please. Like yourself first and let that fuel liking others.",
+   "limits": null,
+   "staff_eng": "In a design review, aim to make the system better rather than to be seen as the smartest person; you'll argue more clearly and accept good critiques more easily.",
+   "terms": [
+    "people-pleasing"
+   ],
+   "situations": [
+    "design-review",
+    "receiving-criticism",
+    "presenting"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00683",
+    "P06651",
+    "P08155",
+    "P09319",
+    "P09732",
+    "P08150"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00683",
+    "P09319"
+   ]
+  },
+  {
+   "tid": "D12-02-047",
+   "title": "Choose whose opinion counts",
+   "claim": "Pick a few people whose opinion you deliberately take as feedback, discount the rest, and filter your raw exposure to high-volume feedback.",
+   "mechanism": "You can't stop caring what others think entirely, so deciding whose opinion counts keeps that need from controlling you. Too much praise inflates the ego and too much criticism deflates it; changing yourself to satisfy every critic erodes what people valued. One harsh remark hits hidden insecurities and feels bigger than it is.",
+   "how": "Name your small feedback circle. When one negative comment stings, check who it comes from and whether there is truth in it before letting it outweigh the positives.",
+   "limits": "Sometimes there is real truth in criticism, so don't dismiss all of it (P06638).",
+   "staff_eng": "When an anonymous peer review comment stings, weigh it against what your manager and two trusted peers say rather than rewriting your style around it.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "calibration",
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09320",
+    "P11828",
+    "P06638"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09320"
+   ]
+  },
+  {
+   "tid": "D12-02-048",
+   "title": "Don't let detractors steer you",
+   "claim": "Accept that you won't be liked by everyone; don't change your character or work to please critics.",
+   "mechanism": "Trying to please everyone makes you bland, pleases no one and strips your influence. Critics grow along with your visibility and their negativity has little to do with whether you succeed. People who dislike you often don't know you well, and opinions shift over time, so today's antagonist may be tomorrow's ally. Asserting what you really want draws reactions that show who belongs in your circle.",
+   "how": "Don't respond in kind to dislike; keep behaving as you would. Don't let a single detractor stop your work.",
+   "limits": "This doesn't mean hurting people: be yourself, not deliberately offensive (P11825).",
+   "staff_eng": "Taking a clear stance on a contentious migration will draw critics; that's a sign of visibility, not a reason to soften the proposal into something meaningless.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "receiving-criticism",
+    "written-proposal"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06510",
+    "P07533",
+    "P10420",
+    "P11825",
+    "P12387",
+    "P12442",
+    "P09321"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11825",
+    "P07533"
+   ]
+  },
+  {
+   "tid": "D12-02-049",
+   "title": "Check whether all they hear from you is criticism",
+   "claim": "If you are always the one pushing for change and the other person withdraws, check whether criticism is all they hear from you.",
+   "mechanism": "One person's effort to improve things can feel to the other like being told they're inadequate, so they pull back further.",
+   "how": "Balance requests for change with appreciation and clarity.",
+   "limits": "If you're already kind, clear and appreciative and they still don't engage, the issue is whether they care (P08019).",
+   "staff_eng": "If a team you keep sending 'quality' feedback to has stopped responding, try acknowledging what they've improved before the next ask.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D10",
+   "members": [
+    "P08019"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08019"
+   ]
+  },
+  {
+   "tid": "D12-02-050",
+   "title": "Regulate yourself before you engage",
+   "claim": "Calm yourself before a hard conversation and focus on controlling yourself, not the other person or the narrative.",
+   "mechanism": "Arriving angry invites anger back, and real conversations rarely follow your rehearsed script; when they don't, losing control escalates further. Disagreement is felt as a threat, pushing you to force agreement with a clever comeback. When triggered, you can't reach skills learned in calm states, so managing your self-talk comes first. Rehearsing your arguments drowns out the other person.",
+   "how": "Settle before you walk in; don't script how they'll respond. In the moment, manage what you say to yourself, aim to keep the relationship rather than win, and put your full attention on the other person.",
+   "limits": null,
+   "staff_eng": "Before confronting a peer team about a breaking change that caused your outage, cool down first so you can listen instead of delivering a prepared indictment.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "incident-postmortem",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06364",
+    "P06734",
+    "P07260",
+    "P07769",
+    "P08148",
+    "P02476"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07769",
+    "P07260"
+   ]
+  },
+  {
+   "tid": "D12-02-051",
+   "title": "Hard conversations get easier with reps",
+   "claim": "Get better at hard conversations by having many of them.",
+   "mechanism": "Each uncomfortable conversation teaches your threat response that you survived and that outcomes improved, so the dread shrinks, like adapting to a cold plunge. They get easier not because you become callous but because you see them work.",
+   "how": "Seek out difficult conversations rather than avoiding them.",
+   "limits": null,
+   "staff_eng": "Volunteering to deliver tough design feedback early in a new Staff role builds the tolerance you'll need for later escalations.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P07889"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07889"
+   ]
+  },
+  {
+   "tid": "D12-02-052",
+   "title": "Name emotions precisely",
+   "claim": "Name what you feel in precise words (e.g. 'dismissed', 'embarrassed') rather than vague labels like 'angry' or 'stressed'.",
+   "mechanism": "Labelling brings in the reasoning brain, damps the fear response and makes you an observer of the emotion. People who describe emotions with more granularity fall less into destructive patterns when upset, and a precise label points to what you need to do.",
+   "how": "Take your first vague label and find three more specific ones. Notice and name physical sensations rather than intellectualising. Do it privately in your head if needed, and build a richer emotional vocabulary.",
+   "limits": null,
+   "staff_eng": "After a tense calibration, name the feeling as 'overlooked' rather than 'annoyed'; it points you to asking for visibility rather than venting.",
+   "terms": [
+    "emotional granularity",
+    "affect labeling"
+   ],
+   "situations": [
+    "receiving-criticism",
+    "calibration",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00610",
+    "P07502",
+    "P08982",
+    "P09252",
+    "P09417",
+    "P11232",
+    "P11250"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11250",
+    "P09252"
+   ]
+  },
+  {
+   "tid": "D12-02-053",
+   "title": "Improve one communication skill at a time",
+   "claim": "Work on a single communication behaviour at a time in short cycles: try it in real conversations, reflect, adjust, and don't move on until it sticks.",
+   "mechanism": "Trying to fix everything at once overwhelms you and fixes nothing; decades-old habits take weeks to unlearn. Consuming advice without applying it changes nothing, while one tool that gets better results keeps you persisting until it is automatic.",
+   "how": "Pick one behaviour, apply it to a current hard conversation and everyday speaking, track it weekly, and re-record yourself to confirm it's fixed before adding another.",
+   "limits": "Continuing to consume advice without applying it (P11859).",
+   "staff_eng": "Spend a month only on leading with your recommendation in design reviews before working on reducing filler words.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "meeting-facilitation"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00717",
+    "P02639",
+    "P11859",
+    "P11961",
+    "P12049",
+    "P12309"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11961"
+   ]
+  },
+  {
+   "tid": "D12-02-054",
+   "title": "Practise speaking on the spot daily",
+   "claim": "Treat impromptu speaking as a trainable skill: practise out loud daily, for example talking for one to three minutes on a random word.",
+   "mechanism": "Turning thoughts into fluent speech is a 'mind-to-mouth' link that weakens without practice and strengthens with reps; everyday unconscious talking and rehearsing in your head don't build it. Under pressure you fall back to your level of preparation. Believing it isn't your thing leads to avoidance, which keeps you bad at it.",
+   "how": "Pick a random word daily and speak about it aloud for one to three minutes; notice where you stall. Treat everyday conversations as practice with small habits.",
+   "limits": null,
+   "staff_eng": "If you think well but go blank when an exec asks for your view in a meeting, daily random-topic drills make impromptu answers less painful; managers won't dig good ideas out of you.",
+   "terms": [
+    "random-word drill"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "interview",
+    "meeting-facilitation"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04229",
+    "P04374",
+    "P11385",
+    "P11458",
+    "P11829",
+    "P11881",
+    "P11975",
+    "P12539",
+    "P12676",
+    "P12680",
+    "P12728"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11975",
+    "P04229"
+   ]
+  },
+  {
+   "tid": "D12-02-055",
+   "title": "Judge yourself by what you control",
+   "claim": "Measure success by whether you said what mattered clearly and honestly, not by how the other person reacted; focus on your next sentence, not the outcome.",
+   "mechanism": "You control what you say, not how it lands. Tying success to their reaction makes you push harder and feel defeated, and fixating on the outcome breeds fear. Saying the opposite of what you feel weakens your sense of being capable; scoring on what you control keeps you speaking up and builds self-respect.",
+   "how": "Before the conversation, define success as 'I said X clearly'. In it, anchor on what you'll say next. Say what you actually want, need and think.",
+   "limits": "Congruence doesn't mean radical honesty all the time (P09318).",
+   "staff_eng": "In a skip-level where you raise concerns about team direction, count it a success if you stated the concern clearly, even if the director doesn't agree on the spot.",
+   "terms": [],
+   "situations": [
+    "skip-level",
+    "pushback-from-senior",
+    "decision-request",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00864",
+    "P09752",
+    "P08705",
+    "P09318"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00864"
+   ]
+  },
+  {
+   "tid": "D12-02-056",
+   "title": "Take the long view in a heated moment",
+   "claim": "Before and during a hard conversation, picture looking back on it in six months or a year and ask whether you'll be proud of how you behaved.",
+   "mechanism": "In the moment a single exchange feels like everything, which makes flippant, bridge-burning replies easy. Conversations don't really end: people replay them for a long time and you will keep dealing with this person. The future view shifts focus to reputation and the relationship, and judging yourself by your own conduct keeps you consistent since you can't control them.",
+   "how": "Ask \"Will I be proud of this in a year?\" and think about the next conversation you'll have with this person, then act on that rather than winning now.",
+   "limits": null,
+   "staff_eng": "When tempted to score a point against a peer in a heated incident review, remember you'll need their team's cooperation on next quarter's roadmap.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "incident-postmortem",
+    "being-blamed"
+   ],
+   "domain": "D3",
+   "members": [
+    "P06483",
+    "P06694",
+    "P07753",
+    "P07805",
+    "P08123",
+    "P08453",
+    "P06698",
+    "P08331"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 8
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07753",
+    "P06694"
+   ]
+  },
+  {
+   "tid": "D12-02-057",
+   "title": "Ask why they're saying this now",
+   "claim": "In a negotiation or hard conversation, keep asking why the other side is saying what they're saying right now, and focus on the next step rather than the end goal.",
+   "mechanism": "Fixating on the final objective distracts you from signals in the current exchange; the timing and choice of what someone communicates reveal their hidden priorities.",
+   "how": "Treat each statement as a clue and ask yourself what prompted it at this moment.",
+   "limits": null,
+   "staff_eng": "When a partner team suddenly raises a security concern late in a scope negotiation, ask what changed for them now rather than just rebutting it.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "comp-negotiation",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02594"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02594"
+   ]
+  },
+  {
+   "tid": "D12-02-058",
+   "title": "Write public comments as if your name were signed",
+   "claim": "In public or semi-public posts, write as if your name were signed to it and check whether the comment would achieve your goal if aimed at you.",
+   "mechanism": "Outrageous or venting comments only confirm the reader's worst view of you and escalate polarisation.",
+   "how": "Before posting, reread it as the target would and ask if it moves your goal forward.",
+   "limits": null,
+   "staff_eng": "Before replying to a provocative company-wide Slack thread about your team's outage, reread it as the person you're replying to.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "conflict-with-peer"
+   ],
+   "domain": "D5",
+   "members": [
+    "P01003"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01003"
+   ]
+  },
+  {
+   "tid": "D12-02-059",
+   "title": "Expect your offhand remarks to land as instructions",
+   "claim": "Assume that, with power, your offhand remarks, hints and personal choices will be taken as instructions.",
+   "mechanism": "People scrutinise those with power and read meaning into everything they say or do, so a casual comment lands far stronger than intended.",
+   "how": "Be deliberate with casual comments, and clarify when something is just a thought rather than a directive.",
+   "limits": null,
+   "staff_eng": "A Staff engineer's passing \"I'd probably use Kafka here\" can redirect a team's design; label musings explicitly as non-binding.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03224"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03224"
+   ]
+  },
+  {
+   "tid": "D12-02-060",
+   "title": "Expect incompetence on a steep learning curve",
+   "claim": "On a steep new learning curve, expect to feel incompetent, treat it as a gap in know-how rather than capability, and choose to learn instead of retreating to familiar ground.",
+   "mechanism": "Early setbacks bring back old insecurities that push you toward areas and people that make you feel competent, feeding denial and defensiveness. Failure often comes from not knowing how, not lacking ability.",
+   "how": "Notice when you're retreating to comfortable work. Fill the gap from books, people and courses.",
+   "limits": null,
+   "staff_eng": "Moving from a backend team to leading an org-wide data strategy, resist retreating into coding; learn the new domain from its experts.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01209",
+    "P12739"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01209"
+   ]
+  },
+  {
+   "tid": "D12-02-061",
+   "title": "Fight discouragement with your own history",
+   "claim": "When discouraged, look back at how earlier low points led somewhere better, and assume the current setback will make sense later.",
+   "mechanism": "Discouragement, not lack of skill, is what stops most people from acting; when it takes hold, no plan helps. Evidence from your own history that setbacks became stepping stones restores enough hope to act.",
+   "how": "List past setbacks and what they led to; treat the current one as a brick on the path.",
+   "limits": null,
+   "staff_eng": "After a rejected promo packet, recall how a previous cancelled project led to your best work, and use that to restart.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "layoffs",
+    "calibration"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06347",
+    "P07058"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07058"
+   ]
+  },
+  {
+   "tid": "D12-02-062",
+   "title": "After someone's setback, fix it then affirm their strengths",
+   "claim": "When someone fails, first solve the problem with them, then remind them of their strengths.",
+   "mechanism": "A setback attacks a person's sense of competence; affirmation from their leader at a low point helps them recover rather than spiral, and can become a lasting positive memory.",
+   "how": "Work the problem together first; then name specific strengths you've seen in them.",
+   "limits": null,
+   "staff_eng": "After a mentee's change causes an outage, help them through the fix and postmortem, then tell them what they handle well.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "giving-feedback",
+    "team-crisis"
+   ],
+   "domain": "D10",
+   "members": [
+    "P10606",
+    "P10629",
+    "P11315"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10629"
+   ]
+  },
+  {
+   "tid": "D12-02-063",
+   "title": "Set boundaries with a consequence you will enforce",
+   "claim": "State a boundary as what you do or won't accept, the condition, and a consequence you will carry out yourself, and then follow through every time.",
+   "mechanism": "A boundary is a frame: it tells people how to treat you; without one they have a remote for your reactions. A self-enforced consequence doesn't depend on the other person's cooperation and gives them a clear choice. Following through proves you mean it, while backing down once teaches others your boundaries are negotiable. Statements about yourself show authority over yourself, not over them.",
+   "how": "Phrase it about yourself (\"I don't continue conversations when I'm being shouted at; if it happens I'll end the meeting\") rather than as a command. Say it calmly and lightly. Only state consequences you are prepared to carry out. If someone keeps postponing an important conversation, use the same structure.",
+   "limits": "If you don't enforce it, it isn't a boundary but nagging, and people learn your words carry no weight (P07697, P02682, P07640).",
+   "staff_eng": "If a stakeholder keeps pulling you into late-night escalations, \"I review non-urgent issues the next morning; if it's urgent, page on-call\" plus consistent follow-through resets expectations.",
+   "terms": [],
+   "situations": [
+    "toxic-boss",
+    "saying-no",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02682",
+    "P07640",
+    "P07697",
+    "P07979",
+    "P08152",
+    "P08271",
+    "P08493",
+    "P08529"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 5
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07697",
+    "P02682"
+   ]
+  },
+  {
+   "tid": "D12-02-064",
+   "title": "Rehearse high-pressure moments realistically",
+   "claim": "Before a high-stakes interview, questioning or boundary conversation, rehearse out loud under realistic pressure, however confident you feel.",
+   "mechanism": "Even polished, high-status people melt under adrenaline they've never felt; realistic role-play builds tolerance in advance. A few spoken reps make words and nonverbal cues familiar, so they sound confident. Simple cue phrases give a default action (breathe) instead of panic, and mental rehearsal makes the moment feel like one more repetition.",
+   "how": "Practise with a simulated interviewer or tough questioner using realistic questions. Rehearse boundary and disagreement lines aloud. Prepare a few short cue phrases for when you're stuck, and visualise succeeding at the opening.",
+   "limits": null,
+   "staff_eng": "Before presenting a contentious proposal to the architecture council, have a peer play the most hostile reviewer and grill you.",
+   "terms": [
+    "mental rehearsal"
+   ],
+   "situations": [
+    "interview",
+    "exec-update",
+    "presenting",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06097",
+    "P07215",
+    "P08199",
+    "P10925",
+    "P10953",
+    "P02706",
+    "P09869"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Next Conversation",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07215",
+    "P10953"
+   ]
+  },
+  {
+   "tid": "D12-02-065",
+   "title": "Don't hold important conversations when depleted",
+   "claim": "Don't start an important or difficult conversation when you're tired, hungry or drained; postpone it and frame the delay as a way to a better outcome.",
+   "mechanism": "Fatigue removes your capacity for control and makes you defensive and agitated, so the conversation is set up to fail. Communication quality varies with energy, and what counts is performing when stakes are high. In powerful roles, tiredness erodes the vigilance you need, so you compromise and see what you want to see. Conflicts also worsen when one side forces its timeframe on the other.",
+   "how": "Choose a time when you have energy, and don't let others impose their timeframe on you (or impose yours). When postponing, give the reason and frame it as getting a better result. Manage your energy so you can perform at key moments.",
+   "limits": "A bare \"can we talk about this later\" feels dismissive (P07220). If you are burned out in a powerful role, consider leaving rather than being pushed out (P02844).",
+   "staff_eng": "If a director wants to debate your reorg proposal at 7pm after an incident day, ask to do it the next morning \"so I can give it proper thought.\"",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "conflict-with-peer",
+    "deadline-pressure"
+   ],
+   "domain": "D12",
+   "members": [
+    "P07089",
+    "P07220",
+    "P07681",
+    "P08274",
+    "P08739",
+    "P11608",
+    "P02844"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07220"
+   ]
+  },
+  {
+   "tid": "D12-02-066",
+   "title": "Guard time outside your agreed hours",
+   "claim": "Treat time outside your agreed working hours as yours: take time back or have extra work scheduled inside the day, and hold the line consistently.",
+   "mechanism": "Unpaid time is taken a little at a time and each extension becomes the new norm. A clear standing rule, applied the same way every time, stops case-by-case renegotiation and makes the cost visible to whoever scheduled it. When cutting to part-time, fewer hours can quietly turn into all meetings or unpaid overtime.",
+   "how": "Set standing rules for evenings, weekends, breaks and early meetings, and don't owe reasons. If you go part-time, decide which hours you're dropping and agree explicitly with your manager and team how it works.",
+   "limits": "Written for hourly workers; for salaried senior engineers strict hour-counting can read as low commitment (P05449). Blanket refusal of team events can cost relationships that matter for influence (P05528), and the organisation may push back that nobody else objects (P05576, P05636). If you couldn't avoid overtime at five days, you probably won't hold four (P04195).",
+   "staff_eng": "Agree with your manager that on-call follow-ups outside hours are compensated by time back, rather than letting late escalations quietly become the norm.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "1on1-manager",
+    "scope-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04195",
+    "P05350",
+    "P05380",
+    "P05449",
+    "P05528",
+    "P05576",
+    "P05636"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 6
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05576",
+    "P04195"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P08929",
+   "reason": "platitude"
+  },
+  {
+   "id": "P11438",
+   "reason": "platitude"
+  }
+ ],
+ "notes": ""
+}

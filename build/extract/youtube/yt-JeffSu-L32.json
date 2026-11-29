@@ -1,0 +1,127 @@
+{
+  "unit": "yt-JeffSu-L32",
+  "source": {"type": "youtube", "title": "Jeff Su", "author": "Jeff Su", "year": 2026},
+  "principles": [
+    {
+      "claim": "Before starting any high-stakes piece of delegated work, have whoever does it play back the underlying goal and propose a plan for your review before doing anything.",
+      "mechanism": "A stated plan exposes missing context and wrong assumptions that only the requester can see, and correcting course early costs far less than discovering a misunderstanding halfway through.",
+      "how": "At kickoff, ask for (1) a restatement of what you are really trying to achieve, including the non-negotiables, and (2) a step-by-step plan. Approve it with amendments (e.g. 'approved, provided you also add a scored rubric') before work begins. Shown for AI tasks; it transfers directly to delegating to people.",
+      "backfires_when": "Overkill for low-stakes tasks where small mistakes don't matter; there, one-shotting the request is fine.",
+      "term": "intent check",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": ["D8"],
+      "situations": ["decision-request"],
+      "quote": "At the start of an important task, have the AI repeat your underlying intent back to you and propose a plan for your review so you can course",
+      "where": "9Hwanevuhd8 [08:10]"
+    },
+    {
+      "claim": "For a big decision, ask for a recommendation that is scored against explicit, weighted criteria rather than just a written rationale.",
+      "mechanism": "A scorecard makes the reasoning checkable: you can see whether the criteria and weights match your own priorities instead of having to trust a prose argument.",
+      "how": "When requesting a recommendation among options (vendors, proposals, designs), require a scorecard with a handful of named criteria and weights, then check the weights against what you actually care about.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": ["D8"],
+      "situations": ["decision-request", "written-proposal"],
+      "quote": "this weighted scorecard shows exactly how the AI reached its recommendation. [music] And I can now check whether the criteria and weights match my own preferences.",
+      "where": "9Hwanevuhd8 [10:10]"
+    },
+    {
+      "claim": "On a large repetitive task, approve a small sample before letting the whole batch run.",
+      "mechanism": "If something is off, you catch the error once on a few items instead of having to fix it across every item afterwards.",
+      "how": "Have the first handful (e.g. 5 of 200) done, check them, then release the rest. Shown for AI batch jobs; applies equally when delegating repetitive work to a person or team.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": ["D12"],
+      "situations": [],
+      "quote": "Third, approve a small sample before the whole batch. If you're asking AI to rename 200 files, have it do the first five, check them, then let it run the rest.",
+      "where": "9Hwanevuhd8 [17:14]"
+    },
+    {
+      "claim": "When asking for a document in a particular shape, hand over one good past example instead of a long specification.",
+      "mechanism": "An example carries structure, length and tone all at once, which a detailed written spec struggles to convey.",
+      "how": "Attach last month's report and ask for this month's update 'in the same format'. Shown for AI prompting; transfers to briefing a colleague on a recurring update.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": ["D10"],
+      "situations": ["exec-update"],
+      "quote": "For instance, paste last month's report and say, write this month's update in the same format, and the AI will match the structure, length, and tone much more closely than even the most detailed",
+      "where": "9Hwanevuhd8 [17:14]"
+    },
+    {
+      "claim": "After a meeting, write decisions into the durable record people will actually consult, not just into a summary.",
+      "mechanism": "Summaries are rarely reread; the context that matters later has to live where you or others will look, otherwise outdated facts (like an old deadline) persist in project pages.",
+      "how": "When reviewing meeting notes, ask: what will I need from this later, and where will I look for it? Then update that place, e.g. change the deadline on the project page when a new one was agreed.",
+      "backfires_when": null,
+      "term": "meeting review",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": ["D12"],
+      "situations": ["meeting-facilitation", "deadline-pressure"],
+      "quote": "You agree to a new deadline during a meeting and when you run the meeting review skill on the transcript, the AI would flag the outdated deadline in the project page and recommend an update.",
+      "where": "e0EGefCi7GE [07:05]"
+    },
+    {
+      "claim": "To pick a stalled thread back up (or bring someone up to speed), restate three things: the original purpose, where things stand now, and the concrete next steps.",
+      "mechanism": "Purpose, current state and next actions are the minimum context needed to re-orient, and they avoid rereading the whole history.",
+      "how": "Open with 'original goal was X', then 'where we are now: Y (what changed)', then 'what we need to do next', with steps clear enough for someone with no memory of the thread to follow.",
+      "backfires_when": null,
+      "term": "level set",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": ["D12"],
+      "situations": ["exec-update"],
+      "quote": "reminding us of the original purpose, which was to compare three venues for 40 people. And where we are now, which is 140 people",
+      "where": "e0EGefCi7GE [03:02]"
+    },
+    {
+      "claim": "For high-stakes meeting prep, research the counterpart from full primary sources rather than settling for a quick surface search.",
+      "mechanism": "Quick searches skip pages that are hard to access or only partly read, so material facts such as a pending lawsuit or a fresh announcement can be missing from your brief.",
+      "how": "Run a quick search for routine questions; for a client pitch or a big external meeting, pull full articles and original sources when you need an exact price, date or quote.",
+      "backfires_when": "Doing deep research for every routine question wastes limited time and budget; save it for high-stakes cases.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D2",
+      "domains2": ["D11"],
+      "situations": ["presenting"],
+      "quote": "stick with their AI's builtin search by default and only say use firecrawl for high stakes research tasks like a client pitch where you need the exact price, [music] date or quote straight from the source.",
+      "where": "e0EGefCi7GE [09:07]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Jeff had three proposals from wedding-planning agencies and asked an AI which one to hire, a large decision with personal non-negotiables.",
+      "roles": ["narrator: requester making the decision", "AI: delegate producing the recommendation"],
+      "what_happened": "The first, one-shot request returned a first-choice recommendation explained only in words. Re-running it with an intent check, the AI first restated his goal and non-negotiables and laid out a three-step plan. He noticed the plan had no scorecard and replied 'the plan is approved provided that you also create a scorecard with five criteria', which produced a weighted scorecard he could check against his own preferences.",
+      "lesson": "Reviewing a plan before the work starts shows what is missing, here an explicit rubric, while it is still cheap to add.",
+      "mistake": "Accepting a prose-only recommendation for a big decision.",
+      "better_move": "Ask for a restated intent and plan first, then approve it with the missing rubric added.",
+      "workplace_analog": "When a team member is asked to evaluate three vendors, have them share their understanding of the goal and their evaluation plan first, and require a weighted scorecard before they make a recommendation.",
+      "principle_refs": [0, 1],
+      "domain": "D10",
+      "situations": ["decision-request"],
+      "where": "9Hwanevuhd8 [09:10]"
+    },
+    {
+      "situation": "Ahead of a big meeting with Duolingo, Jeff asked an AI for a brief on the company's latest announcements, once with a basic search and once with a tool that reads full pages.",
+      "roles": ["narrator: preparing for an external meeting"],
+      "what_happened": "The basic brief looked solid but drew on few sources. The deeper version turned up two items the first had missed: a recently teased Pokemon collaboration and a shareholder lawsuit he 'would have definitely wanted to know about'.",
+      "lesson": "Shallow prep for a high-stakes meeting can miss exactly the facts that matter, so go to full sources when the stakes are high.",
+      "mistake": "Relying on a quick surface search for critical meeting prep.",
+      "better_move": "Use deep, source-level research for high-stakes meetings only.",
+      "workplace_analog": null,
+      "principle_refs": [6],
+      "domain": "D2",
+      "situations": ["presenting"],
+      "where": "e0EGefCi7GE [09:07]"
+    }
+  ],
+  "phrasings": [],
+  "notes": ""
+}

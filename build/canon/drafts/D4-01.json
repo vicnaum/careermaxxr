@@ -1,0 +1,3485 @@
+{
+ "batch": "D4-01",
+ "domain": "D4",
+ "entries": [
+  {
+   "tid": "D4-01-001",
+   "title": "Know your walk-away before you start",
+   "claim": "Before any negotiation, work out concretely what you will do if there is no deal, and judge every offer against that, not against an arbitrary target.",
+   "mechanism": "The only reason to negotiate is to do better than you would without negotiating, so your best no-deal option is the one standard that protects you. Without it you either overrate your options or, more often, get too attached to reaching agreement; people also mentally add up vague alternatives and feel stronger than they are, though if talks fail you get only one of them. If you can't say no, you have taken yourself hostage.",
+   "how": "Before the meeting, write down your single best no-deal alternative (not a pile of maybes) and your bottom line. Compare it with how likely negotiation is to beat it: push hard when your alternative is poor, and if no offer could beat theirs, work on alternatives instead of arguing. Go in genuinely ready to walk.",
+   "limits": null,
+   "staff_eng": "Before negotiating a re-org outcome, scope, or a comp package, know what you will actually do if it goes badly (other team, other company, ship a smaller version) so you don't accept a bad deal out of attachment.",
+   "terms": [
+    "BATNA",
+    "walk-away point"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "scope-negotiation",
+    "decision-request"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01440",
+    "P01441",
+    "P01442",
+    "P02585",
+    "P01504"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 4
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01442",
+    "P02585"
+   ]
+  },
+  {
+   "tid": "D4-01-002",
+   "title": "Build real alternatives, even without a competing offer",
+   "claim": "Actively turn vague no-deal ideas into concrete options, including by asking people in other organisations for career advice, rather than negotiating from scarcity.",
+   "mechanism": "Good alternatives rarely exist ready-made; converting an idea into a real option both strengthens your hand and tells you its true value. Recruiters cultivate a scarcity mindset and job-search fatigue amplifies it, while experienced engineers usually have more options than they feel. Asking for advice lets people engage on their own terms and often produces introductions or roles.",
+   "how": "Brainstorm no-deal actions, pick the most promising and make them real (an actual offer, an actual conversation). Reach out to people in competing orgs for career advice; if they don't take the hint, make the direct ask on the follow-up.",
+   "limits": "Don't make a walk-away decision that genuinely risks basic needs like food and shelter. Some people want a direct ask and won't respond to the advice framing.",
+   "staff_eng": "Before a promo or comp conversation, have had real conversations with other teams or companies so 'I have options' is true, not a bluff.",
+   "terms": [
+    "BATNA"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "interview",
+    "networking"
+   ],
+   "domain": "D11",
+   "members": [
+    "P01445",
+    "P05127",
+    "P04533"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05127",
+    "P04533"
+   ]
+  },
+  {
+   "tid": "D4-01-003",
+   "title": "Your leverage is your alternative",
+   "claim": "Negotiating power comes mainly from how attractive walking away is for you, not from rank, size or connections; once others depend on you, a calm, credible willingness to leave is enough.",
+   "mechanism": "Each side's leverage depends on how good its no-deal option is. Resources that aren't turned into a real alternative add little. The party that needs the other more will yield rather than face the cost of losing them, so you don't need to bully.",
+   "how": "Invest in improving your alternative rather than in displays of status. When others genuinely depend on you, state calmly that you are prepared to go elsewhere rather than threatening.",
+   "limits": "Only works if the dependence is real; the dependent party may also resent and fear you.",
+   "staff_eng": "A Staff engineer's leverage in a reorg or comp talk comes from real external options and being hard to replace, not from title; say it calmly, never as a threat.",
+   "terms": [
+    "BATNA"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "pushback-from-senior"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01444",
+    "P00084"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01444"
+   ]
+  },
+  {
+   "tid": "D4-01-004",
+   "title": "Reveal your alternative only when it helps",
+   "claim": "Disclose your outside options when they are stronger than the other side thinks, keep them private when weaker, and communicate them in a way that respects the relationship.",
+   "mechanism": "Disclosure changes their estimate of your willingness to walk away: a strong option raises your leverage, a weak one destroys it. Visible alternatives make a threat to leave credible. Brandishing one source of power (threatening to walk) can undercut others (the fairness of your offer), whereas combining them multiplies impact.",
+   "how": "Decide in advance whether your alternative is better or worse than they assume. If better, mention it matter-of-factly, alongside why your ask is fair, rather than as an ultimatum.",
+   "limits": null,
+   "staff_eng": "Mentioning a competing offer to your manager works when it is real and stronger than they expect, and framed as 'I want to stay, help me make it work' rather than 'match or I leave'.",
+   "terms": [
+    "BATNA"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01446",
+    "P02740",
+    "P01545"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01446"
+   ]
+  },
+  {
+   "tid": "D4-01-005",
+   "title": "Estimate and work on their alternative",
+   "claim": "Work out the other side's no-deal option; if they overrate it, help them reality-check it, and if they think they don't need you, legitimately make it less attractive or court their rival.",
+   "mechanism": "Their alternative sets what you can realistically expect. A party that thinks it doesn't need you won't engage on the merits. Sometimes the real leverage sits with a third party whose decision changes their alternative, so you may be negotiating with the wrong party. A visible alternative for you (their rival) creates fear of being left out, which moves people more than concessions do.",
+   "how": "Before pushing, write down what they will do if you don't agree. If it is overrated, show them the gaps. If it is genuinely comfortable, stop pressing and look for who else influences it. Use this to ensure a fair outcome, not to coerce.",
+   "limits": "Worsening someone's alternative can be used to coerce or exploit; keep it legitimate.",
+   "staff_eng": "If another team believes they can just build without your platform, help them see the real cost of that path, or go to the director whose priorities shape their choice.",
+   "terms": [
+    "BATNA"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "scope-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01447",
+    "P01506",
+    "P01541",
+    "P00127"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01447",
+    "P01506"
+   ]
+  },
+  {
+   "tid": "D4-01-006",
+   "title": "No deal can be the right outcome",
+   "claim": "Be genuinely prepared to live with no agreement; an amicable, quick discovery that there is no deal is a success when both sides have better options.",
+   "mechanism": "Forcing agreement when both would do better elsewhere wastes time and breeds resentment. Every mediocre arrangement takes up space a better one could fill. An agreement needs two yeses; focusing only on winning theirs hands them control and makes you anxious. A counterpart who never says no to anything signals indecision, confusion or a hidden agenda, so real agreement is unlikely.",
+   "how": "Ask them to persuade you as much as you try to persuade them. Turn down arrangements that aren't good for both sides overall. Treat a counterpart who agrees to everything as a warning sign and be ready to walk.",
+   "limits": "Only works if you really are open to persuasion and prepared to live with no agreement.",
+   "staff_eng": "When a partner team's 'yes to everything' never turns into staffing or dates, treat it as a no and plan around them rather than chasing a phantom commitment.",
+   "terms": [
+    "two yeses"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "saying-no",
+    "decision-request"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01448",
+    "P11487",
+    "P00925",
+    "P02512"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01448",
+    "P00925"
+   ]
+  },
+  {
+   "tid": "D4-01-007",
+   "title": "Say your walkaway out loud, and own the consequences",
+   "claim": "Don't leave your unilateral power unused: say no, set boundaries, describe your walkaway options honestly, and if you leave without agreement, explain which of your interests weren't met.",
+   "mechanism": "Fear of damaging the relationship keeps people from mentioning their alternatives, which teaches the other side how to keep them cornered and breeds resentment. A clear, non-hostile explanation when walking away keeps the relationship intact and can earn respect; accepting the risk ahead of time makes leaving a real choice, not a bluff.",
+   "how": "Before the conversation, decide what you will do and whether you can live with the consequences. State it calmly as information, not a threat. If you walk, name the unmet interests specifically.",
+   "limits": "Retaliation can be real (anger, discipline, losing the job), and people misjudge their walkaway prospects; do it only if you can live with the risk.",
+   "staff_eng": "If you will move teams unless on-call load changes, say so to your manager plainly and early instead of hinting, and be ready to follow through.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "saying-no",
+    "toxic-boss"
+   ],
+   "domain": "D4",
+   "members": [
+    "P00935",
+    "P00985"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00985"
+   ]
+  },
+  {
+   "tid": "D4-01-008",
+   "title": "Only negotiate offers you would accept",
+   "claim": "Negotiate only with an employer whose offer you would take if your terms were met; your willingness to sign and stop other processes is itself something you can trade.",
+   "mechanism": "Reaching an acceptable compromise implies acceptance, so negotiating with no intent to accept wastes effort and burns trust with organisations you may meet again. Ending your search gives up future optionality, which has real value to the company even without a matching competing offer.",
+   "how": "Decide before negotiating whether you would really accept. If so, you can offer 'if you get to X, I'll sign today and withdraw elsewhere'. Once you accept, withdraw from other processes without burning bridges.",
+   "limits": "Some companies call the bluff, and signals that you're not serious lead recruiters to think they can get you cheaply.",
+   "staff_eng": "In a senior offer process, saying 'at this number I'm done looking' is a credible close; using it on an offer you don't want damages your name in a small industry.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05685",
+    "P06195",
+    "P05128"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05128",
+    "P05685"
+   ]
+  },
+  {
+   "tid": "D4-01-009",
+   "title": "Float several options and ask which they prefer",
+   "claim": "Bring concrete options, present each as an example or 'one fair solution' rather than a demand, ask which they prefer, refine it, and keep commitments tentative until the whole package is set.",
+   "mechanism": "Asking about preference rather than acceptance reveals what they value without anyone committing. Being specific without claiming exclusivity avoids digging into a position and invites evaluation rather than rejection. Explicit tentativeness removes the fear that floating an option equals committing, while still giving a sense of progress.",
+   "how": "Prepare two or three options you'd be equally happy with. Ask 'which of these works better for you?', improve that one, and repeat until no joint gains remain. Label agreements as tentative until the full package, narrow ranges issue by issue, and offer drafts for criticism.",
+   "limits": "Going in with no plan, just waiting to see what they offer, leaves you without direction. Tentative commitments still shouldn't be changed without reason.",
+   "staff_eng": "In a design review or cross-team negotiation, present two or three viable designs and ask which constraints matter most, instead of defending one proposal as the only answer.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01423",
+    "P01468",
+    "P01408",
+    "P01519"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01423",
+    "P01468"
+   ]
+  },
+  {
+   "tid": "D4-01-010",
+   "title": "Invent first, judge later",
+   "claim": "Generate options with criticism banned, ideally jointly with the other side, and evaluate only in a separate later step.",
+   "mechanism": "Judgment kills imagination: criticising each idea as it appears stops people offering more. Once shared purpose is established, energy can shift from conflict to inventing options. Joint invention produces ideas that fit everyone's interests and teaches each side the other's concerns.",
+   "how": "Establish the shared goal, then run a brainstorm with judgment suspended and assumptions about what is fixed questioned. Label it explicitly as off the record and float several options at once so none sounds like an offer. Critique afterwards in a structured step.",
+   "limits": "Inventing out loud with the other side can leak confidential information or be mistaken for an offer; debate can tip into a fight if the later critique isn't structured.",
+   "staff_eng": "When two teams disagree on an architecture, run a joint whiteboard session explicitly framed as 'no commitments, just options' before anyone evaluates.",
+   "terms": [
+    "brainstorming"
+   ],
+   "situations": [
+    "design-review",
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01411",
+    "P10252",
+    "P00648",
+    "P01414"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01411",
+    "P01414"
+   ]
+  },
+  {
+   "tid": "D4-01-011",
+   "title": "Take their small issues seriously",
+   "claim": "Acknowledge the other person's preference and give real time to issues that matter to them, even when those issues are easy for you.",
+   "mechanism": "Concerns you see as unimportant can be low-cost wins that make your offer credible and give them a reason to agree elsewhere. Showing you heard their wish makes you seem reasonable rather than steamrolling, which lowers resistance.",
+   "how": "Before proposing your alternative, restate what they want. Don't wave through their minor concerns; discuss them and make your commitment on them visible.",
+   "limits": null,
+   "staff_eng": "When a partner team cares about naming, docs or an on-call detail you consider trivial, give it real attention; it buys goodwill for the parts of the design you do care about.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "design-review"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01374",
+    "P04341"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01374"
+   ]
+  },
+  {
+   "tid": "D4-01-012",
+   "title": "Settle on fair standards, not willpower",
+   "claim": "Argue for an outcome based on an objective, external standard (market data, precedent, rules), stay open to better standards, and use their own criteria as your lever.",
+   "mechanism": "Standards let both sides accept an outcome without backing down or losing face; it is easier to defer to a better principle than to someone's demand, and hard to reject a criterion you proposed yourself. In a contest of force the stronger party wins, so the more powerful the other side, the more you should insist on merits. A standard is both a sword to persuade and a shield against arbitrary pressure. You don't need to agree on the single best standard: use standards to narrow the gap, then settle the rest with trade-offs or a fair procedure.",
+   "how": "Prepare relevant benchmarks. When they cite a standard, apply it consistently. If standards differ, argue for the one most on point, widely accepted and current. If they won't move and won't give reasons, look once more for a standard that would make their offer fair; otherwise compare it with your alternative.",
+   "limits": "It fails if you use precedent only to justify a position you've already fixed, which digs both sides in. Not all standards are equally persuasive.",
+   "staff_eng": "In promo, comp or design disputes with someone more senior, anchor on published leveling criteria, industry data or prior decisions instead of who has more authority.",
+   "terms": [
+    "objective criteria",
+    "principled negotiation"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "pushback-from-senior",
+    "promo-case",
+    "design-review"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01438",
+    "P01435",
+    "P01436",
+    "P01449",
+    "P01495",
+    "P01539",
+    "P00933",
+    "P01496"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 6
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01449",
+    "P01435"
+   ]
+  },
+  {
+   "tid": "D4-01-013",
+   "title": "Negotiate the problem, not the positions",
+   "claim": "Separate the people and relationship from the substance, avoid defending fixed positions, and work through interests, options and standards before any haggling over numbers.",
+   "mechanism": "Publicly defending a position ties your ego to it and creates a new interest in saving face. There is no inherent trade-off between a good outcome and a good relationship; entangling them forces false choices between giving in and angering the other side. Early positional bargaining leaves value on the table; a deliberate problem-solving process stops the talk sliding back into a contest of wills. Mutual understanding, not agreement, is the realistic aim, and issues should be resolved rather than left to fester.",
+   "how": "Handle trust, communication and emotion as their own topics, separate from terms and dates. Gather information and test perceptions, create options meeting both sides' main concerns, fall back on fair standards, and only bargain over positions at the end for any remaining gap.",
+   "limits": null,
+   "staff_eng": "When a design dispute with a peer gets personal, name the relationship issue separately from the technical decision, then work the technical one on criteria.",
+   "terms": [
+    "principled negotiation",
+    "positional bargaining"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01363",
+    "P01500",
+    "P01358",
+    "P01493",
+    "P00924",
+    "P09218"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01363",
+    "P01358"
+   ]
+  },
+  {
+   "tid": "D4-01-014",
+   "title": "Dig for the interests behind positions",
+   "claim": "At a deadlock, ask why each side wants what it wants and build the solution from the underlying needs, staying firm on your interests but flexible on the means.",
+   "mechanism": "A position is one chosen way to meet an interest; a need can be met many ways, so naming needs opens options that dissolve either/or fights. People project opposition from positions onto interests, but most interests turn out shared or compatible. Basic needs (security, recognition, control) are strong motivators that people will give up money to defend. Pushing hard on interests while staying open corrects the other side's over-optimism.",
+   "how": "Treat their firm position as one option: neither accept nor reject it, ask 'why do you want that?' and list shared, different and opposed interests. Look for recognition or control needs even in money disputes. Advocate strongly for your interests, not your specific proposal.",
+   "limits": "Backfires if you are closed to their view. Treating a respect or recognition need as purely about money can cause anger.",
+   "staff_eng": "When another team insists 'we must own service X', ask what they're worried about (on-call pain, headcount, visibility) and design an arrangement that meets that need.",
+   "terms": [
+    "interests vs positions"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer",
+    "scope-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01397",
+    "P01451",
+    "P01410",
+    "P00646",
+    "P01396",
+    "P09458",
+    "P02532",
+    "P01402"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01396",
+    "P00646"
+   ]
+  },
+  {
+   "tid": "D4-01-015",
+   "title": "Ask what problem the request solves",
+   "claim": "Before building or estimating, ask what the requester is actually trying to achieve, and dig until you reach a need you both agree on.",
+   "mechanism": "Requests are often a guessed solution; once you understand the need you can say no to the want and still meet the need, often more cheaply. A requester who can't state the goal usually hasn't thought it through, and surfacing that early prevents wasted work.",
+   "how": "Ask 'What problem are you trying to solve?' and keep asking until the underlying need is clear. Treat a failure to answer as a red flag to resolve before committing.",
+   "limits": "People find the question annoying and can get emotional, because it forces them to justify the request; ask with care.",
+   "staff_eng": "When a VP asks for a specific system by a date, ask what outcome they need; often a smaller change meets it and you can decline the original spec.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "saying-no",
+    "decision-request"
+   ],
+   "domain": "D8",
+   "members": [
+    "P12875",
+    "P12936",
+    "P13137"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13137"
+   ]
+  },
+  {
+   "tid": "D4-01-016",
+   "title": "The other side is not one person",
+   "claim": "Treat the other side as individuals with different interests, look for disagreement among them, and give the most reluctant member a safe way out.",
+   "mechanism": "Factions inside the other side want different things; lumping them together hides the people you could persuade. A reluctant member who wants out without getting hurt can be won over with calm reassurance, which breaks a stalemate.",
+   "how": "Map who on the other side wants what. Identify the most hesitant person and reassure them privately that agreeing won't cost them.",
+   "limits": null,
+   "staff_eng": "In a cross-org disagreement, find the engineer or manager on the other team who already shares your concern and make it safe for them to say so.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01400",
+    "P02490"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01400"
+   ]
+  },
+  {
+   "tid": "D4-01-017",
+   "title": "Show you understand before you push",
+   "claim": "Lower resistance before persuading: show you understand their interests, ask why your request is a problem for them, and offer to listen rather than to talk.",
+   "mechanism": "People listen better to those who have understood them. Asking why something is a problem surfaces the real resistance and puts you on the same side, avoiding escalations. Head-on persuasion creates showdowns, while removing resistance lets you guide them toward solving the problem. Conflict often comes from not feeling heard, so offering to listen signals safety.",
+   "how": "Restate their interests and include them in the problem you're solving together. When they resist, ask 'what makes this hard for you?' instead of insisting. When inviting reconciliation, offer to hear them out.",
+   "limits": null,
+   "staff_eng": "When a team lead rejects your migration plan, ask what it breaks for them before re-explaining the benefits.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01405",
+    "P01017",
+    "P02550",
+    "P07896"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01017",
+    "P02550"
+   ]
+  },
+  {
+   "tid": "D4-01-018",
+   "title": "Frame your ask as their gain",
+   "claim": "Present what you want as something the other person gains, and rely on offers that improve their yes rather than on threats.",
+   "mechanism": "Every concession feels like a loss, but an ask aligned with their success is easy to give. People resist requests that feel imposed and comply willingly when the action brings recognition, importance or gain. Threats breed resistance; cheap benefits like credit or visibility make yes attractive. Showing the with-support and without-support paths side by side makes not agreeing look foolish.",
+   "how": "State what they get from agreeing and improve those gains from their point of view. When asking for investment, show both scenarios in one comparison.",
+   "limits": "A side-by-side comparison is only as persuasive as its underlying numbers are accurate.",
+   "staff_eng": "Pitch your platform investment to a product director as how it speeds their roadmap, with a chart of their timeline with and without it.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06778",
+    "P02004",
+    "P01428",
+    "P05768"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06778",
+    "P01428"
+   ]
+  },
+  {
+   "tid": "D4-01-019",
+   "title": "Start from the shared goal",
+   "claim": "Begin a negotiation by agreeing on intent and common ground, make the shared goal explicit, and keep returning to it until you're on the same side of the table.",
+   "mechanism": "Shared interests exist in every negotiation but only help once named; a joint goal turns concessions into steps toward something both want. Finding agreement invites more agreement and opens room for creative solutions. Agreeing on intent first, like a letter of intent, gives the detailed agreement a direction. Openly committing to stay until a solution satisfies both sides builds safety in a battle of wills.",
+   "how": "Open with 'what are we both trying to achieve?' Write the joint goal down concretely. When talks stall, return to it. Sometimes settle for clarity of positions as the meeting's goal.",
+   "limits": null,
+   "staff_eng": "Open a contentious design review by aligning on the goal (e.g. p99 latency and on-call load) before debating designs.",
+   "terms": [
+    "mutual purpose"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "design-review",
+    "conflict-with-peer",
+    "meeting-facilitation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P04258",
+    "P13139",
+    "P01420",
+    "P08044",
+    "P00645"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13139",
+    "P01420"
+   ]
+  },
+  {
+   "tid": "D4-01-020",
+   "title": "Open by gathering information, not arguing",
+   "claim": "Make learning about the other side your goal in the early phase, and engage with them directly rather than avoiding contact out of fear of a no.",
+   "mechanism": "Each new insight about the other side lets you move forward, while treating the talk as a battle of arguments blocks discovery. Some information is only available through direct, extended interaction; pride and fear of a no turn negotiations into paralysed standoffs.",
+   "how": "Go into the first conversation with questions, not a pitch. Talk to the counterpart directly even when it's uncomfortable.",
+   "limits": null,
+   "staff_eng": "Before pushing your proposal to a resistant team, have a one-on-one with their lead purely to learn their constraints.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02472",
+    "P02549"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02472"
+   ]
+  },
+  {
+   "tid": "D4-01-021",
+   "title": "Say no by explaining the constraint",
+   "claim": "Decline by making your constraints understandable rather than by repeating no, and never say yes and then fail to deliver.",
+   "mechanism": "People accept a no when they understand why the requested path is unattainable or undesirable. A half-hearted yes is worse than a clean no because it wastes the other person's hopes and time.",
+   "how": "Explain the team's constraints concretely. You don't owe strangers a reason, but give your manager concrete ones.",
+   "limits": "Saying no to your manager is trickier and usually needs reasons.",
+   "staff_eng": "When asked to take on another workstream, show the team's committed roadmap and capacity rather than just refusing.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "1on1-manager",
+    "scope-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01095",
+    "P02241"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01095",
+    "P02241"
+   ]
+  },
+  {
+   "tid": "D4-01-022",
+   "title": "Push back with the measured constraint",
+   "claim": "When pushed to deliver more, or offered a costly change, point to the single specific, measured constraint with data instead of vague labels like 'tech debt' or borrowed big-tech scale talk.",
+   "mechanism": "Without a framework people suggest changes everywhere, some of which add load. 'Tech debt' and 'toil' are overused and read as dodging responsibility. Teams also adopt big-company architecture without the scale problem and pay the full cost for no benefit.",
+   "how": "Map how work actually gets finished, name the one core constraint and back it with numbers. Don't accept an expensive architectural change until someone names the measured constraint it solves.",
+   "limits": "Real cases exist (very large engineering orgs, extreme scaling differences between components) that justify big changes like microservices.",
+   "staff_eng": "When leadership asks why the team isn't faster, show the measured bottleneck (e.g. review latency or deploy queue) instead of a generic tech-debt slide.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review",
+    "exec-update"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01096",
+    "P12989"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01096"
+   ]
+  },
+  {
+   "tid": "D4-01-023",
+   "title": "Frame a refusal as your policy or prior commitment",
+   "claim": "Decline by pointing to a standing habit ('I typically don't') or a commitment you have already made, rather than judging the request or citing stress.",
+   "mechanism": "Policy language makes the refusal feel like how you operate, so the asker doesn't feel singled out and nobody loses face. People rarely argue with a promise you made to yourself, whereas stated stress invites them to 'help' ease it. Naming what you already said yes to keeps the no positive.",
+   "how": "Use 'I prefer not to' or 'I typically don't' for routine asks. For weightier ones, name the priority or commitment you've made that this would displace.",
+   "limits": null,
+   "staff_eng": "Decline extra review or meeting requests with 'I've committed my mornings to the migration this quarter' rather than 'I'm too busy'.",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06280",
+    "P06786",
+    "P07269",
+    "P07327",
+    "P10016"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07269",
+    "P10016"
+   ]
+  },
+  {
+   "tid": "D4-01-024",
+   "title": "Pair every no with what would work",
+   "claim": "Along with refusing, offer options or state exactly what would make you say yes, and treat negotiating scope as part of leading.",
+   "mechanism": "A flat no sounds like resistance and gets you labelled not a team player; options hold the same boundary but read as leadership. Stating your requirements turns a refusal into clear expectations. Saying yes to everything dilutes impact and makes you look busy rather than strategic.",
+   "how": "When declining, add 'what I could do is A or B' or 'I'd be in if X'. Where someone crossed a line, name the specific behaviour.",
+   "limits": null,
+   "staff_eng": "Instead of rejecting a request to join an initiative, say 'I can review the design but not own delivery' or 'I can take it if Y is deprioritised'.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "scope-negotiation",
+    "pushback-from-senior"
+   ],
+   "domain": "D4",
+   "members": [
+    "P10921",
+    "P10950",
+    "P13098",
+    "P12882"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13098",
+    "P12882"
+   ]
+  },
+  {
+   "tid": "D4-01-025",
+   "title": "Ask 'How am I supposed to do that?'",
+   "claim": "When asked to accept something unworkable, summarise the situation and calmly ask how you are supposed to do it, instead of saying no.",
+   "mechanism": "The question makes the other side look at your constraints and invites them to solve your problem, often with a better offer, while framing it as a shared problem rather than an accusation.",
+   "how": "Restate the request and constraint, then ask deferentially, as a genuine request for help.",
+   "limits": "If it sounds accusatory or threatening, they hear the implication instead of the problem.",
+   "staff_eng": "When asked to ship a feature by Friday with half the team on incident duty, ask 'how would you like me to do that given X?' and let the requester propose trade-offs.",
+   "terms": [
+    "calibrated question",
+    "forced empathy"
+   ],
+   "situations": [
+    "saying-no",
+    "deadline-pressure",
+    "pushback-from-senior"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02555",
+    "P02547"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02547"
+   ]
+  },
+  {
+   "tid": "D4-01-026",
+   "title": "When blamed, ask for their solution",
+   "claim": "When leadership says you or your group are the problem, or announces something that contradicts past messaging, ask clarifying questions and ask for their concrete solution.",
+   "mechanism": "Blame with no plan attached falls apart once someone asks for the plan; questions are harder to dismiss than objections and move the burden back to the person making the claim.",
+   "how": "Ask calmly what specifically should change and what they propose. Point out the contradiction through questions rather than statements.",
+   "limits": "Leaders may switch to broader accusations or label you as refusing accountability and shut down questions.",
+   "staff_eng": "When an exec blames 'platform' for slow delivery in a review, ask which change they'd like to see first; it turns a vague charge into a concrete discussion.",
+   "terms": [],
+   "situations": [
+    "being-blamed",
+    "pushback-from-senior"
+   ],
+   "domain": "D3",
+   "members": [
+    "P05403",
+    "P05555"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05403"
+   ]
+  },
+  {
+   "tid": "D4-01-027",
+   "title": "'No' starts the negotiation; use soft no's",
+   "claim": "Treat a 'no' as the start of negotiating, and when an offer falls short use soft refusals like 'I'm not sold' rather than counteroffers.",
+   "mechanism": "A no is usually a temporary choice to stay protected, not a final decision. Soft refusals don't wound pride, and they sound enough like counterbids that the other side keeps improving its own offer; 'not convinced' signals the boundary may move if terms improve.",
+   "how": "When you hear no, explore what it protects. When an offer is weak, say 'that doesn't check all my boxes' and wait, repeating softly rather than naming a counter number.",
+   "limits": "If the counterpart has other options, the worst case is they walk away.",
+   "staff_eng": "When a manager's first answer to a level or comp ask is no, ask what would need to be true; when their counter is light, say 'I'm not there yet' and let them improve it.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "saying-no"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02505",
+    "P02569",
+    "P10919",
+    "P10948"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02505",
+    "P10919"
+   ]
+  },
+  {
+   "tid": "D4-01-028",
+   "title": "State your price once and don't justify it",
+   "claim": "Name a price grounded in your own view of value, don't defend or discount it under pressure, and be willing to let the deal go.",
+   "mechanism": "Justifying invites haggling over each reason; calm firmness backed by a real alternative signals the price is real. Someone who passed cheaper options already shows they value your quality. A buyer's budget limit isn't evidence your price is wrong. If they pay a premium because you're the best, accepting a discount undercuts their reason to deal. A credible, unwavering number forces counterparts to decide whether they want the deal and can bring them up.",
+   "how": "State the number once. If they push, separate 'too expensive for me' from 'overpriced', repeat calmly, and accept that not everything is for everyone. Hold even when the first counter comes close.",
+   "limits": "Only works with real alternatives or demand; without them it can cost the deal. There may be no takers for a long time. Refusing out of irritation loses a buyer who still wanted to buy.",
+   "staff_eng": "When stating your comp expectation or the cost of a project, give the number with its basis once rather than piling on justifications that invite line-by-line haggling.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "scope-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05397",
+    "P05466",
+    "P05484",
+    "P05550",
+    "P05595",
+    "P05603",
+    "P05604",
+    "P01691",
+    "P01578"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": "P02029 and P02588 recommend trading concessions in steps rather than holding a single firm number.",
+   "quote_ids": [
+    "P05595",
+    "P01691"
+   ]
+  },
+  {
+   "tid": "D4-01-029",
+   "title": "Trade on differences",
+   "claim": "Expand the deal beyond the number by trading terms that are cheap for one side and valuable to the other.",
+   "mechanism": "Sides value things differently, forecast differently and tolerate risk differently, so an item can be worth more to one than it costs the other. Haggling over numbers alone hardens positions around pride and fairness; non-monetary items make offers feel reasonable.",
+   "how": "List what you could give that costs you little, and ask what matters to them beyond money (timing, scope, title, flexibility). Build packages from those.",
+   "limits": null,
+   "staff_eng": "If the comp band is capped, trade for scope, title timing, remote days or a promo review date; in team deals, trade API stability for their prioritising your ask.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01422",
+    "P02538"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01422"
+   ]
+  },
+  {
+   "tid": "D4-01-030",
+   "title": "Don't give a paid skill away as a favour",
+   "claim": "If the company already pays outsiders for a skill you have, ask for pay, a separate arrangement or an opt-out instead of providing it as a 'favour'.",
+   "mechanism": "Calling a skill a favour gets it for free, but paying a vendor for the same work shows it has market value. Giving it away trains people to expect it free and hides its cost; it's a pay cut presented as team spirit.",
+   "how": "Point to what the company pays externally for the capability and ask how it will be compensated or whether it can be taken off the table.",
+   "limits": "Raising it can cost you an offer or goodwill.",
+   "staff_eng": "If you're regularly doing security review or vendor-level consulting outside your role, make it visible as scope in your leveling case rather than an invisible favour.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05347",
+    "P05374",
+    "P05431",
+    "P05569",
+    "P05618"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05618"
+   ]
+  },
+  {
+   "tid": "D4-01-031",
+   "title": "Put a price on giving something up",
+   "claim": "When an employer asks you to give up something of value for their preference, name the price at which you'd do it rather than simply complying or refusing.",
+   "mechanism": "A 'preference' costs the asker nothing; attaching its real cost turns it into a business decision they must own, reveals how much they value it, and usually ends unreasonable asks without a flat refusal.",
+   "how": "Say what you'd lose and ask them to cover it: 'I can do that if the company covers X'.",
+   "limits": null,
+   "staff_eng": "If asked to drop an open-source role or carry extra after-hours availability, state what it would take to make that worthwhile.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager",
+    "saying-no"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05360",
+    "P05384",
+    "P05442",
+    "P05452",
+    "P05527",
+    "P05575"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05384"
+   ]
+  },
+  {
+   "tid": "D4-01-032",
+   "title": "Extra effort only for a mutual trade",
+   "claim": "Agree to extra hours or favours only when there's a real benefit to you too, and withdraw the yes if that benefit is removed.",
+   "mechanism": "Extra effort costs you real things; if one-sided, you're absorbing the company's staffing problem for free. A yes given for a specific trade isn't a blanket yes, and naming the trade makes the asker either pay or own the gap.",
+   "how": "Say what you'd accept in exchange. If the compensation disappears or is on their terms only, take back your yes calmly.",
+   "limits": null,
+   "staff_eng": "If you agreed to cover an extra on-call rotation in exchange for comp time and the comp time evaporates, withdraw from the rotation.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05348",
+    "P05365",
+    "P05451",
+    "P05524",
+    "P05574",
+    "P05630"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 6
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05365",
+    "P05630"
+   ]
+  },
+  {
+   "tid": "D4-01-033",
+   "title": "Before taking on extra work, ask what gives",
+   "claim": "Before accepting extra duties, say plainly that it adds to your load, work out its true time cost, and ask which of your goals will be cut or how it will be paid for.",
+   "mechanism": "Managers often treat added work as free; if you say yes without naming the cost it becomes your new normal with no credit. Commitments hide prep, follow-ups, fragmented time and later ramp-ups, so boundaries and exit criteria stop small things becoming permanent burdens.",
+   "how": "Estimate the real time profile. Ask 'which of my current goals should move?' Set an end date or exit criteria for temporary involvement.",
+   "limits": "Sarcasm or theatrics make you look combative.",
+   "staff_eng": "When asked to mentor three new hires or join a working group, agree an end date and which roadmap item slips.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "1on1-manager",
+    "saying-no"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05391",
+    "P05522",
+    "P05582",
+    "P03999"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05582",
+    "P03999"
+   ]
+  },
+  {
+   "tid": "D4-01-034",
+   "title": "Don't let discretionary effort become free baseline",
+   "claim": "Make continued extra help conditional on recognition, and don't make indispensable help so automatic that it is taken for granted.",
+   "mechanism": "Unrecognised extra work becomes expected; making it conditional reminds management it's a favour to reciprocate. People value what is scarce and only notice a function's value once it disappears.",
+   "how": "Ask for something concrete in return for ongoing extra effort. Give support in measured amounts rather than instantly.",
+   "limits": "Hard ultimatums can cost you, and policy may not allow the recognition you ask for.",
+   "staff_eng": "If you're the default firefighter for another team's system, ask for an ownership change or credit in your review before continuing.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05470",
+    "P05478",
+    "P05546",
+    "P00104",
+    "P00126"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05478"
+   ]
+  },
+  {
+   "tid": "D4-01-035",
+   "title": "Make requesters choose the trade-off",
+   "claim": "When a new request arrives, agree it matters and then jointly look at what would have to stop or which of two things should come first.",
+   "mechanism": "A yes/no on a single request is adversarial; a choice between options is easier. Making the trade-off explicit lets people discover themselves that they don't want their request at the cost of current priorities.",
+   "how": "Keep a backlog full of context and ask 'which of these should we do next?' rather than 'is this worth doing?'.",
+   "limits": null,
+   "staff_eng": "When a team asks you to take on their problem, put it next to your current commitments and let them pick, rather than refusing outright.",
+   "terms": [],
+   "situations": [
+    "scope-negotiation",
+    "saying-no",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P01158",
+    "P03815"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03815"
+   ]
+  },
+  {
+   "tid": "D4-01-036",
+   "title": "When dates slip, negotiate scope, not effort",
+   "claim": "When a deadline compresses, put the levers (scope, people, date) on the table and make the decision-maker choose which risk or cut to accept, rather than promising to push harder.",
+   "mechanism": "Each time you agree to push harder you teach people your capacity includes overtime. A date with no trade gets absorbed by the team through skipped tests and weak rollbacks. With a hard date and no time for new people to ramp, cutting scope is the only real lever. A fake yes makes people comfortable now and puts the failure on you later.",
+   "how": "Say upfront which levers you'll pull and how far. Challenge the must-have list, trim product features not only technical quality, and give options rather than ultimatums.",
+   "limits": "A manager who won't budge on any lever makes this impossible. Someone senior must be willing to take the fall for cuts.",
+   "staff_eng": "When an exec asks for an earlier launch, reply with 'we can hit it by dropping X or accepting risk Y; which do you prefer?'.",
+   "terms": [
+    "iron triangle"
+   ],
+   "situations": [
+    "deadline-pressure",
+    "scope-negotiation",
+    "exec-update"
+   ],
+   "domain": "D4",
+   "members": [
+    "P13099",
+    "P13071",
+    "P02333",
+    "P02384",
+    "P04583",
+    "P05024",
+    "P05253",
+    "P12937"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13099",
+    "P13071"
+   ]
+  },
+  {
+   "tid": "D4-01-037",
+   "title": "Ask when they need you",
+   "claim": "Make your request at the moment the other side needs your cooperation, focus on the party that needs what you have, and point to the flexibility you gave them.",
+   "mechanism": "A cold demand can simply be refused; leverage is highest when your action is on their critical path. Need creates urgency, while want is easily dropped. Pointing to your own past effort makes the request feel fair: you made time when they needed you, so they should make time now.",
+   "how": "Hold your ask until they come needing something, then make your need the condition, phrased as a 'how' question. Refuse to sign off on something that leaves out what you are owed.",
+   "limits": "You may be called difficult; accept that label for the moment.",
+   "staff_eng": "Raise the headcount or ownership issue when the director needs you to lead the urgent migration, tying it to the extra load you have already carried.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02557",
+    "P05510",
+    "P01558",
+    "P05424",
+    "P05578",
+    "P05613"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 4
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05510",
+    "P01558"
+   ]
+  },
+  {
+   "tid": "D4-01-038",
+   "title": "Ask for a raise with a case your manager can carry",
+   "claim": "Ask for the compensation you're worth, framed with reasons and as a shared problem, giving your manager a ready-made case and time to work it.",
+   "mechanism": "Most people never ask, and most who ask get something. A bare 'I want more money' reads as more cost for the same work; your manager usually can't approve alone, so market data and your value let them take it upstream. Demanding an answer in one meeting makes them see you as a flight risk to replace. Separating money from the relationship stops a pay request reading as a personal judgement.",
+   "how": "Ask permission to discuss compensation separately and say you don't want it to harm the relationship. Bring market data and impact, explain why it matters to you personally, and spread it over a few weeks with a stated deadline.",
+   "limits": "Confrontational framings ('Why won't you?') are terrible; coming in too strong leaves the manager with work they can't control. Use a personal reason only if true. Open-ended with no deadline also fails.",
+   "staff_eng": "Bring your manager a one-page case (leveling evidence, market data, scope) they can forward to their director and calibration, then follow up on an agreed date.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager",
+    "promo-case"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05120",
+    "P05113",
+    "P05314",
+    "P05315",
+    "P06399",
+    "P07474",
+    "P07475",
+    "P03717"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06399",
+    "P05315"
+   ]
+  },
+  {
+   "tid": "D4-01-039",
+   "title": "Ask lightly: 'What's the chance...?'",
+   "claim": "Make routine asks in a playful, low-pressure form like 'What's the chance you could...?' that invites the other person to be the hero, and treat it as a real question they can refuse.",
+   "mechanism": "Indirect, non-demanding phrasing is easy to say and hear; people like giving more than expected when cast as helper, and even a no leaves warmth. An order ('I'll need you to') removes choice and turns a fair boundary into a power struggle. If you don't ask, you don't get.",
+   "how": "Ask often, lightly. Use it to get past stalemates. If refused, respect a reasonable boundary.",
+   "limits": "The follow-up 'So you're telling me you're powerless?' adds pressure and can feel manipulative or aggressive; use it only lightly, if at all.",
+   "staff_eng": "Ask another team's lead 'what's the chance you could look at our PR this week?' rather than escalating or demanding.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P06469",
+    "P06610",
+    "P06769",
+    "P06917",
+    "P07047",
+    "P07600",
+    "P07734",
+    "P08250",
+    "P07601"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 6
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06610",
+    "P08250"
+   ]
+  },
+  {
+   "tid": "D4-01-040",
+   "title": "See the person, not the side",
+   "claim": "Before asking a counterpart for something, acknowledge their workload as an individual, separate from the institution they represent.",
+   "mechanism": "Recognising their struggle creates a one-to-one connection, so they help you find a way rather than defending their side's position.",
+   "how": "Name their load ('I know you're swamped with the release') before asking person-to-person.",
+   "limits": null,
+   "staff_eng": "With a partner team's on-call engineer during an incident, acknowledge their pressure before asking for their help.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "incident-postmortem"
+   ],
+   "domain": "D4",
+   "members": [
+    "P06918",
+    "P07048",
+    "P07735"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07048"
+   ]
+  },
+  {
+   "tid": "D4-01-041",
+   "title": "Ask boldly and ask for more",
+   "claim": "Treat everyday asks as negotiations and ask clearly and ambitiously; when an offer matches your ask or the other side wavers, consider asking for more.",
+   "mechanism": "Not asking guarantees not getting; a no usually leaves you where you started, and fears of reputational damage from bold asks are overblown. Bold asks are often granted and the price you set shapes how you're treated. Opening with the bigger ask means a win either way.",
+   "how": "Ask for more than you planned rather than starting with piecemeal concessions; make bold requests like regular access to senior leaders.",
+   "limits": "An absurd, unlimited demand backfires. The emotional cost of asking is a personal calculus.",
+   "staff_eng": "Ask for the skip-level 1:1 cadence, the bigger scope or the higher level outright rather than hoping it is offered.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "skip-level",
+    "promo-case"
+   ],
+   "domain": "D4",
+   "members": [
+    "P00206",
+    "P00264",
+    "P02748",
+    "P02469",
+    "P00211",
+    "P02039",
+    "P04548"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 3
+    },
+    {
+     "source": "Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Influence",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P02037 warns that an opening so high it looks unreasonable discredits every later move.",
+   "quote_ids": [
+    "P02748",
+    "P04548"
+   ]
+  },
+  {
+   "tid": "D4-01-042",
+   "title": "Always negotiate a job offer",
+   "claim": "Negotiate every offer, even with no competing offer, because the employer has already invested heavily in choosing you and the gap compounds over a career.",
+   "mechanism": "By the offer stage the employer has sunk time into selection, so restarting is costly. Raises and future offers are anchored to current pay, so a small early gap grows into a large lifetime difference, yet about half of candidates never negotiate. A reasonable, well-argued ask signals competence; when the other side holds most cards, your skill matters most.",
+   "how": "Make a polite, justified ask on every offer.",
+   "limits": "An arrogant or unjustified ask harms the impression. No skill helps if you can't beat their alternative; then improve your alternative.",
+   "staff_eng": "For a Staff offer, negotiate level and base, not just sign-on; the base anchors every future refresh.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "interview"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05677",
+    "P05678",
+    "P06079",
+    "P06190",
+    "P05680",
+    "P01529"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06079",
+    "P05677"
+   ]
+  },
+  {
+   "tid": "D4-01-043",
+   "title": "Prepare, rehearse, then adapt",
+   "claim": "Invest in preparation (interests, benchmarks, your alternative, likely responses) and rehearse by role-play, but adapt live rather than following a fixed sequence of moves.",
+   "mechanism": "Under pressure you fall to your level of preparation. Negotiation power comes from work done in advance, including benchmarks the counterpart can use to justify the deal to their people. Playing the other side exposes weak arguments. Real negotiations are emotional and unpredictable, so a predetermined script breaks when they take a different path.",
+   "how": "List both sides' interests, invent options, gather benchmarks, and script key phrases. Role-play with someone delivering your arguments while you play the counterpart. In the room, adapt the order of moves.",
+   "limits": null,
+   "staff_eng": "Before a comp talk or a high-stakes design review with a skeptical director, rehearse with a peer playing them.",
+   "terms": [
+    "role-play"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "design-review",
+    "presenting"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01516",
+    "P02590",
+    "P01527",
+    "P01528",
+    "P05998",
+    "P02467"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P02590 advises scripting your labels and responses; P02467 and P01516 warn against a fixed script and favour adapting.",
+   "quote_ids": [
+    "P02590",
+    "P01516"
+   ]
+  },
+  {
+   "tid": "D4-01-044",
+   "title": "Use deadlines to force decisions",
+   "claim": "Counter stalling by creating real deadlines, review points and offers that fade with time.",
+   "mechanism": "Open-ended timelines let indecision drag on; when many must act, one delay excuses all. A credible alternative and real dates make waiting costly for them too. A clear, concrete offer simplifies their choice to yes.",
+   "how": "Name the stalling explicitly, tie the offer to objective dates, make options worse the longer they wait, and spell out what you'll do if they say yes.",
+   "limits": "Deadlines may need extending; the source holds that slipping one is still better than having none.",
+   "staff_eng": "When an architecture decision has been stuck for weeks, set a decision meeting with a date after which you proceed with the default.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "cross-team-alignment",
+    "meeting-facilitation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P00279",
+    "P01331",
+    "P01487",
+    "P01560",
+    "P00239",
+    "P01542"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": "P02115 and P02521 caution that deadlines are often pressure tactics to stop deliberation.",
+   "quote_ids": [
+    "P01331",
+    "P01487"
+   ]
+  },
+  {
+   "tid": "D4-01-045",
+   "title": "Don't let deadlines rush you",
+   "claim": "Treat 'decide now' deadlines with suspicion and as mostly flexible; ask for more time and go to the real decision-maker if refused.",
+   "mechanism": "Dwindling time makes opportunities feel more valuable and crowds out thinking. Deadline anxiety comes from imagined losses and makes you concede impulsively while the other side waits. Exploding offer deadlines are often pressure tactics or a minor preference; the hiring manager often says 'take your time'.",
+   "how": "Ask for a few more days with empathy. If the recruiter refuses, contact the hiring manager directly.",
+   "limits": "Some deadlines are real (another candidate about to sign).",
+   "staff_eng": "Faced with a 48-hour exploding offer, ask the hiring manager directly for a week; their answer tells you about the culture.",
+   "terms": [
+    "exploding offer"
+   ],
+   "situations": [
+    "deadline-pressure",
+    "comp-negotiation",
+    "interview"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02115",
+    "P02521",
+    "P05131"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02521",
+    "P05131"
+   ]
+  },
+  {
+   "tid": "D4-01-046",
+   "title": "Learn their deadline; share yours",
+   "claim": "Find out your counterpart's real deadline and let pressure build toward it, and tell them yours rather than hiding it.",
+   "mechanism": "People rush and concede as their own deadline nears. A hidden deadline makes you concede faster while they, thinking they have time, hold out.",
+   "how": "Ask about their timing. State your own deadline openly.",
+   "limits": null,
+   "staff_eng": "When negotiating support from another team, learn their planning deadline and tell them yours so neither side negotiates against itself.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02522",
+    "P02524"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02524"
+   ]
+  },
+  {
+   "tid": "D4-01-047",
+   "title": "Recognise competition and scarcity fever",
+   "claim": "When competing with rivals for something scarce, set your limit beforehand and be most wary as the competition heats up.",
+   "mechanism": "Newly scarce or contested things feel like losses and get valued far above their worth; a competing bidder turns a hesitant decision-maker into an eager one.",
+   "how": "Decide your maximum before bidding. When you feel urgency rising because of rivals, pause and check against your limit. Be alert to invented rivals.",
+   "limits": "Fabricated rivals are a manipulative sales tactic; this entry is for defence.",
+   "staff_eng": "When a recruiter says other candidates are close to signing, check whether that urgency is changing what you'd accept.",
+   "terms": [
+    "scarcity"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "interview"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02121",
+    "P02122",
+    "P02126"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Influence",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02121"
+   ]
+  },
+  {
+   "tid": "D4-01-048",
+   "title": "Recognise the low-ball",
+   "claim": "Watch for an attractive offer that gets your agreement and then has its sweetener removed or a cost added before the deal is sealed.",
+   "mechanism": "Once committed and having built new reasons for the choice, people rarely back out even when the deal has turned bad.",
+   "how": "When terms change after you agreed, re-evaluate as if the new deal were the first offer.",
+   "limits": null,
+   "staff_eng": "If the role's promised scope or level shrinks after verbal acceptance, re-decide from scratch.",
+   "terms": [
+    "low-ball"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "new-role"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02151"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02151"
+   ]
+  },
+  {
+   "tid": "D4-01-049",
+   "title": "Soft conceding loses to hard bargaining",
+   "claim": "Don't concede to keep the peace against a hard bargainer, and avoid extreme openings with tiny concessions that stall talks.",
+   "mechanism": "In positional bargaining a hard game dominates a soft one; the side that holds out collects the soft side's concessions. Extreme openings and tiny concessions make each move a hard decision, so both sides stall and threaten to walk.",
+   "how": "Move off positions onto interests and standards instead of choosing between soft and hard.",
+   "limits": "Soft bargaining can be fine among friends where speed matters more than precision.",
+   "staff_eng": "If you keep giving ground to a peer who never does in design debates, stop trading positions and move to agreed criteria.",
+   "terms": [
+    "positional bargaining"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "scope-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01360",
+    "P01361"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01361"
+   ]
+  },
+  {
+   "tid": "D4-01-050",
+   "title": "Don't split the difference; stay sharp to the end",
+   "claim": "Don't settle for a halfway compromise or jump at a surprisingly good counter; stay disciplined through the final moves.",
+   "mechanism": "People compromise to feel safe, not because the midpoint is right; a bad deal is worse than no deal. Surprise and fatigue push people to accept too early or slip into haggling, leaving value on the table. A sudden, frustrated escalation near resolution hands back control.",
+   "how": "When a counter beats expectations, keep asking questions. Near the end, don't make startling unilateral moves out of frustration.",
+   "limits": "Dropping cooperation along with the compromise reflex means deals don't get made.",
+   "staff_eng": "When an offer improves sharply, pause instead of accepting on the call; when a cross-team agreement is almost done, resist a frustrated escalation to leadership.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02520",
+    "P02571",
+    "P02614",
+    "P02489"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": "P10642 and P11322 endorse compromise by trading issues over time.",
+   "quote_ids": [
+    "P02520",
+    "P02571"
+   ]
+  },
+  {
+   "tid": "D4-01-051",
+   "title": "Compromise by trading priorities over time",
+   "claim": "Across a series of decisions, concede where you care less and hold where you care most, taking turns rather than splitting each issue.",
+   "mechanism": "People rarely care equally about every issue; trading wins over time feels fair and is nearly as satisfying as collaborating.",
+   "how": "Rank issues by how much each side cares and trade accordingly.",
+   "limits": "Works only some of the time; nobody gets exactly what they want.",
+   "staff_eng": "With a peer TL, let them win the naming and tooling choices and hold firm on the data model you care about.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P10642",
+    "P11322"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10642"
+   ]
+  },
+  {
+   "tid": "D4-01-052",
+   "title": "Break deadlock by trading concessions",
+   "claim": "In a standoff, trade concessions rather than refusing to move, and be willing to go first.",
+   "mechanism": "Reciprocal exchange lets both sides give something and save face; because the recipient feels obliged to return a concession, going first is relatively safe.",
+   "how": "Offer a modest concession and signal you expect one back.",
+   "limits": "A 'fair offer and never deviate' style may be principled but tends to fail at the table.",
+   "staff_eng": "When two teams are stuck on an interface contract, offer to take one migration step yourselves to unlock theirs.",
+   "terms": [
+    "reciprocity"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02029",
+    "P02031"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Influence",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P05595 and P01578 advise holding a single number firmly instead.",
+   "quote_ids": [
+    "P02031"
+   ]
+  },
+  {
+   "tid": "D4-01-053",
+   "title": "Check authority; reach the absent decider",
+   "claim": "Early on, find out how much authority your counterpart has; if they say 'my boss won't agree', get their endorsement of the principle and go to the decision-maker directly.",
+   "mechanism": "If only you can concede, only you will; a counterpart without authority treats your agreement as a floor and reopens it. The 'hardhearted partner' lets the person in the room stay agreeable while refusing.",
+   "how": "Ask who signs off. Insist on reciprocity if they reopen a 'final' deal. Secure their agreement on the principle, then meet the absent decider with them as an ally.",
+   "limits": null,
+   "staff_eng": "When a partner team lead says their director won't approve, ask them to back the principle and join you in the director meeting.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01475",
+    "P01486"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01486"
+   ]
+  },
+  {
+   "tid": "D4-01-054",
+   "title": "Avoid ultimatums; announce your own action",
+   "claim": "Don't settle issues in important relationships with 'do it or else'; state your needs firmly but softly, and if needed state what you will do rather than threatening them.",
+   "mechanism": "Coercion feels illegitimate, escalates conflict and leaves deeper concerns unexplored. An ultimatum puts you outside the team: they refuse because of how you asked, or agree and resent it. A healthy boundary just announces your own action.",
+   "how": "Replace 'raise or I'm gone' with your needs and the reasons. If you must, say 'if X continues, I will do Y'.",
+   "limits": "Exceptions exist, but ultimatums typically fail.",
+   "staff_eng": "Say 'I want to grow here and need a path to Principal within a year' rather than 'promote me or I leave'.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "1on1-manager",
+    "conflict-with-peer"
+   ],
+   "domain": "D4",
+   "members": [
+    "P00993",
+    "P06401",
+    "P09390"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06401"
+   ]
+  },
+  {
+   "tid": "D4-01-055",
+   "title": "Call a bluffing ultimatum",
+   "claim": "When someone gives you an ultimatum after you've answered, calmly take them at their word and start on the stated alternative.",
+   "mechanism": "Ultimatums usually rely on you not wanting the alternative; accepting it calmly shows the threat has no force, and the person often backs down.",
+   "how": "Acknowledge the choice they stated and proceed with it without drama.",
+   "limits": "Only safe when the action can be undone or you truly accept the outcome.",
+   "staff_eng": "If a peer says 'approve my design or we'll build our own', and that is acceptable, say 'OK, let's document the split' and see if they mean it.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05412",
+    "P05507"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": "P00993 warns that ultimatum dynamics escalate conflict in important relationships.",
+   "quote_ids": [
+    "P05507"
+   ]
+  },
+  {
+   "tid": "D4-01-056",
+   "title": "Handle take-it-or-leave-it and lock-ins",
+   "claim": "Respond to a 'final offer' or public commitment by ignoring it or giving a face-saving reason to move, and make your own final commitments only late and with reasons.",
+   "mechanism": "A final offer is a commitment they can't retreat from without losing face; continuing as if unheard or citing changed circumstances lets them reopen. Treating a public lock-in as an aspiration weakens it. Locking in early limits communication and makes the other side feel coerced.",
+   "how": "Keep discussing interests after a 'take it or leave it'. Downplay their public lines. Save your own final offer for the end, backed by reasons independent of your will.",
+   "limits": "A firm, politely phrased final choice at the genuine end of talks is legitimate.",
+   "staff_eng": "When a director declares 'we will never support that API', treat it as a starting position and offer a new fact that lets them change course.",
+   "terms": [
+    "face-saving"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "cross-team-alignment"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01488",
+    "P01485",
+    "P01543"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01488"
+   ]
+  },
+  {
+   "tid": "D4-01-057",
+   "title": "Refuse unethical asks flatly",
+   "claim": "For requests no reasonable person should make, like lying or acting unethically, say an unsoftened 'Absolutely not'.",
+   "mechanism": "People who push boundaries keep trying until fully shut down; the discomfort of a hard refusal ends it.",
+   "how": "Don't explain or soften; refuse once, clearly.",
+   "limits": "Reserve it for serious lines; it is rarely needed.",
+   "staff_eng": "If asked to misstate incident impact in a postmortem or hide a security issue from leadership, refuse plainly.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "incident-postmortem",
+    "toxic-boss"
+   ],
+   "domain": "D12",
+   "members": [
+    "P10923"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10923"
+   ]
+  },
+  {
+   "tid": "D4-01-058",
+   "title": "Sometimes they want permission to give up",
+   "claim": "When someone rejects every suggestion about a person they find impossible, recognise they may want empathy and permission to stop, not advice.",
+   "mechanism": "Repeated 'tried that, won't work' signals exhaustion, not a need for tactics; acknowledging their effort meets the real need.",
+   "how": "Stop offering ideas; acknowledge what they've tried and how hard it's been.",
+   "limits": null,
+   "staff_eng": "When a mentee keeps shooting down ways to handle a difficult manager, acknowledge their effort before anything else.",
+   "terms": [],
+   "situations": [
+    "giving-feedback",
+    "1on1-manager"
+   ],
+   "domain": "D10",
+   "members": [
+    "P01026"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01026"
+   ]
+  },
+  {
+   "tid": "D4-01-059",
+   "title": "Build the hiring manager relationship",
+   "claim": "During an interview process open a side channel with the hiring manager, and after an offer ask for time and conversations with them and the skip manager rather than negotiating only with the recruiter.",
+   "mechanism": "An ongoing relationship makes the manager feel they already work with you; through loss aversion, losing a teammate motivates them more than gaining a candidate. The recruiter can only move within limits, while an invested manager can push.",
+   "how": "Send short follow-ups via LinkedIn, email or text after each step. After the offer, request due-diligence calls with the hiring manager and skip.",
+   "limits": "Some managers push back on side channels for big roles with many candidates.",
+   "staff_eng": "For a Staff role, a post-offer conversation with the future director is both due diligence and the best lever for level and comp.",
+   "terms": [],
+   "situations": [
+    "interview",
+    "comp-negotiation",
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P05121",
+    "P05133",
+    "P05316"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05121",
+    "P05133"
+   ]
+  },
+  {
+   "tid": "D4-01-060",
+   "title": "Hire only on a strong yes, then close personally",
+   "claim": "Make an offer only if you're eager to hire the person and let strong objections overrule you; once you do, close them yourself by selling the role and saying plainly you need them.",
+   "mechanism": "A bias toward no guards against the high cost of a bad hire. Candidates decide on the role and on feeling wanted, and the future manager's own time signals both better than a recruiter.",
+   "how": "Treat lukewarm consensus as a no. For candidates you want, spend personal time with them and tell them directly.",
+   "limits": null,
+   "staff_eng": "As a Staff interviewer, hold the line on a weak signal; for a candidate you want, offer a call to explain the technical problems they'd own.",
+   "terms": [],
+   "situations": [
+    "hiring"
+   ],
+   "domain": "D10",
+   "members": [
+    "P03195",
+    "P04385"
+   ],
+   "sources": [
+    {
+     "source": "Radical Candor",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04385"
+   ]
+  },
+  {
+   "tid": "D4-01-061",
+   "title": "Tie your price to the scope they want",
+   "claim": "When an employer wants all your qualifications but not your number, ask which parts of your value they'd like removed for the lower price, and set a deadline.",
+   "mechanism": "Employers praise the whole package and then price below it; asking which skills to drop exposes that the price follows from the value and moves the debate from your ask to their want. A deadline and alternatives show you're not bluffing.",
+   "how": "Restate what they said they need, link it to your number, offer a reduced scope at a lower price, and give a decision date.",
+   "limits": "Only works with real alternatives; the employer may stall or walk.",
+   "staff_eng": "If a company wants Staff scope at Senior pay, ask which Staff responsibilities they'd drop to fit the Senior band.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "interview"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05373",
+    "P05430",
+    "P05499",
+    "P05568",
+    "P05614"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 5
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05430"
+   ]
+  },
+  {
+   "tid": "D4-01-062",
+   "title": "Do the arithmetic on any comp change",
+   "claim": "Before reacting to a raise, promotion or benefit announcement, compute the effective hourly rate, guaranteed pay and net effect after new costs and timing.",
+   "mechanism": "Headline numbers and 'prestige' can hide a pay cut once extra expected hours, variable pay or offsetting cost increases are counted; the offer-maker counts on you reacting to the headline.",
+   "how": "Normalise per hour with the new expected hours, separate guaranteed from expected pay, ask when it takes effect, and subtract offsetting cuts before you thank anyone.",
+   "limits": "Management may call the question ungrateful.",
+   "staff_eng": "A promotion to Staff that adds a pager rotation and doubles meetings deserves the same arithmetic as any offer.",
+   "terms": [
+    "effective hourly rate"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "promo-case",
+    "new-role"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05376",
+    "P05383",
+    "P05432",
+    "P05518",
+    "P05572",
+    "P05624",
+    "P05628",
+    "P05351",
+    "P05455",
+    "P05638"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 9
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05628",
+    "P05351"
+   ]
+  },
+  {
+   "tid": "D4-01-063",
+   "title": "Remind your manager of what they owe you",
+   "claim": "If your manager forgets an action item for you, remind them gently a few days before the next 1:1, tied to a deadline.",
+   "mechanism": "A polite nudge with a reason gets you the help and shows you're on top of your work, without blaming them.",
+   "how": "Send a short note referencing the item and why the timing matters.",
+   "limits": null,
+   "staff_eng": "Nudge your manager about the promo-packet review or intro they promised before your next 1:1.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05799"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05799"
+   ]
+  },
+  {
+   "tid": "D4-01-064",
+   "title": "Burnout is a structural problem",
+   "claim": "Don't absorb scope or deadline changes with sustained overtime; treat exhaustion as a flaw in how the role is designed, and sometimes leave a culture of relentless overwork.",
+   "mechanism": "Tired people ship more bugs, so an exhausted engineer can be net negative. Exhaustion comes from friction, firefighting, interruption and unclear ownership; crunch, not speed, burns people out, and rest doesn't change the structure. A culture that treats any pause as a sin keeps producing impossible deadlines.",
+   "how": "Count overtime as added labour and watch for burnout. Remove friction and front-load work. Diagnose and refactor the job rather than grinding or just taking a break.",
+   "limits": "If the system is designed to fail, no personal effort will save it.",
+   "staff_eng": "If you're constantly pulled into incidents for systems you don't own, fix ownership and on-call design instead of working nights.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "team-crisis"
+   ],
+   "domain": "D12",
+   "members": [
+    "P03442",
+    "P04857",
+    "P12849",
+    "P12806"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12849"
+   ]
+  },
+  {
+   "tid": "D4-01-065",
+   "title": "Unblock a dependency by offering to do the work",
+   "claim": "When you depend on another team that won't prioritise your work, state what you need, why and the impact, and offer to take on the work yourselves rather than escalating.",
+   "mechanism": "Teams prioritise requests whose stakes they understand. The other team has already committed to its stakeholders and often over-estimates your request; offering your own engineers and minimising their effort removes the blocker, and empathy for their constraints avoids defensiveness.",
+   "how": "Explain need, reason and consequence. Offer to do the work with their review. Escalate only with context and acknowledgment of their constraints.",
+   "limits": null,
+   "staff_eng": "When the auth team can't fit your change, offer to write it with their review instead of escalating to both directors.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03451",
+    "P05051"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05051"
+   ]
+  },
+  {
+   "tid": "D4-01-066",
+   "title": "Win so they keep playing",
+   "claim": "In relationships you'll deal with again, aim for deals both sides are content with, and weigh any windfall against reputation; don't haggle trivial amounts in ways that insult.",
+   "mechanism": "Work relationships are repeated games; a counterpart who feels cheated looks to get even, undermines follow-through, warns others and won't deal again. A reputation for fair dealing enables trust-based deals; a small saving can be outweighed by the offence and mean impression.",
+   "how": "Before squeezing, ask whether the extra is durable and worth the relationship. Leave the other side something to feel good about.",
+   "limits": "Truly one-off transactions may justify transactional tactics. People overrate how much cleverer they are than their counterpart.",
+   "staff_eng": "When you win a resourcing fight with a peer team, make sure they get something too; you'll need them next quarter.",
+   "terms": [
+    "repeated game"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01166",
+    "P01421",
+    "P11486",
+    "P01497",
+    "P00320"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01166",
+    "P11486"
+   ]
+  },
+  {
+   "tid": "D4-01-067",
+   "title": "Handle the word 'fair' carefully",
+   "claim": "Never call your own offer 'fair', invite them early to stop you if they feel treated unfairly, and when told 'we've given you a fair offer', mirror 'Fair?' and ask for their evidence.",
+   "mechanism": "Calling your offer fair implies disagreeing is unfair, which offends. The 'fair offer' line is a jab that shifts focus onto your supposed lack of understanding. Inviting fairness concerns positions you as honest so issues surface rather than fester.",
+   "how": "Early on say 'if at any point you feel I'm being unfair, tell me'. Don't rush to show your full offer.",
+   "limits": null,
+   "staff_eng": "If HR says your offer is 'fair and final', ask what data they're using rather than arguing.",
+   "terms": [
+    "mirroring",
+    "labeling"
+   ],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02529",
+    "P02530",
+    "P02570"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02529"
+   ]
+  },
+  {
+   "tid": "D4-01-068",
+   "title": "Let them name the first number; handle anchors",
+   "claim": "Usually let the other side open on money, prepare external benchmarks so their number can't anchor you, and meet an extreme anchor by asking for its justification or moving to goals and non-monetary terms.",
+   "mechanism": "Opening first risks anchoring below what they'd pay, while their first offer reveals information and sometimes beats your target. The better prepared you are on value, the less the first offer matters. Extreme anchors aim to lower your expectations and set up split-the-difference; demanding a rationale undermines their credibility.",
+   "how": "Research the market before the talk. When they open extreme, don't jump to your maximum; ask how they got there, or pivot to other terms.",
+   "limits": "If you truly know the market and the parties are equal, opening first can be fine; a pro may open with an extreme anchor to bend your reality.",
+   "staff_eng": "When a recruiter asks for your number, deflect to their band; if they anchor low, ask what data the band reflects.",
+   "terms": [
+    "anchoring"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "interview"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01514",
+    "P02535",
+    "P02580",
+    "P01483",
+    "P02581"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P01515 and P02537 recommend setting a high, justified anchor yourself.",
+   "quote_ids": [
+    "P02535",
+    "P01483"
+   ]
+  },
+  {
+   "tid": "D4-01-069",
+   "title": "Open with a justified high anchor",
+   "claim": "When you do name a figure, open with the highest number you could justify to a neutral party, give reasons first, and set a high reference point such as a comparable range.",
+   "mechanism": "People measure success by how far the other side moved and judge an offer against an anchor; a high reference makes the real figure feel like a bargain. If they hear the number first they stop listening to the reasoning. A comparable range sets the ballpark without making them defensive. An opening seen as bad faith discredits every later retreat.",
+   "how": "Present the number as a standard, reasons first. Cite a range from similar deals. Leave room for small concessions, but not so high that it looks unreasonable.",
+   "limits": "Expect them to come in at the low end of your range. An extreme opening reads as bad faith.",
+   "staff_eng": "When pressed for comp expectations, cite 'Staff roles at comparable companies pay X to Y' rather than a single number.",
+   "terms": [
+    "anchoring"
+   ],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01515",
+    "P02037",
+    "P02214",
+    "P02537"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01515",
+    "P02537"
+   ]
+  },
+  {
+   "tid": "D4-01-070",
+   "title": "Justify asks with facts",
+   "claim": "Back every ask with facts like market benchmarks and your specific fit, in neutral language, not feelings about what you deserve.",
+   "mechanism": "A factual comparison gives the other side a defensible reason to agree and to take upstream; 'I deserve it' gives them nothing. Neutral wording keeps you reasonable.",
+   "how": "Prepare two or three data points and your specific value; deliver them calmly.",
+   "limits": "It is easy to come across as arrogant.",
+   "staff_eng": "Ask for a level change by citing the leveling rubric and concrete scope, not years of tenure.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "promo-case"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05684",
+    "P06194"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06194"
+   ]
+  },
+  {
+   "tid": "D4-01-071",
+   "title": "Concede in shrinking steps",
+   "claim": "Give concessions in a planned series of decreasing steps toward your target rather than one firm 'fair' offer, ending on a precise number and perhaps a non-monetary extra.",
+   "mechanism": "Decreasing moves signal you're nearly squeezed dry and invoke reciprocity. People who extracted concessions feel responsible for and satisfied with the deal, so they follow through and want to deal again.",
+   "how": "Plan your steps before the meeting. Make each one visible as a concession.",
+   "limits": "If the concession looks like an obvious trick, the effect disappears.",
+   "staff_eng": "In a scope negotiation, plan the order in which you'll give up features so each looks like a real concession.",
+   "terms": [
+    "Ackerman model",
+    "reciprocal concessions"
+   ],
+   "situations": [
+    "comp-negotiation",
+    "scope-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02587",
+    "P02588",
+    "P02040"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Influence",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": "P05595 and P01578 favour stating one number and holding it.",
+   "quote_ids": [
+    "P02588"
+   ]
+  },
+  {
+   "tid": "D4-01-072",
+   "title": "Recognise the big-ask-then-retreat move",
+   "claim": "A larger request turned down, followed by a smaller one, feels like a concession and creates pressure to concede back; know it as an asker and recognise it when used on you.",
+   "mechanism": "Reciprocity covers concessions as well as favours, so retreating to a smaller request obliges the other person to agree.",
+   "how": "If a big ask is refused, offer a smaller, real one. When a smaller request follows a refused big one, judge it on its own merits.",
+   "limits": "The pull isn't strong enough for everyone; an obviously extreme first request is seen as a trick.",
+   "staff_eng": "If a PM first asks for a quarter of your time and then 'just two weeks', evaluate the two weeks on its own.",
+   "terms": [
+    "door-in-the-face",
+    "rejection-then-retreat"
+   ],
+   "situations": [
+    "saying-no",
+    "scope-negotiation"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02030",
+    "P02035"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02035"
+   ]
+  },
+  {
+   "tid": "D4-01-073",
+   "title": "Use precise numbers",
+   "claim": "When stating a figure, use a precise, non-round number.",
+   "mechanism": "Round numbers feel like placeholders; precise ones signal careful research, so the other side adjusts less and counters closer to them.",
+   "how": "Say $187,500 instead of $190,000, especially for final offers.",
+   "limits": null,
+   "staff_eng": "Use a precise figure derived from your market research when stating comp or effort estimates.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P02539",
+    "P02589",
+    "P05682",
+    "P06192"
+   ],
+   "sources": [
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05682"
+   ]
+  },
+  {
+   "tid": "D4-01-074",
+   "title": "Don't reward pressure; meet aggression with calm",
+   "claim": "Don't signal eagerness to concede, don't reward rudeness with a bigger concession, and answer bulldozing with warmth and no defensiveness.",
+   "mechanism": "People sense weakness and press their advantage. If aggression raises the offer, people learn to be aggressive. Visible defensiveness reveals sore spots. Warmth gives an aggressor nothing to push against while you hold your position.",
+   "how": "Make clear escalation makes the offer worse. Respond to intimidation with a brief apology and their name. If they've already noticed a sensitivity, admit it and use 'and' to keep your point.",
+   "limits": "Reversing the gradient can read as punitive and escalate.",
+   "staff_eng": "When a senior peer gets aggressive in a design review, stay warm and keep your position; don't sweeten the deal to end the discomfort.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "conflict-with-peer",
+    "being-interrupted"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05485",
+    "P00207",
+    "P00390",
+    "P02465",
+    "P00944"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": "P00390 says never show a sore spot; P00944 says admit a sensitivity the other side has already seen.",
+   "quote_ids": [
+    "P05485",
+    "P02465"
+   ]
+  },
+  {
+   "tid": "D4-01-075",
+   "title": "Don't depend on trust",
+   "claim": "Make the deal work regardless of trust: verify facts as standard practice, be candid about what you're withholding, and build in phasing or contingent terms when promises are doubted.",
+   "mechanism": "Habitual verification reduces the incentive to deceive and isn't a personal attack. Declining to disclose differs from lying. Fear that the other side won't keep promises makes the status quo feel safer; contingent terms are hard to object to because they only bite if they fail.",
+   "how": "Check claims routinely. Say 'I'm not ready to share that'. Phase changes so each step depends on the last; write contingent clauses.",
+   "limits": null,
+   "staff_eng": "When a vendor or partner team promises an API by Q3, agree a fallback that triggers if it slips.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01474",
+    "P01477",
+    "P01321",
+    "P01476"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01474",
+    "P01476"
+   ]
+  },
+  {
+   "tid": "D4-01-076",
+   "title": "Help them sell the deal internally",
+   "claim": "From the start, picture how each side will justify the agreement to its people, and fold their interests in so they can save face.",
+   "mechanism": "If the negotiator can't explain the deal to their constituents, they won't accept it; meeting their interest gives them a story even if it costs them substantively.",
+   "how": "Ask 'how will you explain this to your team?' and shape terms accordingly.",
+   "limits": null,
+   "staff_eng": "When another TL concedes on design, give them a win they can present to their manager.",
+   "terms": [
+    "face-saving"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01517",
+    "P01470"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01517"
+   ]
+  },
+  {
+   "tid": "D4-01-077",
+   "title": "Start with the simplest deal",
+   "claim": "Draft agreements early, starting simple and with few approvals; under uncertainty propose a small, low-risk first step.",
+   "mechanism": "Drafting forces clear thinking and the other side weighs implementation effort. Lowering risk removes friction, and early generosity builds goodwill.",
+   "how": "Write a one-page draft early. Propose a pilot instead of a long-term commitment.",
+   "limits": "Overcomplicating the first deal makes the other side pull out.",
+   "staff_eng": "Propose a two-week pilot of the shared library with one team before asking all teams to adopt it.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01426",
+    "P11488"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11488"
+   ]
+  },
+  {
+   "tid": "D4-01-078",
+   "title": "Get a spoken commitment, without gating it",
+   "claim": "Turn instructions into questions and wait for a spoken yes, but don't make a public commitment an outside approval gate on goals the person cares about.",
+   "mechanism": "A spoken promise is a commitment people keep. But when an outside party must approve a plan for an important goal, the pressure triggers reactance and reduces pursuit.",
+   "how": "Ask 'Will you...?' and pause for the answer. Avoid making peers' important goals depend on your approval.",
+   "limits": "Public commitment reduced pursuit only when the goal was important and the partner's approval was required.",
+   "staff_eng": "End a design review by asking each owner 'will you have this by Friday?' and waiting for a yes.",
+   "terms": [
+    "commitment and consistency"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02147",
+    "P02206"
+   ],
+   "sources": [
+    {
+     "source": "Influence",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Influence",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02147"
+   ]
+  },
+  {
+   "tid": "D4-01-079",
+   "title": "Ask 'is that negotiable?'",
+   "claim": "Ask whether a stated rate is negotiable even when it's presented as standard, especially for a scarce skill they need.",
+   "mechanism": "'Non-negotiable' first offers are often opening positions; their need is your leverage.",
+   "how": "Signal the skill's scarcity and ask the simple question.",
+   "limits": null,
+   "staff_eng": "When told the relocation or sign-on is 'standard', ask whether there's flexibility.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P05458",
+    "P05535",
+    "P05637"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05535"
+   ]
+  },
+  {
+   "tid": "D4-01-080",
+   "title": "Use your track record when declining",
+   "claim": "When pushed to follow a practice you think is harmful, decline, explain why, and point to the results you deliver.",
+   "mechanism": "Spelling out your contribution reframes the demand as a bad trade and makes replacing you look costly.",
+   "how": "Pair the objection with evidence of outcomes the business values.",
+   "limits": "Only works with strong, visible performance; 'you can let me go' is an ultimatum.",
+   "staff_eng": "When asked to cut corners on reliability to hit a vanity metric, decline with uptime and incident data.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "saying-no"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05529",
+    "P05544",
+    "P05596"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 2
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05596"
+   ]
+  },
+  {
+   "tid": "D4-01-081",
+   "title": "Know and claim your market value",
+   "claim": "Know your market value independently and present yourself at the value you deliver.",
+   "mechanism": "Companies aim to pay slightly more than you think you're worth, so a low self-estimate caps pay. Willingness to pay is a neutral signal of value; underselling caps what others think you're worth.",
+   "how": "Research comparable pay. Present your impact at its real level.",
+   "limits": "Don't fake value you don't have.",
+   "staff_eng": "Benchmark against Staff bands at peer companies before your comp review.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "promo-case"
+   ],
+   "domain": "D4",
+   "members": [
+    "P04835",
+    "P11520",
+    "P12525"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04835"
+   ]
+  },
+  {
+   "tid": "D4-01-082",
+   "title": "Name dirty tactics and the rules",
+   "claim": "Every move also sets the rules of the negotiation; agree the rules explicitly, and when you meet a trick, recognise it, name it, and negotiate the process.",
+   "mechanism": "Tricks only work unseen; naming them makes them costly. Entrenched adversarial habits persist, so changing the culture takes several rounds.",
+   "how": "Early on ask what rules you're both playing by. Name the tactic calmly.",
+   "limits": null,
+   "staff_eng": "If a peer repeatedly re-litigates decisions in each meeting, name the pattern and propose a decision process.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "meeting-facilitation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01471",
+    "P01490",
+    "P01362",
+    "P01494"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01471"
+   ]
+  },
+  {
+   "tid": "D4-01-083",
+   "title": "Don't rush your offer",
+   "claim": "Explore interests, options and criteria first so your offer grows naturally out of the discussion.",
+   "mechanism": "An early offer feels railroading and is discounted; a non-surprising offer crystallises progress.",
+   "how": "Start with partial offers pairing key issues; float final commitments privately.",
+   "limits": null,
+   "staff_eng": "Don't open a cross-team planning meeting with your proposal; let it emerge from shared constraints.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "decision-request"
+   ],
+   "domain": "D4",
+   "members": [
+    "P01513",
+    "P01523"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01513"
+   ]
+  },
+  {
+   "tid": "D4-01-084",
+   "title": "Have someone else deliver a decision you oppose",
+   "claim": "If you can't deliver a decision without showing strong disagreement, get another leader or trusted colleague to help deliver it.",
+   "mechanism": "Visible disagreement from the messenger undermines the decision and the team's acceptance.",
+   "how": "Ask a peer leader or HR to co-deliver.",
+   "limits": null,
+   "staff_eng": "If you lost an architecture debate and must announce it, pair with the decision-maker so your doubts don't undermine adoption.",
+   "terms": [],
+   "situations": [
+    "team-crisis"
+   ],
+   "domain": "D10",
+   "members": [
+    "P02406"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02406"
+   ]
+  },
+  {
+   "tid": "D4-01-085",
+   "title": "Tolerate silence",
+   "claim": "Build comfort with silence in negotiations.",
+   "mechanism": "Discomfort with silence pushes people to fill it with concessions.",
+   "how": "After stating your ask, stop talking and wait.",
+   "limits": null,
+   "staff_eng": "After stating your comp ask, wait for your manager to respond.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "domain": "D4",
+   "members": [
+    "P00434"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00434"
+   ]
+  },
+  {
+   "tid": "D4-01-086",
+   "title": "When cornered, keep playing",
+   "claim": "When you feel cornered, assume there's still a move and keep going long enough for conditions to change.",
+   "mechanism": "In fast-moving environments technology, market and people shift, so impossible options appear later.",
+   "how": "Keep options alive rather than conceding.",
+   "limits": null,
+   "staff_eng": "When your project seems doomed in planning, keep it alive minimally until priorities shift.",
+   "terms": [],
+   "situations": [
+    "team-crisis"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01585"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01585"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00098",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00035",
+   "reason": "dubious"
+  },
+  {
+   "id": "P04752",
+   "reason": "platitude"
+  }
+ ],
+ "notes": ""
+}

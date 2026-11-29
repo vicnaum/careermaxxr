@@ -1,0 +1,27 @@
+# --- copyrighted full text: NEVER commit ---
+books-src/
+data/books/
+build/units/
+build/figures/
+build/tmp/
+sources/
+data/atoms/figures.jsonl
+
+# --- derived / rebuilt on setup ---
+data/index/
+data/atoms/*.npy
+build/fetch/tmp/
+__pycache__/
+.venv/
+node_modules/
+
+# --- personal data never lives here, but just in case ---
+personal/
+*.m4a
+*.wav
+
+# --- misc ---
+worktrees/
+.DS_Store
+build/extract/figures/
+build/extract/*-check.txt

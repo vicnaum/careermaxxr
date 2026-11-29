@@ -1,0 +1,1089 @@
+{
+  "unit": "yt-GPlusAnimation-L09",
+  "source": {
+    "type": "youtube",
+    "title": "G Plus Animation",
+    "author": "G Plus Animation",
+    "year": 2026
+  },
+  "principles": [
+    {
+      "claim": "When you are held accountable for a bad metric, point to the upstream system that produces it and ask that it be fixed first.",
+      "mechanism": "Individual behaviour often adapts rationally to broken incentives elsewhere; naming the systemic cause shifts the conversation from blame to the real lever.",
+      "how": "Bring concrete numbers (e.g. 15 of 20 escalations reversed your decision), explain how the incentive pushes you, and propose holding the upstream party accountable.",
+      "backfires_when": "Stated as a flat refusal to change ('I'm not changing my behavior until...'), it reads as defiance rather than a fix proposal.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "being-blamed",
+        "1on1-manager"
+      ],
+      "quote": "out of the last 20 calls that I've transferred to Escalations in the past month, 15 have gotten their fees waved after I followed policy and said no.",
+      "where": "JQrOkNAjcXs [00:02]"
+    },
+    {
+      "claim": "When given anonymous, non-specific negative feedback, ask for the concrete situation; you cannot fix a problem you cannot see.",
+      "mechanism": "Feedback with no who and no what is unactionable and can be a vehicle for someone's grudge; asking for specifics tests whether it is real.",
+      "how": "Ask 'What was the situation?'; if the giver will share neither person nor situation, say you can't act on it and offer to resolve it properly (e.g. with HR and all parties).",
+      "backfires_when": "Turning it into a cross-examination ('I have the right to face my accuser') confirms the 'combative' label the feedback was about.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "receiving-criticism",
+        "1on1-manager"
+      ],
+      "quote": "Well, I can't fix a problem that I don't know is happening. If you won't tell me what the situation was or who the person was, then we don't even need to be having this conversation.",
+      "where": "JQrOkNAjcXs [02:04]"
+    },
+    {
+      "claim": "After every important verbal conversation with a manager, send a short recap email so there is a written record and a chance to correct misunderstandings.",
+      "mechanism": "Managers sometimes later deny or reframe what they said; a timestamped recap (with read receipt) fixes the shared understanding and protects you.",
+      "how": "Right after the talk, email 'Just recapping the conversation we just had...' listing what was agreed and inviting corrections; keep doing it even if the manager calls it unnecessary.",
+      "backfires_when": "Used for trivial exchanges or as a weapon, it signals distrust; the manager in the skit explicitly asks not to get a recap for a minor request.",
+      "term": "CMA (cover my ass)",
+      "evidence": "anecdote",
+      "domain": "D7",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "1on1-manager",
+        "being-blamed"
+      ],
+      "quote": "I'm emailing you a recap of what we spoke about, and that gives you an opportunity to correct anything that I may have misunderstood.",
+      "where": "MXY_mTWxtx4 [00:01]"
+    },
+    {
+      "claim": "Before accepting a raise that changes your hours or status, compute the effective hourly rate rather than reacting to the headline number.",
+      "mechanism": "Employers frame salaried conversions as raises and 'prestige' while expected hours rise; normalising per hour reveals whether it is actually a pay cut.",
+      "how": "Ask 'What's the catch?', get expected weekly hours, divide annual pay by annual hours for both options, and decline or counter if the hourly rate drops.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "comp-negotiation"
+      ],
+      "quote": "So, you want me to take a $6 pay cut and work more hours? No, thank you. I'll stay hourly.",
+      "where": "F2micE7XpnY [01:03]"
+    },
+    {
+      "claim": "Treat 'prove yourself' stretch roles without pay or guarantee skeptically; point to the track record that already proves you and ask for the pay with the work.",
+      "mechanism": "Unpaid acting roles transfer the cost of a vacancy to you while the organisation keeps the option not to promote; citing past evidence reframes it as a budget move.",
+      "how": "Paraphrase the terms back ('managerial work with no pay for 90 days and no guarantee — am I understanding that correctly?'), list concrete past proof (covering, SOP manual, reviews), and ask for pay or decline.",
+      "backfires_when": "Declining 'permanently' and burning the relationship can close the promotion path entirely; the source acknowledges declining 'is not going to look good'.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D9",
+      "domains2": [
+        "D4"
+      ],
+      "situations": [
+        "promo-case",
+        "comp-negotiation",
+        "saying-no"
+      ],
+      "quote": "So, you want me to do managerial work with no pay for 90 days, and it's not even a guarantee that I'm going to get the position once the 90 days are up.",
+      "where": "VwJQt7U6F8c [00:01]"
+    },
+    {
+      "claim": "If someone raises your supposed failure in front of a group, insist on the same standard for everyone involved: start such topics privately, or finish them publicly.",
+      "mechanism": "Public call-outs damage reputation; letting the accuser move the rest 'offline' once the fault shifts leaves the damage uncorrected.",
+      "how": "State the facts publicly (you handed it to X last week), ask why it moves offline only now, and set a rule for next time: offline from the start or fully in the open.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D1",
+        "D7"
+      ],
+      "situations": [
+        "being-blamed",
+        "pushback-from-senior",
+        "meeting-facilitation"
+      ],
+      "quote": "For future references, if you ever want to ask me about something that you think I haven't done, either start with it offline or we're having the whole conversation online with everyone else that you decided to bring it up in front of.",
+      "where": "8jhAao4TJFA [01:00]"
+    },
+    {
+      "claim": "Keep evidence (sent emails, read receipts) of handoffs so that when you are blamed for a missing deliverable you can show the record instead of arguing.",
+      "mechanism": "A documented trail ends 'he said / she said' disputes quickly and shifts accountability to where the drop actually happened.",
+      "how": "Send deliverables by email with read receipts; when blamed, state when you sent it and offer to show it, or share the screen if the false claim was made in front of others.",
+      "backfires_when": "Correcting a senior person on a recorded group call can make them defensive and escalate the conflict.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D1",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "being-blamed",
+        "pushback-from-senior"
+      ],
+      "quote": "email 2 days ago and you opened it and you read it because I have the read receipt.",
+      "where": "YMNNyj_5i2s [04:03]"
+    },
+    {
+      "claim": "Ask for compensation when you are asked to take on significant extra work such as training, instead of absorbing it as a favour.",
+      "mechanism": "Extra duties on top of unchanged goals are a real cost; naming it reframes 'favour' as work and creates a negotiation.",
+      "how": "Agree to help in principle, then ask how it will be compensated or recognised, point out your own goals remain, and say you'll help if compensated, otherwise they can find someone else.",
+      "backfires_when": "Sarcastic theatrics (handing over your bills) can sour the relationship; in salaried professional roles training is often part of the expected scope.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "saying-no",
+        "comp-negotiation"
+      ],
+      "quote": "My life doesn't run on favors, my life runs on income. So, I'm happy to help with training if you're going to compensate me, otherwise you can find someone else.",
+      "where": "YMNNyj_5i2s [07:06]"
+    },
+    {
+      "claim": "Watch for being 'rewarded' for speed with other people's work; if finishing early only buys you more unpaid load, renegotiate or stop signalling spare capacity.",
+      "mechanism": "Managers route work to whoever finishes first, so high performers silently absorb the underperformers' load without pay or credit.",
+      "how": "Notice the pattern (repeated 'can you help X again?'), and either raise the imbalance and ask for recognition, or pace delivery to the team norm.",
+      "backfires_when": "Deliberately slowing down hides your strength and can hurt promotion evidence; better to make the extra contribution visible and ask for credit.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D9",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "scope-negotiation",
+        "saying-no"
+      ],
+      "quote": "The quicker that I get my work done, the more I'm having to help somebody",
+      "where": "7chcF9tGoFw [08:03]"
+    },
+    {
+      "claim": "Agree to accommodate extra requests only when there is mutual benefit; if the thing that made it worth it is removed, withdraw the yes.",
+      "mechanism": "A yes given for a specific trade (e.g. overtime pay) is not a blanket yes; making the trade explicit stops one-sided asks.",
+      "how": "Say what makes the ask worthwhile to you; if the other side removes it, explain the cost to you and decline, while restating the condition under which you would still do it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "saying-no",
+        "scope-negotiation"
+      ],
+      "quote": "It has to be a mutual benefit in order for me to do this.",
+      "where": "SH3KYprMHx8 [00:00]"
+    },
+    {
+      "claim": "Hold a manager to what they explicitly promised; their failure to know the policy is their problem to solve, not yours to absorb.",
+      "mechanism": "Commitments made to secure your effort create an obligation; accepting a downgraded substitute teaches that promises are negotiable after you deliver.",
+      "how": "Restate the exact promise and that you acted on it, decline the substitute (comp time), and leave the manager to work it out with HR/payroll.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D7",
+      "domains2": [
+        "D4"
+      ],
+      "situations": [
+        "1on1-manager",
+        "comp-negotiation"
+      ],
+      "quote": "So if that wasn't permitted, that's something that you as a manager needed to know before you called me.",
+      "where": "IJwHgV8H49s [01:03]"
+    },
+    {
+      "claim": "After someone raises their voice at you in a meeting, address it privately and explicitly, and set the standard that it must not happen again.",
+      "mechanism": "Unaddressed disrespect becomes a norm; calm, direct follow-up gives the other person room to apologise and resets the boundary.",
+      "how": "Raise it the next day one-on-one, name the behaviour, say issues are fine to raise but 'like adults', and accept an apology conditioned on no repeat.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "pushback-from-senior",
+        "conflict-with-peer"
+      ],
+      "quote": "But really don't do it when we're in front of people.",
+      "where": "-8tVaSR9J_g [00:01]"
+    },
+    {
+      "claim": "When asked to give something up for the employer (a side income, after-hours availability), name the price at which you would do it.",
+      "mechanism": "Turning a 'preference' into a priced request shows its real cost and usually ends unreasonable asks without a flat refusal.",
+      "how": "Say you are willing, then state the condition: e.g. a new offer letter covering lost side income, or a company phone plus pay for on-call hours.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "comp-negotiation",
+        "saying-no"
+      ],
+      "quote": "If you prefer me to only work for you, then you're going to do what it takes to keep me only working for you, right?",
+      "where": "s9SqiUt0Cuc [07:02]"
+    },
+    {
+      "claim": "Protect time outside your contracted hours (weekends, PTO, lunch, evenings) and don't owe reasons for not working it.",
+      "mechanism": "Unpaid availability expands to fill whatever you allow; clear, repeated limits reset expectations and reduce future asks.",
+      "how": "State your hours plainly, decline voluntary/unpaid events and day-off calls without justification, and if a meeting is moved before your shift, take the time back.",
+      "backfires_when": "Blanket refusals of team events can cost relationships and goodwill that matter for influence; the skits show colleagues starting to avoid her entirely.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "Have it within the work day. Have it within my 8 hours and you'll have me for the time that I'm supposed to be here. But, if you call me in early for a meeting, I'm leaving early.",
+      "where": "LNFMOySK29I [01:02]"
+    },
+    {
+      "claim": "When pressured to push a practice you consider harmful, decline and state your value plainly, letting the decision-maker weigh it.",
+      "mechanism": "Stating your contribution (metrics the business values) next to the small gain they want reframes the trade and makes replacing you look costly.",
+      "how": "Explain why you won't do it, then lay out the options: let you go, or keep the results you deliver despite the shortfall on that one metric.",
+      "backfires_when": "Only works if your performance is genuinely strong and visible; otherwise it invites the 'let you go' option.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "pushback-from-senior",
+        "saying-no"
+      ],
+      "quote": "You can let me go or you can continue to reap the benefits of my low handle time and my quick turnaround with my customers all for the sake of two approved credit card applications",
+      "where": "XVhR5R19gtI [02:01]"
+    },
+    {
+      "claim": "When someone vents about a rule you didn't make and can't change, neither agree nor defend it; restate the rule and move on.",
+      "mechanism": "Agreeing invites pressure to bend; defending invites argument; neutral restatement keeps the conversation on what can actually happen.",
+      "how": "Acknowledge their feeling ('fine that you feel that way'), restate the policy, and offer the next step ('Is there anything else I can help you with?').",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "I'm also not going to defend it because it doesn't matter. So, I have nothing to say regarding the rule itself. That's just the policy that we have in place.",
+      "where": "twtW4ApzJOA [00:01]"
+    },
+    {
+      "claim": "Document refusals in shared notes so that asking someone else yields the same answer.",
+      "mechanism": "People shop for a softer answer from another person; written notes make your decision stick across the team.",
+      "how": "When you say no, record the reason and that the person was informed, and tell them the next person will see the same notes.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "saying-no",
+        "cross-team-alignment"
+      ],
+      "quote": "The next person's going to tell you the same thing because I'm going to leave detailed notes letting them know that you were advised that the cancellation fee applies.",
+      "where": "twtW4ApzJOA [03:02]"
+    },
+    {
+      "claim": "As a manager handling a complaint about your report, check the facts (e.g. the recording) before reacting, and back your people when they were in the right.",
+      "mechanism": "Verifying before judging protects employees from unfair blame and builds trust; complainants who resist verification often were the aggressor.",
+      "how": "Apologise for the experience, then say you'll review what happened before deciding; act on what the evidence shows, coaching the employee only if they were wrong.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "being-blamed",
+        "giving-feedback"
+      ],
+      "quote": "Had she been in the wrong, she would have been coached and we probably would have been able to give you a credit on your account. But you were actually the aggressor in this situation.",
+      "where": "iI5EeLpyCHU [02:03]"
+    },
+    {
+      "claim": "When someone is hostile, name your own calm conduct and make continuing conditional on reciprocal respect.",
+      "mechanism": "Pointing out the asymmetry forces the other person to notice their behaviour; a clear condition puts the choice of outcome on them.",
+      "how": "Ask 'Do you see how calm and respectfully I'm treating you?', wait for an answer, then say you need the same back and that how you proceed is in their hands.",
+      "backfires_when": "Adding threats (police, no-fly list) escalates rather than de-escalates.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "conflict-with-peer"
+      ],
+      "quote": "Do you see how calm and respectfully I'm treating you?",
+      "where": "MEBsQATWzeM [00:00]"
+    },
+    {
+      "claim": "Direct your objection to the people who made a decision, not to the messenger who has to enforce it.",
+      "mechanism": "Arguing with someone who can't change the rule wastes effort and damages a relationship; escalating to the owner is where change can happen.",
+      "how": "Acknowledge the messenger didn't make the rule, stop the back-and-forth, and take the complaint to the decision owner.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D3",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "Okay, I know you didn't make this rule. So, I'm not going to continue to go back and forth with you because you didn't do this.",
+      "where": "OPxrrvI2olk [02:03]"
+    },
+    {
+      "claim": "Always ask whether a stated rate or differential is negotiable; 'non-negotiable' first offers often move.",
+      "mechanism": "Initial offers are anchored low; signalling your skill is scarce and asking directly reveals a higher approval ceiling.",
+      "how": "Ask about the premium for your skill, then ask 'And is that negotiable?' and let the silence work.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D4",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "comp-negotiation",
+        "interview"
+      ],
+      "quote": "We offer a dollar more per hour for Spanish speaking. And is that negotiable? It's not.",
+      "where": "MmjKOFxCo2M [00:00]"
+    },
+    {
+      "claim": "Request time off well in advance and use that, plus seniority, to hold your ground when someone later asks you to give it up.",
+      "mechanism": "Advance notice is a fair, neutral claim; others' late requests or life circumstances don't override it.",
+      "how": "Book PTO early and in writing; when challenged, state when you requested it and that late planning is not your problem.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "conflict-with-peer",
+        "saying-no"
+      ],
+      "quote": "I also put my request 3 months in advance because I knew that I needed next week off.",
+      "where": "eRV969oOMKY [01:02]"
+    },
+    {
+      "claim": "When leadership asks frontline staff to 'step up' amid visible spending elsewhere, ask pointed fairness questions about who else is sharing the load.",
+      "mechanism": "Questions about open requisitions, executive bonuses and whether managers will also pitch in expose one-sided asks without a direct accusation.",
+      "how": "Ask factual questions in the meeting: why the open role isn't filled, whether managers will also take shifts.",
+      "backfires_when": "Repeatedly challenging leadership publicly builds a reputation as an adversary; leaders often just end the meeting without changing anything.",
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D1",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "pushback-from-senior"
+      ],
+      "quote": "Yeah, so since this is a team effort, uh are the managers going to be stepping up as well?",
+      "where": "s9SqiUt0Cuc [08:03]"
+    },
+    {
+      "claim": "When you are asked to stay late, a bounded yes with a stated end time is an option between refusing and giving unlimited time.",
+      "mechanism": "Stating a limit up front keeps you helpful while protecting your evening and setting expectations.",
+      "how": "Say yes and immediately give the cut-off: 'I can stay till about 6:30, then I have to go.'",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "deadline-pressure"
+      ],
+      "quote": "I can stay till about 6:30, then I have to go.",
+      "where": "KxY1oOxhv44 [03:01]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Veronika's supervisor confronts her for waiving too many late fees in a call centre.",
+      "roles": [
+        "Veronika: frontline rep",
+        "supervisor"
+      ],
+      "what_happened": "She explains that 15 of her last 20 escalated callers got fees waived after she said no, so escalations 'gets to be the hero' while she gets yelled at. She waives fees to cut talk time and refuses to change until escalations is held accountable.",
+      "lesson": "Inconsistent enforcement upstream drives frontline behaviour; fix the system, not just the individual.",
+      "mistake": "Flat refusal to change behaviour until others change.",
+      "better_move": "Present the data and propose a joint policy fix with escalations.",
+      "workplace_analog": null,
+      "principle_refs": [
+        0
+      ],
+      "domain": "D3",
+      "situations": [
+        "being-blamed",
+        "1on1-manager"
+      ],
+      "where": "JQrOkNAjcXs [00:02]"
+    },
+    {
+      "situation": "A manager tells Veronika someone finds her 'difficult and combative' but won't say who or what situation.",
+      "roles": [
+        "Veronika: employee",
+        "manager"
+      ],
+      "what_happened": "She asks who and what happened; the manager refuses both. She says she can't fix an unknown problem, questions whether the accuser has a vendetta, and says if needed they'll all go to HR including the 'mystery person'.",
+      "lesson": "Unactionable anonymous feedback should be pushed back to specifics; but a combative response confirms the label.",
+      "mistake": "Manager delivering feedback with no actionable content.",
+      "better_move": "Manager gives a specific, anonymised example of behaviour and its impact.",
+      "workplace_analog": null,
+      "principle_refs": [
+        1
+      ],
+      "domain": "D3",
+      "situations": [
+        "receiving-criticism",
+        "giving-feedback"
+      ],
+      "where": "JQrOkNAjcXs [01:03]"
+    },
+    {
+      "situation": "Manager offers Veronika a 'raise' to $85k salaried from hourly ($33/h, ~$70k), with about 60 hours a week expected.",
+      "roles": [
+        "Veronika: hourly employee",
+        "manager"
+      ],
+      "what_happened": "She asks 'What's the catch?', computes $85k / 3,160 hours = ~$27/h, a $6/h cut for more hours, and declines. When told about the 'prestige', she says prestige is a code word for more work.",
+      "lesson": "Normalise offers to per-hour value before accepting; headline raises can be pay cuts.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        3
+      ],
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation"
+      ],
+      "where": "F2micE7XpnY [00:01]"
+    },
+    {
+      "situation": "Veronika is offered an unpaid 90-day acting manager role with no guarantee of promotion after three years of exemplary reviews.",
+      "roles": [
+        "Veronika: senior employee",
+        "manager"
+      ],
+      "what_happened": "She paraphrases the terms back, lists her proof (covering for Samantha's leave, writing the SOP manual), and reads it as unpaid work due to budget. Warned that declining won't look good, she replies saying yes hasn't made her look good either and declines permanently. In a sequel she did act for 9 months, an external hire got the job, and she refused to train her and resigned.",
+      "lesson": "Unpaid 'prove yourself' roles shift risk to you; being 'too good at your current role' can block promotion.",
+      "mistake": "Company using unpaid acting roles and hiring externally after; asking the passed-over person to train the hire.",
+      "better_move": "Ask for acting pay and explicit promotion criteria with a date before accepting.",
+      "workplace_analog": null,
+      "principle_refs": [
+        4
+      ],
+      "domain": "D9",
+      "situations": [
+        "promo-case",
+        "saying-no"
+      ],
+      "where": "RFTQ-CsadqQ [00:01]"
+    },
+    {
+      "situation": "At the end of a team meeting, manager Janet asks Veronika publicly where a report is; Veronika had given it to team lead Jamie.",
+      "roles": [
+        "Veronika: frontline",
+        "Janet: manager",
+        "Jamie: team lead"
+      ],
+      "what_happened": "When the fault shifts to Jamie, Janet wants to 'take it offline'. Veronika asks why she was called out publicly but Jamie gets an offline talk, and sets a rule: start offline or have the whole conversation in front of everyone. Later, Jamie shows read receipts proving Janet had received it; Janet still blames the team, and on another call Veronika shares her screen to show the read receipt.",
+      "lesson": "Insist on symmetric treatment for public accusations, and keep proof of delivery.",
+      "mistake": "Manager calling out publicly without checking, then refusing to correct publicly.",
+      "better_move": "Raise missing deliverables privately first; if wrong in public, correct in public.",
+      "workplace_analog": null,
+      "principle_refs": [
+        5,
+        6
+      ],
+      "domain": "D3",
+      "situations": [
+        "being-blamed",
+        "pushback-from-senior",
+        "meeting-facilitation"
+      ],
+      "where": "YMNNyj_5i2s [00:00]"
+    },
+    {
+      "situation": "Veronika's manager Denise refused her extra hours and a late start for an urgent doctor's visit; the next week Denise asks her for overtime.",
+      "roles": [
+        "Veronika: employee",
+        "Denise: manager"
+      ],
+      "what_happened": "Veronika declines, saying she needed the hours last week and was refused. Denise says that was 'just a business decision'; Veronika replies it should be 'one hand washes the other'.",
+      "lesson": "Managers who never flex for their people lose goodwill when they need flexibility back.",
+      "mistake": "Manager refusing reasonable requests while expecting favours.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        9
+      ],
+      "domain": "D7",
+      "situations": [
+        "1on1-manager",
+        "saying-no"
+      ],
+      "where": "YMNNyj_5i2s [05:04]"
+    },
+    {
+      "situation": "Veronika is asked to train a new associate for six weeks with no extra pay while keeping her own goals.",
+      "roles": [
+        "Veronika: employee",
+        "manager"
+      ],
+      "what_happened": "She asks how to invoice for it; told it's a favour, she hands over her light and water bills 'as a favor'. She says her life runs on income and she'll train only if compensated.",
+      "lesson": "Make extra work visible as work and ask for compensation.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        7
+      ],
+      "domain": "D4",
+      "situations": [
+        "scope-negotiation",
+        "comp-negotiation"
+      ],
+      "where": "YMNNyj_5i2s [06:06]"
+    },
+    {
+      "situation": "Each time Veronika finishes her project early, the manager asks her to help Jenny, who earns more and does half the work.",
+      "roles": [
+        "Veronika: fast performer",
+        "manager",
+        "Jenny: slower colleague"
+      ],
+      "what_happened": "After repeated requests she starts saying she's still working, and tells a colleague she'll pace her projects to everyone else's speed rather than do double work for less money.",
+      "lesson": "Being fast without boundaries means absorbing others' work unrecognised.",
+      "mistake": "Manager rewarding speed with unpaid extra load.",
+      "better_move": "Raise the pattern and ask for recognition or redistribution instead of hiding capacity.",
+      "workplace_analog": null,
+      "principle_refs": [
+        8
+      ],
+      "domain": "D9",
+      "situations": [
+        "scope-negotiation"
+      ],
+      "where": "7chcF9tGoFw [08:03]"
+    },
+    {
+      "situation": "Manager asks Veronika to stay late; she agrees for the overtime, then he says he can't pay overtime, only comp time on a day of his choosing.",
+      "roles": [
+        "Veronika: hourly employee",
+        "manager: salaried"
+      ],
+      "what_happened": "She withdraws the yes, explaining the costs to her (traffic, dog) and that it has to be mutually beneficial. She points out that he, being salaried and paid more per hour, should stay instead. He finds someone else.",
+      "lesson": "A conditional yes ends when the condition is removed.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        9
+      ],
+      "domain": "D4",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "SH3KYprMHx8 [00:00]"
+    },
+    {
+      "situation": "Manager Janet promised Veronika overtime to come in on a Sunday while on light duty, then learned light-duty staff can't be paid overtime.",
+      "roles": [
+        "Veronika: employee",
+        "Janet: manager"
+      ],
+      "what_happened": "Janet offers comp time instead. Veronika refuses, restates the explicit promise, says Janet should have known the policy, and that it's Janet's job to sort out with HR and payroll.",
+      "lesson": "Hold people to promises you acted on.",
+      "mistake": "Manager promising something without checking policy.",
+      "better_move": "Check policy before promising compensation.",
+      "workplace_analog": null,
+      "principle_refs": [
+        10
+      ],
+      "domain": "D7",
+      "situations": [
+        "1on1-manager",
+        "comp-negotiation"
+      ],
+      "where": "IJwHgV8H49s [00:02]"
+    },
+    {
+      "situation": "A manager raised her voice at Veronika in a tense meeting.",
+      "roles": [
+        "Veronika: employee",
+        "manager"
+      ],
+      "what_happened": "Next day Veronika emails her job description asking the manager to highlight where it says she must accept being yelled at. In person she says it must never happen again, especially in front of people; the manager apologises and Veronika accepts on condition it doesn't recur.",
+      "lesson": "Address disrespect directly and promptly; offer a path to apology.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        11
+      ],
+      "domain": "D3",
+      "situations": [
+        "pushback-from-senior"
+      ],
+      "where": "-8tVaSR9J_g [00:01]"
+    },
+    {
+      "situation": "Management says it would 'prefer' Veronika drop her disclosed second job to stay focused.",
+      "roles": [
+        "Veronika: employee",
+        "manager"
+      ],
+      "what_happened": "She says what she does after 5 pm isn't their concern, then offers to quit it in exchange for a new offer letter raising her salary by exactly what she'd lose. The manager says she can't; Veronika says then they needn't worry about it.",
+      "lesson": "Price the request; an unpriced 'preference' evaporates.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        12
+      ],
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation",
+        "saying-no"
+      ],
+      "where": "s9SqiUt0Cuc [05:00]"
+    },
+    {
+      "situation": "Manager complains Veronika never answers work contacts after hours.",
+      "roles": [
+        "Veronika: 9-to-5 employee",
+        "manager"
+      ],
+      "what_happened": "She points out phones are banned at her desk, so she gives family the same courtesy at home; her contract is 9-5. Asked for a fix, she proposes a company phone and pay from 5 pm to midnight. The manager refuses and appeals to being a 'team player'; she says she's a team player 9 to 5.",
+      "lesson": "Offer a paid availability option rather than a bare refusal.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        12,
+        13
+      ],
+      "domain": "D12",
+      "situations": [
+        "saying-no",
+        "1on1-manager"
+      ],
+      "where": "WNHBZeh1Egg [00:00]"
+    },
+    {
+      "situation": "Veronika was told to come to a weekly meeting 30 minutes early with no comp time.",
+      "roles": [
+        "Veronika: hourly employee",
+        "manager"
+      ],
+      "what_happened": "She left 30 minutes early and tells the manager that will continue: hold meetings within her 8 hours or she takes the time back. Told she's the only one who made a big deal, she says she must be the only one who cares about her work-life balance.",
+      "lesson": "Time outside the contract should be paid or returned.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        13
+      ],
+      "domain": "D12",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "LNFMOySK29I [00:02]"
+    },
+    {
+      "situation": "Veronika's manager pressures her to keep pushing a credit card after customers decline.",
+      "roles": [
+        "Veronika: call-centre rep",
+        "manager"
+      ],
+      "what_happened": "She cites 'no means no' and harm to customers in debt, says she'll ask once only, and lays out the options: fire her or keep her low handle time and quick turnaround at the cost of two card approvals a month. The manager defers.",
+      "lesson": "Declining a harmful practice while stating your value can stop the pressure if your results are strong.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        14
+      ],
+      "domain": "D4",
+      "situations": [
+        "pushback-from-senior",
+        "saying-no"
+      ],
+      "where": "XVhR5R19gtI [00:00]"
+    },
+    {
+      "situation": "As escalations manager, Veronika takes a call from a crying customer complaining an agent, Cynthia, was rude and threatened to hang up.",
+      "roles": [
+        "Veronika: escalations manager",
+        "customer: complainant",
+        "Cynthia: agent"
+      ],
+      "what_happened": "Veronika apologises and insists on listening to the recording together despite the customer's resistance. The recording shows the customer abusing Cynthia. Veronika suspends the account, saying had Cynthia been wrong she'd be coached and the customer credited, and 'We back our employees here.'",
+      "lesson": "Verify before acting on a complaint about your report; back them when the facts support them.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": "An engineering manager gets an escalation that their engineer was rude in an incident channel; they read the log before responding, and defend the engineer if the escalator was the aggressor.",
+      "principle_refs": [
+        17
+      ],
+      "domain": "D10",
+      "situations": [
+        "being-blamed"
+      ],
+      "where": "iI5EeLpyCHU [00:00]"
+    },
+    {
+      "situation": "Veronika is asked by her manager whether a Spanish-speaking resume skill comes with a differential.",
+      "roles": [
+        "Veronika: candidate",
+        "hiring manager"
+      ],
+      "what_happened": "Told it's $1/hour and not negotiable, she just asks again; the manager talks herself up to $1.50 and then $2.50 'approved by the board'.",
+      "lesson": "Ask if it's negotiable; scarce skills justify a premium and first offers move.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        20
+      ],
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation",
+        "interview"
+      ],
+      "where": "MmjKOFxCo2M [00:00]"
+    },
+    {
+      "situation": "Management announces short staffing and asks frontline staff to stay late and take extra shifts; no hiring budget.",
+      "roles": [
+        "Veronika: frontline",
+        "manager presenting"
+      ],
+      "what_happened": "Veronika asks why a requisition open 3 months isn't filled, notes the CEO's $4M bonus, asks whether managers will also step up (no), and asks who will pick up her daughter and cook dinner. The manager ends the meeting to 'make some phone calls'.",
+      "lesson": "Fairness questions in public expose one-sided asks, but rarely change the outcome on the spot.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        22
+      ],
+      "domain": "D1",
+      "situations": [
+        "exec-update",
+        "pushback-from-senior"
+      ],
+      "where": "s9SqiUt0Cuc [07:02]"
+    },
+    {
+      "situation": "Veronika asks HR to remove her write-up because the CEO and head of HR were caught in a relationship against policy.",
+      "roles": [
+        "Veronika: employee",
+        "HR rep"
+      ],
+      "what_happened": "HR says they're separate incidents and refuses; Veronika argues leaders must lead by example or nobody needs to follow rules. The write-up stays.",
+      "lesson": "Pointing at leaders' hypocrisy doesn't undo your own disciplinary record.",
+      "mistake": "Using others' misconduct as grounds to erase your own.",
+      "better_move": "Contest the write-up on its own merits; raise leadership misconduct separately through proper channels.",
+      "workplace_analog": null,
+      "principle_refs": [],
+      "domain": "D1",
+      "situations": [
+        "receiving-criticism"
+      ],
+      "where": "KxY1oOxhv44 [05:01]"
+    },
+    {
+      "situation": "HR calls Veronika as a witness to an NDA retirement deal for Christine, who made ableist, homophobic and ageist comments and keeps full pension.",
+      "roles": [
+        "Veronika: witness",
+        "HR rep",
+        "Christine: offender (absent)"
+      ],
+      "what_happened": "Veronika objects that Christine just walks away, says she signed the NDA 'Abraham Lincoln', and announces she'll tell everyone because the company always sweeps things under the rug. HR admits they didn't think it through.",
+      "lesson": "Choose witnesses and confidants carefully; quiet settlements for repeat misconduct breed resentment and leaks.",
+      "mistake": "HR picking an outspoken witness for a hush-hush deal; Veronika signing a fake name is itself bad faith.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [],
+      "domain": "D1",
+      "situations": [],
+      "where": "WGJepRLVpC8 [00:00]"
+    },
+    {
+      "situation": "Managers are short-staffed but nobody dares to ask Veronika to stay late.",
+      "roles": [
+        "managers",
+        "Veronika"
+      ],
+      "what_happened": "Everyone says 'not it'; the manager who finally approaches her backs out and declares they don't need anyone. In another skit, when she says yes to staying, the manager worries something is wrong and sends her home.",
+      "lesson": "A consistent reputation for firm boundaries means people stop making marginal asks.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        13
+      ],
+      "domain": "D12",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "JxhrFGtSRvQ [00:00]"
+    },
+    {
+      "situation": "A coworker with kids wants Veronika to give up a week of PTO booked 3 months ahead so he can attend a field trip.",
+      "roles": [
+        "Veronika: employee without children",
+        "coworker: parent"
+      ],
+      "what_happened": "He says her plans aren't important since she has no kids. She notes her seniority and that she requested 3 months in advance, and says his late planning isn't her problem.",
+      "lesson": "Advance requests and seniority are neutral claims; don't accept 'my life matters more' framing.",
+      "mistake": "Coworker discounting others' plans based on family status.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        21
+      ],
+      "domain": "D12",
+      "situations": [
+        "conflict-with-peer",
+        "saying-no"
+      ],
+      "where": "eRV969oOMKY [00:02]"
+    },
+    {
+      "situation": "A recruiter calls to say the company went 'a different direction' after five interviews in which Veronika was told she was a top contender.",
+      "roles": [
+        "Veronika: candidate",
+        "Lillian: recruiter"
+      ],
+      "what_happened": "Veronika says she'll invoice for the 10 hours and the specific problem-solving knowledge they extracted, at her $400/hour consulting rate. The recruiter calls it rude; Veronika says she doesn't need to be professional since they aren't hiring her.",
+      "lesson": "Be wary of interview loops that extract free consulting; keep detailed solutions for after an offer.",
+      "mistake": "Burning the bridge with the recruiter.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [],
+      "domain": "D11",
+      "situations": [
+        "interview"
+      ],
+      "where": "fAolImcIUtU [00:02]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "Given anonymous, vague negative feedback",
+      "line": "Okay. And what was the situation that made me difficult to work with?",
+      "avoid": false,
+      "instead": null,
+      "why": "Pulls the feedback toward something concrete and actionable.",
+      "domain": "D3",
+      "situations": [
+        "receiving-criticism"
+      ],
+      "where": "JQrOkNAjcXs [01:03]"
+    },
+    {
+      "use_when": "Following up any verbal agreement with a manager",
+      "line": "Just recapping the conversation we just had. ... Let me know if you have any questions.",
+      "avoid": false,
+      "instead": null,
+      "why": "Creates a written record and invites corrections.",
+      "domain": "D7",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "MXY_mTWxtx4 [01:02]"
+    },
+    {
+      "use_when": "Offered a promotion, raise or new arrangement that sounds too good",
+      "line": "What's the catch?",
+      "avoid": false,
+      "instead": null,
+      "why": "Surfaces hidden costs (extra hours) before you accept.",
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation"
+      ],
+      "where": "F2micE7XpnY [00:01]"
+    },
+    {
+      "use_when": "An offer's terms are unfavourable and you want them stated plainly",
+      "line": "So, you want me to do managerial work with no pay for 90 days, and it's not even a guarantee that I'm going to get the position once the 90 days are up. Am am I understanding that correctly?",
+      "avoid": false,
+      "instead": null,
+      "why": "Paraphrasing back exposes the deal's imbalance without accusing.",
+      "domain": "D4",
+      "situations": [
+        "promo-case",
+        "comp-negotiation"
+      ],
+      "where": "VwJQt7U6F8c [00:01]"
+    },
+    {
+      "use_when": "Someone called you out publicly and now wants to move it offline once fault shifts",
+      "line": "For future references, if you ever want to ask me about something that you think I haven't done, either start with it offline or we're having the whole conversation online with everyone else that you decided to bring it up in front of.",
+      "avoid": false,
+      "instead": null,
+      "why": "Sets a fair rule for future accusations.",
+      "domain": "D3",
+      "situations": [
+        "being-blamed",
+        "meeting-facilitation"
+      ],
+      "where": "8jhAao4TJFA [01:00]"
+    },
+    {
+      "use_when": "Asked to take on extra work as a 'favour'",
+      "line": "My life doesn't run on favors, my life runs on income.",
+      "avoid": false,
+      "instead": null,
+      "why": "Reframes the favour as uncompensated work.",
+      "domain": "D4",
+      "situations": [
+        "scope-negotiation"
+      ],
+      "where": "YMNNyj_5i2s [07:06]"
+    },
+    {
+      "use_when": "Declining when the benefit that made you agree is withdrawn",
+      "line": "It has to be a mutual benefit in order for me to do this.",
+      "avoid": false,
+      "instead": null,
+      "why": "Names the condition of your yes.",
+      "domain": "D4",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "SH3KYprMHx8 [00:00]"
+    },
+    {
+      "use_when": "Setting a boundary after someone raised their voice at you",
+      "line": "If there's something that you need to say, if you need to address me about something, that's okay. Let's have a conversation like adults, but don't ever raise your voice at me again.",
+      "avoid": false,
+      "instead": null,
+      "why": "Separates the legitimate issue from the unacceptable delivery.",
+      "domain": "D3",
+      "situations": [
+        "pushback-from-senior"
+      ],
+      "where": "-8tVaSR9J_g [00:01]"
+    },
+    {
+      "use_when": "Appealed to as a 'team player' to work outside contracted hours",
+      "line": "I am a team player from 9:00 to 5:00, Monday through Friday.",
+      "avoid": false,
+      "instead": null,
+      "why": "Accepts the value while bounding it.",
+      "domain": "D12",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "WNHBZeh1Egg [02:03]"
+    },
+    {
+      "use_when": "A rate or differential is quoted to you",
+      "line": "And is that negotiable?",
+      "avoid": false,
+      "instead": null,
+      "why": "Simple question that often unlocks a higher number.",
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation",
+        "interview"
+      ],
+      "where": "MmjKOFxCo2M [00:00]"
+    },
+    {
+      "use_when": "Someone is hostile while you stay calm",
+      "line": "Do you see how calm and respectfully I'm treating you? ... I need that energy given back to me.",
+      "avoid": false,
+      "instead": null,
+      "why": "Makes reciprocal respect the condition for continuing.",
+      "domain": "D3",
+      "situations": [
+        "conflict-with-peer"
+      ],
+      "where": "MEBsQATWzeM [00:00]"
+    },
+    {
+      "use_when": "Someone vents about a policy you can't change and wants you to agree it's dumb",
+      "line": "How exactly would you like me to respond to that?",
+      "avoid": false,
+      "instead": null,
+      "why": "Declines to be drawn into agreeing or defending.",
+      "domain": "D3",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "twtW4ApzJOA [00:01]"
+    },
+    {
+      "use_when": "Frustrated with a rule, talking to the person who only enforces it",
+      "line": "Okay, I know you didn't make this rule. So, I'm not going to continue to go back and forth with you because you didn't do this.",
+      "avoid": false,
+      "instead": null,
+      "why": "Preserves the relationship with the messenger and redirects to the owner.",
+      "domain": "D3",
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "where": "OPxrrvI2olk [02:03]"
+    },
+    {
+      "use_when": "Asked to stay late and willing to help within limits",
+      "line": "Sure, not a problem. ... I can stay till about 6:30, then I have to go.",
+      "avoid": false,
+      "instead": null,
+      "why": "Bounded yes protects your time while helping.",
+      "domain": "D12",
+      "situations": [
+        "deadline-pressure"
+      ],
+      "where": "KxY1oOxhv44 [03:01]"
+    },
+    {
+      "use_when": "A manager's mistake about policy threatens something they promised you",
+      "line": "So if that wasn't permitted, that's something that you as a manager needed to know before you called me.",
+      "avoid": false,
+      "instead": null,
+      "why": "Places responsibility for the broken promise on the promiser.",
+      "domain": "D7",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "IJwHgV8H49s [01:03]"
+    }
+  ],
+  "notes": "Many compilation videos repeat earlier skits verbatim (e.g. YMNNyj_5i2s, s9SqiUt0Cuc, WNHBZeh1Egg, KxY1oOxhv44, twtW4ApzJOA); deduplicated. Several skits are comedic/retaliatory (stealing from warehouse, password prank, mechanic, Florida, baby shower) and were skipped. Many of Veronika's moves are deliberately confrontational for comedy; backfires_when notes where relevant."
+}

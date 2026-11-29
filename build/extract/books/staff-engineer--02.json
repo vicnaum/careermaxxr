@@ -1,0 +1,1822 @@
+{
+ "unit": "staff-engineer--02",
+ "source": {
+  "type": "book",
+  "title": "Staff Engineer: Leadership Beyond the Management Track",
+  "author": "Will Larson",
+  "year": 2021
+ },
+ "principles": [
+  {
+   "claim": "Fold your technical vision into other people's views instead of insisting everyone follow it exactly, even when that means accepting a detour.",
+   "mechanism": "Holding everyone to your exact vision may get you to one level of success, but it caps how much progress happens around you. Growing other leaders gets far more done than you can alone.",
+   "how": "When someone deviates from your vision, ask whether the detour still moves things forward overall. If it does, back it. Practise following as well as leading.",
+   "backfires_when": null,
+   "term": "learning to follow",
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "quote": "continued growth requires learning to incorporate your worldview into the worldviews of those around you, accelerating overall progress around you even if it means tolerating a detour from your vision.",
+   "where": "(section preceding 'Learn to never be wrong')"
+  },
+  {
+   "claim": "Aim to be right without dominating the room: commit to the best outcome for everyone, be willing to leave your starting position, and assume some missing context explains why views conflict.",
+   "mechanism": "People who win every debate by force mostly persuade through their peers giving up, which drains the room. Looking for the shared best outcome keeps you right and also keeps people willing to work with you.",
+   "how": "Hold deep technical opinions, but stay pragmatic and skeptical of your own position. When views clash, look for the piece of context that makes both sides make sense, and move off your starting point when it is warranted.",
+   "backfires_when": null,
+   "term": "Learn to never be wrong",
+   "evidence": "anecdote",
+   "domain": "D2",
+   "domains2": [
+    "D8",
+    "D3"
+   ],
+   "situations": [
+    "design-review",
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "quote": "the default assumption that there’s always an additional piece of context that reconciles seemingly conflicting perspectives into a unified view.",
+   "where": "Learn to never be wrong"
+  },
+  {
+   "claim": "Go into meetings to agree on the problem, understand everyone's needs and work out what alignment requires, not to win people over to your solution.",
+   "mechanism": "Trying to get the room to agree with you makes the meeting a zero-sum debate. Even if you win, you learn nothing and nobody leaves energized. Treating each meeting as one round in a longer relationship keeps the project and your relationships healthy.",
+   "how": "Before the meeting, set yourself three goals: agree on the problem, understand each perspective, and identify the next steps toward alignment. If the room is ready, land the decision. If it is not, do not force it.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D2"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "design-review",
+    "cross-team-alignment"
+   ],
+   "quote": "The most effective engineers go into each meeting with the goal of agreeing on the problem at hand, understanding the needs and perspectives within the room, and identifying what needs to happen to align on an approach.",
+   "where": "Listen, clarify and read the room"
+  },
+  {
+   "claim": "In a contentious meeting, ask three good questions before you give your own view.",
+   "mechanism": "Specific questions asked out of real curiosity sharpen the conversation, make it safe for others to ask questions, and free the person answering from having to defend their position.",
+   "how": "Ask specific questions that you actually want answered, such as about constraints, goals or concerns. Ask at least three before stating your position.",
+   "backfires_when": null,
+   "term": "listen through questions",
+   "evidence": "assertion",
+   "domain": "D2",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "conflict-with-peer",
+    "design-review"
+   ],
+   "quote": "In a potentially contentious meeting, ask three good questions before you share your perspective, and you’ll see the room shift around you.",
+   "where": "Listen, clarify and read the room"
+  },
+  {
+   "claim": "When a discussion has no clear goal, state what you think the goal is as a clarifying question.",
+   "mechanism": "Ad-hoc conversations drift without a shared purpose. Checking the goal re-anchors everyone without you seizing control.",
+   "how": "Phrase it as a statement inside a check, for example: 'Just to check, our goal here is to decide X?' Do it once, and preferably only when nobody else has tried.",
+   "backfires_when": "It disrupts the meeting if you do it too often or after someone else has already reframed. Meetings with several failed reframings almost always end by scheduling another meeting.",
+   "term": "define the purpose",
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "quote": "If you ever find yourself in a conversation with an unclear goal, then define the purpose. Take a moment to ask if your understanding of what the group hopes to accomplish is correct.",
+   "where": "Listen, clarify and read the room"
+  },
+  {
+   "claim": "Read the room and do not force agreement when people are too far apart. Move the topic to a smaller group or escalate it instead.",
+   "mechanism": "Pushing for agreement puts so much pressure on the discussion that it rarely ends well.",
+   "how": "When positions are far apart, name a subgroup to dig into the issue together, or name the right person outside the room to escalate to, and end the push in this meeting.",
+   "backfires_when": null,
+   "term": "read the room",
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "conflict-with-peer",
+    "cross-team-alignment"
+   ],
+   "quote": "If the folks in the room are too far apart, then identify a subgroup who are able to spend more time digging into it together or identify an appropriate party to escalate to outside of the room.",
+   "where": "Listen, clarify and read the room"
+  },
+  {
+   "claim": "Practise facilitation skills on purpose by choosing one skill each week and rehearsing before hard meetings.",
+   "mechanism": "Every meeting, document comment and pull request is a chance to practise, and choosing a focus turns everyday work into practice.",
+   "how": "At the start of each week, pick one skill: asking questions, defining the purpose or reading the room. Before a difficult meeting, rehearse in your head or with a peer how you will use it.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "quote": "Start each week by picking one of these skills you want to explicitly use in the meetings you head into.",
+   "where": "How to practice"
+  },
+  {
+   "claim": "To handle a difficult colleague who blocks group decisions, invite someone they can't act up in front of, or align with them one-on-one before the meeting.",
+   "mechanism": "People who won't compromise behave differently in front of their manager or the CTO. People who feel heard in advance are less likely to derail the group.",
+   "how": "Add their manager or a senior leader to the meeting, or spend real time aligning with them beforehand so they feel heard. This works best with people you deal with only occasionally.",
+   "backfires_when": "For someone in your area of responsibility or someone you work with often, use direct feedback instead (see the next principle).",
+   "term": "jerks",
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "quote": "investing heavily into aligning with them before the meeting, so they feel heard and are less likely to derail the discussion",
+   "where": "Jerks"
+  },
+  {
+   "claim": "With a difficult colleague you work with often or are responsible for: give honest, kind feedback twice, document both times, then take it to their manager in person.",
+   "mechanism": "Repeated, documented feedback gives the person a fair chance and gives their manager specific facts to act on rather than complaints.",
+   "how": "Give the feedback kindly but honestly. Give it a second time. Write down both conversations. If nothing improves, raise it with their manager face to face or on video, bringing the documentation.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D3",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "giving-feedback",
+    "conflict-with-peer"
+   ],
+   "quote": "give them the feedback as kindly as you can while still being honest. Give it a second time. Document both, and if you don’t see an improvement, then communicate the concerns to their manager",
+   "where": "Jerks"
+  },
+  {
+   "claim": "Remember that your title shields you from bad behaviour, so anything that feels borderline to you is probably worse for less senior people.",
+   "mechanism": "Difficult people adjust their behaviour to the status of the person in front of them, so senior people see a milder version.",
+   "how": "When deciding whether to act on someone's behaviour, adjust for your own seniority and assume more junior colleagues get it worse.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "conflict-with-peer"
+   ],
+   "quote": "If the behavior feels borderline for you, it’s potentially more egregious for others.",
+   "where": "Jerks"
+  },
+  {
+   "claim": "Being easy to involve matters more for a senior career than being technically right, because personal conflict derails more projects than technical complexity does.",
+   "mechanism": "Collaborative relationships feel slow to start but finish work without disruption, and lasting as a senior leader depends on keeping that support.",
+   "how": "Spend time on the partnership even when it delays the start. People who burn bright without relationships later lack the support to make progress.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "conflict-with-peer"
+   ],
+   "quote": "This approach is powerful because more complex projects get derailed by personal conflict than by technical complexity, and this is a repeatable way to replace tension with partnership.",
+   "where": "How it helps"
+  },
+  {
+   "claim": "Measure your long-term success by how much the organization benefits from your work without relying on you. The best discussion is one you turn out not to have been needed for.",
+   "mechanism": "Being the go-to person who must be in every discussion limits the organization to your bandwidth and stops others from growing.",
+   "how": "After you make a key contribution in a discussion, ask what would need to happen for someone else to make it next time, and set that up.",
+   "backfires_when": null,
+   "term": "create space for others",
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "quote": "A good discussion is, in this new world, one that it turns out you didn’t need to attend. When you make a key contribution, feel good about it, and then think about what needs to happen for someone else to make that contribution next time.",
+   "where": "Discussions"
+  },
+  {
+   "claim": "To widen participation in a meeting, ask more questions than you make statements, and bring in quiet people one at a time.",
+   "mechanism": "Questions make it easier for others to contribute. Opening the floor to everyone, or calling on two or three people at once, confuses things, while one direct invitation works.",
+   "how": "When someone isn't participating, invite exactly that one person by name. If someone who should be there is missing, ask the meeting organiser to include them next time and explain why.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "quote": "If you see someone in the meeting who isn’t participating, pull them into the discussion. It works best to pull exactly one person at a time into the discussion.",
+   "where": "Discussions"
+  },
+  {
+   "claim": "As a senior person, volunteer for low-status tasks such as taking notes and following up on action items.",
+   "mechanism": "When a senior person takes notes, it stops being seen as low-status work, frees someone else to speak, and gives you something to do besides talking. Being useful also earns you a place in more senior rooms.",
+   "how": "Raise your hand to take notes or own follow-ups, especially when the work isn't exciting.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "quote": "Be the one to take notes. This helps destigmatize note-taking as “low status” and also frees up an alternative would-be notetaker to contribute more instead.",
+   "where": "Discussions"
+  },
+  {
+   "claim": "Write down how you reached a decision and why, not just the decision itself, so others can learn your judgment.",
+   "mechanism": "Judgment that stays invisible looks like mysterious genius that nobody can learn. Written reasoning lets people learn from your decisions instead of just following orders.",
+   "how": "In design documents and decision records, include the options you considered, how you evaluated them and your rationale, alongside the answer.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D5",
+    "D10"
+   ],
+   "situations": [
+    "written-proposal"
+   ],
+   "quote": "By writing down the process of finding an answer, as well as the rationale for the answer, folks around us can begin to learn from our decisions rather than simply being directed by them",
+   "where": "Decisions"
+  },
+  {
+   "claim": "Share your thinking early, before you've settled on a decision.",
+   "mechanism": "Most people, you included, find it hard to back away from an opinion once it's formed. Early feedback is easier to use and lets others see, and shape, where your thinking is going.",
+   "how": "Send rough drafts and half-formed options for comment instead of polished conclusions.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D2"
+   ],
+   "situations": [
+    "written-proposal",
+    "design-review"
+   ],
+   "quote": "Circulate early, and do it before you’ve crystallized on a decision. Most folks struggle to walk back from a formed opinion",
+   "where": "Decisions"
+  },
+  {
+   "claim": "Stop giving style feedback on other people's decisions. Comment only on things that change the outcome.",
+   "mechanism": "Small preference comments from a senior person pull decisions toward you and take ownership away from the people making them.",
+   "how": "Before you comment, ask whether it would meaningfully change the project's success. If not, drop it. If it's useful but not critical, say it privately instead of raising it in the meeting.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D10",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "design-review",
+    "giving-feedback"
+   ],
+   "quote": "If a piece of feedback won’t meaningfully change a project’s success, then consider not giving it.",
+   "where": "Decisions"
+  },
+  {
+   "claim": "Don't weigh in on everything to justify your seniority, and don't require every decision to match one you made before.",
+   "mechanism": "Commenting to show value puts insecurity ahead of impact, takes up the room and stops others from growing as leaders.",
+   "how": "Speak when you add something distinct. In operating meetings, hold back ideas that are only there to show you're contributing.",
+   "backfires_when": null,
+   "term": "showing value",
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "design-review",
+    "meeting-facilitation"
+   ],
+   "quote": "Some senior folks feel like they need to weigh in on everything to justify their seniority.",
+   "where": "Decisions"
+  },
+  {
+   "claim": "Change your mind openly after listening to colleagues.",
+   "mechanism": "It shows respect, and it shows the organization that good arguments win rather than bluster.",
+   "how": "When someone's input changes your view, say so explicitly and credit them.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D2"
+   ],
+   "situations": [
+    "design-review"
+   ],
+   "quote": "One of the biggest signs of respect for your coworkers is listening to them and then changing your mind afterward. If senior leaders don’t change their mind, then soon everyone will correlate bluster with success",
+   "where": "Decisions"
+  },
+  {
+   "claim": "When critical work comes to you, first ask who else could succeed at it and grow from it, then help them lead it.",
+   "mechanism": "Sponsorship turns your own career-making opportunities into growth for others and multiplies your leverage beyond what you can do yourself.",
+   "how": "Get the other person to lead the work, then help them set it up: discuss their approach, initial concerns and which stakeholders to talk to early. For new work you spot, have them write the proposal you planned to write, and build support for it as you would for your own.",
+   "backfires_when": null,
+   "term": "sponsorship",
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [],
+   "quote": "When critical work comes to you, your first question should become, “Who could be both successful with and grown by this work?”",
+   "where": "Sponsorship"
+  },
+  {
+   "claim": "Once you've handed work to someone, let it really be theirs, including approaches you wouldn't have taken.",
+   "mechanism": "Ownership only develops people if they make the real calls. If it goes badly they learn, and if it goes well you learn something.",
+   "how": "Advise and give context, but accept their decision even when you disagree.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D10",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [],
+   "quote": "Importantly, when the work becomes theirs, you have to let it be theirs.",
+   "where": "Sponsorship"
+  },
+  {
+   "claim": "Make sponsorship your default, but keep some hands-on project work so you stay in touch with how things actually work.",
+   "mechanism": "Sponsoring alone cuts you off from how the software, tooling and organization really behave, while doing everything yourself stops others from growing.",
+   "how": "Keep a sponsorship journal and sponsor someone at least a few times a month. If you haven't worked directly on anything in the past few months, correct that too.",
+   "backfires_when": null,
+   "term": "sponsorship journal",
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [],
+   "quote": "keep a sponsorship journal and ensure you’re sponsoring others at least a few times a month",
+   "where": "Sponsorship"
+  },
+  {
+   "claim": "Give away the recognition and gatekeeping power that got you promoted, because a company that depends on you is limited by your limits.",
+   "mechanism": "Being the go-to person or the one who controls technical direction feels powerful. At best the company thrives only until you leave; more often it is held back by you.",
+   "how": "Keep passing the work, recognition and rewards that made your name to others. There will always be new work for you.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [],
+   "quote": "The only way to remain a long-term leader of a genuinely successful company is to continually create space for others to take the recognition, reward, and work that got you to where you’re currently sitting.",
+   "where": "What if you don’t?"
+  },
+  {
+   "claim": "Build a personal network of peers doing similar senior work to get honest feedback and career advice.",
+   "mechanism": "It gets lonelier the higher you go. Trusted peers challenge you, share unfiltered views of the problems and solutions they see, and help you handle career challenges.",
+   "how": "Keep recurring monthly lunches, coffees or dinners with former managers, colleagues and senior engineers you trust, inside or outside your company and your area.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "networking"
+   ],
+   "quote": "As I talked to more and more Staff-plus engineers about career advice, the most consistent recommendation was to develop a personal network of peers doing similar work.",
+   "where": "Build a network of peers"
+  },
+  {
+   "claim": "Make yourself easy to find by writing, speaking or joining public communities about senior engineering work.",
+   "mechanism": "Staff-plus engineers badly want community, so anyone visibly contributing attracts peers. Conference speaker networks can also lead to job offers.",
+   "how": "Write up your view of the role, give conference talks, or start small by joining relevant Slack communities or starting a Twitter account.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "networking"
+   ],
+   "quote": "There is so much pent-up demand for community among Staff-plus engineers that the easiest way to build your network is being easy to find as a Staff-plus engineer.",
+   "where": "Be visible"
+  },
+  {
+   "claim": "Build your network inside your current company, with connections across many teams.",
+   "mechanism": "Internal networking happens partly on its own through work, improves your day-to-day effectiveness, and becomes an industry network as colleagues move to other companies.",
+   "how": "Deliberately build relationships across multiple teams and groups as part of everyday work.",
+   "backfires_when": "It is less effective at smaller or less prestigious companies.",
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D1",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "quote": "it’s often easier to do at the company you’re already in, where it happens semi-organically and semi-deliberately over the course of your work.",
+   "where": "Internal networks, too"
+  },
+  {
+   "claim": "Build your network slowly through a few people you genuinely trust and respect, starting with short, specific requests for advice.",
+   "mechanism": "The number of contacts doesn't matter. Trusted relationships are what help with hard problems. A short, specific question is easy to answer and asks for no commitment.",
+   "how": "Send someone you respect a 1–2 paragraph email or DM with one specific question. If they reply, thank them and ask another question 6–12 months later. Help when they ask you for something. If they don't reply, move on without comment.",
+   "backfires_when": "Collecting contacts in bulk, such as engineering 'chance' meetings, crosses personal boundaries and doesn't work.",
+   "term": "quality over quantity",
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "networking"
+   ],
+   "quote": "Find someone you respect and send them a short 1-2 paragraph email or DM with a specific question asking for advice. If they reply, thank them and send another question in six to twelve months.",
+   "where": "Quality over quantity"
+  },
+  {
+   "claim": "With executives, aim to draw out their perspective and align with their priorities, not to change their mind.",
+   "mechanism": "Exec meetings are almost always about planning, status or resolving misalignment. Going in to persuade makes you look inflexible, while going in to understand makes you look strategic and gives you what you need to adapt your plan.",
+   "how": "Before the meeting, identify which of the three it is (planning, status, misalignment). In the room, focus on drawing out the executive's priorities and constraints.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D7",
+    "D2"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting"
+   ],
+   "quote": "If you go into the meeting to change their mind, you’ll probably come across as inflexible. Go into the meeting to understand how you can align with their priorities.",
+   "where": "How to communicate effectively"
+  },
+  {
+   "claim": "Find out how each executive prefers to take in information, and present it that way.",
+   "mechanism": "Executives are used to receiving information processed in one particular way. Presenting it any other way causes miscommunication that neither side can explain, and you often get no second chance before the decision.",
+   "how": "For pattern-matchers, expect and welcome detailed questions instead of a structured walk-through. For data-driven executives, tie each claim to specific data in the main body, not an appendix. Do the homework before the meeting.",
+   "backfires_when": null,
+   "term": "preprocessing reality",
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting"
+   ],
+   "quote": "preprocessing information the wrong way for a given executive will frequently create miscommunication that neither participant can quite explain.",
+   "where": "Why this is hard"
+  },
+  {
+   "claim": "Open every document with a paragraph that states the situation, the complication, the core question and your answer.",
+   "mechanism": "A well-structured opening is often enough to start the important conversation, and writing it sharpens your thinking even if nobody reads further.",
+   "how": "Situation: the relevant context. Complication: why it is a problem now. Question: the core question to answer. Answer: your best answer. For example: we doubled engineering and shipped less; doubling again will hurt velocity and budget; should we keep doubling? Pause hiring for six months and gel the team.",
+   "backfires_when": null,
+   "term": "SCQA",
+   "evidence": "first-hand",
+   "domain": "D5",
+   "domains2": [],
+   "situations": [
+    "written-proposal",
+    "exec-update",
+    "decision-request"
+   ],
+   "quote": "I’d particularly recommend every document’s opening paragraph follow the SCQA format",
+   "where": "How to communicate effectively"
+  },
+  {
+   "claim": "Give the summary idea before the supporting ideas, organising your arguments in groups of no more than three, most important first.",
+   "mechanism": "Controlling the order in which ideas are presented is the most important part of clear writing. Leading with the summary tells the reader what matters.",
+   "how": "Brainstorm the arguments that support your answer, group related ones, shape them into three top-level arguments with up to three sub-arguments each, repeat at each level, and order each group by importance.",
+   "backfires_when": "It can feel heavy at first. Start with SCQA and adopt the full Pyramid Principle only if people say your presentations are hard to follow.",
+   "term": "Pyramid Principle",
+   "evidence": "first-hand",
+   "domain": "D5",
+   "domains2": [],
+   "situations": [
+    "written-proposal",
+    "presenting",
+    "exec-update"
+   ],
+   "quote": "The clearest sequence is always to give the summarizing idea before you give the individual ideas being summarized.",
+   "where": "How to communicate effectively"
+  },
+  {
+   "claim": "Before presenting to executives, get feedback on your document from peers and stakeholders so there are no surprises in the room.",
+   "mechanism": "Aligning stakeholders beforehand removes surprises, and peers who have presented to these executives know what works.",
+   "how": "Circulate the structured document to stakeholders and to peers with experience presenting to the same executives, and revise based on what they say.",
+   "backfires_when": null,
+   "term": "nemawashi",
+   "evidence": "assertion",
+   "domain": "D2",
+   "domains2": [
+    "D5",
+    "D1"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "cross-team-alignment"
+   ],
+   "quote": "After you’ve written your structured document, gather feedback on it from your peers and stakeholders.",
+   "where": "How to communicate effectively"
+  },
+  {
+   "claim": "In executive meetings, set an agenda but value engaged discussion over covering every item.",
+   "mechanism": "Much of the value of these meetings is in building the relationship, which a rigid march through the agenda sacrifices.",
+   "how": "Share a clear agenda, then follow the executives into the discussion they want rather than steering back to the next slide.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting"
+   ],
+   "quote": "A great meeting with executive leadership is defined by engaged discussion, not addressing every topic on the agenda.",
+   "where": "How to communicate effectively"
+  },
+  {
+   "claim": "Never fight an executive's feedback in the meeting. Collect it, offer one or two relevant data points if you disagree with a decision, then let it go and revisit later.",
+   "mechanism": "Executives often have critical feedback without the right framing. If you seem resistant, they hold back their comments and you lose the input. Changing their mind later works better than pushing back in the room.",
+   "how": "Take notes and save judgment until afterwards. If a decision you disagree with is being made, offer one or two pieces of data, then stop. Reflect afterwards and follow up.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D3",
+    "D5"
+   ],
+   "situations": [
+    "exec-update",
+    "pushback-from-senior",
+    "receiving-criticism"
+   ],
+   "quote": "If there’s a decision that needs to be made that you disagree with, then you should inject one or two pieces of relevant data that might change their mind, but afterward, let it go.",
+   "where": "Mistakes to avoid"
+  },
+  {
+   "claim": "Tell executives about problems openly. Once an issue is out in the open, you can work on fixing it instead of hiding it.",
+   "mechanism": "Hiding problems always goes badly. Agreeing when an executive spots an issue and following up with data builds credibility, while arguing destroys it.",
+   "how": "Raise known problems proactively. If an executive spots one in the meeting, agree, own it and promise more data afterwards.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D5"
+   ],
+   "situations": [
+    "exec-update",
+    "being-blamed",
+    "incident-postmortem"
+   ],
+   "quote": "Successful folks look at informing executives as absolution: once it’s on the table, you can move towards solving it rather than hiding it.",
+   "where": "Mistakes to avoid"
+  },
+  {
+   "claim": "Never bring an executive a question without your proposed answer.",
+   "mechanism": "A problem without a proposal makes executives wonder whether they need someone more senior, and the room cannot align without a proposal to align behind.",
+   "how": "Even when you're unsure, bring a recommended answer as the anchor for discussion.",
+   "backfires_when": "As general advice for managers ('never bring a problem without a solution') it is not great, but with executives it holds.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "exec-update",
+    "decision-request"
+   ],
+   "quote": "You can’t create alignment in the room unless you have a proposal for folks to align behind.",
+   "where": "Mistakes to avoid"
+  },
+  {
+   "claim": "Don't present to executives the way you were taught at school, building up to a conclusion. Lead with the answer.",
+   "mechanism": "Executives have little time and do not follow a slow build-up to the conclusion.",
+   "how": "Use the Pyramid Principle structure: conclusion first, then supporting arguments.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "quote": "The way you’re taught to present about topics in school is more-or-less the entirely wrong approach for presenting to executives.",
+   "where": "Mistakes to avoid"
+  },
+  {
+   "claim": "Don't fixate on your preferred outcome. Decisions get revisited, and you are missing context.",
+   "mechanism": "Resisting obvious signs that you won't get your way wastes energy and credibility, and almost every decision is reconsidered several times within two years.",
+   "how": "When a decision goes against you, assume there is context you lack, accept it, and wait for the next chance to revisit.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D7",
+    "D1"
+   ],
+   "situations": [
+    "exec-update",
+    "pushback-from-senior",
+    "decision-request"
+   ],
+   "quote": "There is no such thing as a permanent decision: almost every decision will be reconsidered multiple times over the next two years.",
+   "where": "Mistakes to avoid"
+  },
+  {
+   "claim": "Before an executive presentation, send an early draft to one of the attending executives and ask what to change.",
+   "mechanism": "It surfaces the executive's preferences and objections in advance and makes them a co-owner of the presentation.",
+   "how": "Send the draft early, ask directly what they would change, and apply their feedback.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D5",
+    "D2"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting"
+   ],
+   "quote": "send an early draft to an executive attending the meeting and ask them what to change.",
+   "where": "Mistakes to avoid"
+  },
+  {
+   "claim": "Once you reach Senior, the standard career level, take deliberate control of your own progression, because the promotion system no longer pulls you forward and may block you.",
+   "mechanism": "Companies don't expect anyone to move past the career level. Existing Staff engineers protect their prestige, budgets limit headcount, and Staff is a different job, not a better Senior one.",
+   "how": "Treat the promotion to Senior as a reset: stop relying on your manager to steer and actively manage your promotion packet, sponsors, visibility and access to key rooms.",
+   "backfires_when": null,
+   "term": "career level",
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "To go further, you will have to take more deliberate control of your progression",
+   "where": "Getting the title where you are"
+  },
+  {
+   "claim": "Accept that opportunity is unevenly spread in your company, and mostly go with those currents rather than fight them. If you do take on the inequality itself, start by finding a senior sponsor.",
+   "mechanism": "Leadership biases (for example infrastructure valued over product, firefighting over prevention, HQ over remote offices) decide where rewards go, and you can only change a system with sponsorship from inside it.",
+   "how": "Collect data on where opportunity actually goes, decide how fixable it is, and put your effort where the currents help. To change the system, first get a senior sponsor who supports the cause.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "It’s much simpler to align your approach with these unspoken currents rather than reroute the river creating them.",
+   "where": "Opportunity is unevenly distributed"
+  },
+  {
+   "claim": "Try people management if you're curious and want to help a team grow, but not just to speed up your own path to Staff.",
+   "mechanism": "Most companies let you move back to engineering, and management experience broadens your view as an IC. But you have a profound impact on the people you manage, so selfish motives hurt them.",
+   "how": "Treat it as reversible. Go in only if you're motivated by your team's growth.",
+   "backfires_when": "If you take it on only for yourself, you will regret it, and your team will regret it more.",
+   "term": "engineer/manager pendulum",
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "If you’re motivated to help your team grow and succeed, then go ahead and do it; if you’re only doing it for yourself, then don’t.",
+   "where": "Should you try management?"
+  },
+  {
+   "claim": "Start writing your Staff promotion packet long before you expect promotion, and use it as a map, refining it with peers and your manager.",
+   "mechanism": "An early packet shows where your gaps are, focuses your development, and gets your sponsors and network working for you. When the time comes, you edit rather than dig through years of history.",
+   "how": "Template: your Staff projects and their impact, high-leverage improvements to the organization, measurable impact, mentoring, glue work, which leaders advocate for you, and your gaps with plans. Process: know why you want it; expect quarters to years; bring the empty packet to your manager; draft it in an hour; edit two days later; review with Staff-plus peers; review with your manager with a focus on gaps; keep reviewing it in career 1:1s.",
+   "backfires_when": null,
+   "term": "promotion packet",
+   "evidence": "first-hand",
+   "domain": "D9",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "promo-case",
+    "1on1-manager"
+   ],
+   "quote": "Used this way, your packet becomes the map to accomplishing your goal.",
+   "where": "Promotion packets"
+  },
+  {
+   "claim": "Know why you want a Staff role before chasing it, so you don't end up in work that doesn't energise you.",
+   "mechanism": "Many people deliberately choose not to pursue Staff. Chasing the title by imitating others can land you in a role you don't enjoy.",
+   "how": "Write down your reason for pursuing Staff before you start the packet, and test it against the work Staff engineers actually do.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "If you’re more focused on hitting Staff than on setting yourself up to do work that energizes you, it’s easy to end up stuck in a role you don’t want.",
+   "where": "Promotion packets"
+  },
+  {
+   "claim": "Keep reviewing your promotion packet with each new manager so a change of manager doesn't wipe out your progress.",
+   "mechanism": "Progress toward promotion is often lost when your manager changes. A shared document carries the history over.",
+   "how": "Review the packet in career-focused 1:1s, and walk any new manager through it early.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "promo-case",
+    "1on1-manager"
+   ],
+   "quote": "Maintaining this sort of document and reviewing it across managers will help mitigate the loss of progress towards your promotion that often occurs after a manager change",
+   "where": "Promotion packets"
+  },
+  {
+   "claim": "Tell your manager plainly what you want from your career, for example that you want to be recognised as a Staff engineer.",
+   "mechanism": "Sponsors cannot help with goals they don't know about, and telling your manager what you think they want to hear points them in the wrong direction.",
+   "how": "Say explicitly in a 1:1: 'I'm looking to be recognized as a Staff engineer,' and be honest instead of guessing what they want to hear.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D7",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "quote": "A mistake I made early on in my one-on-ones was telling my manager what I thought they wanted to hear, instead of what I actually felt.",
+   "where": "Activating your sponsor"
+  },
+  {
+   "claim": "Treat promotion as a team effort in which your direct manager is your essential sponsor.",
+   "mechanism": "Promotion is not a solo exam. Your manager turns your packet into the company's format, argues for you in calibration and tells you your gaps. Many people who have done the work still lack a sponsor pushing for it to be recognised.",
+   "how": "If you have done the work but aren't recognised, stop collecting more checkboxes and focus on getting your manager actively sponsoring you.",
+   "backfires_when": null,
+   "term": "Don’t play team games alone",
+   "evidence": "anecdote",
+   "domain": "D9",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "promo-case",
+    "calibration",
+    "1on1-manager"
+   ],
+   "quote": "what they’re really missing is a sponsor willing to push for the recognition of their existing work.",
+   "where": "Find your sponsor"
+  },
+  {
+   "claim": "Build enough of a relationship with your skip-level manager and other executives that they remember your impact.",
+   "mechanism": "The people who approve Staff promotions rarely support anyone whose work they don't know. A first-time promoter manager may stumble, and a skip-level can help you move teams if things go wrong with your manager.",
+   "how": "Make sure your skip-level knows your work well enough to recall it in a meeting two months from now. You don't need much time with them, just enough positive visibility.",
+   "backfires_when": null,
+   "term": "executive visibility",
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "skip-level",
+    "promo-case",
+    "calibration"
+   ],
+   "quote": "if they aren’t familiar enough with your work’s impact to remember it in a meeting two months from now, you’re unlikely to get promoted into a Staff role.",
+   "where": "Finding your sponsor"
+  },
+  {
+   "claim": "Make your sponsor's job easy: ask how you can support their advocacy and prepare the materials for them.",
+   "mechanism": "Sponsors have more organizational capital than time to use it, and they help most when you've done the groundwork.",
+   "how": "Ask your sponsor directly how you can support their sponsorship, and go through your promotion packet together.",
+   "backfires_when": "Assuming the sponsor will do all the heavy lifting once identified usually fails.",
+   "term": "activating your sponsor",
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "quote": "Sponsors are folks with more organizational capital than bandwidth to deploy that capital, and they’ll help you most when you align the pieces for them.",
+   "where": "Activating your sponsor"
+  },
+  {
+   "claim": "Ask about your gaps with specific, detailed questions so sponsors don't make up vague answers.",
+   "mechanism": "People rarely answer 'I don't know'. Pushed on vague questions, they produce useless advice. Specific questions do most of the work for them.",
+   "how": "Describe a concrete situation (what you did, what went wrong) and ask how you could have handled it better. If you keep hearing 'work on bigger, high-impact projects', you're asking the wrong question or the wrong person.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "receiving-criticism"
+   ],
+   "quote": "the best questions are very specific and do a lot of the work for the answerer.",
+   "where": "Activating your sponsor"
+  },
+  {
+   "claim": "Build the sponsor relationship over time by helping with their initiatives, not by showing up just before promotion time.",
+   "mechanism": "Sponsors get many requests and notice who appears only right before promotion decisions.",
+   "how": "Stay aligned with your sponsor's initiatives and volunteer for their working groups and projects throughout the year.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D7",
+   "domains2": [
+    "D1",
+    "D9"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "These folks have a lot of people asking them for things, and they are pretty cognizant of folks who show up right before promotion time.",
+   "where": "Activating your sponsor"
+  },
+  {
+   "claim": "If things aren't working with your manager, put about six months of real effort into the relationship before moving teams or companies.",
+   "mechanism": "Transfers usually need your manager's approval, so leaving abruptly burns a bridge. Leadership also means working with people whose goals and styles conflict with yours.",
+   "how": "Actively try to make it work for about six months. If it still doesn't, explore other teams with your skip-level's help, or consider switching companies.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "1on1-manager",
+    "toxic-boss",
+    "skip-level"
+   ],
+   "quote": "If you’ve spent six months proactively trying to make the relationship work, then it probably is time to explore moving teams",
+   "where": "What if it doesn’t work?"
+  },
+  {
+   "claim": "Find out early whether your company has an unwritten Staff-project requirement by getting feedback on your packet well before you're put up for promotion.",
+   "mechanism": "Staff project requirements are usually an unwritten 'soft gate' that comes up in promotion meetings and surprises both manager and candidate.",
+   "how": "Keep your packet current and get feedback on it from your manager and Staff peers well ahead of any promotion attempt.",
+   "backfires_when": null,
+   "term": "Staff project",
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "quote": "The most reliable technique for uncovering these requirements is your “sure thing” promotion not getting approved, but that isn’t much fun.",
+   "where": "Staff project required"
+  },
+  {
+   "claim": "If you're seeking an internal promotion without having held a Staff or management title, expect to need a Staff project, and take one on anyway for the growth.",
+   "mechanism": "Staff projects are complex and ambiguous, have many divided stakeholders, and are high-profile bets where failure is visible. That stretches you in ways other work can't. Getting one depends on leadership trusting you.",
+   "how": "To get access, stay aligned with leadership, be visibly known for the right technical skills, and be patient until the company has a Staff-level problem.",
+   "backfires_when": "Many people reach Staff without one, especially by switching companies, through a long track record or via management.",
+   "term": "Staff project",
+   "evidence": "anecdote",
+   "domain": "D9",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "if you’re looking to get promoted within your current company and haven’t previously held a Staff or management title before, then you’ll likely need to pursue a Staff project to establish yourself at that level.",
+   "where": "Should you pursue a Staff project?"
+  },
+  {
+   "claim": "To get into a decision-making room you need to bring something useful the room lacks, plus a sponsor inside who knows you want to be there.",
+   "mechanism": "Rooms are kept small for efficiency, so they admit only people with a distinct perspective. Your sponsor spends social capital on you and is judged by how you behave. Sponsors often assume you don't want more meetings.",
+   "how": "Identify the unique context you can bring (critical project details, customer relationships, expertise). Find a sponsor in the room and tell them explicitly that you want to be included. If you can't, wait or target a different room.",
+   "backfires_when": null,
+   "term": "getting in the room",
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D9",
+    "D8"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "Your sponsor is probably in many different rooms and probably daydreams of leaving most of those meetings behind them. They won’t necessarily assume you want to be in any particular meeting",
+   "where": "Getting in the room"
+  },
+  {
+   "claim": "Make yourself cheaper to include in senior forums by staying aligned with your sponsor, putting the group's interests first, and being low-friction, prepared and fully present.",
+   "mechanism": "Leaders are judged by how aligned their people are, so an aligned report is safe to sponsor and may even get their seat. People who manage hard conversations calmly get invited back.",
+   "how": "Publicly back your manager's announced direction. Optimise for the whole company. Don't treat every discussion as the last chance to prevent disaster. Read the pre-reads, follow through on commitments, and give the meeting your full attention.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D7",
+    "D6"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "1on1-manager"
+   ],
+   "quote": "sometimes the easiest way to increase your value to the room is by decreasing the cost of including you.",
+   "where": "Getting in the room"
+  },
+  {
+   "claim": "Speak clearly and concisely. Being understood is your responsibility, not the listeners'.",
+   "mechanism": "Brevity lets you get more ideas across in limited meeting time, and a proposal nobody understands has no value however good it is.",
+   "how": "Develop an economy of speech: lead with the point, cut filler, and check that your proposal landed.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D6"
+   ],
+   "situations": [
+    "presenting",
+    "meeting-facilitation"
+   ],
+   "quote": "Keep in mind that it’s your obligation to be understood, not the obligation of everyone else to understand you.",
+   "where": "Getting in the room"
+  },
+  {
+   "claim": "Stay in senior rooms by respecting their purpose: avoid dogmatism, withholding consent, dominating the conversation, embarrassing your sponsor and missing meetings.",
+   "mechanism": "Rooms with limited time and sensitive topics remove people who create friction. Using a room against its own idea of its purpose causes conflict.",
+   "how": "Learn how the room sees its role, which often differs from how outsiders see it. Disagree and commit instead of holding out until people come round. Tell brainstorming apart from operating mode. Show up reliably.",
+   "backfires_when": "Worrying too much about staying in a room can distract you from asking whether it is worth your time at all.",
+   "term": "disagree and commit",
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "quote": "You can often force a group towards your perspective by withholding your consent until thinking moves your way, but the group’s pace will slow to a halt, and you’ll likely get removed from it.",
+   "where": "Staying in the room"
+  },
+  {
+   "claim": "Be choosy about which rooms you stay in. Leave ones that aren't useful and sponsor someone else into your seat.",
+   "mechanism": "There are endless rooms, but the work doesn't actually happen in any of them, and the author has never met anyone who regretted leaving a room too soon.",
+   "how": "Regularly review your recurring forums. Drop the ones that don't pay off and recommend a successor who would benefit.",
+   "backfires_when": null,
+   "term": "exiting the room",
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [],
+   "quote": "If any given room doesn’t feel useful, exit the room. While exiting, sponsor someone else into the opportunity you’re leaving behind.",
+   "where": "Exiting the room"
+  },
+  {
+   "claim": "Become known for good work while taking up as little of the organization's attention as possible, mainly by working on what leadership cares about.",
+   "mechanism": "Leadership teams promote people they know and believe in. Working on what matters is also how a well-run company judges contribution.",
+   "how": "Prioritise company priorities first. Then pick a few channels that suit you, such as long-lived docs, leading forums, celebrating peers' work, weekly notes, the company blog or office hours. Keep some reluctance about self-promotion, but get comfortable with it.",
+   "backfires_when": "There are quick, negative ways to get visible, and visibility that consumes too much bandwidth backfires.",
+   "term": "being visible",
+   "evidence": "anecdote",
+   "domain": "D9",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "Your goal is to be known for good things while minimizing the organizational bandwidth you consume to do so.",
+   "where": "Being visible"
+  },
+  {
+   "claim": "Build external visibility to carve out a niche without competing with peers for internal attention.",
+   "mechanism": "Inside the company, visibility efforts compete for the same leaders' attention. Outside, there is far more room to make a name for yourself.",
+   "how": "Give conference talks, appear on podcasts, turn a problem into a website or book, or start a mailing list.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D9",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "networking"
+   ],
+   "quote": "Internal efforts often end up competing for attention with your peers in a way that external efforts simply don’t.",
+   "where": "External visibility"
+  },
+  {
+   "claim": "Build only as much visibility as you need to stop it blocking your promotion, then put your effort into learning.",
+   "mechanism": "Visibility is limited by leaders' attention, so more of it for you can mean less for others, and it fades, whereas skills last.",
+   "how": "Use the promotion packet to check whether lack of visibility is holding you back. If so, clear that bar and go no further.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "Visibility is a transient currency. Learning and developing yourself is a permanent one",
+   "where": "Should you focus on visibility?"
+  },
+  {
+   "claim": "Switching companies is often the quickest way to a Staff title, because you can keep interviewing until a company values your particular strengths, and the hiring manager acts as your sponsor.",
+   "mechanism": "Internal promotion depends on budget, team seniority, sponsors and headcount. Interviews are unreliable predictors of performance, which lets you find a company that disproportionately values you, and you leave reputation baggage behind.",
+   "how": "Run a broad search, including earlier-stage companies that may value your experience more. Target companies whose needs match your profile (APIs, compilers, speaking).",
+   "backfires_when": "Visa, family or location constraints may make this advice irrelevant. Reputation can also follow you in tech.",
+   "term": "bias arbitrage",
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "interview",
+    "promo-case"
+   ],
+   "quote": "Interviewing creates the opportunity to play “bias arbitrage,” finding a company that disproportionately values you.",
+   "where": "Why leaving works"
+  },
+  {
+   "claim": "Before leaving because of boredom or lack of opportunity, try moving internally. If you're burned out, try negotiating a sabbatical.",
+   "mechanism": "An internal move gets many of the benefits of switching companies while keeping your internal network.",
+   "how": "Look at other teams or roles in the parent company. If you're exhausted, negotiate a paid or unpaid sabbatical, possibly combined with a role change.",
+   "backfires_when": "This may not be possible at small or slow-growing companies. Sabbaticals are more common at large companies.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [],
+   "quote": "it’s worthwhile to at least explore the internal waters first. This lets you carry your internal network with you while still getting many of the advantages of switching companies.",
+   "where": "Things to try before leaving"
+  },
+  {
+   "claim": "If you're badly burned out, consider leaving without a job lined up, but only if you pass a practical checklist, and take at least six months.",
+   "mechanism": "Only six-month-plus breaks seem to fully restore people. Shorter breaks leave them only partly recovered.",
+   "how": "Check: visa allows it; a year of financial runway; a dense or flexible job market; you interview well; a coherent story for why you left; people who will give references. If you go, write about the experience.",
+   "backfires_when": "If any checklist item fails, don't do it.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [],
+   "quote": "if you’re particularly burned out, it’s worth considering leaving your job without another job lined up.",
+   "where": "Leaving without a job"
+  },
+  {
+   "claim": "If you've been repeatedly close to promotion while the bar keeps moving, or your internal reputation is damaged, take that as your company's answer and seriously consider leaving.",
+   "mechanism": "Some companies won't promote you whatever you do, because of reputation, structural bias or a lack of slots. Roughly half the women interviewed changed companies to get the title.",
+   "how": "If you're otherwise happy, first try a deliberate push with the promotion packet. If you've done everything and still can't get there, leave.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "At some point, you have to hear what your current company is telling you.",
+   "where": "Taking the plunge"
+  },
+  {
+   "claim": "For career speed, join a company that values what you're good at more than most companies do.",
+   "mechanism": "If your strengths fill a gap that limits the company's success, your impact is unusually high. Companies that value you for incidentals rather than your real contributions lead to frustration.",
+   "how": "Identify your distinctive strengths and look for companies whose bottleneck matches them.",
+   "backfires_when": "Companies that value your identity or traits such as aggression, rather than your contributions, are a recipe for frustration.",
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "If career velocity is your aim, then join a company that, for whatever reason, disproportionately values what you’re good at.",
+   "where": "Find a place that disproportionately values you"
+  },
+  {
+   "claim": "While interviewing, work out whether the company's leadership runs on exceptions for favoured individuals (meritocrats) or on consistent process (proceduralists), and how you would fit.",
+   "mechanism": "Meritocratic companies reward people who match their picture of high potential. Proceduralist companies give wider access but can be rigid bureaucracies. Your experience depends on how you fit.",
+   "how": "Look for signals: whether compensation bands are respected, whether they create one-off roles, and whether interviews are structured or informal 'feel' conversations.",
+   "backfires_when": null,
+   "term": "Meritocrats and Proceduralists",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "Companies with rigid compensation bands and who actually stick to them tend to be run by Proceduralists. Those that willingly eschew their bands are Meritocrats.",
+   "where": "Meritocrats and Proceduralists"
+  },
+  {
+   "claim": "To learn what kind of Staff engineer a company actually supports, talk to its current Staff-plus engineers about their work rather than asking the company directly.",
+   "mechanism": "Most companies hire only one or two Staff archetypes but use the same title for all of them, and rarely think about it deliberately.",
+   "how": "Reach out to existing Staff-plus engineers and ask what they actually spend their time on.",
+   "backfires_when": null,
+   "term": "Staff archetypes",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview",
+    "networking"
+   ],
+   "quote": "it’s most effective to reach out to some of their existing Staff-plus engineers and get a sense of the work they do.",
+   "where": "Archetypes"
+  },
+  {
+   "claim": "Check how durable your future sponsor is: choose companies with working business models and leaders whose values match senior-most leadership.",
+   "mechanism": "Pockets of fair access built by one leader can collapse when that leader leaves. Values alignment with the top means other potential sponsors remain.",
+   "how": "Assess the company's viability and whether your hiring manager is aligned with the executive team, not just personally appealing.",
+   "backfires_when": null,
+   "term": "Values Oasis",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "work for leaders who are values-aligned with their organization’s senior-most leadership",
+   "where": "Durability"
+  },
+  {
+   "claim": "Don't accept a leadership role that demands a faster pace than you can currently sustain.",
+   "mechanism": "Technical leaders are judged partly on modelling the company's pace, so a mismatch hurts both your performance and your health.",
+   "how": "Be honest about whether you are rested or drained right now, and probe the company's pace expectations before accepting.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "interview",
+    "new-role"
+   ],
+   "quote": "You will harm yourself by accepting a role that demands more pace from you than you’re able to presently sustain.",
+   "where": "Pace"
+  },
+  {
+   "claim": "Before interviewing for Staff roles, decide which interview practices you won't go along with, and treat each job move as a scarce decision.",
+   "mechanism": "A twenty-year leadership career comes down to four or five role decisions, and how a company interviews reveals how it will use you.",
+   "how": "Refine your criteria for acceptable processes and companies. For example, some refuse algorithm-heavy loops, judging that a company that prizes fast coding will misuse a Staff engineer.",
+   "backfires_when": "Most Staff interview processes are mediocre, so don't automatically opt out of every poorly run one.",
+   "term": "draw your lines",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "Before jumping into an interview process, spend some time refining your criteria for the kinds of processes you’re willing to participate in",
+   "where": "Draw your lines"
+  },
+  {
+   "claim": "Find out the interview loop in advance (formats, required preparation, interviewers) and push back if the loop can't assess Staff-level work.",
+   "mechanism": "Asking is expected at Staff level. Panels of junior engineers, or loops with no deep-dives or presentations, rarely produce Staff offers.",
+   "how": "Ask the recruiter and hiring manager what the formats are and what they assess, what needs preparation, and who the interviewers are. Research the interviewers. If the loop is wrong, raise it politely, and don't let momentum carry you along.",
+   "backfires_when": null,
+   "term": "debug the process",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "At the Staff-plus level, it’s almost a point of concern if you don’t ask for more details.",
+   "where": "Debug the process"
+  },
+  {
+   "claim": "Find out when the company sets your level, and apply one level above the role you're aiming for.",
+   "mechanism": "Some companies treat posted titles as provisional and finalise the level later, while others are rigid, so applying high keeps the upper level available.",
+   "how": "If you're aiming for Senior, apply to the Staff posting, and ask the recruiter when and how leveling is decided.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D4"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "If you’re hoping for a Senior engineer role, then apply for the Staff engineer job posting.",
+   "where": "Debug the process"
+  },
+  {
+   "claim": "Finish the interview process well: brief your references, follow up with interviewers, and use sell chats.",
+   "mechanism": "This last stretch is easy and reinforces the impression you've made.",
+   "how": "Brief references on the role. Send follow-up emails to interviewers. Accept sell calls and bring thoughtful questions. Always negotiate.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "Brief your references on the role’s details. Send follow-up emails to interviewers.",
+   "where": "Finish well"
+  },
+  {
+   "claim": "Past a certain seniority, offers become custom-made, so negotiate non-cash terms as well as equity, but choose what you ask for strategically.",
+   "mechanism": "Companies make private exceptions for senior leaders (longer equity exercise windows, early exercise, deferred compensation, extra vacation, location flexibility), but nobody tells you that you've crossed that threshold. Some requests signal the wrong priorities.",
+   "how": "Gauge whether you're past the threshold: companies of 20–500 people rarely customise offers, while large companies with few people at your level often do. Ask for terms that matter to you, and avoid status perks such as first-class travel.",
+   "backfires_when": "Demands like first-class flights may be granted but send a message about your priorities that the company dislikes.",
+   "term": "bespoke offer",
+   "evidence": "assertion",
+   "domain": "D4",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "quote": "if a company has thousands of folks but only a dozen at your level, it’s fairly likely they’re open to negotiating bespoke terms.",
+   "where": "Negotiating your offer"
+  },
+  {
+   "claim": "Explain why each negotiation request matters to you personally.",
+   "mechanism": "A reason makes the request easier to accept and avoids signalling that you only care about money.",
+   "how": "Tie each request to your real circumstances, for example a longer exercise window because you just bought a house and recently exercised options at your last company.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D4",
+   "domains2": [],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "quote": "The right narrative gets the negotiation done and does it without generating a negative signal about your motivations.",
+   "where": "Negotiating your offer"
+  },
+  {
+   "claim": "Once you're senior and visible, stay engaged in meetings, and if you have no opinion yet, say so out loud, because your silence will be read as disapproval.",
+   "mechanism": "As your status rises, people look to you for an opinion and support, so a tired or quiet senior person makes presenters worry their proposal failed.",
+   "how": "Always give some feedback, even just 'I haven't fully formed an opinion yet'.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D6",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "design-review",
+    "presenting"
+   ],
+   "quote": "I’ve been careful since then to always stay engaged during meetings and to give feedback, even if it is just to explicitly say that I haven’t fully formed any opinions yet.",
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "claim": "As you code less, stay in touch with reality through many 1:1s with the people doing the work and by reading incident reports.",
+   "mechanism": "Incidents show the gap between the real system and the ideal architecture you think about, and where engineers keep falling into the same failures.",
+   "how": "Hold frequent short 1:1s with engineers and PMs doing the work (for example, twelve 30-minute ones a week), and follow every incident.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D8",
+   "domains2": [],
+   "situations": [
+    "incident-postmortem"
+   ],
+   "quote": "By reading through the details of each incident, I’m able to estimate the distance between the reality of our systems and the idealized architecture / product that I spend my days thinking about.",
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "claim": "For broad technical direction, get teams roughly aligned on the long-term target, then let them advocate for it and make the local decisions themselves.",
+   "mechanism": "Individual teams carry out the migration, so they need ownership. Direct conversations with the people making daily decisions spread the direction.",
+   "how": "Spend time in direct conversations with the engineers and PMs making daily decisions. Aim for directional agreement on the long-term target, not prescribed details.",
+   "backfires_when": "This is hard to scale when the change touches very many teams at once.",
+   "term": "north star",
+   "evidence": "anecdote",
+   "domain": "D8",
+   "domains2": [
+    "D2"
+   ],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "quote": "The ideal outcome is that we’re able to get directionally aligned, and they’re then able to advocate for our north star within their teams and make good local decisions.",
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "claim": "Test documents meant for many teams as you would test a product with users: watch real readers go through them.",
+   "mechanism": "Different teams come at a shared design from different angles, so different framings land with each. Watching readers shows where the document fails.",
+   "how": "Sit with individuals from target teams as they read, and note where they slow down, react or get lost. Revise the framing for each audience.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D5",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "quote": "Our current approach is treating reviews of our documents like user testing: watching as individuals on teams read the documents, seeing where their cursor goes, what they’re reacting to, etc.",
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "claim": "Scale your influence by spreading shared mental models and vocabulary that teams adopt, and help teams early in design rather than only at late review forums.",
+   "mechanism": "A good classification spreads naturally and shapes many decisions you aren't part of. Late reviews mostly prevent bad outcomes instead of steering toward great ones.",
+   "how": "Name and categorise recurring patterns (for example, labelling APIs as flows, engines or configs), share them once, and give product teams tools to design well themselves.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D8",
+   "domains2": [],
+   "situations": [
+    "design-review"
+   ],
+   "quote": "It’s in these moments that I feel like I’m creating leverage and scaling my own impact by disseminating useful mental models and ideas.",
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Franklin Hu, a technical leader the author worked with, often took part in contentious technical discussions.",
+   "roles": [
+    "Franklin Hu: technical leader",
+    "narrator: observing colleague"
+   ],
+   "what_happened": "He reliably calmed contentious discussions by committing to the best outcome for everyone, being willing to leave his starting position, and assuming some extra context would reconcile apparently conflicting views.",
+   "lesson": "You can be consistently right without dominating the room, and leave space for others.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    1
+   ],
+   "domain": "D2",
+   "situations": [
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "where": "Learn to never be wrong"
+  },
+  {
+   "situation": "Ritu Vincent, as a new tech lead, was splitting a project into pieces for her team.",
+   "roles": [
+    "Ritu Vincent: tech lead",
+    "her manager: coach"
+   ],
+   "what_happened": "Her plan was to 'break it into twenty pieces, assign out eighteen pieces, and keep the two hardest for myself.' Her manager pushed her to give the hard pieces to the team to stretch and develop them.",
+   "lesson": "Keeping the hardest work for yourself doesn't scale. Growing others means giving away the challenging parts.",
+   "mistake": "Keeping the two hardest pieces for herself.",
+   "better_move": "Give the hard pieces to team members as stretch work.",
+   "workplace_analog": null,
+   "principle_refs": [
+    19,
+    20
+   ],
+   "domain": "D10",
+   "situations": [],
+   "where": "Decisions"
+  },
+  {
+   "situation": "A business development person flew from SF to NYC with a list of people they wanted to meet.",
+   "roles": [
+    "BD person: aggressive networker",
+    "targets: people they wanted to meet"
+   ],
+   "what_happened": "They tracked targets' tweets and Foursquare check-ins, went to those places, bought drinks and faked chance meetings, aiming for six or more new contacts a night.",
+   "lesson": "This crosses boundaries and misses the point. For a peer network, numbers don't matter. Build slowly with people you trust and respect.",
+   "mistake": "Collecting contacts in bulk through staged encounters.",
+   "better_move": "Send a short, specific question to someone you respect and follow up months later.",
+   "workplace_analog": null,
+   "principle_refs": [
+    26
+   ],
+   "domain": "D11",
+   "situations": [
+    "networking"
+   ],
+   "where": "Quality over quantity"
+  },
+  {
+   "situation": "A colleague of the author rarely came into the office.",
+   "roles": [
+    "colleague: promotion candidate",
+    "leadership: observers"
+   ],
+   "what_happened": "They always came in during the week before promotion decisions. People noticed.",
+   "lesson": "Sponsors notice people who appear only at promotion time. Build the relationship all year.",
+   "mistake": "Showing up only right before promotion decisions.",
+   "better_move": "Support your sponsors' initiatives consistently over time.",
+   "workplace_analog": null,
+   "principle_refs": [
+    50
+   ],
+   "domain": "D9",
+   "situations": [
+    "promo-case"
+   ],
+   "where": "Activating your sponsor"
+  },
+  {
+   "situation": "At Dropbox, after Dropbox for Business launched, users wanted personal and work accounts to run at the same time. The rushed first version ran a separate process for each account.",
+   "roles": [
+    "Ritu Vincent: engineer leading the Staff project",
+    "Desktop Client team"
+   ],
+   "what_happened": "Her Staff project was making a single Dropbox process support multiple logged-in users, which touched everything from the kernel to the UI. It was estimated at six months, took eighteen, and used most of the Desktop Client team for a long time.",
+   "lesson": "A classic Staff project is complex, spans the whole system and is high-stakes. It often runs far over estimate but establishes you at Staff level for internal promotion.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    53
+   ],
+   "domain": "D9",
+   "situations": [
+    "promo-case"
+   ],
+   "where": "Staff project required"
+  },
+  {
+   "situation": "Ras Kasa Williams joined Mailchimp as a Senior engineer and was placed on a team with an engineering director and two principal engineers building the company's first self-service analytics platform.",
+   "roles": [
+    "Ras Kasa Williams: Senior engineer",
+    "Engineering Director and two Principal engineers: teammates"
+   ],
+   "what_happened": "Expectations of him were low given the senior people around him, but he contributed to core parts with little hand-holding, became a key contributor, and was formally made tech lead as the work moved into his group, Data Services.",
+   "lesson": "Joining a project already under way and outperforming expectations can become your Staff project.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    53
+   ],
+   "domain": "D9",
+   "situations": [
+    "promo-case",
+    "new-role"
+   ],
+   "where": "Staff project required"
+  },
+  {
+   "situation": "Keavy McMinn led and architected several difficult, high-impact projects without being promoted for them.",
+   "roles": [
+    "Keavy McMinn: senior engineer"
+   ],
+   "what_happened": "The projects didn't get her promoted, but they gave her experience and confidence to position herself differently, including giving conference talks. She was later hired at Fastly as a Principal engineer, and said changing companies was what got her the title while the work stayed much the same.",
+   "lesson": "Staff-level projects build capability even when they don't produce an internal promotion, and switching companies is often what turns that capability into the title.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    53,
+    62,
+    65
+   ],
+   "domain": "D11",
+   "situations": [
+    "promo-case",
+    "interview"
+   ],
+   "where": "Why you should do a Staff project"
+  },
+  {
+   "situation": "Joy Ebertz managed for about a year and a half in the middle of her time at Box.",
+   "roles": [
+    "Joy Ebertz: engineer turned manager, then back to IC"
+   ],
+   "what_happened": "She hated managing and thinks it may have delayed her reaching Staff. But she learned how people think, how organizations run and how large projects are prioritised, which she believes helped her reach Senior Staff.",
+   "lesson": "A stint in management can slow the next step but help later ones. It isn't a life-changing, irreversible decision.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    41
+   ],
+   "domain": "D11",
+   "situations": [
+    "new-role"
+   ],
+   "where": "Should you try management?"
+  },
+  {
+   "situation": "A senior candidate the author worked with wanted a longer window to exercise equity after leaving.",
+   "roles": [
+    "senior candidate",
+    "narrator: hiring leader"
+   ],
+   "what_happened": "The candidate explained the request by saying they had just bought a house and had recently paid to exercise equity at their previous company.",
+   "lesson": "Personal context made the request much easier to accept than simply asking for more cash, and it sent no negative signal about their motivations.",
+   "mistake": null,
+   "better_move": "Explain why a non-cash request matters to you.",
+   "workplace_analog": null,
+   "principle_refs": [
+    75,
+    76
+   ],
+   "domain": "D4",
+   "situations": [
+    "comp-negotiation"
+   ],
+   "where": "Negotiating your offer"
+  },
+  {
+   "situation": "Shortly after Michelle Bu became Payments Products Tech Lead, reporting to the CPO, she attended a proposal presentation.",
+   "roles": [
+    "Michelle Bu: Payments Products Tech Lead",
+    "presenters: engineers proposing a design"
+   ],
+   "what_happened": "She was quieter than usual because she was tired. She later heard the presenters worried she disliked their proposal because she said nothing.",
+   "lesson": "Senior people's silence is read as disapproval. Stay engaged and say explicitly when you haven't formed an opinion yet.",
+   "mistake": "Staying silent in the meeting.",
+   "better_move": "Give some feedback, even just 'I haven't fully formed an opinion yet'.",
+   "workplace_analog": null,
+   "principle_refs": [
+    77
+   ],
+   "domain": "D6",
+   "situations": [
+    "design-review",
+    "presenting"
+   ],
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "situation": "At Stripe, Michelle Bu and another Staff-plus engineer wanted a shared way to talk about API design across teams.",
+   "roles": [
+    "Michelle Bu: Tech Lead",
+    "another Staff-plus engineer: collaborator"
+   ],
+   "what_happened": "They sorted common API shapes into categories (flows, engines, configs and so on). People started using the categories on their own after seeing them once.",
+   "lesson": "Spreading useful mental models and vocabulary scales a Staff engineer's impact beyond the meetings they attend.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    81
+   ],
+   "domain": "D8",
+   "situations": [
+    "design-review"
+   ],
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "situation": "Michelle Bu is defining the ideal architecture and interfaces for essentially every payments team at Stripe and needs to bring them all along.",
+   "roles": [
+    "Michelle Bu: Tech Lead",
+    "many payments teams: readers"
+   ],
+   "what_happened": "Written documents struggled because each team approaches the interface from a different angle. They started treating document reviews like user testing, watching individuals read and noting where their cursor went and what they reacted to, and it has worked well.",
+   "lesson": "To align many teams through a document, watch real readers and adjust the framing for each audience.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    79,
+    80
+   ],
+   "domain": "D5",
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  }
+ ],
+ "phrasings": [
+  {
+   "use_when": "A discussion is drifting with no clear goal and nobody has tried to reframe it yet",
+   "line": "Just to check, our goal here is to decide whether to postpone launching the project by two weeks?",
+   "avoid": false,
+   "instead": null,
+   "why": "It states the purpose as a clarifying question, which re-anchors the group without taking over.",
+   "domain": "D5",
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "where": "Listen, clarify and read the room"
+  },
+  {
+   "use_when": "Critical or career-making work lands on your desk",
+   "line": "Who could be both successful with and grown by this work?",
+   "avoid": false,
+   "instead": null,
+   "why": "It makes sponsorship your default instead of doing everything yourself.",
+   "domain": "D8",
+   "situations": [],
+   "where": "Sponsorship"
+  },
+  {
+   "use_when": "Telling your manager your career goal in a 1:1",
+   "line": "I’m looking to be recognized as a Staff engineer.",
+   "avoid": false,
+   "instead": null,
+   "why": "Your sponsor can't push for a goal they don't know about.",
+   "domain": "D7",
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "where": "Activating your sponsor"
+  },
+  {
+   "use_when": "Asking your manager or sponsor what is keeping you from promotion",
+   "line": "If I don’t get promoted this cycle, what are some of the likely causes?",
+   "avoid": false,
+   "instead": null,
+   "why": "It asks about concrete risks rather than vague encouragement.",
+   "domain": "D9",
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "where": "Activating your sponsor"
+  },
+  {
+   "use_when": "Asking your sponsor how to strengthen your promotion case",
+   "line": "What’s the most effective thing I can do to make myself a stronger candidate?",
+   "avoid": false,
+   "instead": null,
+   "why": "It focuses the sponsor on the single most useful next step.",
+   "domain": "D9",
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "where": "Activating your sponsor"
+  },
+  {
+   "use_when": "You want useful feedback on a specific project that went badly",
+   "line": "This quarter I completed the API refactor, which I thought would demonstrate Staff-level work, but the schedule slipped a lot, and it ended up frustrating our product managers because their work got dropped. How could I have handled this project more effectively?",
+   "avoid": false,
+   "instead": null,
+   "why": "The specific context does most of the work, so even someone unfamiliar with the project can give a useful answer.",
+   "domain": "D7",
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "receiving-criticism"
+   ],
+   "where": "Activating your sponsor"
+  },
+  {
+   "use_when": "Your feedback-seeking keeps getting generic answers",
+   "line": "Work on larger, high impact technical projects",
+   "avoid": true,
+   "instead": "Ask a very specific question about a concrete situation so the answerer doesn't have to invent advice.",
+   "why": "If this is the answer you keep getting, you're asking the wrong question, in the wrong way, or of the wrong person.",
+   "domain": "D7",
+   "situations": [
+    "1on1-manager",
+    "promo-case"
+   ],
+   "where": "Activating your sponsor"
+  },
+  {
+   "use_when": "You're the senior person in a review, haven't formed a view, and silence might be read as disapproval",
+   "line": "I haven’t fully formed any opinions yet.",
+   "avoid": false,
+   "instead": null,
+   "why": "Saying where you stand stops presenters from reading your silence as rejection.",
+   "domain": "D6",
+   "situations": [
+    "design-review",
+    "presenting"
+   ],
+   "where": "Michelle Bu - Payments Products Tech Lead at Stripe"
+  },
+  {
+   "use_when": "Opening an exec document or proposal with the question and answer from an SCQA paragraph",
+   "line": "Should we keep moving forward with our plan to double engineering this year? ... We should stop hiring for the next six months and focus on gelling our existing team.",
+   "avoid": false,
+   "instead": null,
+   "why": "It states the core question and a clear proposed answer at the top so executives can engage straight away.",
+   "domain": "D5",
+   "situations": [
+    "written-proposal",
+    "exec-update",
+    "decision-request"
+   ],
+   "where": "How to communicate effectively"
+  },
+  {
+   "use_when": "Starting a Staff-plus interview process with a recruiter or hiring manager",
+   "line": "What are the interview formats, including what are they evaluating for? Do any of the interviews require specific preparation? Who are the interviewers?",
+   "avoid": false,
+   "instead": null,
+   "why": "Staff candidates are expected to ask this, and the answers show whether the loop can assess Staff-level work.",
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "Debug the process"
+  },
+  {
+   "use_when": "Reminding yourself not to handle promotion as a solo effort",
+   "line": "Don’t play team games alone, you’ll lose.",
+   "avoid": false,
+   "instead": null,
+   "why": "Promotion and calibration are team activities that need sponsors.",
+   "domain": "D9",
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "where": "Find your sponsor"
+  }
+ ],
+ "notes": ""
+}

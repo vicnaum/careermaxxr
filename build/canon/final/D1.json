@@ -1,0 +1,1133 @@
+{
+ "domain": "D1",
+ "title": "Power and organizational politics",
+ "intro": "This domain is about power: who actually holds it in your organization, how it moves, and how you gain, keep and use it without becoming the person everyone calls political. For a Staff Engineer, who usually has little positional authority, it decides whether a correct design gets adopted, whether an escalation lands, whether you are in the room where the roadmap is shaped, and whether peers help or quietly block you. Technical merit is necessary but rarely sufficient; sources agree that opting out of politics just hands the ground to others.\n\nA few big ideas organise it. Treat politics as the normal way an organization reconciles competing goals over limited resources, and lean on expertise and relationships rather than rank. Map where decisions are really made and who can approve or block, instead of trusting the org chart. Build relationships and a bank of goodwill long before you need them, and stay close to where information flows. Pick your fights, escalate in steps and jointly, and keep written records with people who rewrite events. Manage envy: share credit, don't flaunt, stay cordial with rivals and don't burn bridges. Judge people by track record rather than words, and once you are senior, remember that your words weigh more and the truth reaches you less.\n\nThe main tensions run between the strategic sources (The 48 Laws of Power, Pfeffer's Power) and the collaborative ones (The Staff Engineer's Path, Getting to Yes, the YouTube coaches). The 48 Laws advises concealing aims, grabbing the lead and staying humble to avoid envy; others say hidden agendas destroy trust, joining an existing leader beats competing, and invisibility kills careers (see D9). Move-first conflicts with play-for-time when weaker; calm non-reaction conflicts with research that anger signals status. Choose by your relative strength, the culture (open vs closed, wartime vs peacetime) and the time horizon: in a long-running organization where reputation compounds, the transparent, relationship-first options usually win, and the darker tactics are best kept as things to recognise when they are used on you.",
+ "sections": [
+  {
+   "title": "Accept politics and understand power",
+   "summary": "Politics is how organizations reconcile goals over scarce resources; know what kinds of power you hold and use the right one.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-031",
+      "D1-02-038",
+      "D10-02-055"
+     ],
+     "tier": "core",
+     "title": "Politics is part of the system, so engage with it",
+     "claim": "Treat organizational politics as the normal process of reconciling different goals over limited resources, drop the belief that good work alone is rewarded, and engage rather than opting out.",
+     "mechanism": "Power dynamics and hierarchy emerge in every group and abstaining just cedes ground; organizations run on hierarchies and egos, and people who only do good work and 'just be themselves' get blindsided. The just-world belief makes people assume merit is rewarded and dismiss successful rule-benders, and successful leaders' accounts gloss over their power plays. Conflicts between dependent teams are resolved largely by existing relationships; people align with whoever they expect to win and with those who reward allies and punish opponents.",
+     "how": "Invest in relationships before you need them, starting with your boss; promote your interests explicitly; expect others to use reward and punishment and factor it in. Learn from everyone who succeeds, including people you dislike, and trust observation over leaders' self-accounts. Analyse people, egos and priorities with the same rigour as technical problems.",
+     "limits": "Leaders' advice may still be accurate, and behaviour at the top can differ from the road there.",
+     "staff_eng": "Technical correctness won't carry a contested platform decision, and a correct proposal that makes your director look out of touch in front of their VP can still be killed; treat adoption as a systems problem with human components and build the coalition before the review.",
+     "situations": [
+      "cross-team-alignment",
+      "promo-case",
+      "decision-request",
+      "1on1-manager",
+      "exec-update",
+      "new-role"
+     ],
+     "terms": [
+      "just-world belief"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-088",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D1-01-004",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D11-02-081",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-066",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-098",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-041",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Map who really decides",
+   "summary": "Find where decisions are actually made, who can approve or block, and what the org really rewards, instead of trusting the org chart.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-044",
+      "D1-02-004"
+     ],
+     "tier": "core",
+     "title": "Find who really decides and how",
+     "claim": "Learn who actually makes decisions and where, regardless of titles, especially when decisions keep surprising you.",
+     "mechanism": "Power often sits behind the scenes or with people whose titles don't show it (an assistant controls a calendar), and decisions emerge from conversations and rooms you are not in, so effort aimed at the nominal decision-maker is wasted. People who attribute decisions to 'they' often hold the power; rooms that look powerful from below may defer to a room above. How a past decision or inherited strategy was made exposes who exerted influence, and people with the most accurate view of the power distribution hold more power.",
+     "how": "Ask who controls what and notice who downplays their role. Reconstruct how one important recent decision was made; watch meetings for deference, alliances and silent disagreement; ask how an inherited strategy came about. Check whether the forum you want actually decides, and cross-check several indicators of power rather than trusting one.",
+     "limits": "There may be no 'room' at all: decisions can happen in one-on-ones with the most senior leader or nominally bottom-up.",
+     "staff_eng": "Before pitching a reliability investment to the architecture council, check whether funding is really decided in the VP's staff meeting; if a platform decision blindsides you, trace who talked to whom before it was announced and get into that path next time.",
+     "situations": [
+      "cross-team-alignment",
+      "decision-request",
+      "new-role",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-028",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-040",
+      "D1-02-005"
+     ],
+     "tier": "core",
+     "title": "Learn the hidden norms and route ideas the way the org expects",
+     "claim": "In a new organization, deliberately study how support is won, which rules are really enforced and whether ideas travel top-down or bottom-up, through front doors or back channels; match those norms before trying to change them.",
+     "mechanism": "Culture's deeper layers are invisible but decide how your behaviour reads, and mismatched behaviour costs credibility. Using the wrong route wastes effort and can offend: skipping the queue is rude in formal cultures, while filing a ticket in a back-channel culture means waiting a month. Communities enforce their review and credit protocols, and suddenly enforcing a long-ignored rule feels unfair even with formal authority. Leaders' rewards shape information flow, and deep centralized hierarchies distort feedback on its way up. In drifting organizations the obstacles are social, not technical.",
+     "how": "Ask how decisions really get made and whether outcomes or process matter more; decide whether to build grassroots support first or go to your director first; learn both the paved roads and the unofficial shortcuts. Follow review and credit protocols even when you're right; check whether a rule is treated as binding before enforcing it. Adjust risk-taking to whether the culture is generative, bureaucratic or pathological, and put cultural and political learning ahead of technical learning.",
+     "limits": "Moving from a permission-seeking culture to a bottom-up one and waiting to be handed work stalls you. Teams may ask you not to document legacy shortcuts.",
+     "staff_eng": "In your first months, learn whether RFCs are decided in docs or in hallway pre-wiring, and whether a new build system usually starts from a director mandate or a coalition of teams, before you push your first big proposal.",
+     "situations": [
+      "new-role",
+      "written-proposal",
+      "design-review",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "Westrum culture"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-03-086",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-058",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-069",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-041",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-031",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-035",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Build relationships and goodwill before you need them",
+   "summary": "Invest in relationships and a bank of favours early and broadly, so that support exists when you need to draw on it.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-033",
+      "D1-02-023",
+      "D8-02-082"
+     ],
+     "tier": "core",
+     "title": "Build relationships before you need them",
+     "claim": "Invest deliberately in relationships and trust early, including with peers outside your group, because they decide how asks, disagreements and mistakes play out.",
+     "mechanism": "Decision-makers favour people they feel connected to, and doors open for people others know and like, not just the smartest or most right. It's easy to assign bad intent to an unknown other side and hard with someone you know; people rarely escalate against someone they like, and goodwill built in advance lets hard truths land without a fight. Most internal problems trace back to missing or poor relationships. In a new role you have little relationship capital, and if your first interaction is a disagreement you start at a deficit.",
+     "how": "Meet key people early without an ask and keep in touch; build working relationships with counterparts before any negotiation. When joining a team, commit visibly and connect with the people nearby rather than signalling you're passing through. Cultivate goodwill with other staff engineers and non-engineers. When debugging an internal problem, start with the relationship angle.",
+     "limits": "Some problems are real regardless of relationships (budgets, products customers don't love). Don't slide into people-pleasing.",
+     "staff_eng": "Have coffee with the EMs of your dependency teams and the security and SRE leads in your first month, so your first conversation isn't a request for a roadmap slot or an exception and a later outage is handled as a shared problem.",
+     "situations": [
+      "networking",
+      "new-role",
+      "cross-team-alignment",
+      "conflict-with-peer",
+      "incident-postmortem"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D1-01-068",
+      "D1-02-008"
+     ],
+     "tier": "core",
+     "title": "Be a giver: bank goodwill and spend it deliberately",
+     "claim": "Add value to the people around you and repay those who help you, building a balance of favours long before you need support, and spend it on purpose.",
+     "mechanism": "Reciprocity means help you give returns: people do inconvenient favours for those who helped them, and favours extend to the giver's whole team. Leaders with years of favours pass things fast while newcomers have no one owing them. A running history of favours binds people into a unit rather than a ledger; resources become power only when used to help supporters; people known for helping are rarely pushed out. Takers and opportunists get noticed and reputation travels through networks.",
+     "how": "Help generously, including neglected team work; use what you control to help those whose support you need; repay mentors and sponsors with visible gratitude and concrete favours; back cross-functional peers' nos and let them back yours. Don't waste goodwill on trivial or weak requests, and never exploit people for short-term gain.",
+     "limits": "Refusing help on critical problems or always asking without giving drains the balance; one opportunistic move can cost months or years of credibility; overused good cop/bad cop between allies becomes dishonest. If the company is truly toxic, leave rather than adapt.",
+     "staff_eng": "Reviewing another team's design promptly and unblocking their on-call questions this quarter makes them far more likely to prioritise your API change next quarter.",
+     "situations": [
+      "cross-team-alignment",
+      "networking",
+      "promo-case",
+      "saying-no"
+     ],
+     "terms": [
+      "goodwill bank account",
+      "reciprocity",
+      "social capital"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-078",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-02-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-07-099",
+      "D8-05-021"
+     ],
+     "tier": "standard",
+     "title": "Turn good intentions into small, scheduled contact with a few people",
+     "claim": "Show up to group settings, pick about three people to build closer relationships with, and replace 'let's catch up sometime' with specific, recurring calendared meetings.",
+     "mechanism": "Relationships need repeated exposure: research says proximity and frequency matter more than common ground. Open-ended intentions lose to tiredness in the moment, while calendared meetings are less likely to be cancelled; declining invitations removes you from the pool, and a concrete shortlist turns goodwill into specific invitations.",
+     "how": "Accept reasonable invitations or start a group; name three people and invite them regularly; propose a time and place on the spot; prefer small regular meetings to occasional big events; notice who meets you halfway.",
+     "limits": "Many will be busy or decline; it is slow and can feel mechanical.",
+     "staff_eng": "Set a recurring monthly coffee with three peer leads in adjacent or dependency teams, rather than meaning to reach out when there is a problem.",
+     "situations": [
+      "networking",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-01-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-01-065",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-034",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-044",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-01-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-035",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-01-069",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D7-01-059",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-045",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Get close to where decisions and information flow",
+   "summary": "Position, access, network brokerage and scarce skills are sources of leverage; place yourself and your agenda where the organization's critical decisions are made.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-081",
+      "D1-02-026"
+     ],
+     "tier": "core",
+     "title": "Stay close to where decisions are made",
+     "claim": "Stay present in the meetings, networks and roles where information flows and consequential decisions get shaped, even when it's tedious, and engage the most senior people relevant to your goal.",
+     "mechanism": "Decisions are made in meetings you skip, and while you're away those close to the decision-maker take your place. Proximity and centrality in information flow signal and create power and predict pay and promotion; a unit whose data drives decisions accumulates influence; a network of informed people lets you act earlier than filtered updates allow. Engaging senior counterparts places you on their plane.",
+     "how": "Accept some boring meetings and prompt reviews; don't leave during turmoil; route communication through you and cultivate well-informed contacts. Take roles touching consequential decisions, and in a dignified way engage the most senior person relevant to your goal.",
+     "limits": "Looming too high above others makes you a target.",
+     "staff_eng": "Keep attending quarterly planning and reorg discussions, and volunteer to own the capacity model or metric the exec team reviews weekly; that's where the next big project gets shaped.",
+     "situations": [
+      "cross-team-alignment",
+      "networking",
+      "layoffs",
+      "skip-level",
+      "exec-update",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-04-084",
+      "D8-03-065"
+     ],
+     "tier": "standard",
+     "title": "Be the broker between groups that don't talk",
+     "claim": "Do your own networking, connect people and groups that don't talk, hold critical shared knowledge, and shape your network to the work.",
+     "mechanism": "People cluster with similar others, leaving gaps, and whoever bridges them controls information; research found the benefits accrue to the broker, with people even one step removed gaining virtually nothing. Connecting people invests in the relationship and makes you a central node; unique knowledge many depend on gives outsized influence. Weak ties help exploration, strong ties carry tacit knowledge for execution.",
+     "how": "When you can't help someone, connect them to someone who can; connect disconnected groups; spread critical knowledge through coordinating bodies; build broad weak ties for new work and strong ties for execution.",
+     "limits": "Brokerage takes time and can be overdone. Getting a key call wrong harms everyone downstream.",
+     "staff_eng": "Introduce two teams solving the same caching problem, or be the bridge between infra and ML: you hear about conflicts first and become the node both sides come to.",
+     "situations": [
+      "networking",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "brokerage",
+      "structural holes",
+      "weak ties"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D1-01-089",
+      "D1-02-001"
+     ],
+     "tier": "standard",
+     "title": "Earn a seat in the room, then keep it by serving the room",
+     "claim": "To get into a decision-making forum, show what it gains the organization and the perspective it lacks, have a sponsor inside, and once in, be aligned, prepared and low-friction.",
+     "mechanism": "Rooms stay small and admit only distinct perspectives; adding a person costs speed, candour and working dynamics, so only a clear organizational benefit outweighs that. Sponsors spend social capital and are judged by your behaviour; rooms with limited time and sensitive topics push out people who create friction or use the room against its purpose. Access built by one leader can collapse when they leave.",
+     "how": "Tell your sponsor you want in and frame the request around the org's goals, not your career. Once in, put the group's interests first, prepare and be fully present; avoid dogmatism, withholding consent, dominating, embarrassing your sponsor or missing meetings. Choose durable sponsors and companies with leaders aligned with the top.",
+     "limits": "Arguing that exclusion hurts your career rarely changes minds. Worrying too much about staying in a room can stop you asking whether it is worth your time.",
+     "staff_eng": "When asking to join the architecture review board or a staff-plus leadership sync, pitch the domain view and faster decisions you bring, then behave so your director is glad they brought you.",
+     "situations": [
+      "promo-case",
+      "skip-level",
+      "exec-update",
+      "cross-team-alignment",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-066",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-087",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-051",
+      "D8-03-067"
+     ],
+     "tier": "standard",
+     "title": "Be hard to replace, and choose how",
+     "claim": "Build leverage by having scarce skills where you work and being essential, either through one rare skill or through involvement across many areas, knowing the trade-offs.",
+     "mechanism": "Organizations discard the replaceable, especially once they're expensive, and past wins don't protect you; leverage depends on relative scarcity. Being essential to someone essential gives you their protection. Broad involvement makes removal dangerous because interdependencies unravel and earns allies; a single rare skill gives more freedom because it doesn't tie you down. Scaling yourself to absorb more work raises job security and pay leverage.",
+     "how": "Choose arenas where your skills are scarce; tie your work to key people and systems; scale through leverage; decide deliberately which path to indispensability you're on.",
+     "limits": "Dependence breeds resentment and fear, and makes you somewhat dependent on them in turn.",
+     "staff_eng": "Owning the one capability the company's top priority depends on gives you more leverage in comp and scope talks than general excellence; being the only billing expert and being woven into five teams' roadmaps are different kinds of security.",
+     "situations": [
+      "comp-negotiation",
+      "layoffs",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-079",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-100",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-01-061",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-063",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-01-084",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-079",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-080",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Pick your fights and time your moves",
+   "summary": "Choose which battles matter, move first when strong and play for time when weak, and control the framing and record of decisions.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-030",
+      "D12-02-020"
+     ],
+     "tier": "core",
+     "title": "Pick your battles; disagree and commit on the rest",
+     "claim": "Fight only on hills that are on your critical path and that you can articulate as unacceptable for the organization; otherwise voice your objection, then disagree and commit, and stay out of others' conflicts.",
+     "mechanism": "Conflict-driven emotion pulls you into side battles that create enemies and drain support; joining a fight you didn't choose makes their interests yours and is hard to exit. Resisting obvious signs you won't get your way wastes energy and credibility, and almost every decision is revisited within a couple of years. Not digging in defuses emotion and avoids enmity, and committing despite disagreement earns trust. Treating conflict as a contest earns a reputation as the source of conflicts, and when identity is defined by opposition, reconciliation feels threatening. Framing a concession as judgment reads better than giving in.",
+     "how": "Define victory for your main agenda and separate preferences from genuinely unacceptable outcomes. When a meeting goes against you, state your view, then back off; describe concessions as evaluated choices. Stay uncommitted in others' contests until you must, and take the position that lets you act later when the room isn't ready.",
+     "limits": "Your own team may be exasperated if you don't fight for them; overtly trading support for a reward makes the decision-maker doubt your sincerity. People won't give up a conflict identity unless something better replaces it.",
+     "staff_eng": "Don't spend capital on a lint-rules debate while you need the same people for the storage migration; when an architecture decision goes against you, log concerns in the ADR and commit, and you'll have credibility when it's revisited.",
+     "situations": [
+      "conflict-with-peer",
+      "cross-team-alignment",
+      "design-review",
+      "decision-request",
+      "pushback-from-senior"
+     ],
+     "terms": [
+      "disagree and commit"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-075",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-076",
+      "D1-02-039"
+     ],
+     "tier": "standard",
+     "title": "When weaker, play for time and avoid head-on fights",
+     "claim": "When you're clearly the weaker party, don't fight for honour or on the stronger party's terms: concede the surface fight, keep a low profile, build support, and influence gradually.",
+     "mechanism": "Doomed fights yield only martyrdom, which can cost years of ability to act, while the pendulum often swings back; time erodes a dominant opponent's support and lets you gather allies. Rules favour those already winning, and underdogs who refuse them win more often; rigid strong people are braced for direct blows but not gradual influence, and take no precautions against you.",
+     "how": "Yield on the current fight and stay calm; use the period to learn and build allies; choose unconventional or indirect approaches rather than head-on confrontation.",
+     "limits": "When an opponent won't relent at all, a stand may seem the only option. If you already have power, following and enforcing the rules serves you better.",
+     "staff_eng": "If a new VP overrules your architecture, don't resign in protest or fight it in review; keep delivering, build a small prototype of the alternative, and let evidence accumulate.",
+     "situations": [
+      "pushback-from-senior",
+      "toxic-boss",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": "D1-01-075 says move first in a power struggle; this applies when you are clearly weaker."
+    },
+    {
+     "tid": "D1-02-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-023",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-048",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-094",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-03-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-040",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-05-076",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-02-054",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Escalate and settle decision rights well",
+   "summary": "Escalate when blocked, but in steps, with evidence and jointly; agree who decides up front and look for trades that serve both sides.",
+   "items": [
+    {
+     "tid": "D1-01-015",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-016",
+      "D1-02-006"
+     ],
+     "tier": "core",
+     "title": "Escalate in graduated steps, jointly, as a last resort",
+     "claim": "Escalate only after explaining, asking why and warning the other party, sharing your evidence with them, and framing it as a joint request for leadership to adjudicate a real blocker.",
+     "mechanism": "People ignore requests they assume are low priority, and context plus fair warning usually resolves it. Surprise or reflexive escalation makes the other side look bad, signals you can't resolve things yourself and costs future cooperation; homework done only to win reads as combative. Evidence of a real blocker turns escalation into a report of a business malfunction, not a favour, and joint framing with someone empowered resolves conflict without burning relationships. Acknowledging their process limits resentment, and crediting whoever unblocks you makes it a win-win.",
+     "how": "Try personal connections and consult your manager or sponsor first; give context and a warning before going up; share unemotional facts with the person who disagrees and ask leadership to decide together. Acknowledge why their process exists and frame the ask as a one-off exception; get any acceptance of a slipped date in writing. Afterwards thank the person who unblocked you and credit them to their manager.",
+     "limits": "In some workplaces going to managers reads as aggressive; escalating without confirming your message landed, or without a true blocker, backfires and can still build bad blood. If the org considers your work less important, leave the other team alone; raising a ruckus damages you.",
+     "staff_eng": "Before taking an infra team's backlog to their director, tell their lead 'this blocks our Q3 launch; if we can't find a slot by Friday I'll raise it', then write a shared one-pager of the trade-off and take it to both directors together.",
+     "situations": [
+      "cross-team-alignment",
+      "deadline-pressure",
+      "scope-negotiation",
+      "conflict-with-peer",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-007",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-037",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Handle rivals, opponents and difficult people",
+   "summary": "Stay cordial, convert opponents, keep records with people who rewrite events, and never descend to dirty tactics or burn bridges.",
+   "items": [
+    {
+     "tid": "D1-01-019",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D1-01-038",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D1-01-039",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-018",
+      "D1-02-050"
+     ],
+     "tier": "core",
+     "title": "Keep a written record with people who deny or rewrite events",
+     "claim": "With a manager or counterpart who denies what they said or twists events to look good, move to writing, keep dated records of instructions and concerns, let them know it is on record, and call bluffs calmly with their own words.",
+     "mechanism": "In a word-against-word dispute the more senior person usually wins; reality-rewriters probe for gaps to rewrite events later. A record turns a credibility contest into facts and defeats 'I never said that' or 'you never told us'; visible documentation tells them they can't rewrite it. Unchallenged bluffs get reused, and a record signals you won't play games.",
+     "how": "Recap verbal instructions and agreements in a written message; raise important concerns in writing and keep the replies; point out contradictions with exact quotes, calmly.",
+     "limits": "Secret recording may be illegal or against policy; written confirmation is safer. Some managers find recapping every conversation excessive. Once such a person has a foothold over you, it's very hard to shake them.",
+     "staff_eng": "After a director verbally descopes a feature, send a short 'confirming we agreed to drop X for the launch' note so the postmortem can't pin it on your team.",
+     "situations": [
+      "toxic-boss",
+      "being-blamed",
+      "scope-negotiation"
+     ],
+     "terms": [
+      "narcissist"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-001",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-056",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-05-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-02-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-012",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-011",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-043",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-07-091",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-06-090",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-096",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Read people and spot manipulation",
+   "summary": "Judge people by track record and small behaviours, extend trust but verify, and recognise envy, projected certainty and seductive pitches.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-042",
+      "D12-03-049",
+      "D10-01-071"
+     ],
+     "tier": "core",
+     "title": "Judge people by behaviour and track record, not words or appearance",
+     "claim": "Judge colleagues by what they actually do, their follow-through, their small unguarded behaviour and the pattern of outcomes around them, not by appearance, charm, stated intentions or the explanations they give.",
+     "mechanism": "Appearances are easy to change and over-weighted; kindness can mask hostility and polish can mask toxicity. In trifles people don't disguise themselves; stated priorities are cheap while behaviour shows real trade-offs. Lateness, broken promises and words not matching actions predict how they'll treat you. Self-destructive people often present as victims and their stories persuade, so the pattern of outcomes is the honest signal. Skilled manipulators can seem like best friends until the damage is done.",
+     "how": "Watch how people handle small tests (a confidence, a minor temptation) and off-guard moments; look at track record and results rather than justifications before trusting promises.",
+     "limits": "Very skilled manipulators may give no obvious signals until too late.",
+     "staff_eng": "Before depending on another team's promised API date, look at whether they hit their last three; before trusting a charismatic peer with sensitive reorg information, notice whether they kept smaller confidences.",
+     "situations": [
+      "conflict-with-peer",
+      "hiring",
+      "new-role",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D1-02-020",
+      "D10-03-057"
+     ],
+     "tier": "standard",
+     "title": "Extend trust, then check words against actions",
+     "claim": "Start by extending trust, then track whether people's actions match their words and whether decisions stay in the open; earn trust yourself through a consistent record, and distance yourself when others diverge.",
+     "mechanism": "Vetting can't fully predict behaviour; giving people a chance reveals them and betrayal is information. People forecast your behaviour from history, and intelligence or charisma don't substitute. Agreements reversed after private conversations show a process being steered; very fast alliances and habitual 'storytelling' by leaders signal manipulation or willingness to retaliate. Toxic players eventually get caught.",
+     "how": "Trust first, compare actions to words; watch for decisions quietly changed behind closed doors; be wary of people who become close allies unusually fast; if betrayed, forgive but move on. Protect your own record consistently.",
+     "limits": "Trusting exposes you to hurt and you may get burned the first time; good character isn't the same as reputation and may cost opportunities.",
+     "staff_eng": "If a design decision agreed in review gets reversed after a private chat with a director, note the pattern and keep written records next time; your own influence rests on years of kept cross-team commitments.",
+     "situations": [
+      "toxic-boss",
+      "conflict-with-peer",
+      "new-role",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "dark triad"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-02-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-086",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-020",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-056",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-04-053",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-048",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-047",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Manage reputation and envy",
+   "summary": "Speak well of others, avoid flaunting or power-hunger, handle gossip cleanly, and be consistent about what you say and share.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-008",
+      "D1-02-015"
+     ],
+     "tier": "core",
+     "title": "Speak well of people; never trash the absent",
+     "claim": "Say nothing bad about anyone, especially people who are absent, departed, failed or seemingly unimportant; say the good you know and quietly exit conversations that turn to gossip or negativity.",
+     "mechanism": "Negative talk travels back to its target and sticks to you; trashing makes you look worse and signals to that person's allies they are next. Contempt is remembered and fortunes change; constant criticism of peers irritates people, while modest admiration draws attention to your own standards. Silence or a graceful exit avoids regrettable remarks and reads as wisdom.",
+     "how": "Voice genuine admiration for others' good work; discuss an absent colleague only to plan how to raise an issue with them; describe someone's departure or failure as a shared failure; when a conversation turns negative, stay quiet or leave gracefully.",
+     "limits": null,
+     "staff_eng": "When a former tech lead's system fails, talk about 'our' design gaps in the postmortem, and in Slack threads complaining about another team's outage, note what they did well in the recovery.",
+     "situations": [
+      "small-talk",
+      "conflict-with-peer",
+      "incident-postmortem"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-03-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-02-023",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-086",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-088",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-007",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-057",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-051",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-04-082",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-112",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Deal with senior people and bosses",
+   "summary": "Don't defer on errors, act as the authority in your domain, avoid outshining insecure bosses and share credit upward.",
+   "items": [
+    {
+     "merge": [
+      "D1-01-049",
+      "D12-06-099"
+     ],
+     "tier": "core",
+     "title": "Don't defer to rank on what you know",
+     "claim": "Inside your expertise, act as the authority even with people who outrank you and keep pressing when a senior person is plainly wrong; when you are the senior one, invite disagreement and say where your expertise ends.",
+     "mechanism": "Deference to authority switches off subordinates' own expertise, so leaders' errors go unchecked, and juniors read ambiguous signals as orders. Status flips by domain: a senior person is a novice in your field and comes to you for that expertise; status and pay create a halo, but advice reflects one person's experience. When authorities visibly disagree people fall back on their own judgment. Praising disagreement makes dissent safe; acknowledging your limits makes people trust you more.",
+     "how": "As a junior, voice clear doubts, correct senior people on matters in your field, and keep pressing a correct objection. As a senior, state your intent explicitly, flag what's outside your expertise, and seek out and openly reward people who disagree, including new hires. A second senior voice can break automatic compliance.",
+     "limits": null,
+     "staff_eng": "When a VP proposes a fix in an incident call or a caching approach that won't work, say so plainly and repeat it; that's what they rely on you for. When you lead, thank the junior who questions your design in public.",
+     "situations": [
+      "pushback-from-senior",
+      "incident-postmortem",
+      "design-review",
+      "exec-update"
+     ],
+     "terms": [
+      "HiPPO"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D7-01-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-01-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-059",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-023",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "When you hold power",
+   "summary": "Seniority amplifies your words and filters the truth you hear; avoid pulling rank, guard against what power does to you, and design processes that remove the payoff for politics.",
+   "items": [
+    {
+     "tid": "D1-01-014",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-057",
+      "D12-04-085"
+     ],
+     "tier": "core",
+     "title": "Guard against what power and rank do to you",
+     "claim": "As you gain power and success, remember much of the deference you get comes from your position, actively recruit people who tell you the truth, and watch for overconfidence and tactics that no longer fit.",
+     "mechanism": "Power increases approach behaviour and reduces inhibition: power holders become overconfident, stereotype others, take credit for subordinates' work and grow insensitive, a main reason people lose power. Self-enhancement makes people credit their talents, but when resource control goes, so do invitations and attention. Being seen as powerful makes others withhold candour, leaving you without checks. Success in a system makes you notice its fair parts and miss how it disadvantages others, and competency traps make you repeat what worked before.",
+     "how": "Cultivate a few people who will tell you the truth; ask for and reward challenges; periodically ask whether your usual approach still fits the current environment.",
+     "limits": null,
+     "staff_eng": "As the most senior engineer in the room, people may stop pushing back on your designs; ask specific peers to poke holes explicitly, thank them when they do, and notice when the tactics that got you promoted no longer fit a bigger org.",
+     "situations": [
+      "receiving-criticism",
+      "design-review"
+     ],
+     "terms": [
+      "competency trap"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D1-01-003",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D1-01-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-070",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-005",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  }
+ ],
+ "cross_domain": [
+  {
+   "tids": [
+    "D1-01-009",
+    "D7-01-011",
+    "D12-05-076"
+   ],
+   "note": "Modesty / don't outshine / low profile (48 Laws, Pfeffer) conflicts with D9 visibility advice to report contributions actively (e.g. P04887 YT ALifeEngineered)."
+  },
+  {
+   "tids": [
+    "D3-04-053",
+    "D1-01-001",
+    "D1-02-022"
+   ],
+   "note": "Research that anger signals status vs the calm, non-reactive responses recommended in D1 and D3 de-escalation entries."
+  },
+  {
+   "tids": [
+    "D1-01-023",
+    "D1-02-013"
+   ],
+   "note": "48 Laws 'conceal your aims' vs transparency and trust-building advice in D2/D8 (hidden agendas erode trust)."
+  },
+  {
+   "tids": [
+    "D1-01-087",
+    "D1-01-075"
+   ],
+   "note": "Grab the lead / move first (Pfeffer, 48 Laws) vs D8 collaborative influence-without-authority guidance to join existing efforts."
+  },
+  {
+   "tids": [
+    "D1-01-049",
+    "D12-06-099",
+    "D7-01-011"
+   ],
+   "note": "Push back plainly on senior errors vs managing up advice (D7) not to upstage or correct bosses in public; reconcile by domain and setting."
+  },
+  {
+   "tids": [
+    "D1-01-018",
+    "D1-02-050"
+   ],
+   "note": "Overlaps D7/D3 toxic-boss documentation advice; dedupe in reconciliation."
+  },
+  {
+   "tids": [
+    "D12-02-020",
+    "D12-03-080"
+   ],
+   "note": "Disagree-and-commit vs building tolerance to stay in conflict longer (also D4 negotiation persistence)."
+  },
+  {
+   "tids": [
+    "D1-01-015",
+    "D1-01-016",
+    "D1-02-006"
+   ],
+   "note": "Escalation entries overlap D8 cross-team alignment and D7 managing-up escalation; decide home domain."
+  }
+ ],
+ "notes": ""
+}

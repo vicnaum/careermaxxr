@@ -1,0 +1,1984 @@
+{
+ "domain": "D2",
+ "title": "Influence and persuasion",
+ "intro": "Influence and persuasion is how a Staff Engineer gets things done without owning the people who must do them: getting a partner team to adopt an API, an exec to fund a migration, a skeptical principal to stop blocking an RFC. The sources agree that persuasion is mostly not about winning arguments. It rests on connection (people listen to those who are interested in them, warm and trustworthy), on understanding (people change only after they feel understood, and refuse for reasons that make sense to them), and on ownership (people act on conclusions they reached themselves and defend what they helped build).\n\nA few big ideas organise the domain. Ask more than you tell: questions steer conversations and surface the real constraint. Frame every ask in the other side's interests, standards and business terms rather than your own needs. Make the problem felt before the solution, prove it with pilots and honest evidence, volunteer weaknesses, and end with one explicit next step. Carry data inside specific stories, because decisions are emotional and justified with logic. A set of research-backed levers (reciprocity, social proof, commitment, shared identity, choice framing) shape yes, and the same levers are used on you, so the domain ends with recognising them.\n\nThe main tensions are about degree and timing. Sharing ideas early and rough invites co-ownership, but fragile ideas can die in open debate, so socialise them 1:1 before a broad review. Loss framing moves decision-makers, but can also turn people away from a solution; use it for real risk, not as a default. Stories beat statistics for making people care, but a busy exec who needs an answer should get the answer first. Favours and flattery reliably create pull, but people can resent benefactors and spot insincere praise; give sincerely and without strings. Expect most real persuasion to take many conversations and a sequenced coalition, and stop when the other side tells you nothing would change their mind.",
+ "sections": [
+  {
+   "title": "Connection before persuasion",
+   "summary": "Warmth, goodwill and genuine interest in the other person are the ground every later influence move stands on.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-015",
+      "D2-03-082",
+      "D5-02-087"
+     ],
+     "tier": "core",
+     "title": "Be interested, not interesting",
+     "claim": "Spend most of the conversation on the other person: open by noticing them, ask questions they enjoy answering and celebrate their wins, rather than presenting yourself.",
+     "mechanism": "People are mainly interested in themselves and judge a conversation by how much they got to say, so attention to them builds rapport far faster than trying to impress; people who feel heard and helped become more receptive. Focusing on how you come across pulls you out of presence, and competing with someone's news damages trust.",
+     "how": "Give full presence. Open by naming something obvious about their state or asking about their pressures. Ask open, forward-looking questions and follow-ups (roughly three questions per story you tell), reflect back what they say, respond to their news with curiosity rather than your own story, and share about yourself mainly later, after goodwill is built, or when asked.",
+     "limits": "The interest must be sincere and two-way; turned into a one-way interrogation it feels aggressive. Compliments must be genuine. Even after good listening, people may lose interest when you start talking about yourself.",
+     "staff_eng": "In first meetings with stakeholders, a new skip-level or a partner team's lead, letting them talk through their problems and roadmap pressures earns more credibility than walking them through your résumé, roadmap or request.",
+     "situations": [
+      "networking",
+      "new-role",
+      "small-talk",
+      "skip-level",
+      "1on1-manager"
+     ],
+     "terms": [
+      "interested not interesting"
+     ],
+     "tensions": "P10546 suggests roughly equal listening and talking; P12508 says about 80% curiosity about the other person."
+    },
+    {
+     "tid": "D2-03-075",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-01-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-001",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-045",
+      "D2-03-081",
+      "D12-05-106"
+     ],
+     "tier": "standard",
+     "title": "Find genuine common ground beneath the surface",
+     "claim": "Actively look for real similarities and shared values with the other person, especially when they seem very different, and mention them; be wary when someone else stresses similarity to you.",
+     "mechanism": "People like and trust those like them, but we register differences before commonalities, so available rapport goes untapped; literal matching concludes 'nothing in common' while experiences have layers that reveal shared values. Even trivial similarities produce liking and are easy to fake.",
+     "how": "Before meeting, focus on what you share. Ask what an activity means to them, share something personal at your own pace, and move to informal settings where guards drop. Mention real shared connections, and scrutinise others' similarity pitches.",
+     "limits": "Fabricated similarities are unethical.",
+     "staff_eng": "With a skeptical security lead or a peer you clash with, finding that you both care about alert fatigue or on-call health gives a shared starting point for a contentious discussion.",
+     "situations": [
+      "networking",
+      "new-role",
+      "conflict-with-peer",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "similarity",
+      "unity",
+      "liking"
+     ],
+     "tensions": "P02752 recommends using shared connections; P02049 warns to be on guard against them."
+    },
+    {
+     "tid": "D7-01-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-048",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-076",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-026",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Conversation craft: from small talk to depth",
+   "summary": "Practical moves for starting, sustaining and deepening work conversations so relationships form before you need them.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-010",
+      "D2-02-041"
+     ],
+     "tier": "core",
+     "title": "Disclose to invite disclosure",
+     "claim": "Share something real about yourself, ups, downs and lessons included, at a modest and gradually increasing depth to invite the other person to open up, and reciprocate when they do.",
+     "mechanism": "Self-disclosure falls under reciprocity: a revealed confidence is almost always matched, which builds trust and closeness and shows you as a whole person rather than a role; until people feel connected they don't care much about content, and stories are sticky. Studies of doctors and teachers who share experiences show better outcomes. Pushing people to disclose makes them deflect.",
+     "how": "Offer a small personal detail beyond your job, a small weakness or a lesson; don't ask a question without offering your own answer; reciprocate when others share; deepen gradually, often one-on-one. Share 'scars' you have healed from, not raw 'wounds'. Check that a story is relevant, appropriate for work and fits the time and the mood of the room.",
+     "limits": "It will not always be reciprocated. Avoid going too personal too fast, airing dirty laundry or disclosing as a calculated tactic; some people find depth uncomfortable. Recognise that a 'confidence' offered to you may be a move to draw yours out.",
+     "staff_eng": "Telling a new peer team lead 'I underestimated migrations last year and it burned me' makes it easier for them to share where their own plan is shaky; in a new role, a story about a project that went badly builds trust faster than a résumé summary.",
+     "situations": [
+      "new-role",
+      "1on1-manager",
+      "cross-team-alignment",
+      "networking",
+      "presenting"
+     ],
+     "terms": [
+      "self-disclosure",
+      "reciprocity"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-011",
+      "D12-06-043"
+     ],
+     "tier": "standard",
+     "title": "Don't one-up, hijack or rush to advise",
+     "claim": "When someone shares something, ask follow-up questions (as many as three) before offering advice or your own story, and keep any shared experience brief before handing the floor back.",
+     "mechanism": "Jumping to your own experience or advice steps on theirs, makes them feel unheard even when meant as common ground, and often solves the wrong problem; a follow-up shows what they said has value, and once they feel heard they are receptive to your story. Disclosure that redirects attention to you feels selfish.",
+     "how": "When you feel the urge to advise or relate, ask another question instead, up to three times. Ask permission before sharing yours ('can I share something similar?'), keep it short and return the conversation to them. Don't name-drop, top their story or glance at your phone.",
+     "limits": "Sometimes people do want advice or shared experience; the problem is offering it too early. A one-up story, or a question asked only so you can tell your own, turns connection into competition.",
+     "staff_eng": "When a peer or mentee describes a painful migration or design dilemma, asking how they handled the cutover before mentioning your own keeps them an ally, and often reveals that the real problem is a stakeholder conflict rather than the schema.",
+     "situations": [
+      "conflict-with-peer",
+      "1on1-manager",
+      "networking",
+      "small-talk",
+      "giving-feedback"
+     ],
+     "terms": [
+      "one-upping"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-01-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-012",
+      "D2-02-038"
+     ],
+     "tier": "standard",
+     "title": "Ask about what people are doing and what lights them up",
+     "claim": "Skip 'what do you do?' and 'how's work?'; ask what people are working on, looking forward to, enjoy or care about, and follow the topics that make them light up.",
+     "mechanism": "Stock questions produce stock one-word answers; questions about doing, plans, tastes and personally meaningful topics give people something concrete and positive to talk about, reveal who they are and surface shared interests. People remember being asked.",
+     "how": "Ask what they've been working on, have coming up or are excited about; draw on high-yield areas (past, habits, preferences, possibilities, or family, occupation, recreation, dreams). Notice which topics energise someone and ask more about those rather than asking about passions directly. Introduce a question with context and your own example.",
+     "limits": "Marching through the areas like a checklist, or firing bare questions in a row, feels like an interrogation. Family can be sensitive; approach it roundabout and avoid topics that rile people up.",
+     "staff_eng": "At an offsite or a skip-level, 'what are you most looking forward to shipping?' or 'what would you build with a free quarter?' starts a real conversation where 'how's work?' gets 'busy'.",
+     "situations": [
+      "small-talk",
+      "networking",
+      "skip-level"
+     ],
+     "terms": [
+      "FORD"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-024",
+      "D2-02-035"
+     ],
+     "tier": "standard",
+     "title": "Pull on the threads they offer",
+     "claim": "Treat passing mentions, trailing answers and hedges like 'okay, I guess' as invitations, and ask follow-up questions about one of them instead of changing the topic.",
+     "mechanism": "People float topics that matter to them and steer around what they don't; cut-short endings are bids to be drawn out. A relevant follow-up shows you listened and cared, which drives liking and leads quickly to deeper subjects; moving on leaves them unheard and keeps relationships surface-level.",
+     "how": "Listen for words, tone, pauses, emotion and body language; pick one thread and ask several follow-ups; bring in your own experience only after.",
+     "limits": null,
+     "staff_eng": "If a peer mentions in passing that on-call 'has been rough', or a report says the project is 'fine, I guess', ask about it; that is often the real blocker or the real reason they resist your proposal.",
+     "situations": [
+      "1on1-manager",
+      "small-talk",
+      "cross-team-alignment",
+      "giving-feedback"
+     ],
+     "terms": [
+      "conversational threads"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-023",
+      "D2-02-039"
+     ],
+     "tier": "standard",
+     "title": "Give hooks: answer with details and stories",
+     "claim": "When a conversation isn't connecting, or you get a routine small-talk question, offer a detail or a short story the other person can pick up instead of a one-word answer or another question.",
+     "mechanism": "A bare fact forces the other person to do all the work and gives nothing to build on; concrete details about interests and values give several natural threads, and stories are easier to respond to than back-and-forth questions.",
+     "how": "Answer with the fact plus one or two interesting threads; tell a short story when questions aren't landing.",
+     "limits": "Too many threads at once overwhelm; finding the right amount takes practice.",
+     "staff_eng": "When the VP asks 'how's it going?' at an offsite, mention the specific problem you're excited about; in a stilted first sync with a partner team, a short story about a rollout that went wrong gets them sharing theirs.",
+     "situations": [
+      "small-talk",
+      "networking",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-01-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-016",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-017",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-060",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-040",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-058",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Questions and listening that steer",
+   "summary": "Whoever asks the questions sets the direction; good questions, silence and attentive listening are the main steering wheel in influence conversations.",
+   "items": [
+    {
+     "tid": "D2-01-001",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-01-008",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-01-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-057",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-075",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-008",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-009",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-059",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-007",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-084",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Understand their view and motives first",
+   "summary": "Persuasion only starts once the other person feels understood and you know what they want, fear and are measured on.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-027",
+      "D2-02-006"
+     ],
+     "tier": "core",
+     "title": "Empty their glass: people change only after they feel understood",
+     "claim": "Don't make changing the other person your goal; ask questions until they have fully explained their view and feel understood, and only then offer yours, keeping your belief while softening your approach.",
+     "mechanism": "A mind full of its own reasoning has no room for new ideas, and arguing makes it overflow into defensiveness; people almost never change without first feeling understood, and repeated telling produces annoyance and resistance. Trying to change someone makes you argue with their story instead of listening. Once people feel completely heard they tend to reciprocate by asking what you think; assertive types especially cannot listen until they know you understood them.",
+     "how": "Shift your stance from 'you need to understand' to 'help me understand'. Ask curious how/where/when questions about how they came to their belief, let them say everything, acknowledge, then share your view. If someone agreed to change but repeats the behaviour, consider that they may lack the capacity right now; turn agreement into change by naming the motive and the specific things that will be done differently.",
+     "limits": "Opening with 'you're wrong, why are you doing it this way?' makes it fail.",
+     "staff_eng": "Before pitching a rewrite to the principal who built the current system, let them walk through why it was built that way; they will be far more open to your proposal afterwards.",
+     "situations": [
+      "pushback-from-senior",
+      "design-review",
+      "conflict-with-peer",
+      "cross-team-alignment",
+      "giving-feedback"
+     ],
+     "terms": [
+      "full glass",
+      "help me understand"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-01-026",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-02-010",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-02-059",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-035",
+      "D8-01-015"
+     ],
+     "tier": "standard",
+     "title": "Map the decision as they see it",
+     "claim": "Before trying to change a decision, map it from the decision-maker's side (who decides, what they think you're asking, what yes or no would cost them), then offer options or lay out pros and cons in their terms and let them decide.",
+     "mechanism": "People refuse because of the personal consequences they see (political support, criticism, precedent). Reframing the dispute as their own cost-benefit judgment, or offering a new option that addresses their doubts, lets them change course without conceding they were wrong or losing face; walking through what accepting an unrealistic demand would mean exposes its costs without arguing.",
+     "how": "List their perceived consequences of yes and no; design options that make yes cheaper; facing a powerful 'no', propose a new option instead of re-arguing; present advantages and disadvantages in terms of their goals and leave the decision to them.",
+     "limits": "Don't aim for great precision; it is a human choice, not a calculation.",
+     "staff_eng": "If a director keeps rejecting your migration because they fear a quarter of missed feature work, propose a phased plan that protects their roadmap; if another team's deprecation breaks you, walk their lead through what it costs and gains them instead of demanding a reversal.",
+     "situations": [
+      "decision-request",
+      "pushback-from-senior",
+      "scope-negotiation",
+      "conflict-with-peer",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-065",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-03-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-034",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-040",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-05-080",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-06-093",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-077",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Autonomy and ownership: let them choose and co-own",
+   "summary": "People resist being pushed and defend what they helped build, so protect their freedom, let them reach conclusions and invite them into the work.",
+   "items": [
+    {
+     "merge": [
+      "D2-02-004",
+      "D2-01-030"
+     ],
+     "tier": "core",
+     "title": "Protect their freedom to say no",
+     "claim": "Explicitly affirm the other person's right to refuse, and say you aim to be understood rather than to convert them, instead of banning, commanding or pushing.",
+     "mechanism": "Restricting a valued freedom triggers reactance: the forbidden option becomes more attractive and believed, and commands or threats make people dig in or over-submit. People need autonomy and will fight to keep the right to refuse; removing the threat of being converted takes them out of fight-or-flight so they can actually hear your proposal. Restating freedom significantly increases compliance across many experiments.",
+     "how": "Say 'it's your call' or 'no is a fine answer'; open with what the conversation is for and invite them in. Share your preference and reasons rather than banning, and influence standards by example rather than lecturing. To get a rule followed, ask what gets in the way and restate its purpose for them instead of invoking authority.",
+     "limits": "Direction is still valuable for people new to an area; deliver it as persuasion, not prohibition. Demanding compliance instead of granting autonomy prolongs standoffs.",
+     "staff_eng": "Instead of blocking a team from using a library in review, explain the risk, state your recommendation and leave the decision to them with the trade-off visible; a Staff engineer's mandates without authority usually drive the practice underground.",
+     "situations": [
+      "design-review",
+      "cross-team-alignment",
+      "giving-feedback",
+      "conflict-with-peer",
+      "decision-request"
+     ],
+     "terms": [
+      "reactance"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-033",
+      "D10-02-116"
+     ],
+     "tier": "core",
+     "title": "Win buy-in, not compliance",
+     "claim": "Get durable cooperation by making people want to do the thing (through reasons, merit, trust and their own stake), using the smallest pressure that works rather than force or invoked authority.",
+     "mechanism": "Coercion and pressure yield compliance only while you watch, breed resentment and can lead to sabotage; internalised reasons last, and someone persuaded becomes a loyal supporter. Attaching a reward they care about replaces a power struggle with self-interest, but large rewards undermine inner responsibility.",
+     "how": "Explain why. Show your work and earn trust instead of citing rank or someone else's name; where a task is unwanted, make the stake that benefits them explicit.",
+     "limits": "Incentives can be gamed. Letting go of control can slide into abdication: you still have to break ties and make unpopular decisions.",
+     "staff_eng": "Saying 'the VP wants this' gets grudging compliance from another team; explaining why the migration is needed, with the data and what they gain, gets real effort.",
+     "situations": [
+      "cross-team-alignment",
+      "decision-request"
+     ],
+     "terms": [
+      "influence without authority"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-031",
+      "D2-02-007",
+      "D3-06-073",
+      "D12-04-093"
+     ],
+     "tier": "core",
+     "title": "Let them reach the conclusion themselves",
+     "claim": "Instead of handing over a conclusion or a lecture, plan a short sequence of questions (or an analogy) that leads the other person to the insight, and let them do the thinking.",
+     "mechanism": "People act on conclusions they feel they own and resist those handed to them; telling turns it into an argument, advice raises resistance and preaching makes people defensive, while questions trigger search and leave them autonomy. Insights people reach themselves lead to lasting change. Questions only shift perspective when they are intentional; generic ones asked mindlessly go nowhere. Metaphor approaches sensitive issues without direct confrontation.",
+     "how": "Name the insight you want them to reach, then work backwards to two or three questions that walk from their current view toward it. Resist jumping in with solutions or being right immediately; offer an analogy that shows the problem and fix; share a lesson about yourself and let them connect the dots. If they credit you, you did too much.",
+     "limits": "An insecure or immature person may refuse the realization even with all the information in front of them.",
+     "staff_eng": "Instead of telling a team their service won't scale, ask what happens to latency at peak and how they'd shard it; they own the redesign.",
+     "situations": [
+      "design-review",
+      "giving-feedback",
+      "cross-team-alignment",
+      "pushback-from-senior",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-036",
+      "D7-02-021",
+      "D8-02-051",
+      "D8-02-052"
+     ],
+     "tier": "core",
+     "title": "Co-create so others own the idea",
+     "claim": "Involve stakeholders, especially likely opponents and decision-makers, in shaping a proposal early, show them how their input shaped it, and let them experience the solution as theirs.",
+     "mechanism": "People defend what they helped build and attack what they were shut out of; they trust and implement what they helped create and dislike feeling sold. Owning the solution lets people keep their dignity, showing you care about the best outcome rather than ownership lowers perceived self-interest, and co-creation merges identities so credit can flow back to you. A powerful person adopts an idea they think is their own, and early supporters make the rest easier.",
+     "how": "Interview key stakeholders before writing and cite their input explicitly; share early drafts with likely critics; offer your framing as an invitation ('let's see whether this makes sense'); ask people how they'd implement it; pick up solutions they hint at, thank them when their idea meets your need, and openly back a colleague's better option.",
+     "limits": "Exploring may show you are wrong, or that you deserve more than you thought.",
+     "staff_eng": "Pre-wiring an RFC with the team most likely to object, citing their concerns by name in the requirements and folding in their changes, turns them from blocker into co-author.",
+     "situations": [
+      "written-proposal",
+      "cross-team-alignment",
+      "design-review",
+      "decision-request",
+      "credit-stolen"
+     ],
+     "terms": [
+      "pre-wiring",
+      "IKEA effect"
+     ],
+     "tensions": "P01977 (Carnegie) says to let the decision-maker take the credit, while P02181 (Cialdini) says co-creation earns you more credit, not less."
+    },
+    {
+     "merge": [
+      "D2-03-027",
+      "D8-02-053"
+     ],
+     "tier": "standard",
+     "title": "Offer ideas as unfinished invitations",
+     "claim": "Contribute ideas before they are fully formed and pitch them, especially to senior leaders, as partial and open ('I've got 60% of this'), inviting others to explore and complete them.",
+     "mechanism": "People judge ideas offered in meetings as complete, pass/fail, and poke holes in polished pitches because they want to add value; an 'I've got it all figured out' delivery triggers resistance even for good ideas. A partial idea makes others co-responsible and turns critics into collaborators. Waiting for perfection leaves you invisible.",
+     "how": "Say what share of the idea you have and invite others to complete it; frame it as 'want to explore this together?'; leave deliberate gaps; ask questions instead of pushing harder; ask execs which risks to prioritise.",
+     "limits": "Too much polish backfires; a little imperfection helps.",
+     "staff_eng": "Bring the CTO a half-page 'three options for the storage problem: which risks matter most to you?' instead of a finished 30-page plan.",
+     "situations": [
+      "exec-update",
+      "pushback-from-senior",
+      "decision-request",
+      "skip-level",
+      "meeting-facilitation",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-03-081",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-080",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-02-057",
+      "D10-03-125"
+     ],
+     "tier": "standard",
+     "title": "Give critics a real role early, and a graceful exit",
+     "claim": "Invite smart critics and opponents into the problem as advisers, partners or stakeholders, before they publicly declare it hopeless, and give them a way to retreat with dignity.",
+     "mechanism": "Disempowered people complain because it's their only channel, and once they've gone public, consistency pressure locks them in. If accepting your invitation means admitting they're inadequate, identity defences shut it down; people push back hard against domination, while inclusion and a stake reduce stridency.",
+     "how": "Give real access and influence early; co-opt opponents by giving them a stake; leave face-saving exits.",
+     "limits": "The role must be genuine. Some people are rebels by temperament and won't be satisfied.",
+     "staff_eng": "Bring the loudest skeptic of your proposal into the design work early, or ask the lead who opposed your design to own the compatibility layer.",
+     "situations": [
+      "conflict-with-peer",
+      "cross-team-alignment",
+      "design-review"
+     ],
+     "terms": [
+      "co-optation"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-019",
+      "D2-02-045"
+     ],
+     "tier": "standard",
+     "title": "Ask senior people for advice",
+     "claim": "Ask your boss and senior people for their advice ('what would you advise?') rather than their opinion; it builds a shared 'we' rather than making you look incompetent.",
+     "mechanism": "Giving advice puts people in a togetherness mindset and makes them feel like co-creators, merging their identity with the project; it signals you regard them highly, and askers are seen as more competent. That outweighs the fear of seeming dependent.",
+     "how": "Ask genuine questions about things they know and you couldn't look up, and use the input visibly; don't pay or over-reward it, which turns it into a transaction.",
+     "limits": "Ethical and effective only as a genuine search for information; asking things they don't know or you could look up backfires.",
+     "staff_eng": "Pre-wiring a proposal with a VP or a skeptical director: 'What advice would you give me on getting this adopted?'; they are more likely to back the version they helped shape.",
+     "situations": [
+      "written-proposal",
+      "cross-team-alignment",
+      "skip-level",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": "D2-03-048 (The Charisma Myth) recommends asking a skeptic for their opinion, while D10-01-019 says ask for advice, not opinions."
+    },
+    {
+     "tid": "D2-03-048",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-020",
+      "D2-01-038"
+     ],
+     "tier": "core",
+     "title": "Build with 'yes, and' instead of rejecting",
+     "claim": "Respond to ideas, objections and criticism by acknowledging them and building with 'and', or offering a way around the problem, instead of negating with 'but' or a bare no.",
+     "mechanism": "'But' erases what came before and makes the other side feel unheard, defensive and eager to prove their point; people defend their own ideas even against better ones. Acknowledge-then-add keeps it from becoming a contest, forces you to listen, and avoids killing ideas that look bad at first but are good.",
+     "how": "Restate their point, then add yours with 'and'; use 'what if we try...'; ask permission before sharing your view; when poking holes, propose a path around them; don't let debate become 'my idea vs your idea'.",
+     "limits": "It requires setting your ego aside. Bad ideas still need to be recognised as bad; this is not a rule against negativity.",
+     "staff_eng": "When a reviewer says 'this design is too complex', reply 'yes, and the complexity buys us X; which part would you simplify first?'; 'what if we keep your queue approach and add idempotency keys?' gets further than 'that won't work'.",
+     "situations": [
+      "design-review",
+      "receiving-criticism",
+      "pushback-from-senior",
+      "conflict-with-peer",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "yes, and"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-01-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-02-072",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-119",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Reciprocity, appreciation and follow-through",
+   "summary": "Giving first, recognising people sincerely and closing loops builds the goodwill you later draw on.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-021",
+      "D11-01-046",
+      "D2-02-084",
+      "D7-01-060"
+     ],
+     "tier": "core",
+     "title": "Give before you ask",
+     "claim": "Do genuine favours and offer something of value to people whose support you want, especially busy or senior people, before you need anything, without fuss or conditions.",
+     "mechanism": "Reciprocity is trained into everyone: unexpected help creates a strong urge to give back and people don't calculate exactly what they owe, so small help creates a general obligation. Requests for time cost the other person, and asking without giving can breed resentment; engagement is a deposit and requests are withdrawals. A gift given first implies equality, while a conditional reward is just a transaction. Saying 'no big deal' when thanked erases the debt and switches off reciprocity.",
+     "how": "Find out their goals and help early with what they're working on: comment thoughtfully on their work, share something useful, do a small favour, keep it low-key. Open meetings on their interest and let them raise your business. When thanked for a real favour, say 'happy to; I know you'd do the same'. Ask for reciprocation while a small favour is fresh.",
+     "limits": "For small favours the urge to repay fades with time. If giving feels calculated it backfires badly, and indiscriminate giving loses its effect. Don't expect gratitude: people want to feel they earned success and can resent benefactors.",
+     "staff_eng": "Unblocking another team's review, fixing their on-call tooling issue or giving useful feedback on their RFC builds the goodwill you will draw on when you need their sign-off on your migration.",
+     "situations": [
+      "cross-team-alignment",
+      "networking",
+      "new-role"
+     ],
+     "terms": [
+      "reciprocity"
+     ],
+     "tensions": "P00010 says people resent benefactors and don't feel grateful, which sits against P02021/P02764 on the outsized pull of favours."
+    },
+    {
+     "merge": [
+      "D2-02-083",
+      "D2-03-077",
+      "D12-05-109"
+     ],
+     "tier": "standard",
+     "title": "Be a giver and easy to work with",
+     "claim": "Enter interactions thinking about what you can offer, go slightly beyond what's owed, be low-maintenance, and stop investing in people who never reciprocate.",
+     "mechanism": "People are drawn to those who benefit them and avoid takers who only show up to extract something; fussy, controlling people create friction others avoid. Most people reciprocate, and gratitude deepens relationships, but expecting exact returns breeds disappointment.",
+     "how": "Look for small ways to help with time, attention and access; be patient, flexible and generous; overdeliver slightly and express appreciation.",
+     "limits": "It must be sincere and pays off only consistently over time; some people take advantage.",
+     "staff_eng": "Review other teams' RFCs and answer questions in your area without keeping score; it's why they'll review your design quickly and back you later.",
+     "situations": [
+      "networking",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "reciprocity"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-02-067",
+      "D12-05-096"
+     ],
+     "tier": "core",
+     "title": "Give sincere, specific appreciation with no strings",
+     "claim": "Recognise people's specific strengths and contributions sincerely, senior people included, and never use praise as a lead-in to a request.",
+     "mechanism": "The craving to be appreciated is seldom fed, so whoever sincerely feeds it gains goodwill; high-status people get less genuine interest than you'd think. Flattery is detected and backfires, and praise followed by a request is felt as manipulation. Recognising strengths makes people proud and more willing to contribute; small specific gestures are remembered longer than competence.",
+     "how": "Describe the action, the feeling and the effect; name specific strengths; tell people you thought of them and value their opinion; leave a trail of small thanks; learn how each person gets their sense of importance. Don't pair praise with asks.",
+     "limits": "Insincere flattery fails with discerning people; praise followed by a request becomes a transaction.",
+     "staff_eng": "Thank the SRE who stayed late on the incident by name in the postmortem, citing exactly what they did; thank a VP for unblocking you without attaching an ask.",
+     "situations": [
+      "giving-feedback",
+      "cross-team-alignment",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D11-01-050",
+      "D12-06-066",
+      "D2-03-034"
+     ],
+     "tier": "standard",
+     "title": "Thank helpers specifically and close the loop",
+     "claim": "Within days of being helped, thank people personally and visibly, saying what difference their help made, and save your own favours for those who show up for you.",
+     "mechanism": "Detailed appreciation makes people feel important and gives them a vested interest in your success, turning one-off helpers into supporters; recalling their past investment strengthens future support. People who were never thanked remember it and stop responding. Polite asks and an apology when you impose turn a last-minute request into goodwill.",
+     "how": "Circle back after help with an update and thanks; thank them publicly and to their manager; play up the effort or reputation they invested. Ask politely and apologise if you skip their queue. Before granting a favour, check how much the person has been there for you.",
+     "limits": "Used as a shortcut to fake caring, insincerity is detected.",
+     "staff_eng": "After the infra team expedites your quota request, tell them how the launch went and thank them in the launch channel and to their manager; they become repeat supporters.",
+     "situations": [
+      "networking",
+      "cross-team-alignment",
+      "promo-case",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D7-01-057",
+      "D2-01-025"
+     ],
+     "tier": "standard",
+     "title": "Follow up on what they told you",
+     "claim": "Remember what people told you, do what you said you'd do after the conversation, and ask about it next time.",
+     "mechanism": "People judge whether you listened by what you do afterwards; when nothing happens they conclude you didn't. Most people are distracted and forgetful, so remembering a concern proves your interest was genuine, and follow-ups are by definition about what they want to talk about.",
+     "how": "Note key details after conversations; close the loop explicitly and act; open the next conversation by asking about them, mixing in your own statements.",
+     "limits": "Only firing questions turns into an interrogation.",
+     "staff_eng": "After a team raises build-time pain, report back two weeks later on what you changed; ask a skip-level about the reorg concern they raised last month.",
+     "situations": [
+      "cross-team-alignment",
+      "1on1-manager",
+      "skip-level",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-078",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-042",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Credibility and trust",
+   "summary": "People weigh the message by the messenger: honesty, scrupulous claims, admitted weaknesses and openness to being persuaded make your arguments land.",
+   "items": [
+    {
+     "merge": [
+      "D2-03-054",
+      "D8-02-050"
+     ],
+     "tier": "core",
+     "title": "Build trust capital",
+     "claim": "People listen to you in proportion to how much they trust you; build a track record of being honest, fair, competent and caring, and stay open to being influenced yourself.",
+     "mechanism": "Trust comes from title, tenure, expertise, track record and visibility; positional power and demonstrated knowledge are distinct reasons to comply and stack. Repeated hits make you trustworthy enough that an unwelcome message still gets considered, and that reputation leads to roles with formal power. Mutual trust is non-zero-sum: two trustworthy people can influence each other far more than two dishonest ones. First impressions of honesty are hard to overturn.",
+     "how": "Keep commitments; be fair; be visibly right and caring repeatedly; show your expertise when making requests; establish honesty early; let others' good arguments move you; build a supportive network.",
+     "limits": "Honesty displayed as a tactic turns into distrust if seen through.",
+     "staff_eng": "Months of accurate incident calls are what let you say 'this launch date is unsafe' and be heard; admitting a peer's point changed your design makes them more willing to accept your pushback next time.",
+     "situations": [
+      "exec-update",
+      "new-role",
+      "pushback-from-senior",
+      "cross-team-alignment",
+      "conflict-with-peer"
+     ],
+     "terms": [
+      "trust capital"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-02-029",
+      "D2-03-016"
+     ],
+     "tier": "core",
+     "title": "Keep claims within your evidence",
+     "claim": "Never stretch, round up or exaggerate a claim beyond what your evidence supports, and earn credibility from concrete results you have lived, shared with humility.",
+     "mechanism": "Listeners notice when evidence doesn't support the claim; once they catch even a small falsehood or stretched statistic they discount everything else, and faked competence gets spotted. Credibility needs knowledge and track record, but without humility it repels; being a living example of your message is hard to argue with. Selling something subpar creates hesitation in you and a bad deal for them.",
+     "how": "Report statistics exactly and cite your sources; speak from what you've personally done; say 'we' not 'I'; say 'I don't know' rather than claim knowledge you lack; promise only what you can deliver. Judge others' claims by their evidence too.",
+     "limits": "False humility works no better than bragging.",
+     "staff_eng": "Say 'p50 improved 18% in staging' rather than 'roughly 20% faster'; when arguing for a new incident process, cite the outage you personally led and what you measured.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "design-review",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-02-018",
+      "D2-03-014",
+      "D2-03-015"
+     ],
+     "tier": "core",
+     "title": "Volunteer weaknesses and risks, then your strongest point",
+     "claim": "Disclose genuine drawbacks, risks and alternatives before you're asked, then follow with the strength that outweighs them; never claim zero risk or perfection.",
+     "mechanism": "Admitting a drawback signals you describe reality rather than serve yourself, so later claims are believed, and the next favourable point is processed most deeply. Nobody trusts perfection: claims of total correctness or 'no risk' set off skepticism and get everything after them discounted. Decision-makers will ask about costs anyway, so volunteering them earns credit as a careful thinker.",
+     "how": "Open with the real weakness, then pivot to your best argument. Present options or upsides and downsides, then your recommendation. With risk or compliance reviewers, name realistic risks and a simple plan for each. When facts are against you, say so, then explain what actually matters.",
+     "limits": "Works only when the negative comes first; don't open with a list of everything wrong. A staged concession used deceptively is manipulation.",
+     "staff_eng": "In a design proposal, state 'this adds a new dependency' up front, then show the latency win; in a launch review with security, list the three real risks and mitigations instead of saying the change is safe.",
+     "situations": [
+      "written-proposal",
+      "design-review",
+      "decision-request",
+      "exec-update",
+      "incident-postmortem",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-040",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-02-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-041",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-03-017",
+      "D2-02-086",
+      "D12-06-096"
+     ],
+     "tier": "standard",
+     "title": "Argue cleanly and probe others' fallacies",
+     "claim": "Keep straw men, exaggeration and other fallacies out of your own case, and when someone uses one on you, such as a false either-or, ask a follow-up question that tests it.",
+     "mechanism": "Feeling righteous justifies dirty tactics, but each one increases resistance and damages relationships; fallacies hide missing evidence and smart listeners conclude you didn't prepare. A fallacy rarely survives one specific question, and most real situations have more than the two options an either-or framing offers.",
+     "how": "Check your argument for straw man, bandwagon, red herring, ad hominem, false either-or, slippery slope, false cause and hasty generalisation. When someone misrepresents you, restate what you actually said. Ask 'are those really the only two options?' or 'what would a third path look like?'.",
+     "limits": "Some cause-effect chains are real; a slippery slope is a fallacy only when unsupported.",
+     "staff_eng": "When told 'either we rewrite or we live with the outage', ask what an incremental fix would look like; when a peer says 'so you want to rewrite everything', calmly restate the scoped proposal you made.",
+     "situations": [
+      "design-review",
+      "conflict-with-peer",
+      "pushback-from-senior",
+      "decision-request"
+     ],
+     "terms": [
+      "straw man"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-03-083",
+      "D5-03-036"
+     ],
+     "tier": "niche",
+     "title": "Persuade without announcing it",
+     "claim": "Don't announce that you're going to prove your point; offer your strongest arguments softly and leave the judgment to the listener.",
+     "mechanism": "Announcing proof implies you're smarter than the listener and arouses opposition before you start; deferential framing avoids high-pressure resistance and credits their judgment.",
+     "how": "Present evidence and questions rather than declaring you'll show they're wrong; introduce your best point with 'you may want to consider...'.",
+     "limits": null,
+     "staff_eng": "Open a design debate with 'here's what the load test showed; you'll judge better than me, but the numbers suggest...' rather than 'let me prove why your approach fails'.",
+     "situations": [
+      "design-review",
+      "pushback-from-senior",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-071",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-01-071",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-050",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Building the case: problem, their gain, evidence",
+   "summary": "A persuasive proposal makes the problem felt, speaks in the other side's interests and standards, and proves itself with evidence and pilots.",
+   "items": [
+    {
+     "merge": [
+      "D2-03-001",
+      "D2-02-056"
+     ],
+     "tier": "core",
+     "title": "Make the problem undeniable before the solution",
+     "claim": "Before recommending anything, make the audience feel the specific problem your idea solves, and spend most of your persuasive effort establishing it with facts.",
+     "mechanism": "The problem creates the motivation to adopt a solution; a recommendation without it has no pull, and if you underplay it listeners ask 'why?' and stay where they are. Naming a challenge or surprising fact first raises questions so the answer feels relevant and urgent. People commit to fixing problems they already acknowledge; organisations still succeeding are in denial, and data and impartial outside voices pierce optimism where an opinion can't.",
+     "how": "Open with the felt need: a pain point people have already voiced, a surprising fact, or metrics on the trend. Contrast what the system looks like now, what it must be doing to produce the bad result, and what it should look like. Bring outside voices if needed. Only then present the recommendation.",
+     "limits": "Arguments from purity or elegance sound like personal preference rather than a shared problem. Treating a not-yet-crisis like a crisis with radical surgery triggers resistance.",
+     "staff_eng": "In a design doc or RFC, open with the incident data, the failed-deploy trend or the complaints teams already raised, and get agreement that it's a problem before showing the architecture you like.",
+     "situations": [
+      "written-proposal",
+      "design-review",
+      "presenting",
+      "decision-request",
+      "exec-update"
+     ],
+     "terms": [
+      "burning platform"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-039",
+      "D2-03-010",
+      "D4-01-018",
+      "D5-03-035"
+     ],
+     "tier": "core",
+     "title": "Frame the ask as their gain",
+     "claim": "When asking for something, lead with what the other person gets and how your request serves their goals, spelled out simply and concretely, and push only for outcomes where both sides gain.",
+     "mechanism": "Everyone is mainly interested in their own wants and problems; requests framed around your needs meet friction, signal insecurity and make readers feel small. Every concession feels like a loss, but an ask aligned with their success is easy to give; people comply willingly when the action brings recognition, importance or gain, while threats breed resistance. A quantified benefit signals importance and gives them something to cite; enthusiasm for a cause fades, tangible self-interest secures commitment. One-sided proposals are manipulation and fail over time.",
+     "how": "Before the ask, list what they care about, predict their answer and understand the cost of their unsolved problem. Put their gain in the first lines, ideally in business numbers, and how it makes them look good. Make saying yes low-effort, scale the promised payoff to the cost you're asking, and when asking for investment show the with- and without-support paths side by side.",
+     "limits": "If it slides into steering someone toward something that benefits only you, it is no longer legitimate. A side-by-side comparison is only as persuasive as its numbers are accurate.",
+     "staff_eng": "Asking a partner team to adopt your library or API works better framed as 'this removes your on-call pages for X and gives you a metric for your OKR' than 'we need adoption numbers for our roadmap'.",
+     "situations": [
+      "cross-team-alignment",
+      "decision-request",
+      "written-proposal",
+      "exec-update",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-01-034",
+      "D2-03-011",
+      "D5-02-016",
+      "D3-01-011"
+     ],
+     "tier": "core",
+     "title": "Anchor on their standards, precedent and stated concerns",
+     "claim": "Base your proposal on standards, data, precedent and what the other side has already said, chosen or treats as fair, and yield only to principle, not pressure.",
+     "mechanism": "People want to stay consistent with their past statements, decisions and self-image, and are bound by their own rules; what their worldview deems fair (the market, experts, precedent, best practice) carries authority over them. Once they affirm a standard, your request becomes their principle and a yes feels like a foregone conclusion; shared evidence turns 'my opinion vs yours' into 'what the data shows' and lets them agree without losing face. Showing your plan serves their concern removes the opposition.",
+     "how": "Identify their reference points of fairness and authority; open with a question about a standard they can't say no to, or a shared principle, then show what it requires. Point to earlier decisions, policies or commitments your request follows from; when support wavers, remind them they chose it. Use data to push back and refuse to move without good reasons.",
+     "limits": "Existing criteria may themselves be unjust and need challenging. Trying to convince colleagues their values are wrong backfires, and pointing out a gap between their actions and stated beliefs can read as a gotcha.",
+     "staff_eng": "Pointing out that the proposed rollout violates the reliability SLO the org itself adopted, or framing a launch-gate exception in the error-budget terms the SRE org already uses, persuades far more than arguing it's risky in your opinion.",
+     "situations": [
+      "saying-no",
+      "pushback-from-senior",
+      "scope-negotiation",
+      "decision-request",
+      "cross-team-alignment",
+      "written-proposal"
+     ],
+     "terms": [
+      "objective criteria",
+      "consistency"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-02-043",
+      "D2-03-006"
+     ],
+     "tier": "core",
+     "title": "Translate technical work into business risk and money",
+     "claim": "Frame tech debt, refactoring and architecture changes in terms executives decide on (money, delivery speed, reliability, risk and customer impact) tied to a concrete business pain.",
+     "mechanism": "Executives and product decide on cost, risk and value and are choosing between your investment and revenue features; they hear 'tech debt' as unnecessary delay and don't act on 'code smell', but do act on dollars, lost engineer hours and the risk of public disaster. Numbers in business units make an engineering concern comparable with other investments, and aspirational arguments collapse when someone asks what the business gets. Talking in risk also gives you leverage to push back on bad feature ideas.",
+     "how": "Avoid vocabulary like 'refactor'. Name the business capability, the expensive constraint it relieves and the evidence; measure time lost to workarounds and firefighting and convert it to money; show that fixing late costs far more; bring delivery time, outage and bug data into business decisions; use analogies like a maxed-out credit card. If there's no business pain, there's probably no case.",
+     "limits": "If the business impact is small, that is a sign not to do it. Overdone, quantification turns into testing every trivial variation and losing the bigger goal.",
+     "staff_eng": "Instead of 'we need to refactor the billing service', say 'each billing change costs 3x engineer-weeks and we had two revenue-impacting incidents last quarter'; when a VP asks what the rewrite buys, answer in fleet cost and Sev1s, not 'it's the right thing to do'.",
+     "situations": [
+      "exec-update",
+      "written-proposal",
+      "decision-request",
+      "promo-case",
+      "design-review"
+     ],
+     "terms": [
+      "technical debt"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-03-018",
+      "D12-03-060"
+     ],
+     "tier": "core",
+     "title": "Prove it with a pilot or working example",
+     "claim": "When arguing stalls, or before trying to persuade everyone, pilot the change with one or two teams or build a working example, and let the results make the case.",
+     "mechanism": "A small trial is cheaper than an org-wide persuasion campaign; real data convinces the wider org and surfaces what people actually need to understand. Risk-averse stakeholders discount enthusiasm and dismiss abstract radical plans, while tangible results are the antidote to fear; a concrete better version makes people envision their own improved state, creating desire talk couldn't. A demand you disagree with can be accepted once as a bounded pilot, preserving the relationship while creating evidence.",
+     "how": "Pick a willing pilot team, support it closely, collect data, then design the org-wide messaging; with skeptics, get results first and present them as proof; build a demo or migrate one service and show the before/after.",
+     "limits": "Don't pilot solutions that don't address an actual top bottleneck. Even after proof, deep fear may persist and stakeholders may attach conditions.",
+     "staff_eng": "Before proposing org-wide trunk-based development or a new deploy tool, run it with one team or service for a quarter and bring the deploy-frequency numbers to the eng staff meeting.",
+     "situations": [
+      "cross-team-alignment",
+      "written-proposal",
+      "pushback-from-senior",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-019",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-02-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-007",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-065",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-055",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D5-02-043",
+      "D5-02-044"
+     ],
+     "tier": "standard",
+     "title": "Back each point with distinct evidence, not insistence",
+     "claim": "Support every point with concrete evidence right after you state it, and lengthen a case by stacking different pieces of evidence under one clear point rather than by repeating the point or pressing harder.",
+     "mechanism": "Assertions like 'you really need to do this' rarely persuade, and forcefulness doesn't read as articulate; like a lawyer, you must support every plank of the case. One claim backed by several distinct examples builds momentum, while bouncing between points scatters it and restating the same reason sounds long-winded.",
+     "how": "Keep the point and reason short; expect support to take most of your time; follow each claim with data, a case, a named company, a hypothetical or customer feedback.",
+     "limits": null,
+     "staff_eng": "Arguing for a caching layer: one claim (latency is our top churn driver), then three distinct proofs (survey, support tickets, competitor benchmark), instead of repeating that it's critical.",
+     "situations": [
+      "design-review",
+      "decision-request",
+      "pushback-from-senior",
+      "presenting",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-024",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Shaping the pitch: sequence, objections and the ask",
+   "summary": "Start where the audience already stands, move them one step at a time, deal with objections before they harden, and end with an explicit ask.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-051",
+      "D2-02-042"
+     ],
+     "tier": "core",
+     "title": "End with one explicit, easy next step",
+     "claim": "Decide in advance the single action you want, state it explicitly (as the destination at the start and the ask at the end), and make it a clear, low-pressure invitation.",
+     "mechanism": "Audiences won't pick up hints; information alone gets heard and forgotten, and persuasion is defined by the shift in the audience. Convinced listeners often want to act but don't know how, so an easy step turns agreement into action before momentum fades; too many asks make people give up, and artificial pressure feels manipulative.",
+     "how": "Say up front how you want the conversation to end; design the whole talk toward one step that can be done on the spot; end every work talk with it, framed as an invitation.",
+     "limits": "Don't use pressure, 'deal is off the table' framings or a huge commitment. Recapping all the main points tends to slow a persuasive talk.",
+     "staff_eng": "End an architecture presentation with 'can each team lead confirm a migration slot by Friday?' or 'I need a decision on X by Friday', not a summary slide or 'let me know your thoughts'.",
+     "situations": [
+      "presenting",
+      "decision-request",
+      "exec-update"
+     ],
+     "terms": [
+      "call to action"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D5-02-015",
+      "D2-03-012"
+     ],
+     "tier": "standard",
+     "title": "Start from ground they already accept",
+     "claim": "If you expect resistance, open with a goal, belief or premise the audience already holds and build toward your claim step by step, introducing the contested part only after agreement.",
+     "mechanism": "If you jump ahead of listeners with a claim that doesn't match their sense of reality, they stop following; agreed premises carry them along. Opening with a desirable outcome gets agreement on the goal first, and a thesis framed as 'I believe what you believe' is hard to reject without rejecting their own commitments.",
+     "how": "List what the audience already believes; lead with the shared benefit or value; add one step at a time toward your claim.",
+     "limits": null,
+     "staff_eng": "In a contentious review, open with 'we all want on-call to stop being miserable' or 'we all agree churn spiked after the last two outages' before introducing the ownership change or reliability freeze.",
+     "situations": [
+      "design-review",
+      "pushback-from-senior",
+      "presenting",
+      "cross-team-alignment",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D4-02-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-071",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-070",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-044",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-019",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-052",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-082",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-057",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Stories, emotion and identity",
+   "summary": "Decisions are made emotionally and justified logically, so carry data inside stories, show rather than tell, and speak to who people are.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-032",
+      "D2-03-003",
+      "D2-02-032"
+     ],
+     "tier": "core",
+     "title": "Wrap the point in a specific story",
+     "claim": "To change how people think, tell a concrete story about a specific person, with a problem, tension and resolution, that leads to your point, instead of stacking facts or just telling them what to do.",
+     "mechanism": "A bare instruction rarely changes beliefs or behaviour; memory is episodic and fades to gist, so stories engage emotion and attention and are remembered far better than data points. Listeners see themselves in a story, while a big number registers in the head but rarely moves the heart; naming how people felt moves the message from head to heart. The opening narrative frames how everything after it is interpreted, and when perception lags reality, a crisp story grounded in facts lets people update.",
+     "how": "Pick one concrete experience that illustrates the consequence; put the key facts inside it with a clear problem, rising tension and resolution; use vivid language and say how people felt; invest in the opening framing; then land the point. When your team is undervalued, tell a simple concrete story about its actual assets.",
+     "limits": "When time is short and a direct answer is needed, give the answer instead of a story.",
+     "staff_eng": "Open a reliability proposal or promo packet with the on-call engineer paged five times in one night or the outage caused by skipped canaries, with the numbers inside the story, rather than a list of metrics or a policy memo.",
+     "situations": [
+      "presenting",
+      "written-proposal",
+      "exec-update",
+      "promo-case",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "P11921 (YT askvinh) notes a direct answer beats a story when time is short."
+    },
+    {
+     "merge": [
+      "D2-02-026",
+      "D2-03-005"
+     ],
+     "tier": "standard",
+     "title": "Pair each number with a human example",
+     "claim": "Support each main point with both data and human material (a named, concrete example), alternate them rather than stacking statistics, and plan appeals to logic, emotion and credibility deliberately.",
+     "mechanism": "Pure logic informs but doesn't move; pure emotion inspires but prompts 'how big is this really?'. Specifics (a person, an action, a place) let listeners picture the situation, consecutive facts lose impact, and alternating keeps the message fresh. Different people are moved by different grounds, so covering data, principles and meaning removes reasons to say no; crediting sources builds credibility.",
+     "how": "For each key number add a short example of a real person in the situation; plan reason (data), emotion (stories, before/after) and credibility (experience, common ground); save the most striking item for the opener or close.",
+     "limits": "Too many statistics in a row lose impact.",
+     "staff_eng": "In a promo packet or proposal, pair 'p99 latency fell 40%' with the specific customer escalation that stopped, or the chart with 'last Tuesday a support engineer spent four hours…'.",
+     "situations": [
+      "presenting",
+      "written-proposal",
+      "promo-case",
+      "exec-update"
+     ],
+     "terms": [
+      "logos ethos pathos"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-02-030",
+      "D2-03-004"
+     ],
+     "tier": "standard",
+     "title": "Teach through your own experience, not lectures",
+     "claim": "To introduce an idea or correct someone, tell what you learned and struggled with (or make someone else the hero) instead of lecturing, so you embody the message.",
+     "mechanism": "Lecturing and repeating feel preachy and create resistance; 'you know what I've learned?' invites curiosity, and when the speaker embodies the message the audience believes it is achievable. Being the hero of your own story can feel assertive, and crediting someone else softens it. An indirect analogy lets people accept an uncomfortable conclusion before realising it is about them; lived experience gives credibility generated content cannot fake.",
+     "how": "Explain the idea through a story from your experience, including what went wrong, tied to the listener's situation; deliver uncomfortable messages through an analogy; keep a weekly log of real work moments to draw stories from.",
+     "limits": null,
+     "staff_eng": "When a senior peer insists on a pattern that bit you before, say 'here's what I learned when we tried that on X'; when introducing a new RFC practice, tell the story of the project where skipping one cost you a quarter.",
+     "situations": [
+      "conflict-with-peer",
+      "giving-feedback",
+      "pushback-from-senior",
+      "presenting",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-031",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-02-033",
+      "D5-02-026"
+     ],
+     "tier": "standard",
+     "title": "Show it, don't explain it",
+     "claim": "Make people experience an important point through a concrete story, image, metaphor, number, demo or prop instead of arguing it in plain words.",
+     "mechanism": "Images are processed more deeply and emotionally than language and leave little room for counter-argument; plain talk and tables invite debate and boredom, and having to explain puts you on the defensive. Something people see conveys the point instantly, and people remember what they participate in.",
+     "how": "Translate numbers into something concrete; use a sensory metaphor, a visual or a live demo; use the actual setting where possible; if you involve the audience physically, tie it directly to the point and keep it comfortable.",
+     "limits": "A metaphor with the wrong emotional tenor works against you; awkward or random activities shift attention to discomfort. Symbols make people think more seriously rather than guarantee agreement.",
+     "staff_eng": "Run the slow build live in the review, or replay the failing request and show the flame graph, rather than describing the bottleneck.",
+     "situations": [
+      "presenting",
+      "design-review",
+      "exec-update",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-03-047",
+      "D2-02-073",
+      "D3-05-064"
+     ],
+     "tier": "standard",
+     "title": "Invoke the identity you share",
+     "claim": "Frame goals and wins as 'we', place yourself inside the audience's in-group, and bring the shared team, mission or background to mind just before an ask or in an ongoing dispute.",
+     "mechanism": "People say yes most readily to someone they see as one of them: inside a shared identity, members blur self and other and give more trust, help and forgiveness. Commonalities create unity merely by being brought to mind, and the effect depends on how salient the identity is at that moment; loyalty to the 'we' gives a reason to change, while threats push people away and logic gets dismissed.",
+     "how": "Use 'we did it'; reference the shared team, mission or customer at the start of the conversation; frame recommendations as what you'd advise your own team; redefine the in-group to include you when an audience leans to an opponent.",
+     "limits": "A family-style frame works only when believable given what they know about you; many shared-identity effects fail or are short-lived.",
+     "staff_eng": "Opening a cross-org ask with 'as fellow platform people…' or 'we're both on the hook for the reliability OKR' makes the request an in-group favour and can soften a turf war.",
+     "situations": [
+      "cross-team-alignment",
+      "conflict-with-peer",
+      "presenting",
+      "team-crisis",
+      "networking"
+     ],
+     "terms": [
+      "unity"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D1-01-041",
+      "D2-01-046",
+      "D2-03-046"
+     ],
+     "tier": "standard",
+     "title": "Give them a reputation to live up to",
+     "claim": "Before a request or hard conversation, name a genuine positive quality or identity you know the person has and want them to show ('I know I can count on you', 'you care about doing this right').",
+     "mechanism": "Being credited with a trait ties identity to matching behaviour, so people act to live up to it, and a noun identity ('be a reviewer') motivates more than a verb. It also removes their fear of being judged as a bad person, so they don't spend the conversation defending their character. Positive recognition is rare, so it makes you stand out.",
+     "how": "Base the trait on something you have actually observed, say it specifically, then raise the issue or request; frame the request as an identity; let key people be first to hear it.",
+     "limits": "Overdoing it weakens your position and ungrounded claims cost credibility. The noun-identity study was done on young children, so apply it to adults with care.",
+     "staff_eng": "'You've always been the one who cares about backwards compatibility' can get a partner lead to honour the migration plan; 'I know you hold a high bar on reliability' lets a peer hear feedback about missed alerts without defending themselves.",
+     "situations": [
+      "giving-feedback",
+      "conflict-with-peer",
+      "decision-request",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "altercasting"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-01-049",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-100",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Influence levers: social proof, commitment and choice framing",
+   "summary": "Research-backed levers that shape yes: what peers do, what people have committed to, and how options and asks are framed.",
+   "items": [
+    {
+     "merge": [
+      "D2-02-016",
+      "D9-01-066"
+     ],
+     "tier": "core",
+     "title": "Show that people like them already do it",
+     "claim": "Persuade with evidence that many similar peers already do what you propose, which can beat appeals to self-interest, and frame non-compliers as a small minority.",
+     "mechanism": "People judge correct action by what others do; similar others give the best evidence that an action is valid, feasible and acceptable, and seeing many do it removes doubt that the benefit is attainable. The more people seen acting, and the closer the relationship, the stronger the effect. Big absolute numbers can make a small rate look widespread, so naming the majority who comply turns social proof your way.",
+     "how": "Use examples from teams like theirs, not distant authorities; show 'many' rather than one; tell people how they compare with directly comparable peers; say 'most teams already do X', not 'too many teams don't'.",
+     "limits": "Partial or fake social proof fools people; manufactured evidence is manipulation.",
+     "staff_eng": "To drive adoption of a new on-call practice, lead with 'eight of the twelve product teams already run it' and the sister teams' results rather than citing a Google SRE book.",
+     "situations": [
+      "cross-team-alignment",
+      "written-proposal"
+     ],
+     "terms": [
+      "social proof"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-054",
+      "D2-03-049"
+     ],
+     "tier": "core",
+     "title": "Get commitments active, written and public",
+     "claim": "Ask people to write down and publicly state their commitments, freely chosen, and get respected people to commit visibly; recognise when commitment is used to lock you in.",
+     "mechanism": "Active, public, effortful and freely chosen acts are hard to deny, so people align self-image and behaviour with them; they live up to what they've put on paper and defend public stands to avoid looking inconsistent, and generate their own reasons that can outlast the original incentive. People follow respected others. External rewards weaken ownership.",
+     "how": "Have people write their own commitments and make them visible; let them choose freely; recruit respected people to commit publicly; avoid asks that clash with someone's values or prior commitments. Watch for low-ball moves where the original reason is withdrawn after you commit.",
+     "limits": "Used deceptively (low-ball) it exploits people. Public stands harden people even when accuracy should beat consistency, and asking people to reverse themselves triggers resistance.",
+     "staff_eng": "Have each team lead write their migration date into the shared planning doc or tracker themselves during the meeting; it gets far more follow-through than a verbal 'we'll try'.",
+     "situations": [
+      "cross-team-alignment",
+      "meeting-facilitation",
+      "decision-request"
+     ],
+     "terms": [
+      "commitment and consistency",
+      "low-ball"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D4-01-078",
+      "D5-02-018",
+      "D8-04-099"
+     ],
+     "tier": "standard",
+     "title": "Get an explicit spoken yes, and treat hedges as no",
+     "claim": "Turn instructions into direct questions ('Will you own this?') and wait for a spoken yes; treat 'you're right' or 'I'll try' as signs there is no real buy-in yet.",
+     "mechanism": "A small spoken yes makes the person responsible in their own eyes and becomes part of their self-image, so failing to act would feel inconsistent; research shows it sharply raises follow-through. 'You're right' ends talk without agreement and 'I'll try' hedges. But making an outside approval a gate on someone's important goal triggers reactance.",
+     "how": "End with 'Can you own the follow-up with security?' or 'Will you have this by Friday?' and pause for the answer; probe hedges by asking what would stop them and getting a date. Avoid making peers' important goals depend on your approval.",
+     "limits": "Public commitment reduced pursuit only when the goal was important and a partner's approval was required.",
+     "staff_eng": "After an incident review, get each action-item owner to say 'yes, I've got it' aloud; when a lead says 'we'll try to migrate this quarter', ask what would stop them.",
+     "situations": [
+      "incident-postmortem",
+      "meeting-facilitation",
+      "cross-team-alignment",
+      "decision-request"
+     ],
+     "terms": [
+      "commitment and consistency"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-023",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-02-049",
+      "D2-03-073"
+     ],
+     "tier": "standard",
+     "title": "Offer a few shaped options",
+     "claim": "Give decision-makers two or three shaped options rather than an open question or a long list, frame decisions as reversible experiments, and recognise when someone narrows your choices.",
+     "mechanism": "Choice overload leads to inaction (six options sold ten times more than twenty in the jam study); a narrow range comforts and hides what was left out. People who feel they choose feel in control and own the outcome. Win-lose framings stall while broader issue sets enable trades, and seeing a choice as reversible reduces fear of getting it wrong.",
+     "how": "Narrow to two or three options before asking; narrow the issue to avoid precedent fears or broaden it to enable trades; call it a trial with a review date. When given options, ask what was left out.",
+     "limits": "Limiting others' options can also limit what you learn; options rigged so every choice serves only you is manipulation.",
+     "staff_eng": "Ask your VP to pick between two costed staffing plans or two vendors with a recommendation, rather than 'what should we do?' or a ten-row comparison; propose a new review process as a one-quarter experiment.",
+     "situations": [
+      "decision-request",
+      "exec-update",
+      "scope-negotiation"
+     ],
+     "terms": [
+      "choice architecture",
+      "choice overload"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-03-052",
+      "D5-02-086"
+     ],
+     "tier": "standard",
+     "title": "Make your key consideration salient at decision time",
+     "claim": "Draw attention, at the moment of decision, to the genuine factor you most want weighed; busy people decide on whatever is most prominent and treat what they focus on as important.",
+     "mechanism": "Under overload people fall back on one usually-reliable cue, and known facts drop out when other considerations compete; people automatically assume that what holds their attention deserves it, so a focused attribute gets more weight.",
+     "how": "Lead with the criterion that favours your case; restate the key fact at the decision point; avoid under-positioning valuable work; notice when others steer attention this way.",
+     "limits": "Experts judge on features, not cues; fabricated cues become exploitation and invite retaliation.",
+     "staff_eng": "Put the one-line reliability risk at the top of the steering committee's decision slide; in a build-vs-buy review, notice whether the room is opening on licence cost or time-to-market.",
+     "situations": [
+      "decision-request",
+      "exec-update",
+      "design-review"
+     ],
+     "terms": [
+      "focusing illusion"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-02-013",
+      "D3-03-032"
+     ],
+     "tier": "standard",
+     "title": "Ask no-oriented questions",
+     "claim": "Phrase requests and de-escalating questions so the cooperative answer is 'no' ('Would it be unreasonable to...?', 'Are you against...?').",
+     "mechanism": "People feel safer saying no than yes, and yes-seeking reads as a trap; a no-oriented question lets them agree while feeling in control, and framing the request as reasonable makes refusing it look unreasonable. Working out the double negative forces a pause that breaks momentum, and a one-line no-question to someone who's gone silent triggers loss aversion and gets a reply.",
+     "how": "Turn 'Can you...?' into 'Would it be unreasonable to...?' or 'Are you against trying X?'. For ghosting, send 'Have you given up on this project?'. Instead of 'Can you calm down?', ask 'Is it unreasonable to talk about this without raised voices?'.",
+     "limits": "Positive versions ('Is it reasonable to...?') invite a 'no' that works against you. Institutions may resist adopting it even when it performs better.",
+     "staff_eng": "To unstick a stalled cross-team request, message the other lead 'Would it be unreasonable to add us as reviewers on schema changes?' or 'Is it a bad idea to put this on next sprint?'.",
+     "situations": [
+      "cross-team-alignment",
+      "decision-request",
+      "conflict-with-peer",
+      "team-crisis"
+     ],
+     "terms": [
+      "no-oriented questions"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D4-01-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-050",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-01-067",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-005",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-052",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-097",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-044",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-036",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Coalitions, skeptics and the long game",
+   "summary": "Real organisational persuasion happens across many conversations: sequence allies, use trusted messengers, run a fair process, and know when to persist or stop.",
+   "items": [
+    {
+     "tid": "D2-03-051",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-028",
+      "D3-02-036"
+     ],
+     "tier": "core",
+     "title": "Expect minds to move over many conversations",
+     "claim": "Don't try to convert someone in one exchange; make the first conversation about understanding, and expect to move them a few notches over repeated, respectful conversations.",
+     "mechanism": "Trying to convert someone triggers resistance and stops listening; people defend ideas like territory and don't drop beliefs in two sentences, least of all when belittled. Once someone has emptied out, the emotion burns off and they become receptive, and repeated low-threat contact lets them move while staying free to choose.",
+     "how": "Set the goal as understanding plus a small shift; listen without trying to fix or persuade in the moment; leave a real choice; return to the topic over weeks or months; never belittle.",
+     "limits": "Listeners may simply not be convinced. A quick put-down ('How could you possibly think that?') never changes a mind.",
+     "staff_eng": "Shifting an org off a legacy framework or platform is a months-long series of conversations with each holdout, not one decisive RFC debate; treat the first meeting as listening.",
+     "situations": [
+      "cross-team-alignment",
+      "pushback-from-senior",
+      "conflict-with-peer",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-02-064",
+      "D8-03-078"
+     ],
+     "tier": "standard",
+     "title": "Win key skeptics by hearing them first, and persisting politely",
+     "claim": "Let an important skeptic speak first and fully, agree with valid concerns, ask what it would take, then reframe, and keep engaging politely over several conversations rather than arguing bluntly or writing them off.",
+     "mechanism": "People who feel ignored resist, and aggrieved people become receptive only after they feel heard; calm acceptance de-escalates, and asking for conditions turns a rejection into a concrete commitment. Buy-in for big change rarely happens in one conversation; politeness carries care and persistence carries the challenge, which works where open confrontation is uncomfortable.",
+     "how": "Let them go first; acknowledge what's right; ask 'what would it take for you to give this a chance?'; reframe weaknesses as the reason the opportunity exists; keep returning to the conversation respectfully until they join.",
+     "limits": null,
+     "staff_eng": "When a principal engineer threatens to block your RFC, meet them one-on-one, let them lay out every objection, ask what evidence would earn a trial, and follow up across several 1:1s; writing them off creates a permanent opponent.",
+     "situations": [
+      "pushback-from-senior",
+      "design-review",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-02-028",
+      "D8-03-031"
+     ],
+     "tier": "standard",
+     "title": "Use messengers from inside their group",
+     "claim": "When resistance is emotional or tied to group identity, or you need to mobilise a group, have the message carried by a liked, respected person from inside that group rather than adding more facts or appealing as an outsider.",
+     "mechanism": "Beliefs not reached by reasoning aren't dislodged by reasoning; liking for a communicator supplies a competing feeling, while expert authority can have no effect. People say yes far more to requesters within their existing unities, and local voices feel like 'us'. In identity-fused groups, criticism of the group feels like a personal attack.",
+     "how": "Recruit a respected insider in each team to champion the change and have them ask those close to them; avoid framing it as criticism of their team.",
+     "limits": "A liked messenger backing the opposing view pulls people away just as strongly.",
+     "staff_eng": "When a team is attached to their homegrown system, or you need teams to adopt a new library, have an engineer they respect make the case from inside rather than citing benchmarks or emailing all teams yourself.",
+     "situations": [
+      "cross-team-alignment",
+      "conflict-with-peer"
+     ],
+     "terms": [
+      "unity",
+      "local dominance effect"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D2-02-076",
+      "D8-02-101"
+     ],
+     "tier": "standard",
+     "title": "Arm the person who must sell it internally",
+     "claim": "Identify the one person who has to carry your proposal to their own side or to decision-makers not in the room, and give them a short, retellable story and the arguments they need.",
+     "mechanism": "You can't persuade an abstraction like 'the company'; decisions are made by a person who must sell them internally. A well-structured story sticks and survives retelling, busy people tune out information but listen to stories, and trust in the person can outweigh a weak idea.",
+     "how": "Identify the decision maker and their constraints; open with a brief story tied to their problem rather than features; keep the structure simple enough to repeat; equip them with talking points.",
+     "limits": null,
+     "staff_eng": "When another org must approve your API change, write the summary their director can forward to their VP; when pitching your manager, give them a three-sentence version for their staff meeting.",
+     "situations": [
+      "cross-team-alignment",
+      "decision-request",
+      "1on1-manager",
+      "exec-update",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-029",
+      "D2-02-089"
+     ],
+     "tier": "standard",
+     "title": "Know when to stop persuading",
+     "claim": "When someone keeps pushing or you keep losing, ask what, if anything, would change their mind; if the answer is nothing, stop, bring new evidence before reopening, or take the idea to a more receptive audience.",
+     "mechanism": "The answer exposes hidden concerns or shows the position no longer rests on evidence, so you can stop spending effort where one conversation won't help. Past failures leave discouragement, so without a credible new reason no one engages; some audiences are temperamentally hostile while elsewhere the same idea can thrive.",
+     "how": "Ask 'is there a reason I haven't heard?' and 'what would you need to hear to change your mind?', and ask yourself the same. If nothing could, say so and exit calmly. Gather evidence it will go differently before re-fighting a lost battle, or move to another forum.",
+     "limits": null,
+     "staff_eng": "In an endless design-doc thread, 'what evidence would change your view?' either surfaces a testable criterion or tells you to escalate; if a VP has rejected your proposal twice and nothing would change their mind, pilot it with a team elsewhere.",
+     "situations": [
+      "pushback-from-senior",
+      "conflict-with-peer",
+      "design-review",
+      "decision-request",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-102",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-062",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-084",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-088",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Defence: recognise influence used on you",
+   "summary": "The same levers can be pointed at you; knowing them lets you separate the feeling of obligation, liking or urgency from the merits of the ask.",
+   "items": [
+    {
+     "merge": [
+      "D2-01-022",
+      "D12-05-105"
+     ],
+     "tier": "standard",
+     "title": "Recognise favours used as hooks",
+     "claim": "Accept favours in good faith, but recognise when gifts or favours are offered to create obligation, and judge the later request on its merits rather than on what you feel you owe.",
+     "mechanism": "Reciprocity works below awareness: owing feels unpleasant and being seen as ungrateful has a social cost, so people over-repay, and the giver picks both the gift and the form of repayment ('first they give, then they take'). Relabelling a favour as a tactic removes its pull.",
+     "how": "When a request follows a favour, separate the two and evaluate the request alone; ask whether the favour was a tactic; decline favours from people you don't want to be beholden to and pay your own way.",
+     "limits": "Rejecting all favours causes friction.",
+     "staff_eng": "If a vendor or another team's lead offers help right before asking you to back their platform, evaluate the platform decision as if the help had never happened.",
+     "situations": [
+      "saying-no",
+      "cross-team-alignment",
+      "comp-negotiation"
+     ],
+     "terms": [
+      "reciprocity",
+      "reciprocity trap"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D12-07-097",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-015",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-068",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-05-107",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-021",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D4-01-072",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D4-01-048",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D4-01-047",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-01-036",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-01-069",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  }
+ ],
+ "cross_domain": [
+  {
+   "tids": [
+    "D2-01-006",
+    "D2-03-003"
+   ],
+   "note": "D2-01-006 (say less, give the short answer) and D2-03-003 (wrap facts in a story) pull against each other; reconcile with D5 lead-with-the-answer / exec-communication entries: give the answer first for execs, use story to make people care."
+  },
+  {
+   "tids": [
+    "D2-03-027",
+    "D8-02-053",
+    "D8-03-080",
+    "D8-03-081"
+   ],
+   "note": "Share ideas early and unfinished vs protect fragile ideas before open debate; D5/D7 entries on polished exec documents and pre-reads may conflict. Suggested reconciliation: rough and early in 1:1s and with trusted peers, structured when it reaches a decision forum."
+  },
+  {
+   "tids": [
+    "D2-02-004",
+    "D2-01-033"
+   ],
+   "note": "Avoid mandates and protect autonomy vs D8 technical-direction entries where a Staff engineer sets standards or makes the call; D2 itself notes letting go of control can slide into abdication."
+  },
+  {
+   "tids": [
+    "D2-02-003",
+    "D1-01-036"
+   ],
+   "note": "Routing messages through third parties and manufactured alliance overlap with D1 power and politics (hidden-source manipulation); check that D1 frames these as recognition and defence consistently."
+  },
+  {
+   "tids": [
+    "D4-01-047",
+    "D4-01-048",
+    "D4-01-072",
+    "D12-02-013",
+    "D3-03-032"
+   ],
+   "note": "Scarcity fever, low-ball, door-in-the-face and no-oriented questions came from D4/D3/D12 batches; check against D4 negotiation entries (anchoring, concession patterns) to avoid duplicates."
+  },
+  {
+   "tids": [
+    "D2-02-068",
+    "D2-02-067"
+   ],
+   "note": "Flattery works even when known to be flattery (Power suggests using more of it) vs sincere appreciation only (How to Win Friends); D9/D7 managing-up entries on praising leaders should follow the sincere-only line."
+  },
+  {
+   "tids": [
+    "D2-01-007"
+   ],
+   "note": "Reframing a 'why' question into the question you want to answer may conflict with D7/D3 guidance on owning mistakes and answering execs directly when blamed."
+  },
+  {
+   "tids": [
+    "D2-03-021",
+    "D2-03-051"
+   ],
+   "note": "Pre-wiring and coalition sequencing overlap with D1 (politics) and D8 (influence without authority); decide which domain owns the canonical pre-wiring entry."
+  }
+ ],
+ "notes": ""
+}

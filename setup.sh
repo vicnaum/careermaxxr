@@ -1,0 +1,34 @@
+#!/bin/bash
+# careermaxxr setup: build the local search index and link the skill into Claude Code.
+#   bash setup.sh            core index (~4 min) + book layer if books are present (~10 min more)
+#   bash setup.sh --no-books skip the book layer even if books are present
+# Requires uv (https://docs.astral.sh/uv/). Books are optional and never committed — see README "Plugging in the books".
+set -e
+cd "$(dirname "$0")"
+command -v uv >/dev/null || { echo "Install uv first: https://docs.astral.sh/uv/"; exit 1; }
+
+echo "1/4 embedding cases and phrasings (bge-base-en-v1.5, downloaded once)..."
+uv run build/embed.py cases phrasings
+echo "2/4 building the core search index..."
+uv run build/index.py
+
+echo "3/4 book layer (optional)..."
+if [ "${1:-}" = "--no-books" ]; then
+  echo "    skipped (--no-books)"
+else
+  if [ -d books-src ] && ls books-src/* >/dev/null 2>&1; then
+    echo "    converting ebooks in books-src/ -> data/books/ (already-converted ones are kept)"
+    bash build/convert_books.sh
+  fi
+  if ls data/books/*.md >/dev/null 2>&1; then
+    echo "    indexing $(ls data/books/*.md | wc -l | tr -d ' ') books into passages..."
+    uv run build/index_books.py
+  else
+    echo "    no books on this machine — the skill works without them (canon already distils them)."
+  fi
+fi
+
+echo "4/4 linking the skill..."
+mkdir -p ~/.claude/skills
+[ -e ~/.claude/skills/careermaxxr ] || ln -s "$(pwd)" ~/.claude/skills/careermaxxr
+echo "Done. Optional: export CAREERMAXXR_HOME=~/path/to/private/folder (default ~/.careermaxxr). Then run /careermaxxr in Claude Code."

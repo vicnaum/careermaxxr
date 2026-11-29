@@ -1,0 +1,3218 @@
+{
+ "domain": "D6",
+ "title": "Delivery and presence",
+ "intro": "Delivery and presence is how you sound, look and carry yourself while you say things: voice, pauses, words, body, composure, and the craft of conversations and talks. For a Staff Engineer it matters because people judge the credibility of a recommendation, and of the person making it, partly on delivery. A sound design said quickly, with a rising pitch, hedges and nervous fidgeting reads as a tentative suggestion. The same idea said slowly, with a falling end and a pause, reads as a decision. Presence is also why some engineers get the floor in architecture reviews and exec forums while others are talked over or ignored until someone more senior repeats them.\n\nA few ideas organise the domain. First, presence is a set of trainable habits, not a fixed trait: pace, falling pitch, volume, pauses, eye contact and stillness can each be practised, recorded and changed one at a time. Second, calm, restrained delivery reads as confidence: slow down, say less, pause before answering, stop after your point, and stay steady when provoked or interrupted, because onlookers judge the situation by your reaction. Third, every channel must say the same thing: face, tone and words have to be congruent, and technique only amplifies real intent and real competence; it cannot replace them. Fourth, signal warmth as well as competence: engineers tend to under-signal warmth, and being right but cold limits influence. Fifth, for talks, most of the result is decided in rehearsal: open with a hook, speak from a keyword outline rather than a script, and rehearse aloud many times.\n\nThe sources pull against each other in a few places. 'Don't perform a persona; be yourself' (mostly YT JeffersonFisher) conflicts with 'new behaviour only feels fake because it's unfamiliar' (mostly YT askvinh). The way to reconcile them is to keep your values and intent fixed while widening how you deliver them: practise new registers in low-stakes settings, and in the moments that matter most use the most natural version you have. 'Say less' (D6-01-016) conflicts with 'claim at least an average share of airtime' (D6-02-003, research-backed). Restraint should be a deliberate choice, not silence out of fear: get one substantive contribution in early, then make the rest count. The sources also disagree on numbers (pause length, eye-contact percentage, how often to use names, how much rehearsal an exec session needs). Treat the numbers as rough starting points and adjust to the person and the room. Finally, Power and 48 Laws-style advice to stage anger or display status is kept only in tempered form: keep your intensity in reserve, and use status cues deliberately, not to dominate.",
+ "sections": [
+  {
+   "title": "Foundations: presence is learnable, authentic and backed by substance",
+   "summary": "Presence is a set of trainable behaviours that amplify real substance and real intent; it is neither a fixed trait nor a performance.",
+   "items": [
+    {
+     "merge": [
+      "D6-04-040",
+      "D6-05-081",
+      "D9-02-055",
+      "D6-03-013"
+     ],
+     "tier": "core",
+     "title": "Delivery is part of the message",
+     "claim": "Treat how you sound and look as part of what you say: people judge your knowledge, competence and leadership partly on delivery, so strong work delivered hesitantly goes unrecognised.",
+     "mechanism": "Audiences rate a talk, even the speaker's knowledge and organisation, more on delivery than content. People form assumptions from appearance and posture and turn them into beliefs once they hear your voice. Distracting nonverbals pull attention from content and matching ones strengthen it. Experts assume a good idea speaks for itself and deliver flatly, which reads as boring or unconfident; small fumbles when put on the spot accumulate into assumptions that delay promotion. The same words in a less supportive tone convey a different attitude.",
+     "how": "Rehearse delivery, not just slides; record yourself and notice what your default sound signals; align gesture, voice and pauses with your words; vary pitch, volume and tempo; cut jargon; practise answering under pressure; watch for tone drift with long-time colleagues.",
+     "limits": "Great delivery on thin content is charlatanism.",
+     "staff_eng": "If your design suggestion only gets adopted when a manager repeats it, or a VP's sudden question in a review gets a hesitant answer, the fix is often your delivery register, not your argument.",
+     "situations": [
+      "design-review",
+      "presenting",
+      "exec-update",
+      "conflict-with-peer",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": "P12220 says strong content can carry a nervous delivery."
+    },
+    {
+     "merge": [
+      "D6-02-026",
+      "D11-01-065"
+     ],
+     "tier": "core",
+     "title": "Back presence with competence and follow-through",
+     "claim": "Don't chase charisma or use confident delivery to cover gaps; results, competence and follow-through are what last, and judge others the same way.",
+     "mechanism": "People use apparent confidence as a shortcut for expertise, which can win early attention or a promotion, but more responsibility exposes missed deadlines and weak follow-through, and the fall is worse after the show. Many highly effective leaders are not charismatic; charisma correlates with neither effectiveness nor ethics, and confidence alone doesn't engage people.",
+     "how": "Close known gaps before stepping into bigger scope; make delivery visible, not just presence; treat charisma as a bonus; when evaluating others, look past confident delivery to their track record.",
+     "limits": "Charisma without ethics can be destructive; charismatic leaders often use influence for their own benefit.",
+     "staff_eng": "A Staff engineer who presents well in exec reviews still needs the projects behind the slides to land; in calibration or hiring, weigh the quiet engineer's shipped record over the confident presenter's slides.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "hiring",
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-001",
+      "D6-05-015",
+      "D6-06-011"
+     ],
+     "tier": "core",
+     "title": "Don't perform a persona; talk to connect",
+     "claim": "In high-stakes settings speak as you would with a trusted peer, with nothing to prove, instead of performing the character or polished corporate voice you think the audience wants.",
+     "mechanism": "People have a strong sense for fakeness and trying too hard; once they detect it they withdraw trust and credibility, and heavy flattery reads as a facade. Performance mode puts attention on how you come across, creates visible tension, stops you listening and drains you; borrowed techniques look inauthentic, and you persuade best when you believe what you say. Being yourself frees attention for the message.",
+     "how": "Act from 'I have nothing to prove' so you neither over-talk nor under-say. Swap 'how am I doing?' for questions about the listener. Notice when you feel tense and performative and drift back to relaxed; rephrase techniques in your own words. On camera, picture one specific friendly person behind the lens. Ask close friends what they like most and least about you, play up the first and keep the second in check.",
+     "limits": "Context still matters: you don't talk to a prospective client exactly as to your best friend. Being more cheerful does not fix a credibility gap. Losing rehearsed scripts feels uncomfortable at first.",
+     "staff_eng": "In a design review or exec update, drop the 'presentation voice' and explain the trade-off as you would to a trusted peer; it reads as more credible and holds up in the follow-up questions.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "interview",
+      "design-review",
+      "new-role",
+      "networking"
+     ],
+     "terms": [
+      "authenticity"
+     ],
+     "tensions": "The 'unfamiliar, not fake' entry (D6-02-015 group; P12745/P12349) argues a new way of speaking only feels fake because it is unfamiliar and that 'authentic' can be an excuse not to change; P08339 says to change how you come across in high-stakes moments."
+    },
+    {
+     "merge": [
+      "D6-02-015",
+      "D12-03-070",
+      "D6-03-048",
+      "D12-03-030"
+     ],
+     "tier": "core",
+     "title": "New ways of speaking feel fake because they're unfamiliar",
+     "claim": "Treat your current voice, volume, expressiveness and shyness as learned habits rather than identity; when a new register feels fake, read it as unfamiliar and keep practising, because adapting to context is skill, not falseness.",
+     "mechanism": "Your 'natural' voice is a habit picked up from parents, teachers, early role models and earlier circumstances; habits in the subconscious feel like identity, so people cling to them and revert. The brain labels anything outside your habitual range inauthentic, which shuts down learning; old habits have decades of practice, the new one a day. You become what you repeat: a quiet voice, shrinking posture and apologetic openers reinforce 'I'm shy', while acting confident gets reflected back. One fixed register becomes your reputation and only works in settings that suit it.",
+     "how": "Audit which speaking habits once helped (e.g. speaking quietly) but no longer serve you. Study 3-5 communicators you admire and try on their behaviours, framed as exploring. Practise volume first, then eye contact, then bigger body language. Schedule practice and keep going past the 'this feels fake' phase.",
+     "limits": "Switching abruptly in front of people who know you can read as trying too hard.",
+     "staff_eng": "If you've been told you're too quiet in exec meetings or too blunt in code reviews, treat it as a trainable habit; speaking more slowly and with more authority to the CTO than in team chat is adapting to the room, not faking.",
+     "situations": [
+      "presenting",
+      "receiving-criticism",
+      "promo-case",
+      "exec-update",
+      "networking"
+     ],
+     "terms": [
+      "habitual voice"
+     ],
+     "tensions": "D6-02-001 ('Don't perform a persona', e.g. P06909) says be the same inside and out and don't put on a front."
+    },
+    {
+     "tid": "D6-02-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-04-072",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-033",
+      "D6-04-046",
+      "D6-04-062"
+     ],
+     "tier": "standard",
+     "title": "Fix intent and inner state first; technique only amplifies it",
+     "claim": "Get your genuine intent and inner state right before relying on body-language, praise or listening techniques, because faked warmth, attention or calm leaks.",
+     "mechanism": "Most nonverbal signals are subconscious; when inner state and outward expression differ, microexpressions and small cues (wandering eyes, lagging reactions, gushing compliments) reveal the gap and read as a facade. Audiences catch your state more than your words.",
+     "how": "Change body language by changing how you feel, not by controlling each gesture; build energy beforehand and hold some back. Find something you genuinely respect in the person first. Keep compliments specific and proportionate; when listening, be curious instead of applying technique.",
+     "limits": "Mechanical active-listening moves used to make someone feel heard backfire.",
+     "staff_eng": "Smiling through a review of a rival team's proposal you secretly want to fail won't hide it, and glancing at Slack while 'listening' in a 1:1 is noticed; find real respect, or close the laptop.",
+     "situations": [
+      "conflict-with-peer",
+      "design-review",
+      "presenting",
+      "exec-update",
+      "1on1-manager",
+      "giving-feedback"
+     ],
+     "terms": [
+      "microexpressions"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D12-03-069",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-052",
+      "D10-01-086",
+      "D12-06-100"
+     ],
+     "tier": "standard",
+     "title": "Carry yourself as an equal, up and down",
+     "claim": "Ground confidence in treating everyone as an equal: don't shrink into deference before senior people, and don't feel or act above anyone.",
+     "mechanism": "Apologetic bearing invites discounting, and putting someone on a pedestal inflates the stakes so you get tongue-tied and speak small; visible self-reliance signals a peer, not a dependent. Arrogance from a belief in superiority leaks into tone and expression, is read as insecurity and creates enemies. An equals mindset keeps you open.",
+     "how": "Before meeting senior people, picture them in ordinary situations. Before any conversation, remind yourself what you could learn from this person. Don't over-apologise; assert your own view; never raise yourself by putting others down.",
+     "limits": "Tipping into arrogance or disdain makes you a target.",
+     "staff_eng": "In exec forums or your first skip-level with the CTO, state your view as a peer instead of seeking approval; with juniors in reviews, genuine curiosity keeps the same directness from sounding arrogant.",
+     "situations": [
+      "design-review",
+      "giving-feedback",
+      "cross-team-alignment",
+      "exec-update",
+      "pushback-from-senior",
+      "skip-level"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-05-018",
+      "D2-03-037"
+     ],
+     "tier": "standard",
+     "title": "Confidence is calm restraint, not display",
+     "claim": "Project confidence through calm and fewer, well-timed words rather than volume, overacting, bragging or name-dropping.",
+     "mechanism": "Secure people don't need to prove themselves; bragging, name-dropping and constant chiming in signal insecurity, and the person who comments on everything often knows least. Pausing and saying less gives each word weight; confidence looks like power you don't need to show.",
+     "how": "Speak less but concentrated; choose your timing; skip credential lists, loud self-promotion and forceful reactions; let the work speak.",
+     "limits": "Saying too little undervalues you; the balance depends on context.",
+     "staff_eng": "In a new cross-team forum, skip 'when I was at Google' and contribute one sharp, calm comment; in a contentious architecture discussion that comment often outweighs many interjections.",
+     "situations": [
+      "design-review",
+      "meeting-facilitation",
+      "exec-update",
+      "new-role",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    }
+   ]
+  },
+  {
+   "title": "Warmth, competence and reading the room",
+   "summary": "Be seen as both capable and safe, keep tone and nonverbals congruent with your words, and read and adapt to the people in front of you.",
+   "items": [
+    {
+     "merge": [
+      "D6-03-014",
+      "D6-04-033"
+     ],
+     "tier": "core",
+     "title": "Signal warmth and competence together",
+     "claim": "Show both warmth (would you help me?) and competence (could you?); competence alone reads as cold or arrogant, warmth alone as eager-to-please and easy to dismiss.",
+     "mechanism": "People size others up on these two axes on first contact; those who answer both come across as charismatic. Pure competence reads as cold, pure warmth gets interrupted and dismissed; warmth from someone with authority feels like a gift and offsets looking arrogant. Someone who seems cold is often guarded rather than arrogant. Confident, kind language reads as both direct and warm.",
+     "how": "If you lean warm and people-pleasing, deliberately signal competence; once you have status, deliberately add warmth. Choose tone and words that are both confident and kind, and be fully present with the person.",
+     "limits": "Faked warmth is spotted quickly; niceness can read as weakness in some settings.",
+     "staff_eng": "A Staff engineer known for being technically right but cold struggles to get designs adopted; visible warmth in reviews and 1:1s often does more for influence than another strong argument.",
+     "situations": [
+      "design-review",
+      "cross-team-alignment",
+      "presenting",
+      "interview",
+      "1on1-manager"
+     ],
+     "terms": [
+      "power and warmth"
+     ],
+     "tensions": "P02756 (Power, research) says not to optimise for being liked: a little toughness reads as more competent and niceness as weakness, though likability matters among rough equals; P07205 says lead with warmth."
+    },
+    {
+     "merge": [
+      "D6-02-028",
+      "D6-04-006",
+      "D6-06-012"
+     ],
+     "tier": "core",
+     "title": "Keep face, voice and words congruent",
+     "claim": "Make your face, tone and body match the meaning of your words; when they conflict, people believe the nonverbals.",
+     "mechanism": "Nonverbal processing is older and more hardwired than language and dominates impressions; under stress people react to body language rather than words. When words and nonverbals clash ('I'm fine' while looking upset, nervous smiling while asserting) listeners get confused and stop trusting you, even if you aren't lying. The channels are linked: expression shapes how your voice sounds and voice shapes how words land, so kind words with lowered brows and a flat tone sound angry. Saying the opposite of what you feel also erodes trust in yourself.",
+     "how": "Before a sensitive message, check that expression and vocal emotion fit the intent, not just the wording. When asserting, stand square and upright with steady eye contact and no nervous smile; deliver hard messages with warm body language. Frame honest views with 'I' rather than saying the opposite to keep the peace.",
+     "limits": "Congruent does not mean emotional: let feelings pass through rather than acting them out. An intense unbroken stare or forceful gestures tip into aggression.",
+     "staff_eng": "Saying 'I'm on board with this plan' while visibly frustrated, or giving supportive code-review feedback with a stern, focused face, sends the nonverbal message; voice the concern or genuinely commit.",
+     "situations": [
+      "design-review",
+      "giving-feedback",
+      "conflict-with-peer",
+      "presenting",
+      "saying-no",
+      "layoffs"
+     ],
+     "terms": [
+      "congruence"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-037",
+      "D6-04-068"
+     ],
+     "tier": "core",
+     "title": "Choose your tone; people take it personally",
+     "claim": "Treat tone as a deliberate choice: listeners believe it over your words, take it as a judgment of them, and you are the last to know how you come across.",
+     "mechanism": "Tone (pitch, pace, volume, emphasis, sighs, eye-rolls) carries the relational message separately from content: the same words land as praise, sarcasm or despair, a rough tone turns a request into an order, and a sigh adds rounds of conflict. Listeners don't attribute your frustration to your own state; they take it personally, so a leader's tone reads as a verdict on them. Chronic low-level moods and tone habits borrowed from family or peers (sarcasm, edginess) leak in unnoticed because they feel normal.",
+     "how": "Decide register before you speak and check for condescension. Ask trusted people what vibe you give off and treat it as a gift; audit your baseline mood. Use the test: if 'you dummy' could naturally be tacked on, the tone is disrespectful.",
+     "limits": "There is no quick fix; changing tone takes time, like changing an accent. Honest feedback only comes if you make it safe.",
+     "staff_eng": "A sigh before 'why did you do it this way?' in code review, or a clipped reply in the incident channel, is heard as 'you messed up'; if you've had feedback about 'tone', ask a trusted peer how your comments land.",
+     "situations": [
+      "giving-feedback",
+      "receiving-criticism",
+      "incident-postmortem",
+      "conflict-with-peer",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-035",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-016",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-039",
+      "D10-02-091",
+      "D6-04-037"
+     ],
+     "tier": "standard",
+     "title": "Deliver firm messages with a warm, safe tone",
+     "claim": "Keep the content of a direct or corrective message unchanged and take the edge off with delivery: a warm tone, a reason, soft eyes, a slight head tilt and a closing smile.",
+     "mechanism": "A tone that says 'I'm okay, you're okay' removes the threat of directness and lets people hear an ego-bruising truth without getting defensive; a lighter delivery turns 'hard-ass' into 'cares about me'. Straight-on intensity or a tilted-back head feels confrontational, while a lowered chin and tilt read as thoughtful. A nodded 'can we agree to be candid?' acts as permission. Blunt words are judged differently depending on who says them.",
+     "how": "Ask 'can we agree to be candid?' first. Default to a warm voice in tense talks, using vocal melody, a reason and inclusive wording. Deliver the content straight, then soften with posture and a smile at the close. If you'd pay a penalty for bluntness, choose firm but less exposed phrasing.",
+     "limits": "Going so soft and hedged that you lose respect and nobody acts; in a crisis a calm authoritative voice fits better than a playful one.",
+     "staff_eng": "Telling a peer team their API design won't scale, or that their PR process is blocking everyone, say it warmly with a reason, but say it.",
+     "situations": [
+      "giving-feedback",
+      "conflict-with-peer",
+      "scope-negotiation",
+      "saying-no"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-05-001",
+      "D9-01-062",
+      "D6-04-005"
+     ],
+     "tier": "standard",
+     "title": "Let small, genuine imperfections show",
+     "claim": "Especially as you gain stature or come across as highly competent, admit small flaws and slips lightly instead of keeping up a perfect facade.",
+     "mechanism": "Perceived similarity drives connection; a perfect facade feels distant, makes others feel inferior and can turn envy into silent opposition. Visible small imperfection makes you human, signals safety and invites others to open up; people who have examined their flaws aren't threatened when others point them out. Most people don't notice slips anyway.",
+     "how": "Name awkward moments out loud; when you fumble words, acknowledge it lightly and retry; share selected small foibles with humour, once or twice per conversation, not self-pity.",
+     "limits": "Be selective: a first attempt in a high-stakes moment or with the wrong person can misfire. Obvious false modesty breeds more envy; self-pity, trauma-dumping or listing many insecurities costs respect; major shortcomings are not foibles.",
+     "staff_eng": "Saying 'I got this wrong in the last design, here's what I learned' in a review or mentoring session makes your strong opinions easier to hear and makes it safer for juniors to raise their own mistakes.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation",
+      "new-role",
+      "small-talk",
+      "incident-postmortem",
+      "receiving-criticism"
+     ],
+     "terms": [
+      "foibles",
+      "self-deprecating humour"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-034",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-081",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-013",
+      "D6-06-014"
+     ],
+     "tier": "standard",
+     "title": "Build range and flex your style to the moment",
+     "claim": "Choose how you show up by goal, audience and medium instead of one default persona; practise the registers you don't use and know how your default is misread.",
+     "mechanism": "No single style works everywhere; people anchor on one persona and get stereotyped (too serious looks rigid, too bubbly looks fun but not competent). Each style's strength looks like a flaw to others: directness reads as pushy, energy as unfocused, harmony-seeking as indecisive, precision as nitpicky. Audiences judge emotional display against your role and relationship to the matter.",
+     "how": "Identify your default register and deliberately practise its opposite; match energy to the weight of the moment (stillness for heavy topics); adjust delivery per medium (camera, stage, interview, 1:1).",
+     "limits": null,
+     "staff_eng": "A precise, detail-first engineer may read as nitpicky in a cross-team review and unclear in an exec update; flex up-level for execs, soften for peers, and bring different energy to a launch note than to a postmortem.",
+     "situations": [
+      "presenting",
+      "incident-postmortem",
+      "exec-update",
+      "cross-team-alignment",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-016",
+      "D6-06-015",
+      "D6-05-029"
+     ],
+     "tier": "standard",
+     "title": "Read nonverbal cues and check in early",
+     "claim": "Watch faces and bodies for unspoken emotion, discomfort or disagreement, especially deviations from someone's baseline, and check in when signals cluster.",
+     "mechanism": "Feelings and disagreement leak through faces before they are said, and words often don't match ('I'm fine', 'that's fine'); a deviation from baseline is the signal, and a slight tightening of the lower eyelids appears with disbelief or intrigue. Faux pas are recoverable if noticed early.",
+     "how": "Note each person's baseline; look up from your screen around deadlines, presentations and evaluations. When you see face-touching, leaning away, a tight face, a smirk or a lower-lid squint, ask 'How does that land?' In remote alignment meetings, ask for video to spot silent disagreement.",
+     "limits": null,
+     "staff_eng": "When a partner team lead says 'that's fine' about your migration date with a tight face, or a peer frowns at a dependency change on video, probe before you leave with false alignment.",
+     "situations": [
+      "1on1-manager",
+      "giving-feedback",
+      "team-crisis",
+      "deadline-pressure",
+      "cross-team-alignment",
+      "comp-negotiation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-018",
+      "D6-05-031"
+     ],
+     "tier": "standard",
+     "title": "Watch listeners and adapt live",
+     "claim": "Hold the outcome you want rather than a scripted path, and adjust as you talk: re-explain when faces look confused, move on when people are with you.",
+     "mechanism": "Verbal and nonverbal feedback shows whether meaning is shared; rehearsed back-and-forths derail at the first unexpected reply, and presenters fixated on getting through every slide lose the message.",
+     "how": "Scan faces after each key point; reframe on confusion; repeat, speed up or stop as reactions demand; use visuals sparingly with senior audiences.",
+     "limits": "Obsessing over finishing all your material loses the message.",
+     "staff_eng": "In an exec review, skip slides when the VP is already convinced, and drop a layer of detail and give the analogy when she looks puzzled.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "design-review",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-02-082",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-004",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-01-072",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Voice: pace, pitch, volume and melody",
+   "summary": "How fast, how low, how loud and how varied you speak signals certainty, calm and energy before anyone weighs your words.",
+   "items": [
+    {
+     "tid": "D6-01-001",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D6-01-015",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D6-01-008",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D6-01-021",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-047",
+      "D6-05-074",
+      "D6-06-004"
+     ],
+     "tier": "core",
+     "title": "Vary rate, volume, pitch and pauses",
+     "claim": "Use your full vocal range on purpose; any trait held constant (monotone, one tempo, one volume, a forced deep voice, the same gesture) stops signalling.",
+     "mechanism": "Signals work by contrast: listeners habituate to anything that stays the same and drift, while a change jolts them back. Each lever carries meaning (speeding up sounds passionate, slowing adds weight, quiet makes people lean in, a steady unhurried rhythm projects calm). A narrow range reads as disinterest or shyness, and unused range stiffens into monotone; dynamic beats deep.",
+     "how": "Practise each lever on purpose and use it to mark what kind of content is coming. Set your base volume mid-range so you can go both up and down; use your full pitch range and drop low only for emphasis; break predictable rhythms; when you repeat a line, say it differently.",
+     "limits": "A very loud base leaves no dynamic range and annoys people; word-for-word identical repetition sounds like a glitch.",
+     "staff_eng": "A 30-minute architecture walkthrough delivered at one pitch and pace loses the room by slide five; save the lower, slower voice for the one decision you need them to remember.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-01-002",
+      "D6-03-050",
+      "D6-05-078"
+     ],
+     "tier": "standard",
+     "title": "Say boundaries and requests slowly, low and with a falling end",
+     "claim": "Deliver a boundary, firm 'no' or request as a plain statement: take a full breath, speak slowly in a lower tone, end on a falling note, and don't laugh it off, as if you expect it to be met.",
+     "mechanism": "Slow, low speech shows you control your words and tells your own body there is no threat, damping fight-or-flight; rushing signals fear. Rising intonation turns a demand into a question, sounds like grasping for control and invites scrutiny, negotiation or half-hearted compliance; over-stressing one word broadcasts resentment, and nervous laughing undercuts the message. A falling, certain tone signals you have it covered and calms others without triggering defensiveness.",
+     "how": "Breathe in fully, then say the line slowly, at lower pitch and volume, with even stress and a downward ending, like asking someone to pass the salt. Keep a neutral face. Watch for uptalk especially when introducing yourself.",
+     "limits": null,
+     "staff_eng": "'We can't take this on this quarter' or 'we can't ship without the migration' said slowly and flatly closes the point; rushed, smiling or rising, it invites negotiation.",
+     "situations": [
+      "saying-no",
+      "scope-negotiation",
+      "pushback-from-senior",
+      "interview",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-01-006",
+      "D6-04-027"
+     ],
+     "tier": "standard",
+     "title": "When nerves speed you up, slow down",
+     "claim": "When nervous or under pressure, deliberately speak slower than feels natural, especially at the start, pause before answering, and practise a slower pace in rehearsal.",
+     "mechanism": "Adrenaline speeds up your brain and speech while the audience stays at normal speed; rushing causes stumbles, more nerves, anxiety in listeners, and makes correct content land badly. We speak slowest when we feel safe, so slowing down signals calm to your own brain and the audience, lets your thinking catch up and sounds more thoughtful; you present the way you rehearse, and knowing the material cold removes the fear that causes rushing.",
+     "how": "Burn off adrenaline beforehand; take three silent seconds before you begin and start slower than feels natural, building pace gradually; rehearse at a calibrated slower pace; when you notice speeding up, breathe and add pauses.",
+     "limits": null,
+     "staff_eng": "Opening a high-stakes exec readout slowly, with a pause before your first line, steadies you; in the Q&A, a one-second pause before answering reads as considered rather than flustered.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-072",
+      "D6-04-079"
+     ],
+     "tier": "standard",
+     "title": "Mark your key point with stress, pauses and a falling end",
+     "claim": "Make your key sentence stand out: flag it verbally, pause before and after, slow down, stress the two or three words that carry the meaning, and end on a falling tone.",
+     "mechanism": "Listeners can't re-read speech, so audible cues mark the argument; stressing the meaning word changes meaning and makes it memorable, while stressing everything means nothing stands out. Rushing sounds like you want to get it over with or don't believe it; slow, crisp enunciation signals seriousness and a falling end sounds like a statement, not a question.",
+     "how": "Identify key words beforehand; say 'here's the key point', pause, slow down, lean into the meaning words and drop pitch at the end.",
+     "limits": null,
+     "staff_eng": "'We need a *decision* by *Friday*.' flagged, slowed and ending low sounds like a recommendation, not a request for permission.",
+     "situations": [
+      "exec-update",
+      "presenting",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-081",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-007",
+      "D6-04-029",
+      "D6-04-041"
+     ],
+     "tier": "standard",
+     "title": "Let your voice carry feeling; drop the flat professional voice",
+     "claim": "Bring the expressiveness you use with friends to work, and let concern or excitement be audible on what matters, instead of a serious, monotone 'professional' register.",
+     "mechanism": "People act on emotion: a flat voice reaches only the logical brain, so they agree but don't act. The serious 'adult' archetype strips facial expression and vocal dynamics and reads as overly serious and less engaging. Like two pianists playing the same tune, the same words delivered with feeling move people while flat delivery is merely heard; vocal emotion is contagious and your face changes what is audible.",
+     "how": "Before a key line, recall what it means to you and let your face drive the tone; stretch the vowels of key words instead of throwing them away; if seen as too formal, smile, vary pitch and carry your body more lightly.",
+     "limits": "Fear of seeming a try-hard holds people back; reserve heightened feeling for high-stakes moments, not all the time.",
+     "staff_eng": "In an incident review or a call for help on reliability, audible concern gets people to act rather than nod; a Staff engineer seen as unapproachable can shift it with a more expressive voice in standups.",
+     "situations": [
+      "presenting",
+      "decision-request",
+      "incident-postmortem",
+      "exec-update",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-029",
+      "D6-04-036"
+     ],
+     "tier": "standard",
+     "title": "Use your face, and a smile, to set your vocal tone",
+     "claim": "Control the emotion in your voice through your facial expression, and smile while you speak (including on the phone) to add warmth and melody.",
+     "mechanism": "Sound comes from the face, so an expression audibly shifts tone and how you feel; nerves freeze the face and drain emotion from the voice even when you say you're excited. A smile naturally adds melody, the auditory signal of friendliness, and people judge from tone whether they are wanted.",
+     "how": "Keep your face moving, especially when nervous; smile as you greet on calls and let warmth rise when you recognise the person; make the expression fit the words.",
+     "limits": "Constant smiling can backfire at work, where the always-bubbly person isn't taken seriously; a face that contradicts the words reads as insincere.",
+     "staff_eng": "Presenting a proposal you care about on a call, or making a cold ping to another team's lead, an animated face and audible smile keep nerves from sounding like boredom and make people more willing to help.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "interview",
+      "hiring",
+      "networking",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-01-007",
+      "D6-05-014"
+     ],
+     "tier": "standard",
+     "title": "Build a higher-energy gear for when it counts",
+     "claim": "Keep a faster, louder, more energetic register for rallying people and high-stakes moments, alongside your normal default.",
+     "mechanism": "Listeners read energy from pace and volume, not from how you feel, and mirror it upward as well as downward; a habitually slow, soft speaker is seen as low-energy even when energised. Constant high energy wears people out, so range is the point; feeling 'too much' usually means unfamiliar, not fake.",
+     "how": "Treat pace and volume as dials: slow and quiet to calm, faster and louder to rally. Practise a bigger, more energetic version of yourself and use it in interviews, talks and crucial conversations, then return to normal.",
+     "limits": "A slow, soft default is a strength for sincerity (P11583, P11617); running the big version all the time makes people tired of you.",
+     "staff_eng": "Kicking off a migration or facing a promo panel, shift up a gear; the same register on an incident call would spread panic.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation",
+      "team-crisis",
+      "interview",
+      "exec-update",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-01-023",
+      "D6-04-020"
+     ],
+     "tier": "standard",
+     "title": "Use volume contrast for emphasis",
+     "claim": "Keep a strong base volume and mark your most important lines by going noticeably louder or quieter.",
+     "mechanism": "Strong volume conveys confidence, but one constant volume becomes predictable and gives listeners no cue what to focus on; a sudden change flags importance, and a drop forces people to lean in, provided quiet isn't your constant default.",
+     "how": "Default to about 6-7 out of 10, then deliver the one or two key lines of a talk louder or quieter, sometimes with a bigger gesture.",
+     "limits": "Loud all the time is obnoxious (P11776, P12415, P12670); long quiet stretches become dull. Only the contrast works.",
+     "staff_eng": "Dropping your voice for the one risk leadership must not miss makes the room lean in.",
+     "situations": [
+      "presenting",
+      "exec-update"
+     ],
+     "terms": [
+      "vocal variety"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-042",
+      "D6-04-030"
+     ],
+     "tier": "standard",
+     "title": "Carry breath and energy to the last word",
+     "claim": "Keep breath support, volume and energy up to the end of each sentence instead of fading into a croaky vocal fry.",
+     "mechanism": "Speakers start strong and fade into habitual flat delivery, often from fast thinking, tension, shallow breathing or trying to stay small; the fading end sounds unsure, drains authority (especially in front of senior leaders) and loses clarity exactly where the point lands. Listeners link a weak voice with low leadership capability.",
+     "how": "Breathe regularly, spend less air per word, and consciously push energy through the final words so the last word is as strong as the first.",
+     "limits": null,
+     "staff_eng": "In exec updates the recommendation is usually at the end of the sentence; ending 'so I recommend we deprecate the service' in a fading croak invites doubt.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-085",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-06-007",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-01-022",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-076",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-028",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-054",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-055",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Pauses, silence and fillers",
+   "summary": "Silence used on purpose reads as thought and control; fillers and rushed answers read as nerves.",
+   "items": [
+    {
+     "merge": [
+      "D6-01-012",
+      "D3-02-043",
+      "D6-04-065"
+     ],
+     "tier": "core",
+     "title": "Pause before you answer",
+     "claim": "Decide in advance to pause a few seconds after someone finishes, especially before answering an important or hard question, and let them see you think.",
+     "mechanism": "An instant reply sounds like autopilot, suggests you didn't listen and makes you build the path as you go, which produces rambling; rapid-fire answers to uncertain questions sound shallow. A considered pause lets their point land, signals it deserved thought, lowers tension, makes the answer seem more credible and gives you time to regulate, organise and choose words; it often draws out more as people fill the space. People pay for judgment, not speed. Three seconds feels long to you but barely registers to others.",
+     "how": "Never answer before they have finished; hold one to five seconds of silence, let your face show you are absorbing it, say 'let me think' if useful, then answer. Repeat or reframe the question to buy time if needed. Trust that the words will come.",
+     "limits": "Beyond about ten seconds a pause becomes a time-out (P02647); a pause with no visible sign of thinking looks like freezing (P05200, P12055, P12164); going so slow you never get to the point frustrates (P06920); not for emergencies needing an instant fact (P11691).",
+     "staff_eng": "When a skip-level asks 'why hasn't this shipped?' or an exec asks 'can we ship in Q2?', a visible pause produces a structured, credible answer instead of a defensive ramble.",
+     "situations": [
+      "exec-update",
+      "interview",
+      "skip-level",
+      "pushback-from-senior",
+      "design-review",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-002",
+      "D6-04-078"
+     ],
+     "tier": "core",
+     "title": "Pause at the end of each thought",
+     "claim": "Speak in short sentences and pause about a second at the end of each one, longer after key ideas (optionally with a small nod), and never in the middle of a thought.",
+     "mechanism": "Pauses give listeners white space to absorb each idea and make the point land; without them ideas blur together and nothing sticks, a trap experts fall into. Pauses also replace fillers, give you time to think, open natural turns for others and make you sound calm and sure, while run-on rushing signals anxiety. Mid-thought pauses leave listeners hanging. Nodding is contagious, and when listeners nod back you know you have them.",
+     "how": "Finish one thought completely, pause, then start the next; pause right after a powerful statement; mark key lines in your notes for a two-second pause and nod; in a short pitch, pause after each sentence.",
+     "limits": "Long dramatic pauses of two or three seconds are usually unnecessary; with a known serial interrupter, pausing can invite interruption, so set up the floor first.",
+     "staff_eng": "Walking execs through an incident summary or a design trade-off, stop after each key fact so it registers; dense, pause-free expert delivery is why technical updates turn into 'mumbo jumbo'.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "design-review",
+      "meeting-facilitation",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": "P09898 recommends a ~3-second pause to mark the end of a major idea, while P09813/P09915 say 2-3 second dramatic pauses are usually unnecessary."
+    },
+    {
+     "merge": [
+      "D6-02-020",
+      "D5-03-100",
+      "D5-02-009"
+     ],
+     "tier": "core",
+     "title": "Make your point, then stop",
+     "claim": "After you answer, ask or make your point, stop talking and let the silence sit; read nods and 'okay' as a cue to yield, not to keep explaining.",
+     "mechanism": "Filling every silence comes from doubting what you just said, leaks power and dilutes your request; silence gives the other person time to process and work out how to respond. Nods and 'okay, all right' usually mean 'got it, move on'. Interviewers and cross-examiners go quiet hoping you'll over-explain. Silence and reply delays also send messages of their own.",
+     "how": "Give the answer or make the ask, then wait; if they want more they can ask. When others pause, wait 3-5 seconds before speaking. Be deliberate about reply timing.",
+     "limits": null,
+     "staff_eng": "After asking your manager for the promo, or when an exec goes quiet after your answer about a slip, stop; your first clean answer is stronger than piled-on caveats.",
+     "situations": [
+      "interview",
+      "exec-update",
+      "pushback-from-senior",
+      "comp-negotiation",
+      "decision-request",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-01-009",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-005",
+      "D6-01-014"
+     ],
+     "tier": "standard",
+     "title": "Make a thinking pause look deliberate, or name it",
+     "claim": "When put on the spot, think in a composed silence with upright 'thinking' body language, and if you need longer, say so or ask for a moment to jot your points.",
+     "mechanism": "The same silence reads as deep thought or panic depending on posture; a deliberate pause raises expectations, while filler and apologies lower the value of what follows. An unexplained longer delay can look like calculating, stalling or blanking; naming it signals a considered answer, asking permission sets the rules, and writing a few points gives the answer structure.",
+     "how": "As the question winds down, pause and look thoughtful or take a sip of water; keep posture up, don't slouch, look down or fidget. For longer, say 'Let me think about that for a second' or 'Give me a moment to get the numbers straight' and note points on paper.",
+     "limits": "A deer-in-headlights look makes the pause read as being stumped.",
+     "staff_eng": "Asked a tricky capacity question by a VP, an upright beat and a quick note read far better than 'um, sorry, so...' or a guess.",
+     "situations": [
+      "pushback-from-senior",
+      "design-review",
+      "exec-update",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-01-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-01-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-058",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-01-010",
+      "D6-05-049"
+     ],
+     "tier": "standard",
+     "title": "Find your top fillers and make them conscious",
+     "claim": "Identify your two or three habitual fillers from recordings or transcripts, make them conscious, and practise substituting a pause, especially for on-the-record speaking.",
+     "mechanism": "Most people don't notice their fillers until told, and a habit you don't notice can't be changed; occasional fillers go unnoticed, so target the habitual few. Exaggerating the filler on purpose or saying a replacement marker aloud moves it into awareness; swapping 'like' for 'because' forces cause and effect; rehearsal reduces fillers because you stop searching for words.",
+     "how": "Review transcripts for your top fillers. Practise by exaggerating them, or saying a marker aloud and then only in your head, until listeners just hear a pause; then apply it in everyday speech.",
+     "limits": "Deep habits may take longer than a few minutes of practice (P10584); don't chase perfection or worry about casual conversation.",
+     "staff_eng": "A week of catching your 'so, basically' in 1:1s and team meetings before a promo presentation or exec readout makes solid analysis sound much more senior.",
+     "situations": [
+      "presenting",
+      "promo-case",
+      "exec-update"
+     ],
+     "terms": [
+      "negative practice"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-071",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Words that carry authority",
+   "summary": "Lead with the point, own your view, and subtract the hedges, apologies and extras that tell listeners to discount you.",
+   "items": [
+    {
+     "merge": [
+      "D6-02-007",
+      "D6-03-051",
+      "D6-06-010",
+      "D12-02-032"
+     ],
+     "tier": "core",
+     "title": "Drop self-undermining preambles",
+     "claim": "Cut lead-ins like 'this might be a dumb question', 'sorry, just a quick thought' or 'I could be wrong, but'; open with the point itself and frame it as adding to the discussion.",
+     "mechanism": "These prefaces don't read as humility: they tell listeners to discount what follows, give the room permission to dismiss you, and start a side-conversation about whether you're bothering them; someone else then says the same thing confidently and gets the credit. An apologetic, reassurance-seeking face after a bold point undercuts it too. People take your contribution only as seriously as you do, and respect is earned in the serious moments.",
+     "how": "Notice your habitual openers and cut them; use building language ('Adding to that...', 'One risk I want to add...'); be tentative without being wimpy; after landing a point, hold a steady expression and let it sit; then invite reactions.",
+     "limits": "Humility and genuine openness have their place, and this is not about changing your personality (P06454); the warning is against disclaimers in front of valuable contributions.",
+     "staff_eng": "In a design review with principal engineers present, replace 'This is probably a dumb question, but...' with 'One risk I want to add: ...'; the point gets weighed on its merits instead of being talked over.",
+     "situations": [
+      "design-review",
+      "meeting-facilitation",
+      "pushback-from-senior",
+      "exec-update",
+      "cross-team-alignment",
+      "presenting"
+     ],
+     "terms": [
+      "tentative without being wimpy"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D6-02-006",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D3-03-021",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-02-008",
+      "D6-04-003",
+      "D6-03-045"
+     ],
+     "tier": "standard",
+     "title": "Be assertive by subtracting fillers, hedges and extras",
+     "claim": "In important conversations and professional writing, cut 'just', 'basically', 'sort of', excess apologies, justifications, defensiveness, sarcasm and habitual swearing; what remains is direct, kind and true.",
+     "mechanism": "Each extra dilutes the message like ice in a drink, adds hesitation and fuzziness, and lets listeners discount you; adding force instead tips assertive into aggressive and people stop listening. Openers like 'no offense, but' sound disingenuous, and frequent swearing signals emotional reactivity, volatility and weak logic, and invites anger back.",
+     "how": "Draft what you want to say, then cut each word that carries no meaning; work on one habit at a time; replace 'like' with 'because' or a pause; delete warm-up lines like 'I just wanted to check in'; reserve strong language for the rare moment it signals something truly important.",
+     "limits": "Fine in casual talk with friends; occasional cursing can genuinely signal that something matters.",
+     "staff_eng": "'We should ship behind a flag' carries more weight in a decision thread than 'I just think we should basically maybe ship behind a flag', and a Staff engineer who swears through every incident call reads as volatile rather than steady.",
+     "situations": [
+      "written-proposal",
+      "exec-update",
+      "meeting-facilitation",
+      "decision-request",
+      "saying-no",
+      "scope-negotiation"
+     ],
+     "terms": [
+      "assertiveness as subtraction"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-04-072",
+      "D6-05-077"
+     ],
+     "tier": "standard",
+     "title": "Say your key point without hedges or tag questions",
+     "claim": "State the key point as a short, unhedged sentence, end with a full stop and silence, and drop tag questions like 'right?'.",
+     "mechanism": "In the powerless-speech study, testimony without hedges was rated more credible. Hedges pass your uncertainty to listeners, tag questions invite doubt, hesitation gives others time to doubt, and leaders listen for clarity and conviction; people follow whoever gives certainty.",
+     "how": "Cut 'maybe', 'kind of', 'probably'; end points as statements; say the point, stop and hold silence.",
+     "limits": "When you really are unsure or disagreement is expected, a calibrated qualifier works better; sincere checks of understanding are fine.",
+     "staff_eng": "End a recommendation to leadership with 'We should shard the table.' and silence, not 'so I kind of think maybe we could shard, right?'.",
+     "situations": [
+      "decision-request",
+      "exec-update",
+      "design-review"
+     ],
+     "terms": [
+      "powerless speech"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-009",
+      "D6-03-049",
+      "D6-05-079"
+     ],
+     "tier": "standard",
+     "title": "Use ownership and reasoning language, not hedging openers",
+     "claim": "Open views and commitments with words that claim ownership and show reasoning ('My view is', 'I'm confident that', 'I anticipate, based on...') instead of 'I guess', 'maybe' or 'I feel like', and end on a full stop.",
+     "mechanism": "Hedging openers make statements sound like requests for permission and signal insecurity even in experts; possessive and predictive framing sounds persuasive, reasoned and in control, and the word you use often becomes the label people write down about you. 'Does that make sense?' signals doubt and a trailing 'so' leaves the statement unfinished. But a bare 'X is Y' places you as judge and leaves no room for another reading.",
+     "how": "Swap 'I think/I feel like' for 'My view is', 'My understanding is' or 'I'm confident'; cite experience; replace 'does that make sense?' with a request for input; still frame judgments as yours rather than as facts.",
+     "limits": null,
+     "staff_eng": "In a design review, 'My recommendation is the queue-based design; I anticipate the current one hits our write limits within a year, given what we saw on X' beats 'I guess the queue thing could work? I feel like it won't scale'.",
+     "situations": [
+      "design-review",
+      "decision-request",
+      "exec-update",
+      "cross-team-alignment",
+      "interview",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": "P12157 recommends replacing hedges with 'I believe', while P08637 lists 'I believe' as a hedge; P08485 says avoid 'I think', while P09566 uses 'I think/I fear' to own judgments."
+    },
+    {
+     "tid": "D6-01-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-03-084",
+      "D6-04-042",
+      "D6-05-019"
+     ],
+     "tier": "standard",
+     "title": "Say plainly what you don't know",
+     "claim": "When you don't know or haven't formed a view, say so, mark the edge of your expertise, and as a senior be the one who asks what something means.",
+     "mechanism": "Bluffing is often detected, destroys authority and leads to bad decisions, and always having an answer reads as cocky; narrating your thinking signals security and openly marking the boundary increases respect. Juniors find admitting confusion risky, so a senior asking makes it safe and speeds shared understanding.",
+     "how": "Say 'I haven't formed a view yet; here's how I'm thinking about it' or 'that's outside my area; my thinking is X'; refer supportively to the colleague who knows best without putting them on the spot; ask people to explain from the basics.",
+     "limits": "Only refer to someone who actually knows, and don't make it sound like blame.",
+     "staff_eng": "When an exec asks about a vendor you haven't evaluated or another team's system, say so and offer a date or a pointer rather than improvising; in an incident review, asking 'can you explain that acronym from scratch?' unblocks everyone too shy to ask.",
+     "situations": [
+      "exec-update",
+      "pushback-from-senior",
+      "design-review",
+      "presenting",
+      "incident-postmortem",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-02-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-080",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-06-049",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-044",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-083",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-070",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-105",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Body, face and eye contact",
+   "summary": "Posture, stillness, gestures, facial expression and gaze are read before your words and decide whether you look composed, open and in charge.",
+   "items": [
+    {
+     "merge": [
+      "D6-03-040",
+      "D6-04-010",
+      "D6-05-069",
+      "D12-01-013"
+     ],
+     "tier": "core",
+     "title": "Composed, confident body language sets your authority",
+     "claim": "Project authority with upright posture, stillness, open purposeful gestures, steady eye contact, a voice that carries and silent pauses instead of fillers.",
+     "mechanism": "People judge authority from body language first, then appearance, then title and others' deference, and insecure body language vetoes the rest; observers equate confident behaviour with power because they can't see inside you. Fidgeting, pacing, a soft voice and fillers read as nerves; planted posture, volume and pauses read as confidence. Volume and body language are linked: raise one and the other follows. Circular waving gestures diminish power; direct gaze signals power and honesty.",
+     "how": "Stand or sit tall and move only with purpose; speak about 10-15% louder than feels natural; hold eye contact a beat longer (with a soft gaze, not a stare); use short, firm gestures; cut reassuring nods. Show control of yourself, not others; voice doubts privately with trusted colleagues. When you feel insecure, lead with focus or warmth rather than forcing authority.",
+     "limits": "Attempting authority while feeling insecure leaks mixed signals; too much power without warmth looks arrogant; continuous eye contact reads as intense.",
+     "staff_eng": "In an exec readout, a still posture and few, slow words carry more authority than nodding along to every question; save your doubts for the 1:1 with your manager.",
+     "situations": [
+      "exec-update",
+      "interview",
+      "presenting",
+      "pushback-from-senior",
+      "meeting-facilitation",
+      "being-interrupted"
+     ],
+     "terms": [
+      "presence"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-04-007",
+      "D6-03-041",
+      "D6-05-067"
+     ],
+     "tier": "core",
+     "title": "Stay still under scrutiny: drop the nervous tics",
+     "claim": "In high-stakes moments settle into a relaxed, stable base and remove your one or two habitual tics: fidgeting, face-touching, rapid nodding, constant 'uh-huh', leg-bouncing, rocking, hand-rubbing.",
+     "mechanism": "Research (Burgoon et al.) finds nonverbal composure is a core dimension of credibility. Most people believe body language reveals lies and read self-touch and fidgeting as anxiety or deception, so even honest speakers lose credibility; shifting under a tough question looks like discomfort with your own words. Excessive reassurance gestures read as appeasing, while visible self-control reads as high status. The most comfortable person makes everyone comfortable.",
+     "how": "Calm yourself before the meeting; get familiar with the room; find your tics on a recording and drop them one at a time; open torso and loose arms; keep hands still and posture steady on a hard question, moving naturally rather than going rigid.",
+     "limits": "These cues aren't real signs of lying, only perceptions; reassurance cues are appropriate when someone shy needs to open up; ingrained habits take practice beyond quick tips.",
+     "staff_eng": "Asked in a postmortem why an alert was ignored, staying still rather than rubbing your face keeps the answer from looking evasive; in an exec review, occasional purposeful nods read as a peer, constant bobbing as approval-seeking.",
+     "situations": [
+      "exec-update",
+      "presenting",
+      "pushback-from-senior",
+      "incident-postmortem",
+      "interview",
+      "being-blamed"
+     ],
+     "terms": [
+      "nonverbal composure"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-010",
+      "D6-04-063",
+      "D6-05-070"
+     ],
+     "tier": "core",
+     "title": "Hold warm, matched eye contact in conversation",
+     "claim": "In one-on-one talk, hold relaxed, warm eye contact most of the time in stretches of several seconds, roughly matching the other person, and land the end of each sentence on their eyes.",
+     "mechanism": "Eye contact signals confidence, conviction, connection and status, and while listening it signals respect; aversion is read as anxiety or even guilt, while staring feels intense, harsh or dominating, and a stone face kills connection even with eye contact. Ending sentences on eye contact makes contact feel continuous without staring; ending while looking away reads as evasive.",
+     "how": "Aim for roughly 60-80% of the time, longer when listening than talking, with a relaxed face. Let your eyes wander while composing and return for the last words. If sustained contact is hard, rotate between left eye, right eye and nose bridge, or focus on their iris colour, and build up gradually. Hold it as you begin a statement and at the end of an interaction.",
+     "limits": "Don't stare unbroken; cultural differences and social anxiety affect norms; looking off at an advisor when asked a question looks like hiding.",
+     "staff_eng": "In 1:1s with your manager or a skip-level, keep steady eye contact on your key sentences; looking at the table while saying 'I disagree with this plan' undercuts it.",
+     "situations": [
+      "1on1-manager",
+      "skip-level",
+      "interview",
+      "small-talk",
+      "networking",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": "Targets differ: P10373 says 60-70%, P09816 about 80%; P08490 says hold 5-7 seconds when you begin speaking, P00507 says hold 3 seconds at the end of an interaction."
+    },
+    {
+     "tid": "D6-02-011",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-060",
+      "D6-04-008",
+      "D6-05-066",
+      "D6-05-068"
+     ],
+     "tier": "standard",
+     "title": "Stay open and step forward; don't shrink or retreat",
+     "claim": "Under pressure keep your body open and expansive and move toward people; don't cave in, lean or step back, or hide your hands.",
+     "mechanism": "Nervous people cave in defensively, which signals powerlessness and becomes self-fulfilling as others treat them as powerless. Stepping or leaning back when a topic comes up reads as dislike or hiding something, and hidden hands suggest concealment; holding or advancing, with visible purposeful gestures, reads as confidence. Expansive poses and deep breathing shift you toward confidence, while a closed body narrows thinking.",
+     "how": "Notice slumping, closing up or retreating; take an expansive pose and breathe deeply before the meeting; when nervous or questioned, take a step forward and use intentional gestures; step back only deliberately to shift attention away.",
+     "limits": null,
+     "staff_eng": "When questioned hard in an exec review or after a demo, stay upright and visible and step toward the asker rather than shrinking behind your laptop.",
+     "situations": [
+      "exec-update",
+      "presenting",
+      "pushback-from-senior",
+      "interview",
+      "receiving-criticism",
+      "calibration"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-052",
+      "D6-06-001",
+      "D6-05-053"
+     ],
+     "tier": "standard",
+     "title": "Remove habits and default poses that distract",
+     "claim": "Cut non-functional movement (repeated identical gestures, pacing, adjusting glasses, default crossed arms, steepling or downward patting) and use every gesture deliberately.",
+     "mechanism": "Attention is finite: repeated movement and verbal clutter pull focus from the message, signal nervousness and erode clarity and credibility; these habits often date from childhood and compound. A gesture used by default stops carrying meaning and sends unintended signals: crossed arms look closed and reduce your own open thinking, steepling and patting read as scheming or condescending.",
+     "how": "Apply one test to every habit: does it distract from the message? Review footage for repeated movements; widen your gesture range and replace habits rather than just suppressing them; move only with purpose.",
+     "limits": "An occasional instance is fine; brief arm-crossing, or a deliberate signal of disapproval or dominance, can be justified.",
+     "staff_eng": "Swivelling your chair through a promo presentation distracts from strong content, and crossed arms while a junior presents in a design review signals judgment.",
+     "situations": [
+      "presenting",
+      "interview",
+      "exec-update",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-035",
+      "D6-04-059"
+     ],
+     "tier": "standard",
+     "title": "Keep your eyes up with senior people and after you speak",
+     "claim": "In rooms with powerful people, look at the most senior people while you speak and keep holding eye contact after you finish instead of dropping to notes or a device.",
+     "mechanism": "Powerful counterparts judge how much you believe in yourself; high-status people comfortably look at each other while low-status people avoid it. Dropping your gaze right after your turn signals you don't expect anyone to care or don't stand behind what you said; holding it stands out because most people look down.",
+     "how": "Address leaders directly, chin up; state your view calmly and slowly without caveats; after finishing, carry eye contact to whoever speaks next.",
+     "limits": "Don't let it turn into staring, glaring or intimidation.",
+     "staff_eng": "After stating an objection or recommendation in a VP staff meeting, keep your eyes on the room rather than your laptop; it marks the point as deliberate and you as a peer.",
+     "situations": [
+      "design-review",
+      "meeting-facilitation",
+      "pushback-from-senior",
+      "exec-update",
+      "skip-level",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-034",
+      "D6-05-003"
+     ],
+     "tier": "standard",
+     "title": "Warm up your resting face",
+     "claim": "Replace a stone face, neutral frown or critical squint with a slight, genuine smile and relaxed, soft eyes.",
+     "mechanism": "Many resting faces read as a frown, so people perceive you as upset, unapproachable or anxious regardless of your words. Eye-involving smiles read as sincere and get reciprocated, mouth-only ones as fake; narrow evaluative focus tenses the face and looks cold, while soft focus relaxes it and makes eye contact feel warm rather than piercing.",
+     "how": "If people keep asking whether you're okay, adjust your resting face; smile with cheeks and eyes when you greet people and now and then while presenting; relax your gaze into soft focus, perhaps picturing the people around you as good.",
+     "limits": "A phony or constant big grin looks unnatural; there is a time for a serious look; the 'see them as good' technique feels alien to some.",
+     "staff_eng": "If teammates assume you're annoyed in every standup, or you walk into a tense cross-team sync with a critical squint, a relaxed, genuine expression makes people more willing to engage.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation",
+      "small-talk",
+      "networking",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-031",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-06-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-038",
+      "D6-05-075"
+     ],
+     "tier": "standard",
+     "title": "Take up visual and vocal space",
+     "claim": "To stop being overlooked, use larger, open gestures, the space around you and more vocal variety, instead of a small fixed pose and flat voice.",
+     "mechanism": "People notice whoever takes up more auditory and visual space; small body language and a flat voice make you easy to overlook, in person or on video. Presence is largely vocal and physical, and the body drives the voice, so open posture and gestures give better breath and audible energy. Shrinking to keep others comfortable dims your influence.",
+     "how": "Gesture with hands apart and fill the space around you, even on audio-only calls; increase gesture size and vocal variety together; avoid getting stuck in one pose; don't make yourself small in rooms where you feel outnumbered.",
+     "limits": "No pose is bad in itself, only as your only default; clothing or display that distracts from the message.",
+     "staff_eng": "In large cross-org meetings or presenting to senior leaders, a quiet Staff engineer goes unheard unless voice and gestures carry; stepping out from behind the laptop reads as executive presence.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "meeting-facilitation",
+      "cross-team-alignment",
+      "being-interrupted"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-04-076",
+      "D6-05-065"
+     ],
+     "tier": "standard",
+     "title": "Stay planted; move with purpose",
+     "claim": "Keep a stable, wide stance, move only when you change point or act out a moment, and plant yourself for important statements.",
+     "mechanism": "Shuffling, swaying and pacing leak nervous energy, distract and make your voice sound unsure; a firm stance looks established. Purposeful movement adds energy, removes barriers and draws eyes into a story, and stopping marks key moments and gives them weight.",
+     "how": "Step out from behind the podium; move toward part of the audience to land a point, then stop; stand balanced for the core statement.",
+     "limits": "Pacing like a caged tiger reads as anxiety; overused movement stops anchoring anything; sometimes cameras keep you at a podium.",
+     "staff_eng": "At an internal tech talk, walk to the diagram between sections and stand still to state the core trade-off.",
+     "situations": [
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-02-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-06-008",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-091",
+      "D6-05-102"
+     ],
+     "tier": "standard",
+     "title": "Use seating and room geometry deliberately",
+     "claim": "Sit beside or at an angle for rapport, lean in to participate, take a seat where you can see most people, and have conflicting parties face the problem together.",
+     "mechanism": "A dividing table produces shorter sentences, more argument and less recall; leaning back feels powerful but reads as taking a minor role. Central seats let you be seen and direct the flow with gaze and small gestures; intruding on others' territory raises discomfort; facing a shared board makes people respond to the problem rather than each other.",
+     "how": "Sit at the table corner (90 degrees) for hard 1:1s; in meetings take a central seat, not a corner one; pull your chair in and lean toward the table; nod a quiet person in; put the problem on a whiteboard everyone faces.",
+     "limits": null,
+     "staff_eng": "In a conflict between two teams, put the system diagram on the wall and sit both leads facing it; for a tense peer 1:1, sit at the corner of the table rather than opposite.",
+     "situations": [
+      "1on1-manager",
+      "conflict-with-peer",
+      "meeting-facilitation",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D7-01-071",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-031",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-06-003",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-075",
+      "D6-04-077"
+     ],
+     "tier": "niche",
+     "title": "Give your hands a home base in the power zone",
+     "claim": "Rest your hands loosely together around waist level and gesture from there, between belly button and eye level, about once or twice per sentence on key words.",
+     "mechanism": "A home base removes the 'what do I do with my hands' tension; hands in pockets, on hips, crossed or fidgeting look unconfident, low gestures (common when nervous) look small, and gestures in this zone read as engaging and influential.",
+     "how": "Return your hands to waist level between gestures; raise gestures to chest height; hold nothing you don't need.",
+     "limits": "Avoid hands in pockets or behind your back, interlocked fingers and hand-wringing; gestures above eye level look strange.",
+     "staff_eng": "On video or in person, chest-height gestures keep your hands visible in frame and stop you fiddling with a pen during an exec demo.",
+     "situations": [
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-090",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-073",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-071",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Composure under pressure",
+   "summary": "Stay calm, steady and unreadable when provoked, put on the spot, embarrassed or in a crisis, because observers judge the situation by your reaction.",
+   "items": [
+    {
+     "merge": [
+      "D6-03-053",
+      "D6-05-026",
+      "D6-05-027"
+     ],
+     "tier": "core",
+     "title": "Stay calm under provocation and hostile questions",
+     "claim": "When attacked, insulted, needled or asked a loaded question, stay composed and deny the reaction: answer the substance calmly, or reply with a slow, unbothered 'thank you'.",
+     "mechanism": "People provoke and intimidate to get a knee-jerk reaction; onlookers judge from the target's reaction whether the attack is true, and whoever loses composure is all anyone remembers, especially the speaker, who is held to a higher standard. Calm removes the payoff and makes the attacker look unreasonable; anger signals insecurity and erodes respect.",
+     "how": "Pause before responding; keep voice, face and posture steady; take a backhanded remark at face value; answer the substance regardless of tone. If you tend to snap, ask a trusted friend how you come across and adopt a physical calming routine that also tells you when you're getting agitated.",
+     "limits": "The 48 Laws source allows a rare, fully controlled, deliberately staged burst of anger.",
+     "staff_eng": "When a senior engineer publicly attacks your RFC in a big review, or opens with 'nice of you to finally join', a calm answer or a plain 'thanks' and moving on wins the room.",
+     "situations": [
+      "pushback-from-senior",
+      "being-blamed",
+      "conflict-with-peer",
+      "design-review",
+      "presenting",
+      "toxic-boss"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-04-047",
+      "D6-05-021",
+      "D8-02-017"
+     ],
+     "tier": "core",
+     "title": "Be the calmest, most decisive person in a crisis",
+     "claim": "In a crisis bring calm, controlled delivery, make and state clear decisions, name what is happening and acknowledge people's fear; keep your own struggles for trusted peers.",
+     "mechanism": "Calm and panic are both contagious; under stress people watch the leader's body language and gravitate to whoever reduces uncertainty, seeing the decisive person as more charismatic. Erratic, frantic or hyped delivery reads as lost control, and loud fast delivery as power without control; pretending everything is fine loses trust. Showing weakness publicly is unfair to those depending on you, which is why peers who seem in control are often struggling too.",
+     "how": "Manage your state before you arrive and enter unhurried; slow down while keeping volume, and slow your gestures to slow your speech; acknowledge the situation and feelings plainly; set priorities and next steps confidently.",
+     "limits": null,
+     "staff_eng": "On a sev-1 bridge, the engineer who calmly states what's known and sets the next steps becomes the de facto leader regardless of title.",
+     "situations": [
+      "team-crisis",
+      "incident-postmortem",
+      "layoffs",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-016",
+      "D12-05-067"
+     ],
+     "tier": "core",
+     "title": "Recover from slips without making them the story",
+     "claim": "When you stumble, blank, misstate something or a joke falls flat, don't apologise or berate yourself: pause, correct briefly if needed and move on; acknowledge only big, obvious disruptions.",
+     "mechanism": "The audience takes its cue from you and doesn't know your plan, so they rarely notice small slips; a flustered apology makes the error the thing they remember and compounds your anxiety, and self-berating triggers fight-or-flight that blinds you to the present. Audiences admire calm recovery. Pretending a glaring problem isn't happening, though, makes everyone uncomfortable.",
+     "how": "Check notes calmly if you need to; if you blank, pause, breathe and recollect; cover a skipped part with calm improvisation; correct a wrong number in one sentence and continue; don't ask to restart; reframe, recall a triumph and put attention on the next play.",
+     "limits": "Checking notes many times looks unprepared; a substantive or offensive mistake, or a disruption everyone saw, must be addressed.",
+     "staff_eng": "If you misstate a number or lose your place presenting a postmortem to leadership, correct it and continue; 'sorry, I'm all over the place' is what they'd remember, not the slip.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": "D12-04-060 recommends naming an embarrassing moment out loud with humour rather than passing over it."
+    },
+    {
+     "tid": "D6-01-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-002",
+      "D6-05-022"
+     ],
+     "tier": "standard",
+     "title": "Contain your visible reaction when things go against you",
+     "claim": "Assume someone is always watching and keep face and posture neutral when a decision goes against you or a damaging fact lands; no sulking, sighing, eye-rolling or looking defeated.",
+     "mechanism": "Observers judge how bad a setback is from how you react, as a jury reads a lawyer's face after a bad ruling, and read visible frustration as hiding something; a neutral exterior gives them nothing to work with.",
+     "how": "Act as though the outcome was expected, stay pleasant and continue; save the debrief for later in private.",
+     "limits": null,
+     "staff_eng": "When the architecture council picks the other design or rejects your proposal in front of directors, a composed 'makes sense, let's go' preserves your standing for the next decision.",
+     "situations": [
+      "being-blamed",
+      "receiving-criticism",
+      "exec-update",
+      "design-review",
+      "decision-request",
+      "pushback-from-senior"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-001",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-056",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-05-074",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-01-003",
+      "D6-03-026"
+     ],
+     "tier": "standard",
+     "title": "Bring the calm you want mirrored",
+     "claim": "To settle a tense person or room, arrive already calm and use a slower, lower, calmer voice; people mirror the pace and state you project.",
+     "mechanism": "People unconsciously read and mirror each other's pace, volume, energy and intentions, so a calm register pulls arousal down while intensity spreads; arriving braced for resistance produces resistance. A slow, downward-inflected voice makes people feel unpressured rather than cornered. With an anxious person, mirroring first builds comfort, after which they follow you toward calm. People notice when your tone contradicts your words.",
+     "how": "Settle yourself before the conversation. Slow your words, lower your voice, use downward inflection and the occasional smile, and make tone match words. When someone is rude, slow down and get curious instead of planning a comeback. With someone anxious, mirror their posture while listening, then gradually shift calmer.",
+     "limits": "Trying to steer someone's body language too forcefully backfires.",
+     "staff_eng": "On an incident call where people talk fast and over each other, the person who speaks slowly and quietly becomes the anchor the room follows.",
+     "situations": [
+      "team-crisis",
+      "incident-postmortem",
+      "conflict-with-peer",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "emotional contagion"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D12-04-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-04-092",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D3-06-078",
+      "D6-03-057"
+     ],
+     "tier": "standard",
+     "title": "Under probing questions, buy time and keep delivery steady",
+     "claim": "When put on the spot or unable to answer, buy a moment ('Huh, tell me more'), acknowledge the concern, and keep your voice and body exactly as steady when you say 'let me follow up on that'.",
+     "mechanism": "A short prompt buys 15-30 seconds and keeps the topic stable. It isn't the words that make you look clueless but a sudden change in delivery; composure and lack of apology signal comfort with your answer, and misstated facts are easily caught. Unscripted answers show your real command of the material.",
+     "how": "Say 'tell me more', listen, acknowledge, then answer truthfully; if you don't know, offer to take it offline at the same pace and tone; if stuck mid-talk, throw to a short Q&A or pair discussion to gather yourself.",
+     "limits": "Ums, stammering or defensiveness reveal that you don't know; never misrepresent facts.",
+     "staff_eng": "When a VP asks for a cost figure you don't have, 'I'll get you the exact number today' said at the same pace preserves credibility.",
+     "situations": [
+      "exec-update",
+      "interview",
+      "presenting",
+      "pushback-from-senior"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D12-04-094",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-04-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-103",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-02-039",
+      "D12-05-034"
+     ],
+     "tier": "standard",
+     "title": "Focus on what the audience needs, not on yourself",
+     "claim": "Once prepared, shift attention from how you look and sound to what the audience will walk away with; it lowers nerves and prevents blanking.",
+     "mechanism": "Self-monitoring invites self-criticism and keeps you in your head; blanking and rushing come from fearing you won't know what to say and from self-focused inner dialogue. Focusing on the audience's needs puts ego and nerves in the back seat; framing yourself as the carrier of lessons rather than an innately brilliant person lowers the pressure, and genuine regard for the audience shows in delivery.",
+     "how": "Build the talk around the takeaway and know the content thoroughly; before going on, remind yourself you are grateful to be there to give them your best; in the moment ask 'what do they need?'.",
+     "limits": null,
+     "staff_eng": "In an exec update, focus on what the VP needs to decide, not on how you sound; frame an architecture talk around what engineers should be able to do on Monday.",
+     "situations": [
+      "presenting",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-04-041",
+      "D6-05-086"
+     ],
+     "tier": "standard",
+     "title": "Go in with one outward goal and a few friendly faces",
+     "claim": "Enter a nerve-wracking event or talk with one small, concrete, outward-facing intention, and chat with a few audience members before you speak.",
+     "mechanism": "Social anxiety rises with inward focus on how you come across; a concrete outward goal moves attention to the room and achieving it early gives a confidence boost, while vague intentions breed anxiety. Knowing a few people beforehand means you're no longer a stranger and gives you allies and friendly faces to look at.",
+     "how": "Find the person struggling most and bring them in; observe the room rather than yourself; learn the names and backgrounds of three to five attendees before presenting.",
+     "limits": null,
+     "staff_eng": "At an offsite, set a goal like 'introduce the new team lead to two people'; before a cross-org architecture talk or exec presentation, chat with a couple of attendees.",
+     "situations": [
+      "networking",
+      "presenting",
+      "small-talk"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D12-07-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-07-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-04-057",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-060",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Holding the floor and sharing airtime",
+   "summary": "Get heard in groups without dominating: claim turns, hold the floor calmly when interrupted, and make room for others.",
+   "items": [
+    {
+     "tid": "D6-01-016",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D6-02-003",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D6-01-018",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-02-004",
+      "D10-02-079"
+     ],
+     "tier": "core",
+     "title": "Draw quieter people in",
+     "claim": "Manage group conversations so a few loud voices don't dominate: stay visibly engaged, read faces, and invite quieter people in by name or through a low-stakes channel.",
+     "mechanism": "Without intervention the most verbose people control the discussion and the best answer may never surface; people raise problems early only when they feel invited. Visible reactions show who has something to add, and calling on people breaks silence or domination. Making room for less talkative people signals status and care and makes them more engaged; people who won't unmute will still contribute through a poll or chat.",
+     "how": "Keep eye contact on whoever is speaking and include people on the sides; put the device away; ask quiet members directly for their view; use polls or word clouds in larger sessions; if you are comfortable or powerful, use it to make speaking up safer for others.",
+     "limits": null,
+     "staff_eng": "When you run a design review or incident retro, notice the engineer who winced and ask the quiet person closest to the code what they're seeing; it often surfaces the real risk and marks you as someone who elevates others.",
+     "situations": [
+      "meeting-facilitation",
+      "design-review",
+      "incident-postmortem",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-015",
+      "D5-02-010"
+     ],
+     "tier": "standard",
+     "title": "Claim your turn with cues; don't wait to be invited",
+     "claim": "In meetings, signal you want the floor (audible inhale, lean in, parted lips, a raised finger) and enter on the pause, acknowledging what was just said.",
+     "mechanism": "Direct invitations to speak are rare in professional settings and silent attendees are seen as disengaged; your intention to join exists only in your head. Turn-taking cues act as a placeholder: the eye is drawn to motion, so the speaker notices and yields without a verbal interruption. Interruptions feel rude mainly when they ignore what was just said.",
+     "how": "As the speaker winds down, inhale audibly, lean forward or raise one finger with a short verbal signal, then acknowledge the last point and add yours. If ignored, escalate from sound to visible cue, then create the space yourself; hold the position if someone else starts. With senior colleagues, join at a natural topic break. Use the same cues to hand the floor to someone who hasn't spoken.",
+     "limits": "A full hand raise looks a little young; jumping in dozens of times is too much, since the advice targets the overly cautious.",
+     "staff_eng": "In a fast-moving architecture discussion with louder peers, a lean-in plus 'building on that...' gets your concern on the record instead of raising it afterwards in Slack.",
+     "situations": [
+      "meeting-facilitation",
+      "design-review",
+      "cross-team-alignment",
+      "being-interrupted"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-02-030",
+      "D6-06-009"
+     ],
+     "tier": "standard",
+     "title": "Make yourself hard to interrupt",
+     "claim": "Treat frequent interruptions partly as a signalling problem: raise your vocal and physical presence, and hold the floor through pauses with bridging phrases and hands kept mid-gesture.",
+     "mechanism": "People interrupt those who are easy to interrupt: a soft voice, hesitation, fillers and shrunken posture signal the floor is open, and an unsignalled pause looks like an invitation; most interrupters are well-intentioned and think you've finished. Conversation patterns mirror status: those with power interrupt, those with less get interrupted. A frozen mid-gesture marks a pause as a pause; dropped hands look done. Repeating your last few words quiets a chatty group faster than raising your voice.",
+     "how": "Increase volume and energy; stand to deliver your point in seated meetings; use a bridging phrase before pausing and stay mid-gesture; don't ask permission to keep speaking; to quiet side chatter, repeat your last few words until people stop.",
+     "limits": "If your presence is already strong and one person still keeps interrupting, presence isn't the problem; address that person directly.",
+     "staff_eng": "If senior peers keep talking over you in architecture reviews, fix your volume, pauses and cues first; experts often wrongly assume content alone will hold the floor, and it is faster than a confrontation.",
+     "situations": [
+      "being-interrupted",
+      "design-review",
+      "meeting-facilitation",
+      "pushback-from-senior"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-01-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-024",
+      "D6-03-023"
+     ],
+     "tier": "standard",
+     "title": "Keep your level; don't fight interruptions with volume or sarcasm",
+     "claim": "When someone talks over you, keep going at the same calm volume, tempo and pace, use their name if needed, and never try to out-shout them or use sarcasm, eye-rolls or a sing-song 'excuse me, I'm speaking'.",
+     "mechanism": "Matching volume escalates into a shouting match where nobody listens; sarcasm and bids for attention look like grabbing for control, which signals you've lost it, and look unprofessional to onlookers. The contrast between your steadiness and their scramble makes them look like the one grasping, and the room tends to keep listening to you.",
+     "how": "Don't stop, speed up or get louder; avoid you-language and passive-aggressive tones; if they persist, say their name.",
+     "limits": null,
+     "staff_eng": "When a director cuts in on a heated incident call or a peer jumps in mid-explanation in a design review, finishing your sentence at the same pace lets the room see who interrupted.",
+     "situations": [
+      "being-interrupted",
+      "design-review",
+      "meeting-facilitation",
+      "incident-postmortem",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D3-05-047",
+      "D6-05-099"
+     ],
+     "tier": "standard",
+     "title": "Hold the floor with a calm I-statement or a small gesture",
+     "claim": "When someone tries to cut in, keep talking into a short, calm 'I'd like to finish this thought', backed by a small raised-hand 'hold on' if needed.",
+     "mechanism": "I-language states your need without accusing and gives the other person a reason to stop without losing face; a composed tone keeps it assertive. An outstretched hand is a near-universal stop signal; an oblivious long-talker who doesn't see visual cues may need a light touch.",
+     "how": "Start the gesture low and bring it closer if they continue; escalate gently. With a monologuer, say 'I want to make sure we get to X — can I jump in?' and take the turn a sentence later.",
+     "limits": "Sounding frustrated or annoyed undermines it; if someone still won't stop, they may not be worth staying in conversation with.",
+     "staff_eng": "When a stakeholder talks over your point in a decision meeting, a small raised hand and 'I want to make sure we leave with a decision — can I summarise the options?' reclaim it without conflict.",
+     "situations": [
+      "being-interrupted",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "I-statements"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-03-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-069",
+      "D2-03-035",
+      "D8-01-044"
+     ],
+     "tier": "standard",
+     "title": "Redirect a monologuer early and gracefully",
+     "claim": "Step in the first time someone starts monopolising: say their name, briefly credit or summarise their point, then hand the floor to a named person or back to the topic.",
+     "mechanism": "One monopoliser kills productivity, and the pattern sets in if nobody checks it early; fear of seeming too direct is what lets it continue. Their name makes them pause, a compliment or summary lets them release control, and framing the redirect as respect for their time removes the sting; 'no' or 'but' makes them grip tighter, and impatient 'yeah yeah' signals feel rude. Inviting a specific person redistributes airtime without seeming passive-aggressive.",
+     "how": "Say up front that you may move people along. 'Dana, great point on caching — Ana, how does this look from the client side?' Segue on a breath. If they won't yield, neutrally repeat 'Okay, got it', then 'I have something to say'.",
+     "limits": "Approach with grace: talking too much is often unintentional (loneliness, age, neurodivergence, insecurity). A frustrated or sing-song tone rubs people wrong; don't escalate after 30 seconds or try to reform them.",
+     "staff_eng": "When one architect takes over the design review, cut in early with 'let's hear from the on-call team on that' instead of letting the hour go.",
+     "situations": [
+      "being-interrupted",
+      "meeting-facilitation",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-01-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-06-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-100",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-098",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D5-03-101",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Conversation presence: listening, small talk and first impressions",
+   "summary": "In one-to-one and small-group talk, full visible attention, balanced turns and warm openings and exits build the relationships influence runs on.",
+   "items": [
+    {
+     "tid": "D6-02-017",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D6-01-028",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-009",
+      "D6-03-059"
+     ],
+     "tier": "standard",
+     "title": "Remove devices and distractions before important conversations",
+     "claim": "Put phones and laptops away, sit away from screens and give the conversation a few minutes of undivided attention.",
+     "mechanism": "Trying harder to ignore distractions fails; a visible phone still degrades listening, and multitasking tells people they matter less whatever you're actually doing. Because inattention is the norm, full attention stands out and makes you more memorable and influential; scanning for a better conversation offends people and forfeits connections, since people often need a few minutes before saying something interesting.",
+     "how": "Take notes on paper; phone off and out of sight; close the door or move somewhere quieter; sit facing away from screens; cut feed scrolling before important conversations.",
+     "limits": "Some industries are more forgiving, but presence is still better.",
+     "staff_eng": "In a 1:1 with your manager, a skip-level or a struggling mentee, closing the laptop signals the conversation matters, which is often when the real issue comes out.",
+     "situations": [
+      "1on1-manager",
+      "skip-level",
+      "meeting-facilitation",
+      "networking",
+      "giving-feedback"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-04-017",
+      "D6-05-010"
+     ],
+     "tier": "standard",
+     "title": "Show you're listening with body and brief cues",
+     "claim": "When someone talks to you, stop typing, turn fully toward them, hold eye contact most of the time, nod and use short back-channel cues like 'that makes sense'.",
+     "mechanism": "Continuing to type with shoulders turned away tells people they don't matter; people watch for signs you're not listening and close up the moment they see one, and a blank stone face reads as judgment. Short cues signal engagement without taking the floor.",
+     "how": "Stop typing, rotate your shoulders toward them, hide the phone, nod, use brief acknowledgements and ask curious questions.",
+     "limits": "Faked attention fails; unbroken intense eye contact can seem creepy.",
+     "staff_eng": "When a junior engineer drops by with a question or a peer lead explains their constraints, turning toward them and visibly listening earns the goodwill to push back later.",
+     "situations": [
+      "1on1-manager",
+      "giving-feedback",
+      "conflict-with-peer",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": "P00515 says heavy nodding and reassurance signal low status with peers and seniors (see D6-05-011)."
+    },
+    {
+     "tid": "D6-01-029",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-04-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-041",
+      "D6-03-011"
+     ],
+     "tier": "standard",
+     "title": "Support, don't shift: keep turns short and on-topic",
+     "claim": "Favour responses that invite the other person to say more: don't plan your next line or top their story, keep acknowledgements short, and mix follow-up questions with brief on-topic self-disclosure so airtime stays near 50/50.",
+     "mechanism": "People most want to feel heard; shifting the topic to yourself and monologuing seem self-absorbed, and rehearsing your reply signals you care only about yourself. Alternating questions with related self-disclosure builds common ground and avoids an interrogation feel.",
+     "how": "Listen first; use brief, low-key acknowledgements; when you add something, keep it on the current subject; set your partner up for their next turn; don't fake dialogue while steering to a fixed answer.",
+     "limits": "Never sharing about yourself feels like interrogation; jumping in too fast or unloading every bit of common ground at once breaks the flow.",
+     "staff_eng": "In a 1:1 with a peer lead frustrated about a migration, a short acknowledgement and a related point keeps them talking, where your own war story would shut them down.",
+     "situations": [
+      "1on1-manager",
+      "small-talk",
+      "conflict-with-peer",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": "D6-01-028 aims for the other person to talk most of the time (about 80%), while these members aim for roughly 50/50."
+    },
+    {
+     "tid": "D6-04-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-032",
+      "D6-05-084"
+     ],
+     "tier": "standard",
+     "title": "First impressions start the moment you're seen",
+     "claim": "Treat the first seconds as decisive and assume you're on display from the moment you're visible: arrive composed, with posture, face, hands and voice managed.",
+     "mechanism": "People read tone, face, posture and hands before words and judge within seconds, then pay less attention, discount inconsistent information and reinterpret later behaviour to fit, so a bad start is costly to reverse. Rare encounters form lasting impressions and fatigue reads as disinterest; a good handshake builds trust in seconds.",
+     "how": "Before entering, pause to collect yourself (take thirty seconds if late); show visible hands and an open palm; practise your handshake; be 'on' in brief encounters.",
+     "limits": "Handshake details are culture-specific; conversely, don't act on your own first impressions of others, since surface signals mislead.",
+     "staff_eng": "Your first design review in a new org, or a hallway encounter with a VP you rarely see, sets how your later proposals are received.",
+     "situations": [
+      "new-role",
+      "interview",
+      "exec-update",
+      "networking"
+     ],
+     "terms": [
+      "first impressions"
+     ],
+     "tensions": "P01547 (The Hard Thing About Hard Things) warns against acting on first impressions of others, the flip side of P00478/P02805."
+    },
+    {
+     "merge": [
+      "D6-02-039",
+      "D6-05-046"
+     ],
+     "tier": "standard",
+     "title": "Greet properly and connect before the task",
+     "claim": "Open every interaction with a deliberate, warm greeting (eye contact, a smile, their name, body turned toward them, a couple of unhurried seconds) and a brief check-in before the request or agenda, including in calls and messages.",
+     "mechanism": "A greeting acknowledges someone exists, signals 'I see you, I value you' and builds the bridge that makes the task conversation go smoothly; jumping straight to the task feels abrupt, and a leader who walks past people without acknowledging them makes them feel disrespected. Greetings are the first thing people drop, and waiting for others to approach is too passive. A check-in also shows you where people are.",
+     "how": "Say hello out loud, use their name, ask how they are with a little small talk; turn your shoulders toward them and hold it a couple of extra seconds; open emails and DMs warmly.",
+     "limits": "Automatic, default greetings feel inauthentic.",
+     "staff_eng": "Start 1:1s, incident bridges and cross-team Slack asks with a genuine 'Hi Sam, how's it going?' before the agenda; it builds the goodwill you'll need when you ask for favours, especially as a senior.",
+     "situations": [
+      "small-talk",
+      "1on1-manager",
+      "networking",
+      "new-role",
+      "cross-team-alignment",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-03-022",
+      "D6-04-058",
+      "D6-05-040"
+     ],
+     "tier": "standard",
+     "title": "Replace autopilot 'How are you?' questions and answers",
+     "claim": "With people you don't know well, ask a concrete or slightly script-breaking question about what they're doing, and answer 'how are you?' with a specific, forward-looking detail rather than 'busy' or 'fine'.",
+     "mechanism": "Autopilot openers trigger autopilot answers; 'How are you?' asks for an evaluation and can put the asker above them. 'Busy' tells the other person nothing and closes the conversation, while a forward-looking specific gives them a hook to connect with and sounds interesting.",
+     "how": "Ask 'what are you working on this week?' or a curious question about the shared situation; have one current project ready, e.g. 'busy getting X launched Thursday'; ask 'how are you' a second time to get past the script; keep any edge self-deprecating.",
+     "limits": "Delivered flat or with a cringe it feels weird; don't push people to be overly emotional; negativity and sarcasm with new people boomerang.",
+     "staff_eng": "When a VP asks how things are in the hallway, 'we just cut p99 latency in half' beats 'busy' and builds visibility; at an offsite, 'what's your team shipping this quarter?' gets past small talk to useful context.",
+     "situations": [
+      "small-talk",
+      "networking",
+      "skip-level"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-008",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D11-02-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-05-042",
+      "D6-04-092"
+     ],
+     "tier": "standard",
+     "title": "Match the depth of sharing; slow oversharing",
+     "claim": "Match the other person's level of self-disclosure and go only slightly deeper; disclose a little at a time and gently slow someone who starts to overshare.",
+     "mechanism": "Balanced exchanges are most satisfying and slightly deeper ones create connection, but jumping past the established level breaks norms and puts people in an awkward spot; intense rapport can lead someone to over-disclose, then feel shame and avoid you.",
+     "how": "Mirror their depth, then nudge slightly deeper; watch for reciprocal sharing versus blank stares; interrupt an oversharer with a brief 'me too' story, and afterwards admire or recontextualise what they shared.",
+     "limits": "Don't overshare like therapy or stay a closed book; interrupting clumsily can feel like rejection.",
+     "staff_eng": "In a skip-level, matching a report's candour about a frustrating project builds trust; if they start sharing deep personal detail, steering gently protects the working relationship.",
+     "situations": [
+      "skip-level",
+      "small-talk",
+      "networking",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D12-04-057",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-02-023",
+      "D6-04-067"
+     ],
+     "tier": "standard",
+     "title": "Exit conversations by closing the loop",
+     "claim": "End a conversation deliberately: return to the opening topic or something they said, ask about their next plans or name your own next commitment, use past tense, and finish with their name.",
+     "mechanism": "Returning to the opening topic, future-oriented questions and past-tense phrases ('it was great') signal the conversation is complete without abruptness or rejection; echoing what they told you proves you listened. Ending on your own needs feels abrupt; opening your body toward the exit reinforces the signal.",
+     "how": "Announce you're leaving, reflect back something they said, ask 'what's next for you today?' or name where you're going, and close with a compliment and their name; 'I'll let you get back to it' frames it as releasing them.",
+     "limits": "'I'll let you get back to it' or 'I know you're busy' sounds fake when they obviously aren't busy.",
+     "staff_eng": "After a skip-level coffee or a hallway chat with a senior leader, close with 'Great hearing about the migration, good luck with the cutover, Priya' rather than drifting off.",
+     "situations": [
+      "networking",
+      "small-talk",
+      "skip-level"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-07-098",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-02-045",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-03-007",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-06-018",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-03-079",
+      "D6-05-044"
+     ],
+     "tier": "niche",
+     "title": "Use a structured sharing prompt with new people",
+     "claim": "Break dead-end small talk with a quick structured exchange such as high/low/interesting (or first/last/best/worst), going first yourself.",
+     "mechanism": "Job questions yield one thread, while three prompts from each side create six; structure lowers the bar for sharing, the 'low' adds vulnerability that drives depth, the 'high' positivity and the fact intrigue.",
+     "how": "Propose the round at the start of a new group or when talk lulls, go first, and pull on threads.",
+     "limits": "It only feels weird if you make it weird; it takes some courage.",
+     "staff_eng": "Open a 1:1 with a new peer lead or a new cross-team working group's kickoff with a high/low round.",
+     "situations": [
+      "small-talk",
+      "networking",
+      "new-role",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-045",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-043",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-080",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-02-053",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-03-001",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-02-057",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Presenting: openings, stories, humour and engagement",
+   "summary": "Build talks that grab attention in the first seconds, carry one memorable point through stories and conviction, and keep the room engaged.",
+   "items": [
+    {
+     "merge": [
+      "D5-03-091",
+      "D5-04-047",
+      "D6-04-004",
+      "D6-05-087"
+     ],
+     "tier": "core",
+     "title": "Open with a hook, not preamble",
+     "claim": "Make the first thing you say the problem, a short concrete story or a surprising fact, delivered conversationally, not thank-yous, agenda, setup chatter or a self-introduction.",
+     "mechanism": "Audiences decide within the first 30-60 seconds whether to pay attention; action aimed at a destination grabs them while static setup, long thanks and in-jokes let them drift. Starting with yourself focuses attention on you and feeds nerves, and people usually already know who you are. A conversational opening lowers their guard; a challenge or concrete moment hooks better than OKRs.",
+     "how": "Have slides and tech ready before you start; zoom into one small concrete moment, cued with a phrase like 'About a month ago...'; or open with the core challenge or a verified surprising fact framed as a question or story; speak to the audience like one person; optionally start warm and then shift into a more authoritative mode.",
+     "limits": "Unverified data undermines you; audiences that expect it (formal occasions, sales conferences) may call for more formality or a straight authoritative start.",
+     "staff_eng": "Open an architecture review or reliability pitch with 'last Tuesday at 2am, our largest customer couldn't log in for 40 minutes', not 'thanks for having me, let me share my screen'.",
+     "situations": [
+      "presenting",
+      "design-review",
+      "exec-update"
+     ],
+     "terms": [
+      "hook",
+      "attention grabber"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-02-047",
+      "D10-03-076",
+      "D6-04-014",
+      "D6-05-006"
+     ],
+     "tier": "core",
+     "title": "Speak about what you believe, and let it show",
+     "claim": "Speak on things you genuinely believe and care about, find the part you do care about in an assigned topic, and let visible conviction and enthusiasm show.",
+     "mechanism": "Audiences can tell when a speaker isn't speaking from the gut, and a handed-down agenda delivered without conviction sounds hollow. Emotion is contagious: listeners take cues from the speaker, expect someone who believes a view to show energy, and draw confidence from conviction; passion supplies motivation to prepare and makes ordinary people eloquent because they forget self-consciousness.",
+     "how": "State why you care about the direction; before a talk identify the piece you find interesting and build energy around it; when your position matters, be a bit louder and slower, livelier in face and gesture; find your own reason for a message or decline to front it.",
+     "limits": "Excessive intensity looks like an act and raises suspicion (P00020); emotion must not replace substance or be faked.",
+     "staff_eng": "If asked to present a re-org rationale or a dull compliance migration, anchor on the part you actually believe (e.g. the risk it removes); flat delivery of a platform pitch signals you don't believe in it.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "written-proposal",
+      "interview",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": "P00020 (The 48 Laws of Power) warns that over-passion makes people suspicious; the other members encourage letting passion show."
+    },
+    {
+     "tid": "D5-02-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-01-044",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D3-07-055",
+      "D5-02-041"
+     ],
+     "tier": "standard",
+     "title": "End with a callback and a concrete ask, then stop",
+     "claim": "Close by echoing your opening and giving a specific, doable call to action, then stop: pause, say thank you, and leave.",
+     "mechanism": "A callback shows you knew where you were going and gives a satisfying sense of closure; vague closings lose the audience and show the ending wasn't worked on, and trailing filler undercuts a strong talk. Many good speakers fumble the very end because they never practised closing their mouth.",
+     "how": "Plan the final line together with the first; write a concrete final ask; rehearse the exit: stop, 'thank you', pause.",
+     "limits": "A weak opening leaves little to call back to (P10519); avoid the cliché 'next time you find yourself...'.",
+     "staff_eng": "End a tech talk that opened with a failed deploy by showing how that deploy goes with the new system, then 'adopt the new client library by Q3, here's the migration doc', and sit down.",
+     "situations": [
+      "presenting"
+     ],
+     "terms": [
+      "callback",
+      "bookend"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D5-03-089",
+      "D5-04-054"
+     ],
+     "tier": "standard",
+     "title": "Make the key line vivid and memorable",
+     "claim": "Word your single main line vividly (a metaphor or unexpected image, a contrast pair, a list of three, sparingly a rhyme), back it with a second analogy, and repeat it.",
+     "mechanism": "An odd image forces the brain to decode it, making it memorable; metaphors make abstract claims concrete, three-part lists feel complete, contrasts invite favourable comparison, and crafted lines cut through more than improvised phrasing. Different listeners relate to different images, so a second analogy widens reach; a pause before the punchline invites approval.",
+     "how": "Craft one line for the decisive point and repeat it through the talk; follow a main analogy with a shorter one from another domain; pause before the punchline; adapt devices to your own voice.",
+     "limits": "Overdone rhyme or wordplay sounds forced or cheesy and undermines credibility (P10163).",
+     "staff_eng": "Describe tech debt to execs as 'paying interest on a loan we never chose', or give a migration the one-liner 'fewer pages, faster ships' and repeat it in every update.",
+     "situations": [
+      "presenting",
+      "exec-update"
+     ],
+     "terms": [
+      "alliteration",
+      "tricolon",
+      "analogy",
+      "amplification"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D5-02-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-04-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D5-01-034",
+      "D5-02-024"
+     ],
+     "tier": "standard",
+     "title": "Relive stories in scene and dialogue",
+     "claim": "Tell a story as a scene you walk people through, in present tense with sensory detail and the characters' actual words, rather than as a recap.",
+     "mechanism": "Recaps convey facts but not feeling; when you re-experience the moment your voice, face and gestures change and the audience feels what you felt. Dialogue puts listeners inside the moment and lets them feel the tension, and playing characters frees you to be animated because 'it's not you'.",
+     "how": "Set the scene, use present tense, give characters voices, and replace 'my manager was unhappy' with '\"We're not shipping this,\" she said.'",
+     "limits": null,
+     "staff_eng": "In a talk on on-call burnout or an interview story about a disagreement with a PM, put the audience at 3 a.m. with the pager going off and quote the exchange, instead of summarising.",
+     "situations": [
+      "presenting",
+      "interview",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D5-02-039",
+      "D5-03-097"
+     ],
+     "tier": "standard",
+     "title": "Keep stories to about a minute; layer short ones",
+     "claim": "Keep each story to roughly 30-60 seconds with setup, climax and resolution leading straight to your point, and layer two short connected stories rather than dragging out one.",
+     "mechanism": "Stories pay off most when tight and tied to the message; every extra minute raises the bar for how captivating you must be, and long or unrelated stories kill the room's energy. A time limit forces cutting; several short stories on one theme add variety and momentum, and a self-deprecating personal one adds relatability.",
+     "how": "Time your story; cut anything that doesn't lead to the lesson; act it out from inside with voices and present tense.",
+     "limits": "High-risk: long-winded or unrelated stories hurt especially newer speakers (P09845, P10504).",
+     "staff_eng": "Kick off a postmortem readout with a one-minute account of the on-call engineer's page, then the lesson; in an all-hands, two 45-second customer stories beat a five-minute saga.",
+     "situations": [
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D5-03-095",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-096",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-098",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-04-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D5-03-099",
+      "D6-05-033"
+     ],
+     "tier": "standard",
+     "title": "Keep a stock of your own stories",
+     "claim": "Notice the stories around you every day and build a catalogue of original, reusable anecdotes you can pull out under pressure.",
+     "mechanism": "Stories appear once you look for them, like a car model you've just bought; proven anecdotes give comfort and fluency, fresh stories have more impact than recycled ones, and telling them often is how you improve. Interesting stories come from adding small doses of novelty to your life.",
+     "how": "Keep a running note of incidents and customer moments; tell them often; note which ones land; use others' stories only with permission.",
+     "limits": null,
+     "staff_eng": "Have three incident or project stories ready for interviews, promo panels and mentoring.",
+     "situations": [
+      "small-talk",
+      "presenting",
+      "interview",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D5-04-052",
+      "D5-02-029"
+     ],
+     "tier": "standard",
+     "title": "Balance information with story and inspiration",
+     "claim": "Don't build a talk from one ingredient: put must-know facts in writing and spend speaking time on useful content mixed with a story, a reason to care and a moment of energy.",
+     "mechanism": "Pure education bores and is forgotten, pure entertainment feels hollow and makes you seem lightweight, constant inspiration feels fake; people remember more when they feel something. Handouts mean nobody can say they didn't get the information, freeing the talk for what sticks; a personal X-factor makes it memorable.",
+     "how": "Send details as a doc; check each section for something to learn, a reason to care and a moment of energy; build the spoken part around one story and its lesson.",
+     "limits": "Over-indexing on any single element failed for the speaker (P11900, P12248).",
+     "staff_eng": "For an all-hands on a new on-call policy, send the policy doc and spend the talk on the incident that motivated it, with a bit of humour alongside the technical content.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-02-032",
+      "D6-05-034",
+      "D6-05-035"
+     ],
+     "tier": "standard",
+     "title": "Get humour from lightness and stories, not jokes",
+     "claim": "Don't open with a set-up/punchline joke; get humour from a light, playful delivery and from story mechanics (specifics, mishaps against a goal, exaggeration, a credited borrowed line) that still work if nobody laughs.",
+     "mechanism": "Canned jokes usually bomb for non-comedians, so your first moment is silence (high risk, low reward). Light, melodic delivery reads as humorous, likeable and confident; mishaps against a clear goal and specific detail produce natural laughs, an attributed line shifts the risk off you, and an early laugh signals you own the floor. Funny, often self-deprecating stories are easier to land and make you relatable.",
+     "how": "Open with light energy and a smile in your voice; aim for an early light moment from a story with a twist; act out characters and use dramatic pauses; quote a proven line and credit it. Avoid opening patter, strings of thank-yous or unrelated stunts.",
+     "limits": "Naturally funny speakers whose humour fits can open with a joke; formal occasions may need dignitaries acknowledged first; don't lean only on exaggeration; humour bordering on offensive backfires.",
+     "staff_eng": "Open a tech talk or demo with a short, true story of the outage that motivated the work, told as escalating mishaps; it warms the room and leads straight into the point.",
+     "situations": [
+      "presenting",
+      "small-talk"
+     ],
+     "terms": [],
+     "tensions": "P10266 recommends opening with light humour while P09874/P11951 warn against opening with jokes; members reconcile on stories and lightness over set-up jokes."
+    },
+    {
+     "merge": [
+      "D6-02-033",
+      "D6-05-037"
+     ],
+     "tier": "standard",
+     "title": "Use levity to ease heavy moments, not to deflect",
+     "claim": "Use appropriate light humour to disarm a troublesome issue or unstick a rigid conversation, then return to the serious point; don't habitually deflect serious moments with jokes.",
+     "mechanism": "Humour is unexpected on a serious subject, so it grabs attention and lowers defensiveness; shared laughter builds trust and can turn a concern into a non-issue. Constant heaviness exhausts, while reflexive humour blocks connection.",
+     "how": "Use light humour sparingly at the hard points, matched to the occasion; inject a light moment when talks stall, then go back to substance.",
+     "limits": "Self-deprecating humour works only once competence is established; humour that doesn't fit the occasion or is overused backfires.",
+     "staff_eng": "A light remark can unstick a deadlocked scope negotiation or soften a bad-news roadmap cut, but joking through a postmortem or trivialising customer impact undermines it.",
+     "situations": [
+      "presenting",
+      "incident-postmortem",
+      "team-crisis",
+      "conflict-with-peer",
+      "scope-negotiation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-052",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D2-01-058",
+      "D6-02-034"
+     ],
+     "tier": "standard",
+     "title": "Pull listeners in with easy questions",
+     "claim": "Use short, easy rhetorical questions the audience answers silently (a run of two or three in the opener, about one per main point), pause for them, and never quiz people on the spot.",
+     "mechanism": "Even unspoken answers turn passive listeners into active participants and make a monologue feel like a conversation; a short sequence builds momentum. Complex questions lose people, and quiz, personal or leading questions make the audience anxious and kill the energy; an occasional show of hands boosts participation.",
+     "how": "Pose a question, pause a beat, continue; open with two or three connected questions that set up the question your talk answers.",
+     "limits": "Overuse becomes a gimmick; avoid questions that require recalling facts, reveal personal information or push agreement before people understand; asking for out-loud answers early can derail the talk.",
+     "staff_eng": "Open an architecture proposal with 'How many of you were paged for this last month? How long did it take to find the root cause?' before the solution slide.",
+     "situations": [
+      "presenting"
+     ],
+     "terms": [
+      "rhetorical questions"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-055",
+      "D6-05-088",
+      "D6-04-050"
+     ],
+     "tier": "standard",
+     "title": "Build in interaction that serves the point",
+     "claim": "Break content into modules opened by a question, poll, prompt or activity tied to the point, roughly every 7-10 minutes, and engage the ear, eye and body.",
+     "mechanism": "Attention tends to max out around 10 minutes and non-stop content loses it; a question makes the brain look for an answer, participation and concrete stimuli make listeners active, changing mode re-energises the room and gives you breathing room. A volunteer stands for the whole room. Interactivity for its own sake distracts.",
+     "how": "Turn key statements into questions; insert a poll or 'guess the number' before the 10-minute mark; treat volunteers well; have a co-presenter model any physical action; invite interested people to talk with you right after.",
+     "limits": "Too many devices feels like a clown show; avoid activities that embarrass people, are too complicated or don't serve the point; some audiences find unconventional formats inappropriate.",
+     "staff_eng": "In a 30-minute tech talk on a new platform, a quick 'what breaks first if traffic doubles?' or 'guess the p99 before the fix' re-engages the room and builds adopters.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-070",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-04-050",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-008",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-06-013",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-053",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-05-052",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D5-02-040",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-089",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-090",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-091",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D5-02-027",
+      "D5-04-058"
+     ],
+     "tier": "niche",
+     "title": "Keep toasts and introductions short and about them",
+     "claim": "Structure celebratory remarks and introductions as why we're here, how you're connected, one story or thing that makes them special, then thanks, and minimise your own role.",
+     "mechanism": "Speakers reflexively worry how they come across, so remarks drift into stories about themselves and steal the spotlight; covering many topics dilutes impact. Naming the purpose focuses the room, stating your connection gives you standing, one story makes it memorable, and nobody resents a tribute that is too short.",
+     "how": "Treat the remarks as a gift; use the four-part order with one story; count how often you say 'I'.",
+     "limits": null,
+     "staff_eng": "When introducing a colleague's talk, toasting a launch or giving farewell remarks for a departing tech lead, spend the time on their specific contributions.",
+     "situations": [
+      "presenting",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    }
+   ]
+  },
+  {
+   "title": "Preparing and rehearsing",
+   "summary": "Most of how a talk or high-stakes conversation goes is decided before it starts: rehearse aloud and often, from an outline, in realistic conditions.",
+   "items": [
+    {
+     "merge": [
+      "D6-01-024",
+      "D6-05-056"
+     ],
+     "tier": "core",
+     "title": "Rehearse important talks many times, aloud, over days",
+     "claim": "Rehearse an important presentation out loud many times (around ten or more, scaled to the stakes), spread over several days, until the content is internalised rather than memorised.",
+     "mechanism": "Most of how a talk goes is decided in practice, and most nerves and failures come from winging it; even when nervous it comes out roughly as rehearsed. Knowing the content cold frees attention otherwise spent recalling what comes next, so you can connect with the audience and sound natural; spacing lets you fix kinks and builds a sense you've done this before. Most speakers practise zero to two times, so heavy rehearsal alone puts you ahead.",
+     "how": "Start days ahead; time every run; push through mistakes rather than restarting; include interactive parts; keep going until you barely need notes. For career-defining talks, have others count your tics and do a live trial run.",
+     "limits": "Practise to make progress, not to sound perfect (P10305).",
+     "staff_eng": "For a promo committee presentation or a major RFC readout, ten timed run-throughs and a dry run with peers days ahead mean you can watch the execs' reactions instead of your slides.",
+     "situations": [
+      "presenting",
+      "promo-case",
+      "exec-update",
+      "written-proposal",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-016",
+      "D6-04-074",
+      "D6-05-062",
+      "D5-04-065"
+     ],
+     "tier": "core",
+     "title": "Speak from a keyword outline, not a script",
+     "claim": "Whenever you can prepare, reduce your material to a brief keyword outline (a few cards or one page) and speak from it; never read or memorise a talk word for word.",
+     "mechanism": "Reading sounds robotic and kills eye contact; memorising makes every deviation feel like a mistake, raises nerves, eats the capacity you need to listen and adapt, and is brittle; packed notes lock your eyes down and a full script is hard to find your place in. An outline is a safety net that lets you phrase things freshly and sound like a structured conversation; too many notes is the main killer of conversational delivery.",
+     "how": "Write it out if you like, then build an outline of content chunks, expect to cut much of it, rehearse from it varying your wording each run, and shrink notes each round to a grocery list of keywords; keep slides simple; on video, place any text by the camera.",
+     "limits": "Speaking from a full, detailed outline still tempts you to read and lose your place; only works if rehearsed; formal ceremonies may justify a manuscript and scripting is fine for recorded video.",
+     "staff_eng": "For a design review walkthrough, promo-panel talk or quarterly tech-strategy readout, speak from a few keywords per section so you can react to the questions that actually come.",
+     "situations": [
+      "presenting",
+      "design-review",
+      "interview",
+      "exec-update"
+     ],
+     "terms": [
+      "extemporaneous delivery"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D5-04-035",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D5-02-052",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-01-025",
+      "D6-04-021"
+     ],
+     "tier": "standard",
+     "title": "Rehearse out loud at full performance energy",
+     "claim": "Rehearse on your feet, out loud, with the energy, volume, pace, expression and gestures you'll use live, not by reviewing content silently or mumbling over notes.",
+     "mechanism": "You perform the way you rehearse: silent or mumbled rehearsal bakes in a flat, robotic delivery and habits like looking down. Aloud practice is the only way to train delivery, reveals where to pause and speed up, and builds muscle memory; consistent gestures cue the words.",
+     "how": "Do several full 'table reads' as if the audience were there, timing each slide, then reduce notes to bullets; imitate short speeches you admire; treat everyday speaking as practice.",
+     "limits": "Rehearsing by mumbling, reading quietly, reading in a flat mechanical voice or at low energy in front of a mirror trains a flat delivery (P11378, P11893, P12044).",
+     "staff_eng": "A full-voice dry run of your design review or promo readout prepares you far better than rereading the doc the night before; content reviewed only silently comes out rushed.",
+     "situations": [
+      "presenting",
+      "design-review",
+      "exec-update",
+      "promo-case"
+     ],
+     "terms": [
+      "deliberate practice"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D6-06-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-03-020",
+      "D6-04-051",
+      "D6-05-059"
+     ],
+     "tier": "standard",
+     "title": "Script and drill your opening and close",
+     "claim": "Write your first sentence (and ideally the first and last few minutes) word for word, rehearse them most, and start cleanly with them, not with tech fiddling, tangents or apologies.",
+     "mechanism": "Anxiety peaks at the start, and the first words set tone, direction and the audience's impression of your competence; like a rocket burning most fuel at takeoff, a strong start carries the rest. Beginnings and endings are what people remember, most speakers fizzle at the end, and the opening is the only part you can really control.",
+     "how": "Before any meeting, presentation or difficult conversation, draft the opening sentence and say it aloud a few times; script and drill the opening and closing line; keep the middle extemporaneous; plan entrances and exits.",
+     "limits": null,
+     "staff_eng": "Open an exec update with the decision you need and close with the ask, both rehearsed; opening an incident retro or tough 1:1 with a rehearsed first sentence sets a calm, factual tone.",
+     "situations": [
+      "presenting",
+      "incident-postmortem",
+      "1on1-manager",
+      "giving-feedback",
+      "exec-update",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D6-03-019",
+      "D6-04-011",
+      "D6-05-057"
+     ],
+     "tier": "standard",
+     "title": "Rehearse in realistic conditions and pre-play disruptions",
+     "claim": "Make later rehearsals close to the real thing (in front of people, in the actual room or call setup, with distractions) and decide in advance how you'll handle failures like dead tech, a blank, a hostile question or a cut time slot.",
+     "mechanism": "Recall is context-dependent and you engrain the habits you practise; an audience raises arousal, which degrades novel, complex thinking unless practised. A supportive audience builds confidence, familiarity with the room relaxes you, and disruptions you've pre-played don't knock you into survival mode or let others' panic rattle you.",
+     "how": "Rehearse until you barely need notes, then run it for a friend or colleague; visit the room; add noise and interruptions on purpose; prepare a short version in case your slot shrinks; for group talks rehearse alone first, then together realistically.",
+     "limits": "Over-preparing for every possible failure can become gripping for control; trust yourself to improvise.",
+     "staff_eng": "Before presenting a migration plan to a VP staff meeting, do a dry run on the real setup, decide who drives slides, and have a 2-minute version ready if the agenda overruns.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "design-review",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": "P09491 (YT NewelOfKnowledge) warns that frantic over-preparation signals self-distrust; P08882/P10354 credit preparation for calm."
+    },
+    {
+     "tid": "D6-01-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D9-01-056",
+      "D12-05-102"
+     ],
+     "tier": "standard",
+     "title": "Be the most prepared person; defer gracefully if caught out",
+     "claim": "Do the pre-work and arrive with informed opinions wherever you're key; if you're caught without an answer, defer to a dedicated follow-up and then learn it.",
+     "mechanism": "Competence earns group respect, and many attendees plan to catch up as they go, so preparation alone sets you apart; unpreparedness wastes everyone's time and a poorly prepared talk wastes the visibility. Time scarcity is an acceptable reason to defer.",
+     "how": "Read the materials and form a view before the meeting; prepare thoroughly for talks you want; if caught out, say 'that needs more time than we have; let's follow up Thursday'.",
+     "limits": "Use deferral only as an emergency.",
+     "staff_eng": "Read the RFC and its predecessors and come with two concrete questions; if asked about a metric you don't know in an exec review, schedule the follow-up rather than guessing.",
+     "situations": [
+      "design-review",
+      "presenting",
+      "meeting-facilitation",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-032",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-03-018",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-064",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-058",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D5-03-043",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Staging: Q&A, slides, co-presenting, video and logistics",
+   "summary": "The mechanics around a talk (questions, decks, partners, cameras, rooms and clothes) either support your message or quietly undermine it.",
+   "items": [
+    {
+     "tid": "D5-04-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-04-048",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-038",
+      "D6-05-094"
+     ],
+     "tier": "standard",
+     "title": "Arrive early and own the room and the tech",
+     "claim": "Arrive early to walk the space, test the tech yourself, meet people and briefly picture it going well; on calls, join early with your screen already shared.",
+     "mechanism": "Tech problems are the most common reason talks start weakly and rooms change last minute; familiarity removes logistical anxiety and lets you exude calm ownership, so the audience sees you as credible. Treating the space as yours removes small obstacles, and a clean browser profile prevents embarrassing exposure.",
+     "how": "Walk the space, test the tech, assign AV roles, greet attendees, run a short mental movie of success; on virtual calls join early with a holding slide and share from a clean guest profile.",
+     "limits": null,
+     "staff_eng": "Join the exec review a few minutes early with your doc already shared instead of opening with 'can you see my screen?', and chat with whoever is there.",
+     "situations": [
+      "presenting",
+      "exec-update",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-085",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-055",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-057",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-060",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D5-02-062",
+      "D6-04-022",
+      "D6-05-096"
+     ],
+     "tier": "standard",
+     "title": "Divide co-presented parts by owner and strength",
+     "claim": "In a group presentation, give each slide a single owner who helped write it, match parts to people's strengths, interleave speakers within sections, and route Q&A to the most qualified person.",
+     "mechanism": "Shared slides leave presenters unsure who covers what and they talk over each other; people present best what they built; one block per person looks like a relay race, while frequent hand-offs look like a real team. Putting people in areas of weakness sets them up to fail; short rotating Q&A answers show the team's range.",
+     "how": "Divide sections early and co-write; assign slides by name in rehearsal (use an obvious left/right split if one must be shared); designate a Q&A router and don't let one person answer twice in a row.",
+     "limits": "Any split more complicated than an obvious left/right becomes hard to track (P11012); interleaving takes considerably more coordination and rehearsal.",
+     "staff_eng": "When your team presents a quarterly roadmap to leadership, interleave the tech lead and PM by topic and assign slides and Q&A topics so juniors get airtime and nobody steps on anyone.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-04-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-02-013",
+      "D6-06-016",
+      "D6-05-095"
+     ],
+     "tier": "standard",
+     "title": "Engineer your remote presence: camera, light, audio",
+     "claim": "Set up video deliberately (camera at eye level, torso-up framing, good light on your face, an external mic), ask for cameras on when you run a session, and narrate long silences on voice calls.",
+     "mechanism": "Perception is layered: production quality is seen before content lands, so a poor setup caps how good you seem and colleagues form lasting impressions from it. Framing mimics physical distance: a face filling the frame feels intrusive and hides your hands. Built-in mics sound distant; with cameras off people multitask; without visuals long pauses suggest something went wrong.",
+     "how": "Fix your weakest visible layer first: raise the camera, sit back to show head to waist, light your face from the front, use a close external mic. Ask participants to turn cameras on; use one-letter chat polls to check what's landing; say 'pulling up the dashboard now' during silences.",
+     "limits": "Moving a laptop back without an external mic makes you sound far away; constant polls with a live in-person audience get exhausting.",
+     "staff_eng": "If most of your influence happens over video, an eye-level camera, decent light and a real mic are cheap ways to look and sound like the senior person on the call; in a remote design review, an 'A, B or C?' chat poll shows which option the room prefers.",
+     "situations": [
+      "presenting",
+      "interview",
+      "exec-update",
+      "new-role",
+      "meeting-facilitation",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-03-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-089",
+      "D6-05-092",
+      "D6-05-093"
+     ],
+     "tier": "standard",
+     "title": "Dress to fit the audience, a notch up, and well groomed",
+     "claim": "Find out the dress norm and match it (co-presenters too), at the upper end for the role you want, groomed and well-fitting, comfortable and never flashy or so formal you look like an outsider.",
+     "mechanism": "Clothing is one of the first status cues and people judge it before demeanour; they defer more to someone who looks high-status, and attractiveness and polish create a halo on judged competence and honesty. People like those who look like their tribe, so overdressing can read as selling or outsider; flashiness signals need for attention; discomfort steals attention and busy outfits pull focus.",
+     "how": "Ask organisers; match or slightly exceed the room's formality; align with co-presenters; dress down to signal partnership; invest in fit and grooming; pick outfits that let you gesture freely.",
+     "limits": "A suit at a casual tech company marks you as an outsider; sources disagree on how much to match an event's formality.",
+     "staff_eng": "For a board-level review or customer keynote, go a notch above daily wear; for an engineering offsite, match the team.",
+     "situations": [
+      "presenting",
+      "interview",
+      "exec-update"
+     ],
+     "terms": [
+      "halo effect"
+     ],
+     "tensions": "P02098 (dress a notch up) vs P10310 (dress down to signal collaboration)."
+    },
+    {
+     "tid": "D6-04-049",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-023",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D5-03-086",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D6-04-024",
+      "D6-04-025"
+     ],
+     "tier": "niche",
+     "title": "Co-presenters look like one team, even when silent",
+     "claim": "Agree on one delivery style for all co-presenters (ideally conversational from minimal notes, similar energy) and decide how you'll stand and behave while others speak.",
+     "mechanism": "One person reading a script or looking at the floor next to a conversational speaker looks disconnected and drains energy; co-presenters who turn their bodies toward each other break connection with the audience, and fidgeting or phone-checking non-speakers pull attention from the speaker.",
+     "how": "Align on note style and energy at the first rehearsal; keep your body open to the audience, turning only your head toward colleagues; stay attentive while a colleague talks.",
+     "limits": null,
+     "staff_eng": "On a panel or joint exec readout with another team's lead, agree whether you're both speaking from bullets, and don't check your phone while your partner speaks.",
+     "situations": [
+      "presenting",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-097",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Deliberate practice: recording, drills and habit change",
+   "summary": "Delivery improves through recorded feedback, one habit at a time, and frequent low-stakes reps, not by consuming more advice.",
+   "items": [
+    {
+     "merge": [
+      "D6-01-027",
+      "D6-05-048",
+      "D10-02-111",
+      "D6-04-015"
+     ],
+     "tier": "core",
+     "title": "Record yourself and review in separate passes",
+     "claim": "Record yourself speaking (unscripted practice and real meetings or talks), wait a day, then review it in separate passes (sound, picture, transcript), picking one or two things to work on.",
+     "mechanism": "You can't monitor your voice, body and words while speaking, memory of how it went is unreliable, and people won't tell you the truth; unprepared speech shows the habits you fall into under pressure. Isolating one channel reveals invisible habits (fillers, swaying, darting eyes, monotone, rambling). You hear yourself through bone conduction, so recordings sound wrong until repeated listening resets perception. Waiting a day moves you from defensive to observer mode, and repeated exposure dulls nerves.",
+     "how": "Film 5-20 minutes of improvised speaking or a real meeting; after 24 hours review audio only, video muted, then a verbatim transcript with fillers highlighted, noting without judging; send recordings to a mentor; keep dated recordings to hear progress.",
+     "limits": "Reviewing straight away makes you judge your looks and sound instead of learning (P12642, P12185); without a framework of what to look for it turns into self-attack (P12217); trying too many fixes at once fails.",
+     "staff_eng": "Record your own segment of a design review or tech talk and read the transcript to see exactly where you ramble or hedge before the promo-relevant presentation.",
+     "situations": [
+      "presenting",
+      "promo-case",
+      "interview"
+     ],
+     "terms": [
+      "record and review"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-02-053",
+      "D6-03-021",
+      "D6-05-054",
+      "D12-05-071"
+     ],
+     "tier": "core",
+     "title": "Change one delivery habit at a time, with constant reminders",
+     "claim": "Work on one (at most two or three) speaking behaviours at a time, chosen from real feedback; practise them in every conversation with visible cues, re-record, and don't move on until it sticks.",
+     "mechanism": "Trying to fix everything at once overwhelms you, dilutes effort and hides which change worked; decades-old habits run on autopilot and need far more reminders than willpower supplies. Exaggerating the bad version once brings it into awareness, hundreds of daily reps make the new behaviour default, and one tool that gets better results keeps you persisting.",
+     "how": "Pick one behaviour; put a cue where you look often (sticky note, phone wallpaper); apply it in a current hard conversation and in small talk; track weekly and re-record to confirm before adding the next; don't agonise over which item comes first.",
+     "limits": "Consuming advice without applying it changes nothing (P11859); one week fixes only a little, so expect many repetitions.",
+     "staff_eng": "Spend a month only on leading with your recommendation, or on ending statements downward, before working on filler words; when rescuing a lagging project, introduce one process change at a time too.",
+     "situations": [
+      "presenting",
+      "meeting-facilitation",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D5-03-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-02-054",
+      "D12-05-033"
+     ],
+     "tier": "standard",
+     "title": "Train impromptu speaking with daily, scaffolded reps",
+     "claim": "Treat thinking on your feet as a trainable skill: speak aloud daily on random topics, rehearse likely questions with scaffolding, then shrink the prep time.",
+     "mechanism": "Turning thoughts into fluent speech is a 'mind-to-mouth' link that weakens without practice and strengthens with reps; everyday talking and rehearsing in your head don't build it, and under pressure you fall back to your level of practice. Practising where mistakes cost nothing separates nerve stumbles from knowledge gaps. Believing it isn't your thing leads to avoidance, which keeps you bad at it.",
+     "how": "Pick a random word daily and talk about it for one to three minutes, noticing where you stall; generate likely questions and answer each on camera, allowing pen and paper and longer pauses at first; take an improv class for low-stakes pressure reps.",
+     "limits": null,
+     "staff_eng": "If you think well but go blank when an exec asks for your view, daily random-topic drills and answering your ten toughest design-review questions aloud make impromptu answers far less painful.",
+     "situations": [
+      "exec-update",
+      "presenting",
+      "interview",
+      "meeting-facilitation",
+      "design-review"
+     ],
+     "terms": [
+      "random-word drill",
+      "improv"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D6-06-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-03-013",
+      "D8-03-064",
+      "D6-05-024"
+     ],
+     "tier": "standard",
+     "title": "Get reps in low-stakes settings, keep high stakes natural",
+     "claim": "Build experience and try new, awkward behaviours in low-stakes settings among supportive people (routine updates, team demos, casual meetings), and in key moments stick with the style most natural to you.",
+     "mechanism": "New behaviours look uncomfortable until practised, and appearing awkward in an important moment costs more than it gains; friendly audiences let you get early bad reps out of the way without real cost. There is no substitute for experience, and nerves are only part of the problem; concrete skills address the rest.",
+     "how": "Experiment in routine communications (a different structure in your next status update); volunteer for team demos and internal talks before bigger stages; ask an observer for feedback; keep your proven style for the interview or big presentation.",
+     "limits": "Don't practise on key clients or your boss.",
+     "staff_eng": "Try a slower pace or exec-style framing in weekly team updates and a lunch-and-learn before taking your proposal to the org-wide architecture forum or the promo panel.",
+     "situations": [
+      "presenting",
+      "interview",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D12-02-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-02-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-02-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D6-05-050",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-055",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-029",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-05-051",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-03-046",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-083",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D6-04-084",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  }
+ ],
+ "cross_domain": [
+  {
+   "tids": [
+    "D3-03-021"
+   ],
+   "note": "Assertive, direct voice is a core rule here, but P02482 (Never Split the Difference) says to avoid the assertive voice in negotiation because it invites pushback; reconcile with D4 negotiation guidance (likely: assertive on your own positions, accommodating/late-night-DJ voice when eliciting information)."
+  },
+  {
+   "tids": [
+    "D6-01-002",
+    "D6-05-080",
+    "D6-03-050"
+   ],
+   "note": "Delivery mechanics for boundaries and 'no' (slow, low, falling end, preference ladder) should be cross-linked with D12 boundaries and D3 saying-no entries so content and delivery advice don't duplicate."
+  },
+  {
+   "tids": [
+    "D6-04-056",
+    "D6-03-053"
+   ],
+   "note": "48 Laws advice on calculated/staged anger (P00314) vs Never Split the Difference (P02582: anger must be genuine). Check D1 power and D4 negotiation for the same tension and pick one stance."
+  },
+  {
+   "tids": [
+    "D6-02-005",
+    "D6-05-083"
+   ],
+   "note": "'Thank instead of apologise' and 'deliver apologies slowly' are delivery notes that touch D3 apology/repair entries; ensure the D3 apology rules reference these rather than restating them."
+  },
+  {
+   "tids": [
+    "D12-02-022"
+   ],
+   "note": "Accept compliments with a plain thank-you vs P00558 (Charisma Myth) redirect praise to named contributors to blunt envy; reconcile with D9 credit-sharing/visibility entries."
+  },
+  {
+   "tids": [
+    "D6-03-060",
+    "D9-02-055"
+   ],
+   "note": "Don't overclaim or spin vs D9 visibility/self-promotion advice; positive framing must stay truthful."
+  },
+  {
+   "tids": [
+    "D6-02-003",
+    "D8-01-045",
+    "D6-01-016"
+   ],
+   "note": "Airtime: claim a share and speak in your first meeting vs say less and make it count; D8 influence and D9 visibility entries on meeting participation should follow the same reconciliation."
+  },
+  {
+   "tids": [
+    "D5-02-052",
+    "D6-01-024"
+   ],
+   "note": "Rehearse leadership sessions only until comfortable (P01083, An Elegant Puzzle) vs rehearse about ten times (alexanderlyon); align with D5 exec-update structuring and D7 managing-up entries."
+  },
+  {
+   "tids": [
+    "D6-05-004",
+    "D6-04-089",
+    "D6-05-092"
+   ],
+   "note": "Status signals and dressing a notch up overlap with D1 power (status display); keep the defence-aware framing consistent."
+  }
+ ],
+ "notes": "13 sections, one above the typical 5-12: voice, pauses, words, body and talk staging each had enough distinct entries to stand alone."
+}

@@ -1,0 +1,1203 @@
+{
+  "unit": "elegant-puzzle--02",
+  "source": {
+    "type": "book",
+    "title": "An Elegant Puzzle",
+    "author": "Will Larson",
+    "year": 2019
+  },
+  "principles": [
+    {
+      "claim": "When asked a hostile or awkward question, answer the question you want to be asked by reframing it instead of accepting its built-in framing.",
+      "mechanism": "A question's implicit framing sets the terms of the answer; accepting it puts you on defense, while reframing lets you set the terms yourself.",
+      "how": "Identify the assumption baked into the question, restate the underlying issue in terms you are comfortable addressing, and answer that version.",
+      "backfires_when": null,
+      "term": "Answer the question you want to be asked",
+      "evidence": "first-hand",
+      "domain": "D6",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "presenting",
+        "pushback-from-senior"
+      ],
+      "quote": "If someone asks a very difficult or challenging question, reframe it into one that you’re comfortable answering. Don’t accept a question’s implicit framing, but instead take the opportunity to frame it yourself.",
+      "where": "3.10 The briefest of media trainings"
+    },
+    {
+      "claim": "In public or recorded settings, pick a positive framing and stick to it, especially about competitors and controversy.",
+      "mechanism": "Negative stories are compelling and therefore spread and get quoted; they carry high risk for the speaker.",
+      "how": "Before speaking, decide your positive angle on any contentious topic; when pulled toward criticism of others, return to it.",
+      "backfires_when": null,
+      "term": "Stay positive",
+      "evidence": "first-hand",
+      "domain": "D6",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "presenting"
+      ],
+      "quote": "As an interviewee, find a positive framing and stick to it. This is especially true when it comes to competitors and controversy.",
+      "where": "3.10 The briefest of media trainings"
+    },
+    {
+      "claim": "Narrow your message to three concise points and keep returning to them as a refrain.",
+      "mechanism": "A small, repeated set of points is memorable and keeps you anchored when questions wander.",
+      "how": "Write down your three points before the conversation; whatever is asked, bridge back to one of them.",
+      "backfires_when": null,
+      "term": "Speak in threes",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "presenting",
+        "exec-update"
+      ],
+      "quote": "Narrow your message down to three concise points, make them your refrain, and continue to refer back to your three speaking points.",
+      "where": "3.10 The briefest of media trainings"
+    },
+    {
+      "claim": "To spread a practice without authority, quietly prove it works on your own team, document it thoroughly, then share it without lobbying anyone to adopt it.",
+      "mechanism": "Confronting people's bad past experience with your own experience is a hard sell, especially when new; a working, measured example plus a usable guide lets others adopt on their own terms and costs you little authority.",
+      "how": "Model: baseline team health and throughput, then run the practice as a framed short experiment, iterating and willing to stop after a month or two. Document: write a canonical doc of the problem, what you learned, and how another team would adopt it; have people on other teams check readability. Share: send a short email presenting the approach and your experience, with no ask to adopt.",
+      "backfires_when": "It sometimes simply goes nowhere (a cheap failure); it suits slow, decentralized change, not cases where speed, consistency and centralized decisions matter (use a mandate there); it still needs peers' respect; and it must not be used to circumvent organizational authority, which rarely ends well.",
+      "term": "Model, Document, Share",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "new-role"
+      ],
+      "quote": "Don’t ask everyone to adopt the practice, don’t lobby for change, just present the approach and your experience following it.",
+      "where": "3.11 Model, document, and share"
+    },
+    {
+      "claim": "When designing a centralized decision-making group (architecture review, product review), deliberately choose its influence, interface, size, time commitment, identity, selection process, term length and representation.",
+      "mechanism": "Each choice shapes how the group affects others' freedoms and how well it functions; membership becomes a status signal, so ad hoc selection breeds resentment.",
+      "how": "Keep it six or fewer to gel as a team (over ten needs sub-groups and roles); use higher time commitment where members feel the consequences of decisions; select via a structured application with stated requirements; default to fixed terms with re-eligibility and no term limits; ensure representation (e.g. front-end and product engineers in architecture review).",
+      "backfires_when": "The design must fit the people available and the culture; choices interact, so a format may require kinds of people you do not have.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "design-review",
+        "cross-team-alignment"
+      ],
+      "quote": "Membership in these groups often becomes an important signal of organizational status, which makes having a consistent process for selecting membership especially important.",
+      "where": "3.12.2 Group design"
+    },
+    {
+      "claim": "Before creating a new authority or rule, ask which freedoms to do things and which freedoms from things it shifts, and from whom.",
+      "mechanism": "Centralizing decisions feels like a loss to people comfortable self-authorizing but empowering to those with a higher threshold for self-authorization; every freedom granted removes another.",
+      "how": "List who gains freedom to act (positive) and who gains protection from imposed burdens (negative); aim for cautiously authoritative groups that raise net positive freedom without greatly reducing negative freedom, especially where ownership is diffuse.",
+      "backfires_when": null,
+      "term": "Positive and negative freedoms",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "How are you shifting freedoms, and who are you shifting them from?",
+      "where": "3.12.1 Positive and negative freedoms"
+    },
+    {
+      "claim": "Watch centralized groups for four failure modes: domineering, bottlenecked, status-oriented, or inert, and give someone responsibility for iterating the format.",
+      "mechanism": "Groups dominate when deciders are abstracted from consequences, bottleneck when overloaded, chase status when membership becomes the reward, and go inert when members are too busy or never gel.",
+      "how": "Keep deciders close to the consequences (e.g. architects who write code); watch backlog and burnout; keep focus on contribution not recognition; embed a manager accountable for adjusting the format.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "They tend to be domineering, bottlenecked, status-oriented, or inert.",
+      "where": "3.12.3 Failure modes"
+    },
+    {
+      "claim": "Learn how to present to leadership at your company by watching people who do it well and noting their patterns.",
+      "mechanism": "Communication norms are company-specific and successful presenters usually cannot articulate what they do, so observation beats asking.",
+      "how": "Every time you see someone present to leadership, take notes on structure, length and how they handle questions; reverse engineer the discussions that go well into a template.",
+      "backfires_when": null,
+      "term": "Communication is company-specific",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "Each time you watch individuals present to leadership, study their approach.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "Start with the conclusion rather than building up to it.",
+      "mechanism": "Readers and executives skim until bored and then stop, so anything after the opening may never be seen.",
+      "how": "Put the key conclusion or recommendation in the first slide or first lines of the document, then support it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "exec-update",
+        "presenting",
+        "written-proposal"
+      ],
+      "quote": "Accommodate this behavior by starting with what’s important, instead of building toward it gradually.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "Open by tying your topic to business value and giving a short narrative of where things are, how you got here and where you are going.",
+      "mechanism": "Why your work matters is obvious to you but not to people who rarely think about your area; a brief story orients them fast.",
+      "how": "One or two sentences answering 'Why should anyone care?', then two to four sentences of history: past problem, what you identified, current progress, expected completion.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "Another aspect of framing the topic is providing a narrative of where things are, how you got here, and where you’re going now.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "With senior leaders, be ready both to run the whole presentation yourself and to have it derailed by unexpected questions.",
+      "mechanism": "Executives rarely let a presentation follow its plan; they pursue whatever thread interests them.",
+      "how": "Prepare the full flow but also prepare for deep-dive questions on data and details; don't depend on getting through the slides in order.",
+      "backfires_when": null,
+      "term": "Prepare for detours",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "you need to be prepared to lead the entire presentation yourself, while being equally ready for the discussion to derail toward a thread of unexpected questions.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "Answer executives directly and surface problems along with your plan to address them, rather than hiding them.",
+      "mechanism": "Senior leaders routinely 'debug pierce' into areas they oversee and develop sharp radar for evasive answers; evasion costs trust.",
+      "how": "When asked about a problem, state it plainly, then pivot to your plan for fixing it.",
+      "backfires_when": null,
+      "term": "Answer directly",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "pushback-from-senior"
+      ],
+      "quote": "Instead of hiding problems, use them as an opportunity to explain your plans to address them.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "Know your data well enough to answer unexpected questions, and show enough raw data that people can follow your analysis.",
+      "mechanism": "Presenting only conclusions asks the audience to trust you, which can read as evasive; raw data lets them verify your reasoning.",
+      "how": "Spend time exploring the data (a thorough goal-setting exercise helps); in the diagnosis section explain constraints and context primarily through data, a few paragraphs up to a page.",
+      "backfires_when": null,
+      "term": "Deep in the data",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [
+        "exec-update",
+        "presenting",
+        "written-proposal"
+      ],
+      "quote": "If you only provide analysis, then you’re asking folks to take you on trust, which can come across as evasive.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "State the guiding principles behind your decisions so leaders can see how your actions follow from principles plus data.",
+      "mechanism": "Giving leaders your mental model lets them understand and trust how you decide, beyond any single decision.",
+      "how": "After the diagnosis, list your decision-making principles, then derive next steps from them; if the derivation isn't clear, rework the principles or the actions.",
+      "backfires_when": null,
+      "term": "Derive actions from principles",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "exec-update",
+        "written-proposal",
+        "decision-request"
+      ],
+      "quote": "It should be clear to folks reading along how your actions derive from your principles and the data. If it’s not, then either rework your principles or your actions!",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "When an executive drills into details to find a gap, know the details but steer the conversation back up to data or principles.",
+      "mechanism": "Some executives test presenters by hunting for an area they are uncomfortable on; data and principles are more productive ground than minutiae.",
+      "how": "Be familiar with specifics like project statuses; when the discussion goes too deep, answer and then reframe toward what the data shows or the principle you apply.",
+      "backfires_when": null,
+      "term": "Discuss the details",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "exec-update",
+        "pushback-from-senior"
+      ],
+      "quote": "Try to pop up to either the data or the principles, which tend to be more useful conversations.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "For leadership presentations, prepare deeply but rehearse only until comfortable.",
+      "mechanism": "Leadership sessions detour quickly, so scripted practice pays off less than knowledge of data, details and principles; over time, being able to present without prep signals you're on top of your area.",
+      "how": "Rehearse until the format feels comfortable, then spend remaining time going deeper into data, details and principles. For all-company talks, practice more.",
+      "backfires_when": "Large company-wide presentations do benefit from real practice.",
+      "term": "Prepare a lot; practice a little",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "quote": "Practice until you’re comfortable, but prefer to prepare instead getting deeper into the data, details, and principles.",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "Go into every leadership meeting with an explicit ask, state it up front, and return to it at the end.",
+      "mechanism": "Without a clear goal the meeting drifts or goes badly; stating and revisiting the ask ensures you leave with the guidance you need.",
+      "how": "Use the template: 1) tie topic to business value; 2) historical narrative; 3) explicit ask; 4) data-driven diagnosis; 5) decision-making principles; 6) what's next and when it'll be done; 7) return to the explicit ask.",
+      "backfires_when": "The template is a starting point; if it doesn't fit your company's communication style, adapt to how others there present.",
+      "term": "Make a clear ask",
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "decision-request",
+        "presenting"
+      ],
+      "quote": "If you don’t go into a meeting with leadership with a clear goal, your meeting will either go nowhere or go poorly. Start the meeting by explicitly framing your goal!",
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "claim": "Once a quarter, categorize your past calendar to see where your time actually went and reset your target allocation.",
+      "mechanism": "Actual time use drifts from intended priorities; a periodic audit makes the drift visible and correctable.",
+      "how": "Spend a few hours tagging the last three months of calendar by category and project, compare to goals, and set next quarter's target allocation.",
+      "backfires_when": null,
+      "term": "Quarterly time retrospective",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "Every quarter, I spend a few hours categorizing my calendar from the past three months to figure out how I’ve invested my time.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "When overloaded, explicitly stop doing some work, label it as organizational risk, and tell your team and management chain; never drop things silently.",
+      "mechanism": "Structured, communicated dropping turns overload into a visible risk others can plan around; silent dropping destroys trust when discovered.",
+      "how": "Pick specific critical work you won't do, describe the unstaffed work as a risk, and alert your team and manager chain that you are not doing it.",
+      "backfires_when": "Dropping things in an unstructured way goes very poorly.",
+      "term": "Stop doing things",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "saying-no",
+        "deadline-pressure",
+        "1on1-manager"
+      ],
+      "quote": "This last bit is essential: it’s fine to drop things, but it’s quite bad to silently drop them.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "Size recurring activities backward from a fixed time budget rather than forward from a desired frequency.",
+      "mechanism": "Frequency-based commitments grow with scope until they consume unsustainable hours; a fixed budget keeps you in control and scales.",
+      "how": "Decide the hours you can give an activity (e.g. two per week for skip-levels) and do as many as fit within it.",
+      "backfires_when": null,
+      "term": "Size backward, not forward",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [
+        "skip-level"
+      ],
+      "quote": "Instead, specify the number of hours you’re able to dedicate to the activity, perhaps two per week, and perform as many skip-levels as possible within that amount of time.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "Don't treat attendance at high-status meetings as productive work; attend only where it accomplishes something.",
+      "mechanism": "Senior invitations confer status and feel powerful, which disguises whether your presence achieves anything.",
+      "how": "For each recurring meeting ask what you accomplish by being there; keep those where you gain context worth relaying to your team, drop the rest.",
+      "backfires_when": "Sometimes conveying important context to your team is very valuable; keep attending then.",
+      "term": "Decouple participation from productivity",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [],
+      "quote": "Attending those meetings can make you feel powerful, but you have to keep perspective about whether you’re accomplishing much by attending.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "When you can't do everything, prioritize work essential to long-term success over doing current work at high quality.",
+      "mechanism": "As scope grows, important work exceeds capacity; work that feels most important (e.g. polished 1:1s) often competes with work that determines the future (e.g. a critical hire).",
+      "how": "When choosing between quality on today's tasks and long-term enablers like hiring, choose the long-term enabler even if personally unrewarding.",
+      "backfires_when": null,
+      "term": "Prioritize long-term success over short-term quality",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "Ultimately, you have to prioritize long-term success, even if it’s personally unrewarding to do so in the short term.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "Finish small, leveraged tasks quickly to build momentum and free future capacity.",
+      "mechanism": "Each finished leveraged task creates bandwidth for more work, and finishing is rewarding, so many quick wins compound.",
+      "how": "Look for small tasks whose completion reduces future load and close them out promptly.",
+      "backfires_when": null,
+      "term": "Finish small, leveraged things",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "Together, these factors allow large volumes of quick things to build into crescendoing momentum.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "Plan a path to hand off any recurring work you do inside the system, and once the system exists, trust it, including handing off exception handling.",
+      "mechanism": "Holding on to exceptions or operational work consumes your energy and removes the leverage the system was meant to create.",
+      "how": "For each in-system duty, design how someone else will take it over, even if it takes a year, and start now; delegate or design out exceptions rather than personally adjudicating them.",
+      "backfires_when": null,
+      "term": "Delegate working “in the system” / Trust the system you build",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "Many managers hold onto the authority to handle exceptions for too long, and at that point you lose much of the system’s leverage.",
+      "where": "3.14 Time management"
+    },
+    {
+      "claim": "Run peer learning sessions as a facilitator: a few minutes of content, short small-group discussions, then share back to the full group.",
+      "mechanism": "People want to learn from each other more than from a lecturer; small groups feel safe and involve everyone.",
+      "how": "Present about five minutes, break into small groups for ~10-minute discussions, bring learnings back to the room; pick topics people already practice (1:1s, mentoring); encourage tenured people to attend; offer optional pre-reads; open with 20-30 second check-ins (name, team, what's on your mind).",
+      "backfires_when": "Topics too far from people's experience are hard to discuss and push learning back onto the facilitator.",
+      "term": "Communities of learning",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "quote": "Folks want to learn from each other more than they want to learn from a single presenter. Step back and facilitate.",
+      "where": "3.15 Communities of learning"
+    },
+    {
+      "claim": "Write policies as opinionated constraints derived from explicit goals; if the constraints don't actually constrain, write a nonbinding norm instead.",
+      "mechanism": "Policies have high fixed costs; weak constraints usually signal an unstated competing goal, and nonbinding norms avoid escalations over ambiguity.",
+      "how": "Agree goals first, then write constraints that clearly limit allowed behavior; if you keep writing soft 'should prefer' constraints, look for the unstated goal limiting you.",
+      "backfires_when": null,
+      "term": "Good policy is opinionated",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "written-proposal"
+      ],
+      "quote": "If you find yourself writing constraints that don’t actually constrain choice, it’s useful to check if you’re dancing around an unstated goal that’s limiting your options.",
+      "where": "4.1.1 Good policy is opinionated"
+    },
+    {
+      "claim": "Don't grant one-off exceptions; collect escalations as test cases and revise the policy at a pre-announced refresh date.",
+      "mechanism": "Exceptions undermine fairness, set precedent and accumulate into 'exception debt' that eats leaders' time; batching them into policy revisions keeps a release valve while preserving consistency.",
+      "how": "When rolling out a policy, declare when you'll revisit it; document each escalation without solving it; at the refresh (e.g. monthly) merge escalations into a new revision that reaffirms or changes constraints.",
+      "backfires_when": "Changing policy too often, before it has shown its effect, makes it indistinguishable from exceptions.",
+      "term": "Work the policy, not the exceptions",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "Instead, collect every escalation as a test case for reconsidering your constraints.",
+      "where": "4.1.3 Work the policy"
+    },
+    {
+      "claim": "Say no by convincingly explaining your team's constraints, not by being firm or repeating 'no'.",
+      "mechanism": "People accept a no when they understand why the requested path is unattainable or undesirable.",
+      "how": "Frame the no around one of two frequent disputes: velocity (why it takes so long) or prioritization (why not this other project), and explain the constraint behind it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D4",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "saying-no",
+        "scope-negotiation",
+        "pushback-from-senior"
+      ],
+      "quote": "Folks who communicate a no effectively are not the firmest speakers, nor do they make frequent use of the word itself.",
+      "where": "4.2.1 Constraints"
+    },
+    {
+      "claim": "When pushed to deliver more, map how work actually gets finished, point to the single core constraint, and back it with data rather than invoking 'tech debt'.",
+      "mechanism": "Without a framework people suggest changes everywhere, some of which add load; 'tech debt' and 'toil' have been overused to dodge responsibility, so naming them convinces no one.",
+      "how": "Populate a kanban board once showing each step and who does it; identify the core constraint; show data (sprint points trend, or sample what the team is doing at random moments for a week); then discuss shifting time or adding capacity (moving people or hiring).",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D4",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "saying-no",
+        "deadline-pressure",
+        "scope-negotiation"
+      ],
+      "quote": "However, the specters of technical debt and toil have been used to shirk so much responsibility that simply naming them tends to be unconvincing.",
+      "where": "4.2.2 Velocity"
+    },
+    {
+      "claim": "Defend priorities by listing all incoming asks, agreeing on guiding principles for selection, and testing any disputed request against those principles with the stakeholder.",
+      "mechanism": "A validated list plus explicit selection principles turns a priority argument into a shared evaluation; deferring changes to the next planning session limits churn.",
+      "how": "Blend plans and tickets into a list and repeatedly ask dependent stakeholders if it's right; set principles (consider quotas for immediate vs long-term work); select a subset with the team; when someone disagrees, sit down and test their ask against the principles and shift priorities at the next (at least monthly) planning session if warranted.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D4",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "saying-no",
+        "scope-negotiation",
+        "cross-team-alignment"
+      ],
+      "quote": "Understand their requests, and sit down with them to test their ask against your guiding principles and your currently prioritized work.",
+      "where": "4.2.3 Priorities"
+    },
+    {
+      "claim": "If clear explanations of constraints and priorities still don't land, treat it as a relationship problem, not an explanation problem.",
+      "mechanism": "When logic fails repeatedly, the issue is usually trust and partnership with the stakeholder; more explaining wastes energy.",
+      "how": "Stop re-explaining; invest in how you partner with that individual stakeholder.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D1",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "saying-no",
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "quote": "In that case, the next step isn’t investing more energy in explaining your constraints, but instead working on how you partner with your individual stakeholders.",
+      "where": "4.2.4 Relationships"
+    },
+    {
+      "claim": "Start debugging internal problems from the relationship angle.",
+      "mechanism": "Most internal problems trace back to a missing or poor relationship; strong relationships turn disagreements into learning and setbacks into shared experience.",
+      "how": "When something is stuck, first ask which relationship is missing or strained and work on that.",
+      "backfires_when": "Some problems are real regardless of relationships: limited raise budgets, customers who don't love the product, genuinely novel or cost-prohibitive technical problems.",
+      "term": "Strong relationships > any problem",
+      "evidence": "first-hand",
+      "domain": "D1",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "quote": "I believe that almost every internal problem can be traced back to a missing or poor relationship, and that with great relationships it is possible to come together and solve almost anything.",
+      "where": "4.3.2 Strong relationships > any problem"
+    },
+    {
+      "claim": "When a process fails, dig into how it is failing before replacing it; a new process is rarely the fix.",
+      "mechanism": "With the right people any process works and with the wrong people none does; swapping processes often just moves the problem around.",
+      "how": "Diagnose the failure (including whether it's you) and honestly ask whether a different process would really address it.",
+      "backfires_when": null,
+      "term": "People over process",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "If your process is failing somehow, it’s worth really digging into how it’s failing before you start looking for another process to replace it.",
+      "where": "4.3.3 People over process"
+    },
+    {
+      "claim": "Engage hard problems now instead of postponing; with a strained relationship, spend more time together, not less.",
+      "mechanism": "Postponement is never the best solution; more contact builds understanding that avoidance never will.",
+      "how": "If your relationship with your manager or a teammate is poor, meet more often (daily, or over dinner); before separating two clashing engineers, have them spend more time understanding each other's perspective.",
+      "backfires_when": "There are obvious exceptions when two people truly cannot work together, though that may signal something else being avoided.",
+      "term": "Do the hard thing now",
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "conflict-with-peer",
+        "toxic-boss",
+        "1on1-manager"
+      ],
+      "quote": "If you have a poor relationship with your manager or a member of your team, spend even more time with them.",
+      "where": "4.3.4 Do the hard thing now"
+    },
+    {
+      "claim": "Decide by doing the right thing for the company, then the team, then yourself, in that order, while still not burning out.",
+      "mechanism": "Ordering checks for negative externalities first and keeps choices from being self-serving, while 'pay yourself' guards against burnout that leaks onto the team.",
+      "how": "Check company-wide costs (e.g. maintenance of a new language), then team impact (push back on death-march timelines), then give what you can sustainably give.",
+      "backfires_when": null,
+      "term": "Your company, your team, yourself",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "deadline-pressure",
+        "pushback-from-senior"
+      ],
+      "quote": "do the right thing for the company, the right thing for the team, and the right thing for yourself, in that order.",
+      "where": "4.3.5 Your company, your team, yourself"
+    },
+    {
+      "claim": "In fast-growing parts of a company, help by executing and supplying resources, not by adding ideas; in stable parts, fresh ideas are the valued currency.",
+      "mechanism": "Growth areas have a surplus of obvious ideas and too little bandwidth to evaluate them; stable areas have exhausted easy iteration and prize new ideas.",
+      "how": "When joining or helping a high-growth team, reduce and execute their existing backlog; in slow-growth areas, bring new ideas and do the basics well (relationships, gelling, career development). Treat moving between the two as a brand-new role.",
+      "backfires_when": null,
+      "term": "Managing in the growth plates",
+      "evidence": "first-hand",
+      "domain": "D11",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "new-role",
+        "cross-team-alignment"
+      ],
+      "quote": "What folks in the growth plates need is help reducing and executing the existing backlog of ideas, not adding more ideas that must be evaluated.",
+      "where": "4.4.1 In the growth plates"
+    },
+    {
+      "claim": "In a new job or role, listen and build awareness before you start fixing things the way your last company did.",
+      "mechanism": "Imported fixes may target problems that don't exist, using tools that don't fit the new context.",
+      "how": "Spend your opening period observing and asking questions; only then propose changes.",
+      "backfires_when": "Spending too long on relationship-building, especially moving from a large to a small company, can look like contributing nothing; smaller companies expect execution.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": [],
+      "situations": [
+        "new-role"
+      ],
+      "quote": "When you start a new job or new role, it’s important to pause to listen and foster awareness before you start “fixing” everything.",
+      "where": "4.5 Ways engineering managers get stuck"
+    },
+    {
+      "claim": "Share your team's work upward; excellent work often goes unnoticed simply because nobody told the management chain.",
+      "mechanism": "Recognition depends heavily on the relationship with your management chain, which can't value what it never sees.",
+      "how": "Regularly report outcomes to your manager and above; balance managing up with keeping your team healthy (neither only up nor only down).",
+      "backfires_when": "Managing only up while neglecting the team lets the team evaporate.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "1on1-manager",
+        "exec-update"
+      ],
+      "quote": "It’s common for excellent work to go unnoticed because it was never shared upward.",
+      "where": "4.5 Ways engineering managers get stuck"
+    },
+    {
+      "claim": "Give your manager room to make mistakes; assume good intent when they put you in a bad spot.",
+      "mechanism": "Managers almost always act with good intentions even when they forget to tell you things or commit you without consulting; grace sustains the relationship.",
+      "how": "When frustrated by a manager's misstep, raise it constructively without treating it as malice.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D7",
+      "domains2": [],
+      "situations": [
+        "1on1-manager"
+      ],
+      "quote": "To have a good relationship with your manager, you have to give them room to make mistakes.",
+      "where": "4.5 Ways engineering managers get stuck"
+    },
+    {
+      "claim": "Don't lean on authority in place of good arguments.",
+      "mechanism": "Authority lets weak justifications pass, but people then switch off and follow orders, or leave.",
+      "how": "Even when you could decide by position, explain your reasoning and invite challenge.",
+      "backfires_when": null,
+      "term": "Confuse authority with truth",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [],
+      "quote": "Authority lets you get away with weak arguments and poor justifications, but it’s a pretty expensive way to work with people",
+      "where": "4.5 Ways engineering managers get stuck"
+    },
+    {
+      "claim": "Grow your career by taking on scope (cross-cutting, hard projects) rather than chasing team size or title.",
+      "mechanism": "Team size and titles are inflationary and zero-sum; organizations always need people to own hard cross-cutting initiatives, and leading them builds the same skills with less competition.",
+      "how": "Look for an unowned gap (cost accounting, on-call approach, recruiting process) and lead it across teams.",
+      "backfires_when": null,
+      "term": "Finding managerial scope",
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": [
+        "D8",
+        "D11"
+      ],
+      "situations": [
+        "promo-case"
+      ],
+      "quote": "Project-managing an initiative working with 50 engineering managers is a far better learning opportunity than managing an organization of 50, and it builds the same skills.",
+      "where": "4.7 Finding managerial scope"
+    },
+    {
+      "claim": "Keep your manager informed about your problems, progress, preferences, load, goals and how you think you're measured, through a shared doc, 1:1s and periodic self-reflections.",
+      "mechanism": "Managers can only staff, support and grow you with accurate information; filling gaps beats repeating status.",
+      "how": "Maintain a shared doc with this info; in 1:1s focus on information gaps (too busy, not busy enough, missing support on growth); quarterly write a self-reflection (a stack of these forms a 'career narrative') and share it.",
+      "backfires_when": null,
+      "term": "Partnering with your manager",
+      "evidence": "first-hand",
+      "domain": "D7",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "1on1-manager",
+        "promo-case"
+      ],
+      "quote": "Success is filling in information gaps, not reciting a mantra.",
+      "where": "4.6 Partnering with your manager"
+    },
+    {
+      "claim": "Learn your manager's priorities, stress level, their own manager's expectations, and their goals, and ask how you can help.",
+      "mechanism": "Managers who seem not to care are usually too stressed to communicate; knowing their needs lets you help and even unstick them.",
+      "how": "In 1:1s ask about their current problems and initiatives, how busy they are, what their management wants from them, what they're improving on, and whether you can help; if they don't know, explore it together.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D7",
+      "domains2": [],
+      "situations": [
+        "1on1-manager"
+      ],
+      "quote": "A few managers seemingly just don’t care, and I’ve always found that those managers do care, and are too stressed to participate in successful communication.",
+      "where": "4.6 Partnering with your manager"
+    },
+    {
+      "claim": "When feedback and direction dry up as your scope grows, set your own direction rather than drifting or leaving.",
+      "mechanism": "Muted feedback is a symptom of success in larger, specialized roles; leaving just recreates the situation elsewhere.",
+      "how": "Recognize the 'does anyone care?' feeling as the signal to define your organization's direction and your own.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "This is a symptom of success. You have to learn the lesson it’s trying to teach you: How to set your organization’s direction and your own.",
+      "where": "4.8.1 Scarce feedback, vague direction"
+    },
+    {
+      "claim": "Set direction by gathering ideas widely without judgment, building and testing a strategy to find its key decisions, refining controversy with others, then distilling it to a few bullets.",
+      "mechanism": "Broad discovery avoids parochial ideas, testing exposes the real pivots, and distillation makes it consumable by people who won't read a long doc.",
+      "how": "Talk to colleagues from other companies, your team, peer companies, read papers; craft a strategy; find the pivots; decide each and write it up; circulate and narrow disagreements; ask experienced leaders how they made those trade-offs; distill to three or four bullet points.",
+      "backfires_when": null,
+      "term": "Mining for direction",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "written-proposal",
+        "cross-team-alignment"
+      ],
+      "quote": "Make a clear decision on each of those pivots, write up a document explaining those decisions, and then see if you can get anyone to read it.",
+      "where": "4.8.2 Mining for direction"
+    },
+    {
+      "claim": "For every incoming problem, either close it out permanently, solve its whole category, or delegate it; never just outwork it.",
+      "mechanism": "Grinding through problems personally doesn't scale with breadth of responsibility; forcing one of three outcomes converts work into leverage.",
+      "how": "Close out: decide and communicate so it never returns. Solve: design norms, process or coaching so this kind of ask won't come back for six months. Delegate: redirect to whoever owns or can handle it. Try it for a week.",
+      "backfires_when": null,
+      "term": "Close out, solve, or delegate",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "For every problem that comes your way—an email asking for a decision, a production problem, a dispute around on-call, a request to transfer from one team to another—you must pick one of three options:",
+      "where": "4.9 Close out, solve, or delegate"
+    },
+    {
+      "claim": "Distribute opportunity through consistent, lightweight process (rubrics, explicit budgets, structured selection) and personally nudge people who don't self-select.",
+      "mechanism": "Consistent processes build trust and prevent opportunity concentrating on favorites; many people won't apply unless invited, and seeing where they fall on a distribution motivates them.",
+      "how": "Use rubrics for every important people decision; replace vague budgets with explicit numbers; reach out to people directly and show them, e.g., that they're the only one not using their education budget; measure retention, selection rates, level distribution and time at level by cohort.",
+      "backfires_when": "It only works if you keep respecting the process when it's inconvenient, such as when a top performer wants to bypass it.",
+      "term": "Opportunity and membership",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [],
+      "quote": "Even more powerful is showing them where they fall on a distribution: it’s one thing to know that you’ve never used your education budget, and something else entirely to know that you’re the only person who isn’t using it.",
+      "where": "5.1.1 Opportunity"
+    },
+    {
+      "claim": "Select leaders for scarce critical projects through an open, structured process rather than pinging a favorite.",
+      "mechanism": "A wide cohort of project leaders increases org throughput and access to growth; private applications and explicit criteria keep less-confident people from opting out.",
+      "how": "Define scope, time commitment, requirements (say explicitly if none) and selection criteria; announce publicly; allow private applications, hide who applied, give at least three working days; nudge good candidates; select against criteria; assign a sponsor; give feedback to those not chosen; kick off and record in a public spreadsheet.",
+      "backfires_when": "It feels slow and constraining the first few times; not needed for abundant, non-critical projects.",
+      "term": "Select project leads",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "hiring"
+      ],
+      "quote": "If there are no requirements, say so explicitly; otherwise, a lot of folks will assume that there are, and will opt out.",
+      "where": "5.2 Select project leads"
+    },
+    {
+      "claim": "Treat your peers, not the team you support, as your first team.",
+      "mechanism": "Optimizing for your collective peers aligns your priorities with your manager's, lets you practice the next-level job, and creates a community of learning with better feedback.",
+      "how": "Build awareness of peers' work (weekly progress sharing, deep dives), get to know them personally (offsites), have someone referee defection, avoid zero-sum framing over headcount, and explicitly discuss shifting identity to the peer team.",
+      "backfires_when": "Collaboration is not a dominant strategy; without a referee holding people accountable, one defector leads others to defect. Zero-sum cultures make it hard. It doesn't happen organically.",
+      "term": "First team",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D1",
+        "D9"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "conflict-with-peer"
+      ],
+      "quote": "The more fully you embrace optimizing for your collective peers, the closer your priorities will mirror your manager’s.",
+      "where": "5.3 Make your peers your first team"
+    },
+    {
+      "claim": "Spend personal time with peers you don't know well so you stop projecting intentions onto them.",
+      "mechanism": "With people we don't know, we invent motives and cast them as characters in our own story; knowing them personally makes understanding and accommodation easier.",
+      "how": "Create time together (offsites, coffee, shared learning) to turn strangers into people.",
+      "backfires_when": null,
+      "term": "Evolution from character to person",
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "quote": "When we don’t know someone well, we tend to project intentions onto them, casting them as a character in a play they themselves are unaware exists.",
+      "where": "5.3 Make your peers your first team"
+    },
+    {
+      "claim": "When gathering feedback on someone for a senior role, lean into controversial feedback and listen to would-be dissenters.",
+      "mechanism": "Dissenting views surface concerns that consensus feedback hides.",
+      "how": "Collect written feedback from four or five coworkers including peers on other teams, people they've managed and people they wouldn't have; seek out critics.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "hiring",
+        "promo-case"
+      ],
+      "quote": "Lean into controversial feedback, not away from it. Listen to would-be dissenters, and hear their concerns.",
+      "where": "5.4 Consider the team you have for senior positions"
+    },
+    {
+      "claim": "Give internal candidates for senior roles a structured way to apply and be evaluated, and accept the awkwardness rather than deferring it.",
+      "mechanism": "Fair consideration is essential to an inclusive culture; avoiding the process only pushes awkwardness into gossip later.",
+      "how": "Announce roles, persuade eligible people to apply, allow a week or two; evaluate partnership, execution, vision, strategy, communication and stakeholder management via peer feedback, a 90-day plan, a vision/strategy doc with written feedback, a peer presentation and a one-on-one executive presentation.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D11",
+      "domains2": [
+        "D10",
+        "D9"
+      ],
+      "situations": [
+        "hiring",
+        "promo-case"
+      ],
+      "quote": "Don’t decide to avoid this morass of awkwardness. You can’t. You’re deferring it until later. It’ll still be awkward, but now awkwardly in the realm of gossip.",
+      "where": "5.4 Consider the team you have for senior positions"
+    },
+    {
+      "claim": "Default to standard operating procedure but change exactly one thing on each new project.",
+      "mechanism": "Balances stability with steady experimentation, limiting risk while allowing learning.",
+      "how": "For each project, pick a single new element (database, web server, front-end approach) and keep everything else standard.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "generally follow the standard operating procedure (i.e., keep doing what you’re already doing, the way you’re doing it), but always change exactly one thing for each new project.",
+      "where": "5.5 Company culture and managing freedoms"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Larson, an engineer at Yahoo! working on BOSS (powered by internal search tech Vespa), wanted to convince his team to migrate to SOLR. His manager asked him to present at the next team meeting.",
+      "roles": [
+        "narrator: engineer proposing a migration",
+        "manager"
+      ],
+      "what_happened": "Within two slides the manager stopped him: “No, no, this isn’t the way to put this together. This is like an academic presentation. You have to start from the conclusion first,” adding not to use curved lines in diagrams. It took Larson years to absorb the lesson.",
+      "lesson": "Presentations to leaders must start from the conclusion; presenting well is a learnable skill.",
+      "mistake": "Building up academically toward the conclusion.",
+      "better_move": "Lead with the conclusion and why it matters, then support it.",
+      "workplace_analog": null,
+      "principle_refs": [
+        7,
+        8
+      ],
+      "domain": "D5",
+      "situations": [
+        "presenting",
+        "decision-request"
+      ],
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "situation": "A new engineering manager believes kanban would help, but neighboring teams tried it two years ago and are still upset by the word.",
+      "roles": [
+        "new engineering manager",
+        "peer teams, skeptical"
+      ],
+      "what_happened": "Rather than confront peers, the manager measures team health and throughput, quietly runs kanban as an experiment with their own team, documents the approach in a canonical doc, and shares it in a short email without asking anyone to adopt. In Larson's experience this often led to more adoption than top-down mandates.",
+      "lesson": "Proven, documented results shared without lobbying can spread practices without authority.",
+      "mistake": "Arguing that your personal experience should override others' bad experience.",
+      "better_move": "Model, document, share.",
+      "workplace_analog": null,
+      "principle_refs": [
+        3
+      ],
+      "domain": "D8",
+      "situations": [
+        "new-role",
+        "cross-team-alignment"
+      ],
+      "where": "3.11.1 How it works"
+    },
+    {
+      "situation": "After the company's worst production incident, caused by an on-call engineer mishandling two alerts, Larson sat with his manager and CTO discussing whether to fire the engineer.",
+      "roles": [
+        "narrator: engineering manager",
+        "his manager",
+        "CTO",
+        "on-call engineer (absent)"
+      ],
+      "what_happened": "The root causes were alert fatigue, missing velocity context for disk alerts, and a hard-to-scale central database. Larson said no to firing, both because it was wrong and because the precedent would irreparably damage morale on a team already exhausted by 12-hour on-call shifts.",
+      "lesson": "Saying no combines holding a moral line with explaining what your team can bear; explaining team constraints to outsiders is core leadership work.",
+      "mistake": "Blaming an individual for a systemic failure.",
+      "better_move": "Point to systemic root causes and the team-wide consequences of the precedent.",
+      "workplace_analog": null,
+      "principle_refs": [
+        27
+      ],
+      "domain": "D3",
+      "situations": [
+        "incident-postmortem",
+        "pushback-from-senior",
+        "saying-no",
+        "being-blamed"
+      ],
+      "where": "4.2 Saying no"
+    },
+    {
+      "situation": "Larson designed a policy for which teams employees could join in a company with many remote staff and distributed offices.",
+      "roles": [
+        "narrator: policy author"
+      ],
+      "what_happened": "Goals: every office first-tier, remote engineers well-supported. Constraints: teams staffed in at most one office; office employees join teams in their office; remote employees may join any team; anyone within a 60-minute commute works from the office. A softer constraint like 'should prefer' would have constrained little and hinted at an unstated goal.",
+      "lesson": "Good policy states goals and then constraints that genuinely limit behavior.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        25
+      ],
+      "domain": "D8",
+      "situations": [
+        "written-proposal"
+      ],
+      "where": "4.1.1 Good policy is opinionated"
+    },
+    {
+      "situation": "At an early job, a coworker lived by “If you don’t ask for it, you’ll never get it,” constantly escalating to management for exceptional treatment.",
+      "roles": [
+        "narrator: coworker",
+        "escalating coworker",
+        "management"
+      ],
+      "what_happened": "The constant escalations grated against Larson's belief that consistency is a precondition of fairness, and later shaped his view that exception-tolerant environments are biased and inefficient.",
+      "lesson": "Frequent exceptions undermine fairness and alignment; work the policy instead.",
+      "mistake": "Management handling exceptions one by one.",
+      "better_move": "Batch escalations as inputs to scheduled policy revisions.",
+      "workplace_analog": null,
+      "principle_refs": [
+        26
+      ],
+      "domain": "D8",
+      "situations": [],
+      "where": "4.1 Work the policy, not the exceptions"
+    },
+    {
+      "situation": "After two years of heads-down execution at struggling Digg, Larson joined SocialCode via acquisition.",
+      "roles": [
+        "narrator: manager in new acquiring company"
+      ],
+      "what_happened": "He jumped straight into 'execute, execute, execute' mode and hit instant conflict he couldn't explain. He notes the reverse also happens: managers from established firms join startups and leave behind ineffective initiatives.",
+      "lesson": "Behaviors that worked in one growth context can be disruptive in another; treat a new context as a brand-new role.",
+      "mistake": "Carrying over his previous context's style unchanged.",
+      "better_move": "Diagnose whether the new area is high-growth or stable and adapt.",
+      "workplace_analog": null,
+      "principle_refs": [
+        35,
+        36
+      ],
+      "domain": "D11",
+      "situations": [
+        "new-role"
+      ],
+      "where": "4.4 Managing in the growth plates"
+    },
+    {
+      "situation": "Larson facilitated a learning community of engineering managers that started with content-rich presentations.",
+      "roles": [
+        "narrator: facilitator",
+        "engineering managers"
+      ],
+      "what_happened": "Dense slides failed: people disengaged and attendance dropped. Iterating to brief content, short breakout discussions, share-backs, familiar topics and check-ins worked consistently and was quick to prepare.",
+      "lesson": "Peer learning works when the facilitator steps back and people learn from each other.",
+      "mistake": "Lecturing with dense content.",
+      "better_move": "Facilitate short discussions in small groups.",
+      "workplace_analog": null,
+      "principle_refs": [
+        24
+      ],
+      "domain": "D8",
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "where": "3.15 Communities of learning"
+    },
+    {
+      "situation": "An engineering manager wanted VP roles but felt nobody would gamble on him, so he planned to join a fast-growing company to grow team size. Larson admits doing the same; at Digg he became Director because the company shrank.",
+      "roles": [
+        "engineering manager seeking VP",
+        "narrator"
+      ],
+      "what_happened": "Larson concluded titles are inflationary and team size zero-sum, and that leading hard cross-cutting projects gives the same growth. He changed his hiring pitch from 'grow your team' to 'grow scope through broad, complex projects.'",
+      "lesson": "Pursue scope, not headcount or title; there's less competition for hard work.",
+      "mistake": "Equating career progress with team size.",
+      "better_move": "Find an organizational gap and fill it.",
+      "workplace_analog": null,
+      "principle_refs": [
+        40
+      ],
+      "domain": "D9",
+      "situations": [
+        "promo-case"
+      ],
+      "where": "4.7 Finding managerial scope"
+    },
+    {
+      "situation": "A manager newly supporting managers rather than a team felt low-grade anxiety about their impact.",
+      "roles": [
+        "engineering manager of managers",
+        "narrator: advisor"
+      ],
+      "what_happened": "Larson explained that the skill that scales worst is outworking problems, and proposed that every incoming problem be closed out, solved as a category, or delegated, trying it for a week.",
+      "lesson": "Transitioning to larger scope requires converting effort into leverage.",
+      "mistake": "Trying to personally grind through every problem.",
+      "better_move": "Close out, solve, or delegate.",
+      "workplace_analog": null,
+      "principle_refs": [
+        45
+      ],
+      "domain": "D12",
+      "situations": [
+        "new-role"
+      ],
+      "where": "4.9 Close out, solve, or delegate"
+    },
+    {
+      "situation": "Larson hired for manager-of-managers roles and had to fairly consider several internal candidates.",
+      "roles": [
+        "narrator: hiring leader",
+        "internal candidates",
+        "peers",
+        "executive"
+      ],
+      "what_happened": "Candidates wrote 90-day plans and vision/strategy docs, received written feedback and revised them, presented to peers and one-on-one to an executive, with written peer and team feedback collected. It generated more useful feedback than anything else he did that year, despite the awkwardness of candidates interviewing rivals.",
+      "lesson": "A structured internal process is fair, builds skills and gives safe practice; awkwardness can't be avoided, only deferred.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        50,
+        51
+      ],
+      "domain": "D11",
+      "situations": [
+        "hiring",
+        "promo-case"
+      ],
+      "where": "5.4 Consider the team you have for senior positions"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "Opening a leadership update with historical narrative",
+      "line": "Last year, we had trouble closing several important customers due to concerns about our scalability. We identified our databases as our constraints to scaling, and since then our focus has been moving to a new sharding model that enables horizontal scaling. That’s going well, and we expect to finish in Q3.",
+      "avoid": false,
+      "instead": null,
+      "why": "Compresses problem, diagnosis, current work and ETA into a few sentences that orient executives.",
+      "domain": "D5",
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "use_when": "Drafting the first lines of an exec presentation",
+      "line": "Why should anyone care?",
+      "avoid": false,
+      "instead": null,
+      "why": "Answering this in one or two sentences ties the topic to business value up front.",
+      "domain": "D5",
+      "situations": [
+        "exec-update",
+        "presenting"
+      ],
+      "where": "3.13 Presenting to senior leadership"
+    },
+    {
+      "use_when": "Validating your team's list of incoming asks with dependent stakeholders",
+      "line": "Does this seem like the right list of tasks?",
+      "avoid": false,
+      "instead": null,
+      "why": "Surfaces undocumented asks and gets stakeholders to co-own the list you prioritize from.",
+      "domain": "D4",
+      "situations": [
+        "scope-negotiation",
+        "cross-team-alignment"
+      ],
+      "where": "4.2.3 Priorities"
+    },
+    {
+      "use_when": "Opening a group discussion or learning session",
+      "line": "Your name, your team, and one sentence about what’s on your mind.",
+      "avoid": false,
+      "instead": null,
+      "why": "A 20-30 second check-in helps people meet each other, especially in growing groups.",
+      "domain": "D8",
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "where": "3.15 Communities of learning"
+    },
+    {
+      "use_when": "Telling an applicant they weren't picked to lead a project because they already have a strong track record",
+      "line": "You’ve already done something great and we want to create room for another person to learn.",
+      "avoid": false,
+      "instead": null,
+      "why": "The source says this is a totally reasonable, honest reason to give.",
+      "domain": "D10",
+      "situations": [
+        "giving-feedback"
+      ],
+      "where": "5.2 Select project leads"
+    },
+    {
+      "use_when": "Diagnosing why a team or org can't adopt a process",
+      "line": "With the right people, any process works, and with the wrong people, no process works.",
+      "avoid": false,
+      "instead": null,
+      "why": "Reframes process debates toward the people and relationships involved.",
+      "domain": "D10",
+      "situations": [],
+      "where": "4.3.3 People over process"
+    }
+  ],
+  "notes": ""
+}

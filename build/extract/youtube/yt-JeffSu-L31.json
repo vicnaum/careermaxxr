@@ -1,0 +1,174 @@
+{
+  "unit": "yt-JeffSu-L31",
+  "source": {"type": "youtube", "title": "Jeff Su", "author": "Jeff Su", "year": 2026},
+  "principles": [
+    {
+      "claim": "Keep your resume formatting plain: one column, conventional section headings, no skill bars or heavy graphics, exported as a selectable-text PDF under about 2.5 MB.",
+      "mechanism": "Most employers now screen with AI software that reads simple text-based resumes more accurately than visual ones, and some parsers reject large files, so a fancy layout can hide strong qualifications.",
+      "how": "Use headings like Summary, Experience, Education, Skills; avoid icons, images and skill bars. Check the exported PDF by trying to highlight and copy the text; if you can't, the text is trapped in an image.",
+      "backfires_when": "Local norms differ (e.g. headshots are expected in China); follow the local convention.",
+      "term": "Pass the AI",
+      "evidence": "research",
+      "domain": "D11",
+      "domains2": [],
+      "situations": ["interview"],
+      "quote": "keep the formatting intentionally boring. Use one column and conventional headings like summary, experience, education, and skills.",
+      "where": "N1Fm4JYae1I [03:01]"
+    },
+    {
+      "claim": "Tailor your resume to each role by describing work you actually did in the job description's language, but do not stuff in every keyword.",
+      "mechanism": "Tailored resumes got far more interviews (5.71% vs 3.09%), yet those with the highest keyword coverage got 21% fewer interviews than moderate ones, because screeners and readers detect padding that isn't backed by experience.",
+      "how": "Give an AI the job description and your base resume; ask it first to identify the problems the employer needs solved and the skills that matter most, only then to suggest stronger bullets. Review every suggestion and keep only what you can prove.",
+      "backfires_when": "Keyword stuffing: cramming in every phrase from the posting regardless of your real experience lowers interview rates.",
+      "term": "keyword mapping vs keyword stuffing",
+      "evidence": "research",
+      "domain": "D11",
+      "domains2": [],
+      "situations": ["interview"],
+      "quote": "if you can't point to a real experience that supports a keyword, remove it.",
+      "where": "N1Fm4JYae1I [05:01]"
+    },
+    {
+      "claim": "Write the facts of each accomplishment yourself first, then use AI only to sharpen the wording without changing the facts.",
+      "mechanism": "AI help on spelling and wording raised hiring probability, but unrestrained AI made applicants' pitches more similar and harder to distinguish; hiring managers reject generic AI-heavy resumes that show no effort.",
+      "how": "Brain-dump each experience covering three things: the final result, what you specifically contributed, and how you achieved it. Then give the AI the notes plus the job description and ask it to strengthen wording without changing facts; keep only language you could explain naturally in an interview.",
+      "backfires_when": "Lazy prompts like 'make my resume better' produce generic phrases ('results-driven professional') that recruiters are tired of.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D11",
+      "domains2": ["D5"],
+      "situations": ["interview"],
+      "quote": "So, do the hard thinking first, then use AI to make that thinking more clear and concise.",
+      "where": "N1Fm4JYae1I [08:05]"
+    },
+    {
+      "claim": "Quantify the impact of each resume bullet instead of listing responsibilities, using the format: accomplished X as measured by Y by doing Z.",
+      "mechanism": "Two people with identical responsibilities can produce very different results; quantified resumes saw 75% higher interview rates because numbers make the difference visible.",
+      "how": "Ask (or have an AI ask you) which metrics matter for each experience: not only revenue but time saved, speed, scale, accuracy. Supply numbers you can verify, then rewrite each bullet as X/Y/Z without adding or changing any facts.",
+      "backfires_when": null,
+      "term": "Google's XYZ formula",
+      "evidence": "research",
+      "domain": "D11",
+      "domains2": ["D9", "D5"],
+      "situations": ["interview", "promo-case"],
+      "quote": "rewrite each bullet using Google's XYZ formula. Accomplish X as measured by Y by doing Z.",
+      "where": "N1Fm4JYae1I [09:05]"
+    },
+    {
+      "claim": "Prove a skill with a concrete achievement or inspectable work rather than listing it in a skills section.",
+      "mechanism": "60% of hiring managers want proof of AI skills rather than a list; role-relevant demonstrated skills raised interview selection by up to 15 points in an Oxford experiment.",
+      "how": "Make the first bullet under each role a relevant achievement showing the skill applied to a real problem; if you lack one, do a small project aimed at the target job and list it in a Projects section; link to a portfolio (GitHub or a doc explaining situation, how/why, and what changed).",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "research",
+      "domain": "D11",
+      "domains2": ["D9"],
+      "situations": ["interview"],
+      "quote": "writing ChatGPT in your skills section is not enough. You need to actually demonstrate how you use AI to solve a problem for the role you're applying for.",
+      "where": "N1Fm4JYae1I [11:05]"
+    },
+    {
+      "claim": "Unless you are a fresh graduate, put your work experience above your education on a resume.",
+      "mechanism": "Most hiring managers (86%) value relevant work experience over formal education, so lead with what they weigh most.",
+      "how": "Order sections Summary, Experience, then Education and Skills.",
+      "backfires_when": "You are a fresh graduate with little relevant experience.",
+      "term": null,
+      "evidence": "research",
+      "domain": "D11",
+      "domains2": [],
+      "situations": ["interview"],
+      "quote": "unless you're a fresh graduate, put your experience above your education since 86% hiring managers value relevant work experience over formal education.",
+      "where": "N1Fm4JYae1I [12:05]"
+    },
+    {
+      "claim": "When summarizing a discussion thread, split the summary into decisions, action items, and open questions.",
+      "mechanism": "A fixed three-part structure lets readers instantly see what was settled, who must act, and what is still unresolved.",
+      "how": "Under three headings list decisions made, action items (with owners), and open questions; similarly lead calendar/meeting descriptions with the bottom line up front followed by three short context bullets.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": ["D8"],
+      "situations": ["meeting-facilitation", "exec-update"],
+      "quote": "when summarizing Slack threads, always separate the output into decisions, action items, and open questions.",
+      "where": "KmcTu2EigTs [09:13]"
+    },
+    {
+      "claim": "Make every slide headline state the insight and spell out acronyms in headlines.",
+      "mechanism": "Headlines that carry the conclusion let the audience get the message from titles alone; acronyms in headlines lose readers who don't share the jargon.",
+      "how": "Do a dedicated headline pass over the deck, rewriting each title as a takeaway sentence and expanding acronyms like GTM or SKU.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": ["presenting", "exec-update"],
+      "quote": "Don't use acronyms in slide headlines, spell them out.",
+      "where": "cEEw1AbeysI [11:10]"
+    }
+  ],
+  "cases": [],
+  "phrasings": [
+    {
+      "use_when": "writing a tailored resume bullet for a customer success role",
+      "line": "Delivered customer support, customer service, and customer-focused communication to improve the customer experience.",
+      "avoid": true,
+      "instead": "Reduced customer complaints by 31% using AI to create an onboarding email sequence from help center documents.",
+      "why": "Keyword stuffing repeats posting phrases without evidence; the mapped version shows a concrete result and method.",
+      "domain": "D11",
+      "situations": ["interview"],
+      "where": "N1Fm4JYae1I [04:01]"
+    },
+    {
+      "use_when": "describing your experience in a resume summary or bullet",
+      "line": "Spearheaded cross-functional initiatives to drive operational excellence",
+      "avoid": true,
+      "instead": null,
+      "why": "Generic AI-style phrasing appears across many resumes and makes candidates indistinguishable.",
+      "domain": "D11",
+      "situations": ["interview"],
+      "where": "N1Fm4JYae1I [06:02]"
+    },
+    {
+      "use_when": "writing a resume summary line",
+      "line": "Result-driven professional with a proven track record of success.",
+      "avoid": true,
+      "instead": null,
+      "why": "Hiring managers are sick of this generic output from lazy AI prompts.",
+      "domain": "D11",
+      "situations": ["interview"],
+      "where": "N1Fm4JYae1I [07:04]"
+    },
+    {
+      "use_when": "turning a messy note about a cross-team fix into a resume bullet",
+      "line": "Decreased duplicate tickets by 50% by creating a shared refund guide for sales and support so customers received consistent answers.",
+      "avoid": false,
+      "instead": null,
+      "why": "States the result, your contribution and how, with facts unchanged from your notes.",
+      "domain": "D11",
+      "situations": ["interview", "promo-case"],
+      "where": "N1Fm4JYae1I [08:05]"
+    },
+    {
+      "use_when": "a bullet that only lists a responsibility",
+      "line": "Responsible for planning social media campaigns.",
+      "avoid": true,
+      "instead": "Drove a 30% year-on-year increase in short-form views within 2 months by testing different video openings and repeating the best performing formats.",
+      "why": "Responsibilities look identical across candidates; a quantified XYZ result stands out.",
+      "domain": "D11",
+      "situations": ["interview", "promo-case"],
+      "where": "N1Fm4JYae1I [08:05]"
+    },
+    {
+      "use_when": "demonstrating a tool skill as the first bullet under a role",
+      "line": "cut weekly customer feedback reporting from 2 hours to 30 minutes by using Claude Code to build a shared database with recurring issues.",
+      "avoid": false,
+      "instead": null,
+      "why": "Shows the skill applied to a real problem with a measurable result instead of just naming the tool.",
+      "domain": "D11",
+      "situations": ["interview"],
+      "where": "N1Fm4JYae1I [11:05]"
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,75 @@
+{
+  "unit": "yt-JeffSu-L30",
+  "source": {"type": "youtube", "title": "Jeff Su", "author": "Jeff Su", "year": 2026},
+  "principles": [
+    {
+      "claim": "Format a weekly leadership update as three top-line metrics first, then three highlights and three lowlights, in under 300 words.",
+      "mechanism": "Leaders skim. A short, fixed shape puts the numbers they care about first and shows both wins and problems, so the update reads as honest and is quick to take in.",
+      "how": "When you combine updates from several teams, don't paste the raw content together. Pick three metrics that cover all the teams, then list three highlights and three lowlights, and cap it at 300 words. Use the same format every week so readers know where to look.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": ["D9"],
+      "situations": ["exec-update"],
+      "quote": "Lead with three top-line metrics across all teams, then give me three highlights and three lowlights. Keep it within 300 words.",
+      "where": "z9rdrNrkvDY [12:11]"
+    },
+    {
+      "claim": "Lead with the bottom line and put supporting detail and context after it.",
+      "mechanism": "Readers decide in the first lines whether to keep reading. Putting the conclusion first means they get it even if they stop there.",
+      "how": "Open every brief, summary or reply with the conclusion or decision. Put background, context and supporting details below it. This applies to meeting briefs and recap emails too.",
+      "backfires_when": null,
+      "term": "Bottom line up front (BLUF)",
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [],
+      "situations": ["exec-update", "written-proposal"],
+      "quote": "A communication rule to always lead with a bottom line up front, followed by supporting details",
+      "where": "7GkIWPPC9i0 [13:13]"
+    },
+    {
+      "claim": "After a meeting, check what was actually said against the written notes so that no commitment gets lost, then send attendees a recap when one is needed.",
+      "mechanism": "Notes miss things. Promises that never reach the written record get forgotten quietly, and later that looks like dropping the ball.",
+      "how": "Compare the transcript or your memory with the shared notes and list any commitments or action items that are missing. Then send a recap email to attendees with the decisions and action items. Skip it when the meeting doesn't need one.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": ["D8"],
+      "situations": ["meeting-facilitation", "cross-team-alignment"],
+      "quote": "check the Gemini transcript against the meeting notes in Notion and surface commitments that didn't make it into the notes.",
+      "where": "z9rdrNrkvDY [09:05]"
+    },
+    {
+      "claim": "Before writing a new email, look for an existing thread with that person on the same topic and reply there.",
+      "mechanism": "Splitting one topic across several threads breaks up the context and annoys people. Keeping one thread keeps the history in one place.",
+      "how": "Search your mail for a thread with the recipient on that topic before you draft. Reply in it rather than starting a fresh one.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [],
+      "situations": [],
+      "quote": "Before drafting any email, search Gmail for existing threads with the recipient on the same topic, right?\" Since I hate it when people start new threads for no reason.",
+      "where": "0_dSWLOHKng [17:11]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "When Jeff Su worked at Google, several teams sent him weekly updates, each in a different format. He had to combine them into one clean update for leadership.",
+      "roles": ["narrator: marketing lead at Google consolidating updates", "three teams sending raw updates", "leadership: audience"],
+      "what_happened": "His first combined draft looked good but was far too dense. He changed it to lead with three top-line metrics across all teams, then three highlights and three lowlights, all within 300 words. That became his repeatable weekly-report format.",
+      "lesson": "An update stitched together from raw team content is too dense for leaders. A short, fixed shape with metrics first and both wins and problems works better.",
+      "mistake": "The first draft was a dense merge of every team's raw update.",
+      "better_move": "Three top-line metrics, three highlights, three lowlights, under 300 words.",
+      "workplace_analog": null,
+      "principle_refs": [0],
+      "domain": "D5",
+      "situations": ["exec-update"],
+      "where": "z9rdrNrkvDY [11:09]"
+    }
+  ],
+  "phrasings": [],
+  "notes": "Almost the whole unit is AI-tool tutorials (NotebookLM, Claude Cowork, Gemini Spark), so only a few work-communication lessons could be extracted."
+}

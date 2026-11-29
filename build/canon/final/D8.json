@@ -1,0 +1,3579 @@
+{
+ "domain": "D8",
+ "title": "Staff+ leverage, influence without authority and technical direction",
+ "intro": "For a Staff Engineer, this domain is the core of the job: getting large technical outcomes to happen through people you don't manage. Past senior level your own output stops being the measure; what counts is whether teams align on a direction, whether good decisions get made and recorded, whether cross-team work actually finishes, and whether the engineers around you grow. Almost none of that comes with formal authority, so it runs on relationships, credibility, clear writing and judgment about where to spend limited time.\n\nA few big ideas organise the canon. First, leverage: choose the few problems that need someone at your level, finish them, and make yourself unnecessary everywhere else. Second, influence is earned before it is spent: relationships built before you need them, trust from reliable small deliveries, being easy to work with, and visibly living the standards you want copied (remembering that your casual remarks land as instructions). Third, decisions need structure: say who decides and how before debating, push decisions to whoever holds the facts with one accountable owner, size debate to reversibility, decide when it's good enough, then commit. Fourth, direction must be written, explained by its 'why', pre-wired with key people, backed by a sponsor and staffed, or it doesn't exist. Fifth, start from the real problem and the business goal, not the requested solution.\n\nThe sources pull in a few directions. Consensus-minded sources (Crucial Conversations, alexanderlyon) favour broad involvement and consensus on big calls, while others (An Elegant Puzzle, The Hard Thing About Hard Things, High Output Management) warn that committees drift to safe, incremental answers and want one informed owner to decide; the reconciliation is broad input with explicit decision rights and a named owner, with consensus reserved for decisions everyone must actively carry. The 48 Laws advises showing only finished work and reading what leaders want to hear, while most engineering sources say share rough work early and tell leaders what you actually think; for a Staff engineer, early sharing with readiness labels and candid-but-request-framed pushback is the default, with tact about timing. Sources also disagree on stretch delegation versus matching people's strengths, bold versus merely achievable targets, and whether being liked or being effective with peers matters more; choose by the stakes and the trust already in place.\n\nDefence-awareness matters too: several entries (dominance contests, promotion-driven complexity, fake urgency, gatekeeping) are there to help you recognise unhealthy dynamics rather than to imitate them.",
+ "sections": [
+  {
+   "title": "What the Staff role is: leverage through others",
+   "summary": "Past senior, the job is multiplying impact through people you don't manage: choosing Staff-worthy problems, owning what falls between teams, and acting without waiting for permission.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-023",
+      "D11-01-057"
+     ],
+     "tier": "core",
+     "title": "Past senior, impact runs through influence, not authority",
+     "claim": "Beyond senior level, growth comes from multiplying impact through people you don't manage; expect the role to run on persuasion and alliances rather than positional authority, and to be ambiguous.",
+     "mechanism": "One person's output has a hard ceiling and higher levels are judged on scope of influence. A great system has no impact until others agree and adopt it, so influence is the bottleneck. At higher levels issues are ambiguous, data can't settle them, and outcomes depend on alliances and trust. Skills that worked with direct reports fail with people you don't control, and those who expect authority get frustrated. People route around brilliant engineers who are exhausting to work with.",
+     "how": "Expect much of the job to be finding the right problems, selling ideas and driving adoption by other teams. Build relationships and alliances, explain ideas clearly, and accept uncertainty as part of the job. Aim to make the people you talk with better rather than proving you're right.",
+     "limits": "Doing it only to prove you can may leave you in a job you don't want.",
+     "staff_eng": "Your promo case at Staff is the three teams that adopted your design pattern, not the service you wrote; a new Staff engineer can't order teams onto a platform, so the work is building the case and the coalition.",
+     "situations": [
+      "promo-case",
+      "cross-team-alignment",
+      "new-role"
+     ],
+     "terms": [
+      "force multiplier",
+      "influence without authority"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-022",
+      "D7-01-036"
+     ],
+     "tier": "core",
+     "title": "Past the technical bar, people and leadership skills differentiate",
+     "claim": "Treat technical skill as the baseline: at Staff and above, communication, influence, relationships and reaching beyond your lane matter as much as technical depth.",
+     "mechanism": "Technical ability can be hired; combined with the ability to express ideas and lead it is scarce. Past a competence threshold decision-makers can't distinguish coding quality but notice who connects work to goals, explains trade-offs and makes partners look good. From senior level up the bottleneck shifts to communication, reputation and growing others; Staff engineers with leadership gaps get labelled expensive to involve and sidelined. Part of the value is stepping outside your lane in a crisis and considering long-term impact.",
+     "how": "Deliberately build communication, explaining trade-offs to stakeholders, managing up and reputation; help peers like PMs succeed. Help wherever needed in a crisis and think about recurrence and maintainability, not just the fix. Don't rely on 'I get my work done'.",
+     "limits": "Technical depth still matters: in deeply technical forums non-technical leaders get destroyed.",
+     "staff_eng": "At Staff the promo case rests on how you moved decisions across teams; during an incident outside your area, jump in to coordinate and afterwards drive the fix that prevents recurrence.",
+     "situations": [
+      "promo-case",
+      "cross-team-alignment",
+      "incident-postmortem"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-034",
+      "D8-03-027",
+      "D10-02-053"
+     ],
+     "tier": "core",
+     "title": "Act on unowned problems without waiting for permission or a title",
+     "claim": "When you see a need nobody owns, take ownership and fix it, without waiting for a title, a promised reward or permission, and persist through pushback.",
+     "mechanism": "People notice whoever solves visible problems and start treating them as a leader; most people wait for the manager while the manager waits for someone to step up. Waiting for requests makes people ask what you do, and blame-proofing or complaining signals a follower. Drive is noticed slowly, and persistence past excuses is what gets entrenched problems fixed. When a leader visibly fixes small annoyances, people copy the behaviour.",
+     "how": "Claim problems nobody owns, small or large; launch initiatives yourself, set goals for the group, coach peers and facilitate consensus. In a crisis, own the fix instead of defending yourself, and pair every complaint with a proposed fix.",
+     "limits": "Drive can harden into stubbornness; pair it with adaptability. People who believe doing their job very well will get them promoted skip this and stall.",
+     "staff_eng": "During an outage, take the incident-commander role instead of proving your service wasn't at fault; organizing the fix for a flaky shared CI nobody owns is exactly the evidence a Staff promo case needs.",
+     "situations": [
+      "incident-postmortem",
+      "team-crisis",
+      "promo-case",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-04-076",
+      "D11-01-068"
+     ],
+     "tier": "core",
+     "title": "Choose scope and problems that need a Staff engineer",
+     "claim": "Agree a defined scope, focus on the highest-leverage duties, and regularly check that your current work actually needs someone at Staff level; if you can't explain why, you're probably on the wrong thing.",
+     "mechanism": "Staff time is expensive leverage. With too broad a scope everything is your problem: side quests, no story, a bottleneck. A senior person on mid-level work leaves senior problems unsolved, and an extra leader can slow a well-staffed project. Concentration builds knowledge and relationships faster. Overloaded teams say no to off-roadmap work; underallocated orgs spawn competing stalled projects.",
+     "how": "For each project ask what would go wrong without Staff involvement and hand off what doesn't need you. If scope is too broad, pick one area and solve problems completely; focus on the 5-10% of duties with most leverage; avoid projects already full of senior leaders. In overworked orgs pick work that frees time and needs few commitments; in idle ones back one project and rally others to it.",
+     "limits": null,
+     "staff_eng": "In your scope conversation with your manager, name the one area you'll own end to end this half; if you're spending weeks on a feature a Senior could own, hand it over and pick up the cross-team problem nobody is driving.",
+     "situations": [
+      "1on1-manager",
+      "promo-case",
+      "saying-no"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-004",
+      "D8-02-048"
+     ],
+     "tier": "core",
+     "title": "Optimize for leverage, not throughput",
+     "claim": "Raise your output by changing which work you do, concentrating on the few high-leverage activities, rather than doing the same work faster, alone or for more hours.",
+     "mechanism": "Output is the sum of each activity times its leverage, so speeding up low-leverage work matters less than choosing the one to three activities that multiply results. Execution volume isn't leverage; leverage is people asking your opinion before deciding, controlling your focus and shaping direction. Aligning many people multiplies impact far beyond your own output, while working alone stalls once your momentum runs out. Knowing evaluation criteria and where decisions are made aims effort.",
+     "how": "Audit your activity mix and move time to high-leverage work. Say no on purpose, let some fires burn, learn how you're evaluated, show up where decisions are made, and build skills (like automation) that multiply each hour. Use others' skills instead of making shared work a solo mission; treat scaling through alignment as a slow ground war. Keep an exit plan for resilience through reorgs.",
+     "limits": "Taking credit for others' work when your position isn't secure looks like pushing people out. Some people can sustain very long hours; that is a skill, just not leverage.",
+     "staff_eng": "A week spent fixing bugs a team could fix wastes leverage; the same week aligning three teams on an architecture direction, or getting into the planning meeting where priorities are set, changes hundreds of engineers' work.",
+     "situations": [
+      "cross-team-alignment",
+      "saying-no",
+      "promo-case"
+     ],
+     "terms": [
+      "leverage",
+      "managerial output"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-075",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D11-01-069",
+      "D8-01-075"
+     ],
+     "tier": "standard",
+     "title": "Own the problems and outcomes that fall between teams",
+     "claim": "Treat problems that fall between team boundaries, including culture gaps, as yours, and on cross-team work own the whole outcome rather than your slice.",
+     "mechanism": "Team boundaries leave some work owned by nobody and some by two teams, and information gets lost between teams; issues like onboarding or isolation have no formal owner, so nobody fixes them unless someone with broad scope steps up. Someone who sees the whole system catches dropped work, mediates conflicts and judges proposals with full context.",
+     "how": "Scope yourself to a whole system or problem domain; look for unowned cross-team issues, take them on explicitly, and track the gaps between teams.",
+     "limits": null,
+     "staff_eng": "Be accountable for end-to-end checkout latency, not just your service's slice; if onboarding across three teams is broken and nobody owns it, claim it.",
+     "situations": [
+      "cross-team-alignment",
+      "scope-negotiation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-04-005",
+      "D8-03-068"
+     ],
+     "tier": "standard",
+     "title": "Do the important work that won't happen without you",
+     "claim": "When you can't do everything, prioritize work essential to long-term success that nobody else will do, including critical but unglamorous work, and only take on things whose strategic importance you can explain.",
+     "mechanism": "As scope grows, important work exceeds capacity and every choice has high opportunity cost. Work you're merely faster at can be done by others, while work at the intersection of your strengths and what you care about has no substitute. Important work is often invisible and grungy; owning it makes you costly to lose and builds goodwill.",
+     "how": "Sort your list by 'would this happen if I didn't do it?' and protect those items, accepting lower quality on routine work. Before taking work, articulate why it matters strategically; volunteer for essential grunt work.",
+     "limits": "Unglamorous work may make promotion harder even though you'll be considered safe.",
+     "staff_eng": "Hand off the tickets you'd just do faster and spend the time on the migration strategy nobody else is positioned to drive; owning the neglected deploy system is worth it if you can explain how it unblocks every team.",
+     "situations": [
+      "scope-negotiation",
+      "promo-case"
+     ],
+     "terms": [
+      "glue work"
+     ],
+     "tensions": "P05232 notes such work may hinder promotion; P03886 argues important invisible work is the job."
+    },
+    {
+     "tid": "D8-02-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-016",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-015",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-01-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-086",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D9-01-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-077",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-074",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-074",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-04-087",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-105",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-079",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-091",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-07-065",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-096",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-097",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-033",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Earning influence: relationships, trust and example",
+   "summary": "Without authority, influence comes from relationships built before you need them, trust earned in small things, being easy to work with, and visibly living the standards you ask of others.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-064",
+      "D8-03-024",
+      "D3-06-041"
+     ],
+     "tier": "core",
+     "title": "Build relationships before you need them",
+     "claim": "Map the teams connected to yours and start working relationships through regular, no-agenda, preferably live contact before you need anything from them.",
+     "mechanism": "In large orgs it's unclear who you depend on; prior relationships let you move fast when you need a change or hit conflict. Closeness grows from frequency and proximity of contact more than shared interests, and relationships start with someone making the first move. With people we don't know we invent motives and cast them in our own story; face-to-face or video reveals the person behind emails and PRs.",
+     "how": "Draw the dependency map and check it with peers. Hold short intro meetings and regular catch-ups with project leads and managers; start remote relationships with a 1:1 video call. Initiate, keep a steady cadence, use light topics and add depth gradually.",
+     "limits": "Don't divulge everything at once. Forced fun backfires, and video is a challenging format for some.",
+     "staff_eng": "Set a monthly 20-minute catch-up with the tech lead of each upstream team, so the day you need their API changed it's a favour between colleagues and the next conflict gets resolved charitably.",
+     "situations": [
+      "cross-team-alignment",
+      "networking",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-023",
+      "D8-04-088"
+     ],
+     "tier": "core",
+     "title": "Be easy to work with; relationships are working capital",
+     "claim": "Be easy to involve and treat people well, and measure success partly by whether people want to work with you; a difficult brilliant engineer is a liability.",
+     "mechanism": "Personal conflict derails more projects than technical complexity; a difficult engineer lowers others' output, blocks cross-team collaboration and teaches the wrong behaviour. At Staff level impact runs through collaboration, and relationship capital lets you keep asking 'why' without annoying people. Collaborative relationships feel slow to start but finish work without disruption.",
+     "how": "Prioritize collaboration over winning points; invest in relationships including with non-engineers; rethink your approach if people avoid you. You can lead as an introvert but not as a jerk.",
+     "limits": null,
+     "staff_eng": "Teams stop inviting the Staff engineer who wins every review argument; before challenging a PM's roadmap, a history of coffee chats decides whether it lands as help or attack.",
+     "situations": [
+      "conflict-with-peer",
+      "design-review",
+      "networking",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "P01623 (The Hard Thing About Hard Things) says effectiveness with peers matters more than being liked; P04138 (The Staff Engineer's Path) makes whether people want to work with you the measure of success."
+    },
+    {
+     "tid": "D10-01-087",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-01-035",
+      "D8-04-004",
+      "D12-04-089"
+     ],
+     "tier": "core",
+     "title": "You set the culture by what you visibly do",
+     "claim": "Engineers copy what senior people actually do, reward and pay attention to, so model the standards you want, hold yourself to them, and keep asking for them until they become norms.",
+     "mechanism": "Early-career engineers copy the people they want to become; seniority makes your behaviour the implicit norm, so your shortcuts become team habits. Standards seniors ignore aren't enforceable, and what gets promoted defines culture more than written values. Noisy, visible attention from a senior person signals a process matters, and a surprising rule tied to a core value makes people ask why. Until people believe in a practice you push compliance by hand; once anything else seems weird, it sustains itself.",
+     "how": "Always be the one who asks for tests, monitoring and docs, and model them in your own work; scale it with templates. Visibly review others' work in processes you care about and send weak versions back. Be open about your mistakes and run blameless reviews. For a behaviour change, pick a small, surprising rule tied to a real value rather than a slogan.",
+     "limits": "Blameless learning only works if the culture supports it; a rule or perk that conflicts with your actual values is not culture.",
+     "staff_eng": "If you rubber-stamp PRs or merge without tests 'just this once', so will everyone; writing the first good postmortems and leaving one thoughtful review comment a week sets the bar more than a policy page.",
+     "situations": [
+      "design-review",
+      "incident-postmortem",
+      "giving-feedback"
+     ],
+     "terms": [
+      "blameless postmortem"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-02-059",
+      "D9-01-037",
+      "D6-04-043"
+     ],
+     "tier": "core",
+     "title": "Your casual comments land as instructions",
+     "claim": "With a senior title, your offhand remarks, half-formed ideas and preference comments are taken as direction, so choose deliberately when and how you weigh in and label speculation as such.",
+     "mechanism": "People scrutinise those with power, assume you know what you're talking about and seek your approval, so speculation gets less scrutiny and more weight and throwaway remarks can redirect a project. Preference comments pull decisions toward you and take ownership away, and senior people can steer the org toward pet projects.",
+     "how": "Before commenting, ask 'does this change the outcome?' and skip style comments. Clarify when something is just a thought, or think it through before voicing it. Periodically audit your pet ideas and check whether you're pushing one for yourself or for the org.",
+     "limits": null,
+     "staff_eng": "A Staff engineer's passing 'I'd probably use Kafka here' or 'we should rewrite this in Rust' can send a team off planning it; label musings explicitly as non-binding or skip them.",
+     "situations": [
+      "design-review",
+      "cross-team-alignment",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D3-05-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-081",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-082",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-083",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-066",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-058",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-054",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-034",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-049",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-01-084",
+      "D8-05-014"
+     ],
+     "tier": "standard",
+     "title": "Emerge as a leader by avoiding disqualifiers and blending task with care",
+     "claim": "In groups without a named lead, first avoid the traits that rule you out (too quiet, rigid, aggressive, bossy, talkative or uninformed), then balance moving the task forward with visible respect and embody what the group stands for.",
+     "mechanism": "Research on leaderless groups found members strike off candidates one by one and whoever remains leads almost by default; being vague, self-effacing or too focused on feelings to decide also disqualifies. Emergent leaders are chosen for a blend of task efficiency and consideration, and under uncertainty groups pick someone who represents their core values. Leadership is mostly persuading and casting direction rather than controlling.",
+     "how": "Come informed, contribute and decide, but don't dominate, boss or attack. Move the work forward while listening and bringing others' points in; align visibly with the team's values; persuade rather than command.",
+     "limits": null,
+     "staff_eng": "In a new cross-team working group with no named lead, being prepared and decisive without steamrolling, while making sure the quiet team's concern gets airtime, is often what makes the group turn to you.",
+     "situations": [
+      "cross-team-alignment",
+      "meeting-facilitation",
+      "new-role"
+     ],
+     "terms": [
+      "emergent leadership",
+      "leadership by residue"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-036",
+      "D8-03-029"
+     ],
+     "tier": "standard",
+     "title": "Lead by example, calmly; never exempt yourself",
+     "claim": "Earn credibility by visibly doing what you ask of others, never exempting yourself from your own rules, winning the way you want others to work, and being the calm adult in chaos.",
+     "mechanism": "Words are cheap; people follow what you model, encourage, reward and tolerate. 'Do as I say' reads as hypocrisy and a gap between words and actions is eventually noticed, while exceeding your own standard earns authority. Results achieved manipulatively undermine you; results achieved the right way teach the norm. People trust those who reduce chaos and stop trusting those who add drama.",
+     "how": "Do what you ask others to do, visibly; deliberately model good Staff behaviour (sponsor someone, write strategy docs that make people feel heard). In chaos stay polite and make the situation easier to understand.",
+     "limits": "Leaders who are absent or never seen doing the work get no influence regardless of their message.",
+     "staff_eng": "If you demand design docs from teams, write one for your own changes; on a tense incident bridge, summarizing what's known and what's next in a steady voice makes you the person people listen to.",
+     "situations": [
+      "team-crisis",
+      "incident-postmortem",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-03-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-07-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-02-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-092",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-037",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-024",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-095",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-007",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D7-01-042",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-01-085",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-042",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-059",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-085",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-053",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-03-072",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-107",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-06-101",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-06-068",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Setting technical direction: vision, strategy and written guidance",
+   "summary": "Give teams a shared destination and the why behind it, write strategy only where it resolves real recurring decisions, and use writing to make direction durable, staffed and repeatable.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-049",
+      "D8-04-010"
+     ],
+     "tier": "core",
+     "title": "Set a shared technical destination, then let teams steer",
+     "claim": "Keep a short, concrete technical vision two to three years out, tied to company strategy, get teams roughly aligned on it, and let them make local decisions on how to get there.",
+     "mechanism": "Effort from teams pointing different ways largely cancels; aligned effort adds up. Without a known big plan teams go the wrong way, decisions become long debates, cruft accumulates and initiatives compete. People want 'better' but lack a clear target. Teams carrying out the change need ownership, and short docs get read while long ones don't.",
+     "how": "Take part in company strategy and translate it into your roadmap. Research widely, ground the vision in users and business futures, keep it one to two pages and optimistic rather than audacious, and facilitate the group to agree on it and a rough plan. Pair the long-term target with short-term wins; keep a detailed backlog for the team and a short roadmap for stakeholders. Judge it by whether design docs improve.",
+     "limits": "Hard to scale when the change touches very many teams at once. A good vision can feel obvious and gather dust unless you keep investing in adoption; architecture-only plans that ignore the business miss the point.",
+     "staff_eng": "Publish a two-page target architecture for the next two years and let each team decide how their service gets there; it has worked when design docs across three teams cite it six months later.",
+     "situations": [
+      "cross-team-alignment",
+      "written-proposal",
+      "design-review"
+     ],
+     "terms": [
+      "technical vision"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-046",
+      "D2-02-048"
+     ],
+     "tier": "core",
+     "title": "Keep the why visible: tell the story of why the work exists",
+     "claim": "Give every effort a short story of why it exists and how it improves others' lives, in terms the organization values; repeat it constantly and check people can state it. Goals and numbers are not the story.",
+     "mechanism": "Motivation depends on connecting with purpose; people who can't see why their work matters disengage, drift to side projects and are easy to poach. People can't champion what they don't understand or what only benefits your team, and a bare numeric target creates no commitment. Teams that can't explain their value get stuck with low ratings. Clarity comes from consistent leadership communication, so divergent answers show where it broke.",
+     "how": "Write the 'why' in a few sentences connecting daily work to the bigger purpose and other teams' benefit. Repeat it and show each person how their work contributes; ask engineers what the goals are and why, and treat divergent answers as a signal.",
+     "limits": "Vision statements that read like marketing copy don't land.",
+     "staff_eng": "Open a multi-team kickoff or planning cycle with the story of why the migration matters to each team in business terms, not the OKR table, and ask a few engineers to explain it back.",
+     "situations": [
+      "exec-update",
+      "written-proposal",
+      "cross-team-alignment",
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-048",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-056",
+      "D1-01-048",
+      "D12-06-008"
+     ],
+     "tier": "core",
+     "title": "A strategy isn't done until it's staffed",
+     "claim": "Technical direction only happens if people and headcount are put behind it: bring managers into major decisions, stay involved until the work is staffed, and when needed work has no owning team, stop designing and get it staffed.",
+     "mechanism": "Managers control headcount, and many plans die at launch because nobody gets headcount or budget; a senior title without control over staffing leaves you dependent on goodwill. Engineers instinctively attack organisational blockers with more technical work, but no design helps until someone is staffed to build it.",
+     "how": "Co-own direction with managers and track staffing as part of the strategy; before giving up reporting lines or budget, ask how your strategy will get staffed. When you find yourself polishing a design nobody will build, make the ownership gap visible and take it to whoever can assign a team.",
+     "limits": null,
+     "staff_eng": "End your architecture vision doc with which teams own which parts and the headcount agreed with their EMs; instead of a third RFC for an orphaned platform piece, take the staffing gap to the director.",
+     "situations": [
+      "written-proposal",
+      "cross-team-alignment",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-008",
+      "D8-05-008"
+     ],
+     "tier": "standard",
+     "title": "Have a vision at your level that people can join",
+     "claim": "Spot a gap others miss in your area and describe a concrete, ambitious but possible future state that others benefit from, clearly enough that people want to build it, then act to close the gap.",
+     "mechanism": "Vision gives people a purpose rather than a task and is needed at every level. People can only ask for improvements to what they know, so a leader must paint the new thing; vague, self-centred statements inspire no one. Followers ask why it matters, whether they belong and why it will succeed. Vision without action is inert, and people commit resources only when they can picture the outcome.",
+     "how": "Name the gap between how things are and could be; describe an affirmative, inclusive future state; answer the three follower questions consistently; take visible first steps to narrow it.",
+     "limits": "Leading without ever following erodes how your contribution is received; you can't manufacture devotion, so if people don't respond the vision isn't working.",
+     "staff_eng": "Write a one-page 'where our build system should be in 18 months' describing the world teams will live in (any service deploys safely in minutes) rather than 'migrate to X', then start the first step yourself.",
+     "situations": [
+      "written-proposal",
+      "cross-team-alignment",
+      "presenting"
+     ],
+     "terms": [
+      "transformational leadership",
+      "just cause"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-05-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-007",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-009",
+      "D8-03-096"
+     ],
+     "tier": "standard",
+     "title": "Say where you're going and keep re-explaining it",
+     "claim": "Be able to state concisely where you want to take the group and why, and put as much effort into spreading that message as into the work, re-explaining it for every new audience.",
+     "mechanism": "Good ideas don't spread on their own; ideas you can't express stay invisible and get misread, and one explanation is never enough. A clear vision with purpose energizes people, fluency comes from repetition, and a shared name or symbol sustains momentum.",
+     "how": "Write and rehearse a short vision statement and give the effort a rallying name. Restate it with evidence to each new group and build channels (docs, talks, demos) for it.",
+     "limits": "Treating popularity as the goal; fame can fool people into thinking they are real experts.",
+     "staff_eng": "After an architecture decision, present it again at each affected team's sync and the all-hands; a one-sentence vision repeated in every review aligns better than a 30-page doc.",
+     "situations": [
+      "presenting",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-008",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-023",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-011",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-02-074",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-01-052",
+      "D5-03-066"
+     ],
+     "tier": "standard",
+     "title": "Write down your reasoning and principles, not just decisions",
+     "claim": "Make your technical judgment visible and reusable: state the guiding principles and reasoning behind decisions and strategy, in specific, opinionated documents that explain choices, risks and trade-offs.",
+     "mechanism": "Invisible judgment looks like mysterious genius nobody can learn, and strategy that depends on one oracle is a dependency. Giving leaders your mental model lets them trust how you decide beyond one decision. Generic statements create an illusion of alignment; rationale lets others adapt guidance as context shifts. Authority is trust in your judgment, and written reasoning others can forward builds it.",
+     "how": "Record how and why you reached a decision, with options rejected; write opinions with the reasoning for each; teach publicly.",
+     "limits": "Documents become theater if delivery behaviour doesn't change; if you can't be specific yet, wait until more design docs exist.",
+     "staff_eng": "A short ADR for every significant call, or a strategy line like 'we prefer boring managed services because our on-call is thin', guides teams better than 'we value reliability' and becomes promo evidence.",
+     "situations": [
+      "written-proposal",
+      "design-review",
+      "exec-update",
+      "promo-case"
+     ],
+     "terms": [
+      "ADR",
+      "technical strategy"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-05-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-04-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-065",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-036",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-037",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-132",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-02-051",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-070",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D5-03-074",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-074",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-095",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Winning buy-in: pre-wiring, sponsors and the business case",
+   "summary": "Being right is less than half the battle: plan who must care, win key people one-on-one, secure a sponsor, and pitch technical work in the business terms and proof that make it easy to say yes.",
+   "items": [
+    {
+     "tid": "D8-01-007",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D2-02-090",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D8-02-077",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-063",
+      "D8-01-083",
+      "D8-03-082"
+     ],
+     "tier": "core",
+     "title": "Work in the open: share rough work early and label readiness",
+     "claim": "Make big efforts visible with kickoff docs, milestones and updates, share skeletal designs and scrappy first versions early, iterate in small steps, and say explicitly which parts are ready for feedback.",
+     "mechanism": "Long stretches without feedback yield huge reviews nobody can evaluate and late discoveries, while early feedback surfaces missing pieces and better approaches while change is cheap; real users often find a tool less valuable than predicted. Visibility draws in information and helpers, flushes out competing efforts and builds trust; secrecy often signals missing support. Readiness labels keep premature critique from swamping early work, and responding to feedback on the spot cuts listening short.",
+     "how": "Publish outlines and half-formed design docs with a status banner marking finished vs work-in-progress; ship to a few real users and iterate; offer to cut scope for an earlier milestone; in reviews take notes and synthesize later.",
+     "limits": "Research, some infra work and prototypes may not need feedback cycles; some cultures require quiet work first, so make it official as soon as you can; a permanently low bar stalls mastery.",
+     "staff_eng": "Post a one-page design sketch marked 'not ready for detailed review' to the affected teams in week one instead of a polished 20-page RFC in week six; a visible project page also surfaces the other team quietly building the same thing.",
+     "situations": [
+      "design-review",
+      "written-proposal",
+      "cross-team-alignment",
+      "receiving-criticism"
+     ],
+     "terms": [
+      "MVP"
+     ],
+     "tensions": "P00225 (48 Laws) says to show only finished work to those who judge it, versus P03357/P03723/P00111 favouring early, open sharing."
+    },
+    {
+     "merge": [
+      "D8-04-052",
+      "D8-01-081"
+     ],
+     "tier": "core",
+     "title": "Pitch technical work in business terms",
+     "claim": "Pitch technical investments, including tech debt, like product initiatives: by the features they unlock, their quantified business impact, or a measured result you already achieved, or bundle them into work the business already funds.",
+     "mechanism": "Business projects come with value propositions and technical ones usually don't, so they lose. Data on reliability, cost, speed and bugs makes the trade-off decidable. High-priority projects touch the most debt-laden systems, so debt removal can ride on funded work. A concrete result from a side initiative makes leaders want to scale it, and directors find it easier to staff a team around an existing volunteer.",
+     "how": "Think two steps ahead on the roadmap and name the capabilities the work enables; show size, importance and effort. Reframe (pay once to drop the bug backlog to zero). Fix small debt as you go and attach improvements to feature work in the same code. Run a small side initiative, show a measurable result, then ask boldly for resources, offering to mentor or join.",
+     "limits": "Hard when the value is real but hard to measure or the partner is non-technical. Debt in code about to be deprecated isn't worth large effort; early products should take on debt.",
+     "staff_eng": "Instead of 'we need to refactor billing', pitch 'this unblocks usage-based pricing next half', or fold the queue refactor into the Q3 launch that touches that code anyway and quote the incident hours saved.",
+     "situations": [
+      "written-proposal",
+      "exec-update",
+      "decision-request",
+      "scope-negotiation"
+     ],
+     "terms": [
+      "tech debt"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-026",
+      "D9-01-027"
+     ],
+     "tier": "core",
+     "title": "Spread a practice by proving it and making results visible",
+     "claim": "To spread a practice without authority, do it yourself on your own team, measure and document the result, and make it visible until others ask, rather than lobbying, asking permission or mandating.",
+     "mechanism": "A request invites debate and refusal; a working, measured result removes objections and signals initiative. Seeing someone succeed creates a desire to copy without triggering resistance to being told, while forcing people doesn't make them value a practice. Good ideas alone don't reach people.",
+     "how": "Quietly pilot on your own team, measure it, write a usable guide, and share it without lobbying; put as much effort into getting results seen as into the work; for small improvements, build them and present them as done.",
+     "limits": "It sometimes goes nowhere; it suits slow, decentralized change, not cases needing speed.",
+     "staff_eng": "Instead of proposing org-wide contract testing, adopt it on your service, publish the incident or defect-rate drop and a setup guide, and let other teams come to you.",
+     "situations": [
+      "cross-team-alignment",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-010",
+      "D8-03-089"
+     ],
+     "tier": "core",
+     "title": "Get into decisions early, while they can still change",
+     "claim": "Join planning, reorgs and big decisions while the problem, options and criteria are still being defined, bring the engineering perspective, and involve the people whose support you'll need afterwards.",
+     "mechanism": "Big decisions are shaped upstream, so by decision time the outcome is often set and momentum is hard to reverse; organizations make unusual decisions without key input, and brief input beforehand is cheap and disproportionately valuable. Even a great choice fails if the people around it sabotage it.",
+     "how": "Engage when problem framing and evaluation criteria are drafted; bring senior engineers into prioritization and, when pulled into a time-sensitive decision, speak for engineering as a whole. Include the people who must support and execute the choice, not just those who evaluate it.",
+     "limits": "Using the seat to push your own interests instead of engineering's.",
+     "staff_eng": "Get into the planning conversation where platform requirements are written, not the review that approves the finished proposal; when asked for quick input on a reorg, point out the on-call ownership gap before the announcement.",
+     "situations": [
+      "decision-request",
+      "cross-team-alignment",
+      "exec-update"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-02-091",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-01-043",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-03-059",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-01-047",
+      "D8-03-079"
+     ],
+     "tier": "standard",
+     "title": "Explain the concrete why instead of leaning on authority",
+     "claim": "Give the purpose and concrete pain behind a request or change, and involve the people affected, instead of relying on authority or 'it's obviously right' to carry it.",
+     "mechanism": "People juggling priorities drop what they don't understand; authority lets weak justifications pass but people switch off or leave. Change that feels small to the driver feels scary to those affected, and people won't execute decisions they neither shaped nor understand. A tangible consequence is hard to argue with, and understanding the why lets people make better judgment calls and disagree usefully.",
+     "how": "State why it matters in concrete terms (lost time, money, extra work) when assigning, delegating or changing things, and bring affected people into the decision.",
+     "limits": null,
+     "staff_eng": "When asking teams to adopt a new deployment standard, lead with the incident cost it addresses and let them shape the rollout, not 'leadership wants this'.",
+     "situations": [
+      "cross-team-alignment",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-095",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-041",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-058",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-02-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-085",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-009",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D9-01-025",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-072",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-052",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-059",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-005",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D11-02-097",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Leading change across teams",
+   "summary": "Change lands when you learn the existing culture first, sequence it in waves, lower the cost for the teams who must move, and resolve cross-team friction directly and early.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-031",
+      "D8-04-001"
+     ],
+     "tier": "core",
+     "title": "Learn the culture and respect what exists before changing it",
+     "claim": "In a new team or role, absorb context first, keep and praise what works, treat today's low quality as normal history rather than someone's failure, and introduce change gradually even when you were hired to change things.",
+     "mechanism": "Newcomers lack information, so early moves misfire and cost credibility. A mandate from the top doesn't oblige peers to cooperate, and changes that ignore local norms trigger the organization's immune system. Cultures give people predictability and pride, so trashing everything removes energy you need; blame narratives land on the least powerful. People absorb only so much change, and in a once-successful group that still sees itself as successful, bold top-down moves fail.",
+     "how": "Spend at least a couple of weeks learning dynamics and local concepts; resist visible changes made to leave your mark. Name the good elements of the existing culture out loud and describe tech debt as the normal result of growth. Socialize your approach, build alliances sideways and down, and advocate your own view gradually.",
+     "limits": "In a genuine turnaround, where everyone sees the crisis, bold top-down moves are allowed; replacing your vision wholesale with the leader's sacrifices the judgment that made you effective.",
+     "staff_eng": "In your first month as Staff in a new org, ship small fixes, map the politics, and open your first architecture review by naming what the current system gets right before proposing to replace it.",
+     "situations": [
+      "new-role",
+      "cross-team-alignment",
+      "design-review"
+     ],
+     "terms": [
+      "organizational immune system",
+      "realignment vs turnaround"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-033",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-088",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-003",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-085",
+      "D8-04-002"
+     ],
+     "tier": "standard",
+     "title": "Check readiness, then change in paced waves",
+     "claim": "Before pushing a change, find which precondition is missing (awareness, diagnosis, a solid model, a plan, enough support) and work on that; then introduce change in distinct waves, one process change at a time, consolidating between them.",
+     "mechanism": "Change efforts stall at whichever stage was skipped: no awareness means denial, no support means a good plan never lands. Teams have little appetite for new process, and stacking changes causes resistance and nominal compliance. Pauses let people recover and show what works; nonstop change hides cause and effect.",
+     "how": "Check the conditions in order and work on the first missing one. Change one thing per project and wait for adoption before the next. Plan an initial burst, a learning lull, a bigger reshaping around months six to nine, then consolidation; staff early-win projects with skilled people and representatives of key groups.",
+     "limits": null,
+     "staff_eng": "If your migration proposal keeps getting 'interesting, but not now', the missing step is awareness or support, not a better doc; and roll out the new design-doc template this quarter and the review board next, not both at once.",
+     "situations": [
+      "new-role",
+      "cross-team-alignment",
+      "written-proposal"
+     ],
+     "terms": [
+      "FOGLAMP"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D2-03-013",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D2-03-064",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-086",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-058",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-023",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-055",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-096",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-04-049",
+      "D8-03-120"
+     ],
+     "tier": "standard",
+     "title": "Drive migrations by lowering the cost for other teams",
+     "claim": "Get teams through a breaking change by shrinking its blast radius, automating the easy majority, treating docs and tools as products, doing the migration work for them where you can, and telling both sides' stories.",
+     "mechanism": "Client teams have no incentive to spend time migrating, and org-wide change fails when it depends on every team's goodwill. The more teams forced to act, the more pushback. Lower cost raises success and earns permission for future changes, and reversible tools reduce fear. Narratives get distorted ('infra wants new toys') when both sides are usually reasonable.",
+     "how": "Estimate blast radius and look for ways to reduce it; automate and build self-service; make the right thing easy and the wrong thing hard; open the PRs in their repos yourself; explain why the work matters and why it's hard for the teams asked to do it.",
+     "limits": "Doing the PRs requires consuming repos to have decent CI/CD; the smallest-blast-radius option isn't always right.",
+     "staff_eng": "Ship a codemod that migrates 80% of call sites, or open migration PRs in 30 consumer repos yourself, rather than asking 40 teams to update manually.",
+     "situations": [
+      "cross-team-alignment",
+      "conflict-with-peer"
+     ],
+     "terms": [
+      "blast radius"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-050",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-056",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-108",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D1-01-085",
+      "D8-01-065"
+     ],
+     "tier": "standard",
+     "title": "Connect the dots across silos",
+     "claim": "Build an org-wide view of what teams are doing and act as the connector between teams that don't talk: listen across silos, send the summary nobody sends, make overdue introductions and document how projects connect.",
+     "mechanism": "Each team sees only its slice and organizations drift into silos that stop sharing information; most slowdowns are human and poor working relationships usually come from information gaps. Someone with the global picture can spot the dependency that will block a goal, and small ambiguous signals spotted early let you act before change is obvious.",
+     "how": "Keep connections with teams you no longer work with; write cross-team summaries; introduce people; talk about how parts of the organization fit together; treat small data points as possible early signals. If you design orgs, put badly-coordinating teams close together.",
+     "limits": "Jumping from one or two instances to a big conclusion can be wrong; this context is much harder to build if you start late in a large organization.",
+     "staff_eng": "Noticing three teams each building their own retry logic, write the one-page 'how these efforts interact' doc, introduce the leads and propose one shared library before they diverge.",
+     "situations": [
+      "cross-team-alignment",
+      "exec-update",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D3-07-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-07-048",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D7-01-066",
+      "D4-01-065"
+     ],
+     "tier": "standard",
+     "title": "Unblock cross-team dependencies peer to peer, offering to do the work",
+     "claim": "When another team won't prioritise what you need, talk engineer to engineer first, state what you need, why and the impact, and offer to do the work yourselves with their review before escalating.",
+     "mechanism": "Peer contact is faster and preserves the relationship. Teams prioritise requests whose stakes they understand; the other team has already committed to its stakeholders and often over-estimates your request, so offering your own engineers removes the blocker. Empathy for their constraints avoids defensiveness, and stepping in builds a network that makes future asks easier.",
+     "how": "Reach out directly; explain need, reason and consequence; offer to do the work with their review; escalate to managers for roadmap priority only once direct options are exhausted, with context and acknowledgment of their constraints.",
+     "limits": "Doing the work yourself takes longer than expected because you need their context (P03450).",
+     "staff_eng": "When the auth team can't fit your change, pair with their engineer on a PR instead of escalating to both directors.",
+     "situations": [
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-05-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-044",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-126",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-067",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-058",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-098",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-013",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-100",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-07-095",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Making decisions: rights, methods and timing",
+   "summary": "Make explicit who decides and how before debating, push decisions to whoever holds the facts with one accountable owner, size deliberation to reversibility, decide when it's good enough, then commit.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-009",
+      "D8-02-013",
+      "D10-01-076"
+     ],
+     "tier": "core",
+     "title": "Say how the decision will be made before discussing it",
+     "claim": "Before discussion starts, make explicit what decision is needed, by when, who decides, who is consulted, who can veto and who is informed, and whether a conversation is advice or decision; when you ask for input, mean it.",
+     "mechanism": "Inviting everyone to share views creates an implied expectation of shared decision rights, so when someone then decides alone people feel betrayed. People can tell when a decision is already locked, and fake consultation produces venting and lower trust. Divergent unspoken assumptions escalate into power battles and surprise vetoes; groups with an explicit shared process decide better (Hirokawa). Consensus isn't required: people commit to decisions they understand.",
+     "how": "State whether you are deciding, consulting or seeking consensus. Separate open discussion from the decision; when ownership is unclear, agree jointly on 'who decides and how'. Involve people who care, know or must agree, and as few as still gives quality and support. When you own a decision, decide; when they own it, give your view once and respect the call.",
+     "limits": "This is not a call for consensus on every decision; involving people who add nothing slows things, and without organizational support for the deciding role you may not be set up to succeed.",
+     "staff_eng": "At the top of an RFC write 'feedback closes Friday, the platform lead decides, security has a veto', and before a cross-team design debate say whether you're advising or deciding.",
+     "situations": [
+      "decision-request",
+      "meeting-facilitation",
+      "cross-team-alignment",
+      "design-review",
+      "written-proposal"
+     ],
+     "terms": [
+      "decision rights"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-018",
+      "D8-04-016"
+     ],
+     "tier": "core",
+     "title": "Push decisions to the people closest to the facts",
+     "claim": "Delegate decisions to the lowest competent level, to those with the most relevant knowledge, with experienced judgment present and balanced representation; aim for a team that can decide without you.",
+     "mechanism": "People with direct knowledge decide better and faster, and the team isn't bottlenecked on the leader; when whoever is senior in the room decides, decisions get worse and smart people disengage. Experience tempers technical expertise. Each side of a shared decision leans to its own concerns, so balance gives an even-handed result. Tight control without exit conditions keeps you the bottleneck.",
+     "how": "Delegate to people whose incentives point to the org's good and who see wider implications. Mix technical knowledge with experienced judgment and let everyone speak as equals; publish agendas; give two orgs sharing a decision roughly equal representation. If you must take control, state when and how you'll hand it back.",
+     "limits": "People given scope who don't understand the larger implications of their choices may make unwise calls.",
+     "staff_eng": "Let the team that owns the data decide schema questions within agreed principles, and instead of escalating a two-team API dispute, put both tech leads plus an experienced engineer from each side in a room with equal voice.",
+     "situations": [
+      "decision-request",
+      "design-review",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-054",
+      "D8-04-015"
+     ],
+     "tier": "core",
+     "title": "Broad input, then one named owner decides",
+     "claim": "Avoid design by committee and stalled consensus: agree goals and criteria first, gather wide input, then let one fully informed owner make the call and take the heat.",
+     "mechanism": "Committees almost always produce incremental change and consensus drifts toward the safe, weakness-free option or stalls; a small owner can make bold choices and restores momentum. Shared criteria move disagreement from people to standards, so even losers feel it was fair. When options are tied, the person who builds and maintains it carries the burden, so their call is fair.",
+     "how": "Write down requirements and decision criteria, name the owner, and list who is consulted and informed. The owner consults widely, decides, and tests widely. Break ties by letting the builder/maintainer choose.",
+     "limits": null,
+     "staff_eng": "When the org has argued about the service mesh for months, propose: 'Let's agree the requirements, X owns the decision by a date, and we'll record who was consulted.' It ends bikeshedding without anyone pulling rank.",
+     "situations": [
+      "decision-request",
+      "design-review",
+      "cross-team-alignment",
+      "conflict-with-peer"
+     ],
+     "terms": [
+      "RACI-style roles"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-012",
+      "D8-03-076"
+     ],
+     "tier": "core",
+     "title": "Decide when it's good enough",
+     "claim": "Don't let a decision drift: consult, weigh the trade-offs, and decide once you're past about 51% confident, timebox research, or deliberately choose to wait.",
+     "mechanism": "Not deciding keeps the status quo and its uncertainty, and every dependent decision must hedge. Certainty rarely arrives and decisions always involve incomplete information, time pressure and politics; people who wait for certainty stall. A good-enough decision lets work move and produces new information. Leaders who decide and explain their reasoning build trust.",
+     "how": "Consult affected people, list trade-offs, decide, explain your reasoning and own being wrong. If no decision comes, keep options open, make a documented best guess shared with the decider, or agree with your sponsor to stop. In uncertain phases pick a strategy and change it if it fails.",
+     "limits": "For high-stakes, long-term decisions 51% is too low; postponing is reasonable when deciding costs more than it returns. Frequent reversals get expensive in large organizations, and keeping options open makes solutions costlier.",
+     "staff_eng": "When a design debate has looped for three weeks, write 'decision by Friday; here is my call and reasoning' and move the team forward instead of commissioning more research.",
+     "situations": [
+      "decision-request",
+      "design-review",
+      "deadline-pressure"
+     ],
+     "terms": [
+      "satisficing"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-013",
+      "D8-04-018"
+     ],
+     "tier": "core",
+     "title": "Match debate and design care to reversibility",
+     "claim": "Decide cheap-to-reverse choices fast and put discussion time and design care into the few one-way decisions and lasting leverage points like interfaces and data models.",
+     "mechanism": "Almost no software decision is final; with a rollback plan the cost of being wrong is low while deadlock costs time for certain. Trivial issues are easiest to discuss and absorb attention, leaving hard questions unexamined, while under-investigating one-way doors causes lasting damage. Interfaces, stateful systems and data models are hardest to change later, and in fast-moving fields today's good choice can flip within months.",
+     "how": "Classify each decision as reversible or one-way and size debate and prototyping to match; redirect meetings from reversible details to irreversible ones. Concede on reversible choices rather than stay deadlocked; build course-correction in. Invest extra in interfaces, schemas and data models, and avoid locking into fast-changing tools.",
+     "limits": "Telling the two kinds apart takes experience; for a decision very expensive to reverse, don't concede just to break deadlock.",
+     "staff_eng": "In a design review, label the library choice a two-way door behind a feature flag and spend the hour on the schema and public API, which will outlive everything else in the doc.",
+     "situations": [
+      "design-review",
+      "decision-request",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "one-way door",
+      "two-way door",
+      "Parkinson's Law of Triviality"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-008",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-014",
+      "D8-05-018"
+     ],
+     "tier": "standard",
+     "title": "Choose the decision method to fit the stakes",
+     "claim": "Pick command, consult, vote or consensus per decision by trading involvement and commitment against speed: consensus for important calls everyone must back, private rankings to narrow options, a coin flip for trivia, and don't hide behind votes for decisions you should own.",
+     "mechanism": "More involvement raises commitment but slows things; consult-and-decide is faster but you may spend the time later selling it. Voting leaves losers who may not commit and, as a routine, breeds coalitions; consensus forces people to voice views and combine alternatives, and heard holdouts usually go along. Averaged private rankings quickly show favoured options. For low stakes, deliberating costs more than choosing well.",
+     "how": "Use voting only when everyone agrees to support the outcome; aim for consensus or a heard two-thirds supermajority on big calls; use private ratings to shortlist but not decide; own bad-news decisions yourself; let the group discuss fully even with expert input.",
+     "limits": "Overusing involvement grinds things to a halt; consensus can tip into groupthink or, with an inexperienced team, end in an imposed decision anyway; random choice is not for important decisions.",
+     "staff_eng": "For a language choice affecting five teams, consult each lead and decide as the owner rather than running a poll that leaves a resentful minority; use a quick private vote to drop weak options in an architecture forum.",
+     "situations": [
+      "decision-request",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "command / consult / vote / consensus",
+      "supermajority"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-018",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-038",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-020",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-061",
+      "D8-05-040"
+     ],
+     "tier": "standard",
+     "title": "Announce intent with an objection deadline",
+     "claim": "Instead of asking permission, announce what you're going to do, that it's reversible and when, and invite objections by a deadline.",
+     "mechanism": "Waiting for explicit approval lets decisions drift and open-ended feedback rounds invite bikeshedding; long approval rounds can kill time-sensitive opportunities. A stated default moves the burden onto anyone who disagrees while giving people context, a voice and a real chance to stop risky changes, and keeps responsibility with you.",
+     "how": "Write a one-page decision; state the plan, its reversibility and the objection deadline; proceed unless someone raises good reasons; then measure and adapt openly.",
+     "limits": "It looks arrogant if you guess and hide; it only works when done transparently.",
+     "staff_eng": "Post 'We'll switch the default build to the new toolchain on the 15th unless someone flags a blocker' rather than waiting for every team to approve.",
+     "situations": [
+      "decision-request",
+      "written-proposal"
+     ],
+     "terms": [
+      "radiate intent",
+      "time-boxed veto",
+      "lazy consensus"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-006",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-016",
+      "D12-02-021"
+     ],
+     "tier": "standard",
+     "title": "When consensus fails, the accountable person decides",
+     "claim": "Let the real issues be aired, push for consensus, and if it doesn't come, the person with the full picture and accountability decides on incomplete information, naming the disagreement openly.",
+     "mechanism": "Early comments are superficial, so premature closure misses the real issues, but endless searching for consensus lets a group drift. Decisions are always made with a fraction of hindsight's information; people without all the pieces give advice logical from their view but wrong for the whole, and the accountable person can't hedge responsibility. Naming the disagreement and grounding the call in your role lets others comply without conceding they were wrong.",
+     "how": "Let discussion run until substantive issues surface, then call for consensus; if none emerges, decide or escalate to the senior decider. Collect all data, stop soliciting recommendations from people who lack context, decide, acknowledge the disagreement and secure commitment.",
+     "limits": "Most things should still be delegated; invoke authority only after genuine attempts to resolve the disagreement fail. Reluctance to use position power prolongs discussion (P01789).",
+     "staff_eng": "On a rollback-vs-fix-forward call, gather facts fast and say 'I know some of you disagree; we're rolling back, here's why'; in a contentious RFC, surface the real objections, then ask the accountable director to decide.",
+     "situations": [
+      "decision-request",
+      "incident-postmortem",
+      "team-crisis",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-015",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-05-067",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D5-04-011",
+      "D8-03-059"
+     ],
+     "tier": "standard",
+     "title": "Make sure decisions get made and recorded",
+     "claim": "Your job in technical direction is to ensure decisions get made, made well and written down, not to make them all: keep a searchable decision log with context, owners and the 'obvious' knowledge behind each.",
+     "mechanism": "Organizations stall on unmade or unrecorded decisions; written owners and decisions prevent drift and re-litigation. Turnover erases the people who remember why things are the way they are. A tight recurring decision forum with partners from other functions forces decisions, stress-tests them, builds allies and keeps you from being the bottleneck.",
+     "how": "Run a short weekly decision review, ideally with a rotating partner from another function; record outcomes with named owners committed in writing, where people will search for them.",
+     "limits": null,
+     "staff_eng": "A 30-minute weekly decision review with an ADR per decision lets you point to 'we decided this in March, owner X, because Y' instead of re-arguing it every reorg.",
+     "situations": [
+      "decision-request",
+      "cross-team-alignment",
+      "design-review"
+     ],
+     "terms": [
+      "decision log",
+      "ADR"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-060",
+      "D8-05-033"
+     ],
+     "tier": "standard",
+     "title": "Write down the trade-offs you chose",
+     "claim": "Record decisions and proposals with explicit trade-offs (cost, risk, value, and who chose them), translated into the other side's terms, so compromises are deliberate.",
+     "mechanism": "Architecture is trade-off accounting; others can only engage when costs and benefits are explicit. Stakeholders silently optimize for different trade-offs, and unacknowledged ones lead to over-engineering or debt nobody chose. Recording cost from day one stops unexamined drift.",
+     "how": "Before proposing or arguing with another team, write the trade-offs, including dollar cost, and who chose them; add a trade-offs section to ADRs and design docs.",
+     "limits": "ADRs should make decisions visible, not slow them down.",
+     "staff_eng": "Put a 'trade-offs chosen' section in every design doc (monthly cost, operational risk, expected latency gain) so the business owns the speed-over-flexibility call with you.",
+     "situations": [
+      "written-proposal",
+      "design-review",
+      "decision-request"
+     ],
+     "terms": [
+      "ADR"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D3-05-068",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-097",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-019",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-109",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-07-085",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-07-012",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-01-043",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Debate, dissent and pressure-testing ideas",
+   "summary": "Take a position, question confident claims, make dissent safe and expected, seek evidence you're wrong, and stress-test plans before committing; aim for the best outcome, not the win.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-001",
+      "D3-02-008"
+     ],
+     "tier": "core",
+     "title": "State your own position, with reasons",
+     "claim": "In meetings and design debates, engage disagreement and state a clear position with your reasons at least once, then open it for discussion, instead of only asking questions, staying neutral or staying silent.",
+     "mechanism": "Only about 20% of group members ever state a view; a reasoned position stands out and builds credibility, and a positive case for one option sounds more decisive than arguing against another. Disagreement is inevitable given different incentives and information, and surfacing it lets people learn why each thinks as they do. Neutrality feels safe but signals indecision and fear of being wrong, and over time people stop asking your opinion. Silence lets bad decisions proceed.",
+     "how": "Say 'I'd go with X because Y. What am I missing?' rather than 'either could work'. Argue for your option, raise technical concerns out loud even against your boss, and talk to the people you disagree with. If not ready to go first, explicitly back someone else's view with your own reasons.",
+     "limits": "Stating a position is riskier than asking questions, because your own view is on the line.",
+     "staff_eng": "In a design review, say which option you'd pick and why ('option B because of the failure modes, but I want to hear objections') rather than giving a balanced non-answer.",
+     "situations": [
+      "design-review",
+      "decision-request",
+      "meeting-facilitation",
+      "pushback-from-senior",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-017",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-010",
+      "D10-01-049"
+     ],
+     "tier": "core",
+     "title": "Tell powerful people what you actually think",
+     "claim": "Use your vantage point to tell leaders uncomfortable truths candidly and early, including objecting to directives you believe are harmful, framed as a request rather than blame.",
+     "mechanism": "Leaders are surrounded by yes-people and can't see what your position shows you; staying silent while a bad directive plays out makes you part of the failure. People who raise risky issues without triggering defensiveness become the ones others rely on. New ideas are easily heard as an indictment of past decisions, which triggers defensiveness, and people-pleasing is exhausting and unhelpful.",
+     "how": "Say what you see and why it matters, with evidence; phrase changes as requests; raise issues early and calmly rather than after long frustration; decide yourself which requests get your time.",
+     "limits": "Speaking out abruptly after long frustration can hurt your career; you'll only be heard if you've built a reputation for being trustworthy and correct.",
+     "staff_eng": "When a VP's pet initiative has a scaling flaw only you can see, raise it in your 1:1 as 'can we look at X before launch' with the data, rather than quietly executing a plan you think will sink the quarter.",
+     "situations": [
+      "pushback-from-senior",
+      "1on1-manager",
+      "skip-level",
+      "exec-update",
+      "saying-no"
+     ],
+     "terms": [],
+     "tensions": "P00394 (48 Laws) advises reading leaders' desires and framing changes as their wishes, versus P04629 (YT ALifeEngineered) saying to state your view rather than anticipate what they want."
+    },
+    {
+     "tid": "D8-01-002",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-01-003",
+      "D8-02-021"
+     ],
+     "tier": "standard",
+     "title": "Treat easy agreement as a warning; stress-test the favourite",
+     "claim": "Get all views, including controversial ones, into the open, and when a group agrees quickly, assign someone to dissent or argue a credible opposite yourself so candidate solutions are stress-tested rather than passed on popularity.",
+     "mechanism": "Groups converge too easily and unanimity often hides untested assumptions; a group decides only as well as the information it shares. Effective groups are better at identifying solutions that won't work, while ineffective ones overvalue harmony (Hirokawa). A formal duty to dissent legitimizes pushback, and a confident counter-view shows whether conviction is real.",
+     "how": "Ask explicitly for dissent; make someone responsible for it; float a credible opposing idea and see whether people can explain why it's wrong; run a structured critique of each option before selecting.",
+     "limits": "A truly absurd counter-position gets dismissed and teaches nothing; keep it credible.",
+     "staff_eng": "When an architecture review nods a proposal through in five minutes, argue the strongest case for the rejected alternative and require each option's failure modes in writing.",
+     "situations": [
+      "design-review",
+      "meeting-facilitation",
+      "decision-request"
+     ],
+     "terms": [
+      "devil's advocate"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-004",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-017",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-011",
+      "D8-01-040"
+     ],
+     "tier": "standard",
+     "title": "Hunt for evidence you're wrong, especially as you gain power",
+     "claim": "Actively seek information that contradicts your view, keep a few trusted people whose job is to question you, and make it safe to bring you bad news, while still holding a view of your own.",
+     "mechanism": "Once we see a pattern we overweight confirming evidence, and strong expectations filter out anomalies. People avoid passing bad or contrary news upward, so rising influence creates an echo chamber where you believe your own hype. Deep listening reliably yields fresh perspective even when it doesn't change your mind.",
+     "how": "Name two or three people to poke holes; listen to opposing ideas fully before responding; seek facts that contradict your story, including your own contribution; publicly admit mistakes and judge ideas on data, not on who proposed them; when pieces don't add up, assume your frame is wrong.",
+     "limits": "Openness does not mean abandoning your point of view.",
+     "staff_eng": "When your proposal gets no pushback, send it to the peer most likely to disagree and ask what would make it fail; at Staff level people stop volunteering it.",
+     "situations": [
+      "design-review",
+      "receiving-criticism",
+      "incident-postmortem"
+     ],
+     "terms": [
+      "confirmation bias",
+      "challenge network"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-05-003",
+      "D9-01-084"
+     ],
+     "tier": "standard",
+     "title": "Seek people who think differently",
+     "claim": "Deliberately bring specialists and people with different backgrounds or clashing problem-solving styles into your plans and reviews.",
+     "mechanism": "A room of people who think like you can't beat your own answer and constant agreement breeds an echo chamber. Outsiders bring patterns from other domains, and someone who asks about what you find obvious exposes hidden assumptions and gaps.",
+     "how": "Invite people better than you in their discipline, or who always question your premises, to review plans early; for something new, put diverse people together under focused time pressure; ask for dissent when everyone defers to you.",
+     "limits": "Diversity pursued for appearances rather than better ideas doesn't help.",
+     "staff_eng": "Before finalising a technical strategy, have a Staff engineer from another org, an SRE and a product lead poke holes in it.",
+     "situations": [
+      "design-review",
+      "written-proposal"
+     ],
+     "terms": [
+      "echo chamber"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-001",
+      "D8-03-103"
+     ],
+     "tier": "standard",
+     "title": "Plan from what can go wrong: run a pre-mortem",
+     "claim": "Before committing to an approach, imagine it has failed and ask how; require every proposal and launch to answer 'how can this fail?'.",
+     "mechanism": "Most 'planning' is a hoped-for outcome; anticipated problems no longer surprise you. Asking for failure stories makes raising problems the expected task, so concerns surface that a normal review never hears. If owners can't say what could go wrong they haven't thought it through, and requiring the answer keeps the risk with them.",
+     "how": "Run a pre-mortem ('six months from now this failed; why?'); list unhappy endings and remote risks; make failure modes a required section in design docs and don't approve work whose owners can't answer.",
+     "limits": null,
+     "staff_eng": "Open a risky migration's design review with a 15-minute pre-mortem so quieter engineers raise risks, and add 'failure modes' as a mandatory heading in the template you review.",
+     "situations": [
+      "design-review",
+      "written-proposal",
+      "incident-postmortem"
+     ],
+     "terms": [
+      "pre-mortem"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-066",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D3-07-086",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D5-01-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-027",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-042",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-01-011",
+      "D8-02-043"
+     ],
+     "tier": "standard",
+     "title": "Generate genuinely different options before choosing",
+     "claim": "Don't hunt for the one right answer early: create several markedly different options, moving between problem, diagnosis, general approach and specific actions and borrowing approaches from other disciplines, then choose.",
+     "mechanism": "Settling early cuts off a better decision; wise decisions come from choosing among varied options, which also gives room to negotiate. Every concrete action applies a general approach, so naming it opens families of alternatives and stops jumping from complaint to single fix; much creative problem-solving is applying a known approach from elsewhere.",
+     "how": "Separate generating options from evaluating them. Cycle through problem, causes, broad approaches and actions; ask how an economist, designer or ops person would see it.",
+     "limits": null,
+     "staff_eng": "In a design doc, list at least three genuinely different approaches, including 'do nothing' and one borrowed from another domain, so the review is about trade-offs rather than defending one plan.",
+     "situations": [
+      "design-review",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-051",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-062",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-075",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-084",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-031",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-01-042",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Running meetings and facilitating groups",
+   "summary": "Hold fewer, purposeful meetings, give group problem-solving a structure that starts from an agreed problem, and facilitate from any seat by drawing people in, summarizing and closing with named owners.",
+   "items": [
+    {
+     "merge": [
+      "D8-03-006",
+      "D8-04-020"
+     ],
+     "tier": "core",
+     "title": "Only meet with a clear outcome, owner, agenda and time limit",
+     "claim": "Check a meeting is really needed; if so give it a defined outcome, a named leader, an agenda sent in advance and a time limit, and put most effort into preparation and follow-through.",
+     "mechanism": "A defined outcome dictates who must attend and how to run it; the person with most at stake owns the result. Meetings that could be an email waste time and goodwill, and without decision makers they can't decide. A pre-sent agenda lets people prepare and a time limit forces pace. Success depends on prep and follow-through; regular meetings batch issues, and heavy reliance on ad hoc ones signals malorganization.",
+     "how": "Skip the meeting if it's only an update, key deciders can't attend, or feedback need not be live. Send the agenda with an open slot; only discuss topics affecting more than two people present. Aim roughly 40% prep, 20% meeting, 40% follow-through, and route most issues into recurring meetings.",
+     "limits": "These prerequisites prevent pointless meetings rather than guarantee great ones; more than about 25% of time in ad hoc meetings indicates poor organization.",
+     "staff_eng": "Before calling an architecture sync, write down the decision it must produce; if you can't, or the director who owns the call can't come, send a doc instead.",
+     "situations": [
+      "meeting-facilitation",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-029",
+      "D8-02-032"
+     ],
+     "tier": "core",
+     "title": "Agree the problem before discussing solutions",
+     "claim": "Before a group proposes solutions, get agreement on a short written problem statement and desired outcome, describing what each team wants in words they'd accept, and keep an open mind until it's agreed.",
+     "mechanism": "Teams jump into solution mode while holding different mental models, hidden constraints and vocabulary, so they end up solving different problems; factions argue solutions because the destination is undefined. A vague problem produces off-target solutions, and leads who arrive with an architecture cling to it.",
+     "how": "Ban implementation talk until the problem statement is agreed; write the problem and desired outcome concisely, check everyone agrees, and phrase it as 'How might we...?'. Set the expectation that any strategy makes trade-offs, and seriously consider existing or boring solutions.",
+     "limits": "The rule never entirely works, but keep trying.",
+     "staff_eng": "When two teams are fighting over microservices vs monolith, pause and get both to sign off on a written problem statement and constraints first.",
+     "situations": [
+      "meeting-facilitation",
+      "cross-team-alignment",
+      "design-review",
+      "conflict-with-peer"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-04-021",
+      "D8-01-016"
+     ],
+     "tier": "standard",
+     "title": "Give each meeting one purpose; separate debating from deciding",
+     "claim": "Design each meeting to serve one stage of the decision cycle (listen, debate, decide, review status), make clear when a debate will end, and don't cut debate short just because it's uncomfortable.",
+     "mechanism": "Each stage needs different norms; debating in a status meeting lets a few talk while others disengage. Friction comes from half the room wanting to decide now and half wanting to keep arguing; a known end point relieves that and stops endless lobbying. Moving through listen-clarify-debate-decide-persuade-execute-learn without skipping or dragging avoids both wasted work and a collaboration tax. Ending debate prematurely to relieve discomfort undermines whoever runs it.",
+     "how": "Keep status meetings to metrics, updates and naming upcoming decisions; push debates to a separate forum. Announce whether a meeting is for debate or decision, or attach a decide-by date. Give off-sites one or two goals.",
+     "limits": "If any step drags out, the team feels it is paying a collaboration tax.",
+     "staff_eng": "Title the first architecture session 'options discussion, no decision today' and calendar the decision meeting for next week; keep the weekly sync to status.",
+     "situations": [
+      "meeting-facilitation",
+      "decision-request",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-01-028",
+      "D8-05-019"
+     ],
+     "tier": "standard",
+     "title": "Run group problem-solving as an explicit process",
+     "claim": "Guide groups through stated steps (understand the problem with data, agree acceptance criteria, then examine each option's downsides) rather than a free-for-all.",
+     "mechanism": "Research shows free-flowing discussions feel good but don't reliably reach effective solutions; understanding the problem, setting criteria and examining downsides best predict quality. Pre-agreed criteria make evaluation objective, devil's advocates stop attractive bad options, and proposing process is seen as leadership.",
+     "how": "Propose the steps up front; build a shared problem picture (root causes, history, is/is-not, data); agree criteria before evaluating; assess every option's downsides. If you're not the leader, give them a moment first and offer the structure as a question.",
+     "limits": "Imposing process when you're not the leader may not be received well.",
+     "staff_eng": "In a postmortem going in circles, ask 'should we first agree on the timeline, then causes, then actions?'; in a design review, agree non-negotiables before comparing proposals.",
+     "situations": [
+      "meeting-facilitation",
+      "incident-postmortem",
+      "design-review",
+      "decision-request"
+     ],
+     "terms": [
+      "Hirokawa functional theory",
+      "is/is-not analysis"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-053",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-089",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-012",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-009",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-014",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-024",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-007",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-008",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-087",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-011",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-072",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D12-03-047",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-06-012",
+      "D8-04-023"
+     ],
+     "tier": "niche",
+     "title": "Treat meeting attendance as a choice and a signal",
+     "claim": "Don't treat being in the room as status: leave or split forums where you add little, sponsor someone else into your seat, and use who attends as a deliberate signal.",
+     "mechanism": "There are endless rooms but the work doesn't happen in any of them; routine reporting meetings have too many people, so splitting attendance frees time while information still flows. Membership is a visible signal: smaller says focus, broader says no favourites.",
+     "how": "Periodically review standing meetings and hand off those where you add little to someone who'd benefit from the exposure; agree with your manager who covers which recurring meetings and brief each other; shrink bloated forums and open exclusive ones on purpose.",
+     "limits": null,
+     "staff_eng": "Handing your seat in the weekly architecture forum to a senior engineer, or alternating the ops review with your EM, frees time for design work and gives others visibility.",
+     "situations": [
+      "meeting-facilitation",
+      "1on1-manager"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D6-05-101",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-019",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Framing problems and exercising business judgment",
+   "summary": "Find the real problem and the business goal behind every request, work backwards from users, decompose and test hypotheses, and judge work by outcomes and money rather than activity or hype.",
+   "items": [
+    {
+     "merge": [
+      "D4-01-015",
+      "D8-03-100",
+      "D8-02-071"
+     ],
+     "tier": "core",
+     "title": "Find the problem behind the request",
+     "claim": "When handed a request, spec or ticket, ask what the requester is actually trying to achieve, who benefits and what it costs, and dig until you reach a need you both agree on before building or estimating.",
+     "mechanism": "Requests are often a guessed solution; software has subtle limits that make simple-looking solutions unworkable, and engineers who only know the solution push back and look uncooperative. Once you understand the need you can say no to the want and still meet the need, often more cheaply. Leaders sketch plans from a distance, so literal execution misses intent; a requester who can't state the goal usually hasn't thought it through.",
+     "how": "Ask 'What problem are you trying to solve, and for whom?' until the need is clear; look for a better way to the goal; tell stakeholders exactly what you need decided before work starts, and treat a failure to answer as a red flag.",
+     "limits": "People find the question annoying and can get emotional because it forces them to justify the request; ask with care.",
+     "staff_eng": "When a VP asks for a specific system by a date, or a PM for a nightly export, ask what outcome or decision it supports; often a smaller change or a dashboard meets it and you can decline the original spec.",
+     "situations": [
+      "scope-negotiation",
+      "saying-no",
+      "decision-request"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-05-020",
+      "D8-03-102"
+     ],
+     "tier": "core",
+     "title": "Solve the right problem before building",
+     "claim": "Before building, establish who is affected, what is unacceptable now, what real pain it solves, how you'll know it worked, and whether it's worth building at all.",
+     "mechanism": "A good solution to the wrong problem is worse than nothing, and most features are rarely used. Most coding problems are not coding problems; building verbatim locks in the requester's guess, and stakeholders can agree on a feature while disagreeing about why. As code gets cheap, deciding what should exist is the bottleneck, and questioning is a senior skill that earns influence.",
+     "how": "Question tickets: what business problem, is this the highest-leverage fix, what if we don't build it. Explore problems broadly before picking one, write a lightweight problem statement, challenge the premise if it won't meet the goal, and avoid rabbit-holing on fun but unimportant craft.",
+     "limits": null,
+     "staff_eng": "Before reviewing a proposed rewrite's design, ask what customer pain it removes and how success will be measured; over time PMs come to you earlier because you shape the right thing.",
+     "situations": [
+      "design-review",
+      "written-proposal",
+      "scope-negotiation"
+     ],
+     "terms": [
+      "need vs want"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-053",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D8-01-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-071",
+      "D8-04-064"
+     ],
+     "tier": "standard",
+     "title": "Structure the problem from the gap and decompose it",
+     "claim": "Define the gap between the result you get and the one you want, then break the problem into an exhaustive logic tree or fishbone, including people, process and environment causes, to find the few sub-problems that matter.",
+     "mechanism": "Defining the gap stops jumping to solutions, and looking at the structure producing it finds causes, not symptoms. Decomposition reveals every place a cause could be, and teams instinctively jump to technical explanations and miss process or human factors. A mutually exclusive, collectively exhaustive breakdown ensures no lever is missed; downstream fixes are wasted while upstream stages are broken.",
+     "how": "Ask what the gap is, which elements could cause it and what could be changed. Build a MECE tree; check the easiest-to-eliminate causes first; include people and process branches; fix the earliest broken stage first.",
+     "limits": "Overly elaborate frameworks become too complex and get dropped.",
+     "staff_eng": "Asked 'should we add caching?', reframe to 'p99 is 800ms, target 200ms; where does the time go?'; in a postmortem, a fishbone that includes 'rushed deadline' stops the team blaming only the database.",
+     "situations": [
+      "design-review",
+      "written-proposal",
+      "incident-postmortem"
+     ],
+     "terms": [
+      "MECE",
+      "logic tree",
+      "fishbone"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-04-054",
+      "D8-03-099"
+     ],
+     "tier": "standard",
+     "title": "Work backwards from real users",
+     "claim": "Find problems worth solving by talking to and watching the users (including internal users of a platform) before and while building, ask for the 'so that', and absorb complexity so they get something simple.",
+     "mechanism": "Teams build for imaginary or assumed users, and building to spec is no defence if real users can't use it; designs on untested assumptions can fail at launch. Users hide confusion when spoken to in jargon, giving false confirmation. Value is judged at the interface, and problem finding separates Staff from senior.",
+     "how": "Validate requirements, APIs and mockups with real users early; frame requirements as 'X so that customers can Y'; listen to what they say, not what you hoped; measure whether anyone uses what you made; keep messy internals behind a simple interface.",
+     "limits": null,
+     "staff_eng": "Before designing a new internal deployment API, sit with three product teams and watch them deploy; it often reveals the real Staff-level problem no ticket would show.",
+     "situations": [
+      "design-review",
+      "written-proposal"
+     ],
+     "terms": [
+      "working backwards"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-04-055",
+      "D8-05-012"
+     ],
+     "tier": "standard",
+     "title": "Learn the business and what it worries about",
+     "claim": "Feed yourself company goals, customer complaints, PRDs, competitors, financials and other functions' concerns, and attach that context to your work.",
+     "mechanism": "You can't connect tech to business without knowing its worries; business understanding is table stakes at Staff+. PRDs reveal upcoming goals and how infrastructure must evolve; earnings calls and board priorities reveal what isn't shared internally. Knowing stakeholders' domains lets you explain projects in their terms, and asking why a piece exists turns tickets into remembered influence.",
+     "how": "Read company goals, support tickets, other teams' updates and PRDs in your area; research competitors; use financial disclosures to decide what to say yes to; state the business context when delivering work.",
+     "limits": "Harder remotely; state your intent and schedule focused sessions.",
+     "staff_eng": "Reading last quarter's earnings call before planning tells you which proposals leadership will fund; frame promo-packet items by the business problem they addressed.",
+     "situations": [
+      "written-proposal",
+      "promo-case",
+      "exec-update",
+      "cross-team-alignment"
+     ],
+     "terms": [
+      "SWOT"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-101",
+      "D8-04-056"
+     ],
+     "tier": "standard",
+     "title": "Build product sense: judgment about what to build",
+     "claim": "Understand the product, customers and business well enough to propose simpler trade-offs, decide what to work on and argue what not to build; as building gets cheaper, that judgment differentiates engineers.",
+     "mechanism": "Engineers are paid to solve business problems and product understanding lets you build less. As AI cuts the cost of producing software, people who know what to build pull ahead; product, design and engineering are converging, and stakeholders don't care about frontend/backend splits.",
+     "how": "Learn the business model and product; practise product decisions; break problems down across the whole stack; engage with PM, design and data work rather than waiting for specs.",
+     "limits": "Some deep technologists on hard technical problems still succeed.",
+     "staff_eng": "A Staff engineer who knows which customers drive revenue can propose dropping a costly edge case nobody pays for, and carries more weight arguing which feature not to build.",
+     "situations": [
+      "scope-negotiation",
+      "design-review",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-05-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-010",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-057",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-015",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-035",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-108",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-061",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-001",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-045",
+      "D8-03-002"
+     ],
+     "tier": "standard",
+     "title": "Pair every metric with a counter-metric",
+     "claim": "Question every metric brought to the table: test it against the behaviour it will create, pair each goal with counter- or baseline metrics that must not degrade, and include qualitative goals.",
+     "mechanism": "People optimize what is measured, so incomplete metrics produce what you asked for, not what you wanted; any target can be hit without real improvement (doubling a cluster to hit a speed target). A paired metric keeps things in the middle and gives an agreed trigger for reprioritizing. Simple definitions get acted on.",
+     "how": "Before rolling out a metric, imagine how it will be gamed and add a counter-metric (speed with quality); keep investment goals to about three, each with baselines; prefer the simplest usable definition; watch for side effects.",
+     "limits": "Substituting metrics for product vision won't get you what you want; easily measured system characteristics can hide customer frustration.",
+     "staff_eng": "If you propose 'deploys per week' as a platform KPI, pair it with change-failure rate, and be the engineer who asks how product's new OKR could be gamed before the quarter starts.",
+     "situations": [
+      "written-proposal",
+      "exec-update",
+      "design-review"
+     ],
+     "terms": [
+      "counter-metric",
+      "baseline metrics"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D4-01-022",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-046",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-113",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-002",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-089",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-104",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-01-056",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Planning and delivering cross-team work",
+   "summary": "Concentrate on a few things and finish them, agree success and roles up front, ship in small demonstrable slices, make dependencies explicit, unblock relentlessly, and handle incidents and launches deliberately.",
+   "items": [
+    {
+     "merge": [
+      "D8-02-006",
+      "D8-03-044",
+      "D8-05-026"
+     ],
+     "tier": "core",
+     "title": "Concentrate on a few things and finish them",
+     "claim": "Pick a few priorities (one or two big pushes, two or three things tied to the core) and fund them to completion one after another, improving the biggest constraint first, instead of spreading effort thinly.",
+     "mechanism": "Returns on most projects are back-weighted and only arrive at completion; partially done work delivers nothing and spreading effort moves nothing across a threshold. Attention, not ideas, is the scarce resource, and broad context shows you thirty worthwhile things. Throughput is set by the bottleneck, and complex plans break under pressure. Advice given early then abandoned leaves teams with stale assumptions and an advisor with no skin in the game.",
+     "how": "Choose one or two problems to push hard and deliberately ignore the rest unless a team owns one you can unblock; limit concurrent initiatives so each has critical mass; sequence resources across teams rather than sharing them for fairness; take on fewer things so you can stay through implementation.",
+     "limits": "When you're the weaker side against a stronger force, dispersal can be better; extra capacity tempts you into more things instead of better ones.",
+     "staff_eng": "Name the one or two problems you'll drive to completion this half and say which you're not taking on; rather than advising on six projects, commit to two and stay through launch.",
+     "situations": [
+      "saying-no",
+      "scope-negotiation",
+      "exec-update",
+      "deadline-pressure"
+     ],
+     "terms": [
+      "theory of constraints"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-019",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "tid": "D8-04-044",
+     "tier": "core",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-111",
+      "D8-04-041"
+     ],
+     "tier": "standard",
+     "title": "Agree success and goals with the sponsor in writing upfront",
+     "claim": "Before building, define 'done' as users achieving their goal, test a written hypothesis of goals and measurable success with the sponsor, and get stakeholders to endorse a roadmap.",
+     "mechanism": "Projects fail from misaligned expectations surfacing at the end; a concrete written statement surfaces mismatches that open questions miss. Code written says nothing about problems solved, and internal metrics can look fine while customers fail. Self-initiated projects lose support when credibility dips unless trends are measurable; a roadmap resists scope creep.",
+     "how": "Meet the sponsor early with a written hypothesis; write user-level success criteria and get leads to agree; hold a kickoff where stakeholders confirm goals; build a roadmap with milestones, risks, check-ins and retro; celebrate landings, not launches.",
+     "limits": null,
+     "staff_eng": "For a self-initiated reliability project, send the director a half-page 'here's what success looks like' with a metric like checkout success rate; it protects the project when priorities shift.",
+     "situations": [
+      "written-proposal",
+      "exec-update",
+      "cross-team-alignment",
+      "promo-case"
+     ],
+     "terms": [
+      "landing vs launch"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-112",
+      "D1-02-029"
+     ],
+     "tier": "standard",
+     "title": "Find and sort stakeholders early",
+     "claim": "Identify all stakeholders, including hidden ones, as early as possible, sort them into upstream dependencies, downstream dependents and strategic stakeholders, and keep primary ones involved throughout.",
+     "mechanism": "Nobody has the full map in a large company, and an important person discovering a project at the end can block it or demand major changes. Each stakeholder type needs different communication.",
+     "how": "Ask known stakeholders who else cares, read which code and services you'll touch, check a list of usual suspects; notify dependents, confirm plans with providers, use strategic people to unblock; bring secondary stakeholders in when relevant.",
+     "limits": null,
+     "staff_eng": "For a schema change, check ownership files to find downstream consumers and loop in security at design time, not at launch review.",
+     "situations": [
+      "cross-team-alignment",
+      "design-review",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-069",
+      "D8-04-040"
+     ],
+     "tier": "standard",
+     "title": "Ship in small, demonstrable slices",
+     "claim": "Break big projects into dated milestones of a few weeks, each a usable or demonstrable slice defined by its end result, and use tight deadlines and early launches to get something real in front of users.",
+     "mechanism": "Plans change and all estimates are off; milestones show by how much, and incremental deliverables bank value even if the grand vision never lands. People don't act urgently until a deadline is near, work expands to fill time, and demonstrable slices yield early feedback that reveals what was built wrong.",
+     "how": "Cut work into vertical slices with standalone value and defined outcomes; keep the task list visible; set a hard date for a first launch, then iterate; if stuck, pick one stakeholder to make happy and deliver.",
+     "limits": "Each increment may change requirements for the next, so stay flexible.",
+     "staff_eng": "Replace a six-month migration plan with monthly demos of one migrated service each, so a Q3 reprioritization doesn't leave nothing shipped.",
+     "situations": [
+      "deadline-pressure",
+      "exec-update",
+      "scope-negotiation"
+     ],
+     "terms": [
+      "vertical slices"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-057",
+      "D8-04-048"
+     ],
+     "tier": "standard",
+     "title": "Make dependencies explicit early, then diagnose stalls",
+     "claim": "Tell teams you depend on what you need before their planning, get explicit agreed commitments, and when they slip, diagnose the reason with enough technical depth to tell real constraints from stalling.",
+     "mechanism": "Other teams plan capacity in advance, late requests compete with committed work, and implicit needs get deprioritized; public tracking motivates delivery. Most stalls come from lost information, capacity or different priorities, not indifference, but a perpetual 'next quarter' without specifics reveals real priorities. Busy teams resist with technical excuses a knowledgeable coordinator can see through.",
+     "how": "Send dependency asks before quarterly planning; define exact steps, back-schedule and agree with that team's manager, then track and publish. When it slips, check misunderstanding, misadventure or misaligned priorities and move to a live conversation; if promises keep slipping without specifics, postpone or escalate.",
+     "limits": null,
+     "staff_eng": "If the data team has promised your pipeline work 'next quarter' three times, tell your sponsor it's unfunded; when the auth team says your change is impossible, knowing their system lets you propose the two-day version.",
+     "situations": [
+      "cross-team-alignment",
+      "scope-negotiation",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-078",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-079",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-034",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-030",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-04-003",
+      "D8-03-128"
+     ],
+     "tier": "standard",
+     "title": "Spot slowly worsening problems and raise risks early",
+     "claim": "Actively look for problems whose warning signs already exist, judge choices on a one-to-three-year horizon, and raise risks before they explode, with a plan.",
+     "mechanism": "Problems that degrade a little each quarter are easy to ignore until they explode, and their signals are split across silos or sit in uncomfortable areas. Leaders value prevention and seeing what's next; reacting, however skilfully, reads as execution, and people infer who's lead from how they frame issues.",
+     "how": "Ask what your future self in two to three years will wish you had done; go into the uncomfortable areas and connect information across teams; describe a healthy steady state and flag risks with mitigation plans.",
+     "limits": null,
+     "staff_eng": "Raise the database capacity cliff, growing on-call load or creeping build time six months ahead in a one-pager with a plan, rather than heroically fixing it during the outage.",
+     "situations": [
+      "incident-postmortem",
+      "written-proposal",
+      "exec-update",
+      "design-review"
+     ],
+     "terms": [
+      "predictable surprises"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-037",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-039",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-04-047",
+      "D8-03-055"
+     ],
+     "tier": "standard",
+     "title": "A yes is worthless until execution is aligned",
+     "claim": "After agreement, plan the implementation across every team involved and make sure everyone on your side who touches execution knows the plan and tells one story.",
+     "mechanism": "Deals fail after the 'yes' through bit players, misunderstandings and unowned next steps; anyone not briefed acts on assumptions and can break the agreed mechanics. Multiple presenters with different stories dilute the message.",
+     "how": "Map who must do what after the agreement, assign next steps and share details across teams; brief every person who touches execution; pre-align internal speakers on one narrative.",
+     "limits": null,
+     "staff_eng": "Getting VP sign-off on a migration is the start; before presenting it to partner orgs, get your EM, PM and the other tech lead to agree the story and the per-team plan.",
+     "situations": [
+      "cross-team-alignment",
+      "presenting"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-094",
+      "D8-03-098"
+     ],
+     "tier": "standard",
+     "title": "Pick a reasonable direction and execute; clarity comes from action",
+     "claim": "Choose a decent plan or best assumption, move fast, and let real feedback and mismatches correct the course, rather than waiting for certainty or polishing strategy.",
+     "mechanism": "Real feedback from execution teaches more than extended planning; you can't solve problems that haven't happened, waiting for certainty costs weeks, and people who insist on clarity first never start. Strategy without execution goes nowhere.",
+     "how": "State the assumption, build, hold the end goal loosely and correct course.",
+     "limits": "Too rigid goals demoralize; too loose reduce effort.",
+     "staff_eng": "Code against the draft API contract now, or ship the migration's first phase, rather than polishing the strategy doc for another month.",
+     "situations": [
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-03-110",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D4-01-035",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D10-01-073",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-045",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-046",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-047",
+      "D8-02-031"
+     ],
+     "tier": "standard",
+     "title": "Don't fix late projects with heroics",
+     "claim": "Treat project failure and structural problems as slow accumulations: don't answer them with working harder or rewarding heroes, spread knowledge, and don't bail early on a committed fix.",
+     "mechanism": "Projects slip one sprint at a time and debt piles up over months, so a short burst is tiny next to the deficit. Hero mode gets a burst from long hours and skipped communication, burns out the heroes and makes them single points of failure. Structural fixes take months to show results; bailing via reorg or job change kills the fix and the learning.",
+     "how": "Look for the structural cause; distribute knowledge; stop praising all-nighters; commit to the slow plan and set expectations that recovery takes as long as decline.",
+     "limits": "Sometimes the problem really is that people aren't trying.",
+     "staff_eng": "When leadership wants a two-week tiger team to fix a quarter-late platform, explain the deficit and propose a sustained plan; in the retro, highlight the missing runbook rather than thanking the engineer who stayed up all night.",
+     "situations": [
+      "deadline-pressure",
+      "team-crisis",
+      "incident-postmortem"
+     ],
+     "terms": [
+      "stocks and flows"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-087",
+      "D8-05-027"
+     ],
+     "tier": "niche",
+     "title": "Adjust course like a rudder, against clear objectives",
+     "claim": "Assume plans will meet resistance; keep clear objectives and make small composed course corrections, rather than abandoning the plan at each new input or locking into rigidity.",
+     "mechanism": "Every plan meets opposing forces and teams expecting this adapt faster; objectives give the benchmark for whether a change is needed. Abandoning the plan at every input is bad leadership, rigid systems blind you to change, and calm adjustments steady others.",
+     "how": "Write objectives explicitly, anticipate pushback, keep the destination fixed and adapt the route; re-plan quickly and keep the new plan simple.",
+     "limits": "Don't drop the whole plan for one spur-of-the-moment request.",
+     "staff_eng": "When an exec requests a feature mid-quarter or a migration hits an unexpected dependency, use the stated objectives to adjust scope without discarding the architecture direction.",
+     "situations": [
+      "deadline-pressure",
+      "written-proposal"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-070",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-035",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-093",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-094",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-091",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-080",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-044",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-107",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D4-02-012",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-004",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-015",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-02-113",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-001",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-042",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-043",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-067",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-104",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-097",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-02-061",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-090",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-03-008",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-073",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-01-065",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Engineering process, quality and org design",
+   "summary": "Keep process proportional to risk and designed by the people who use it, fix the systems behind recurring problems, review for what matters, manage tech debt and complexity deliberately, and diagnose teams and org structure as systems.",
+   "items": [
+    {
+     "merge": [
+      "D8-04-027",
+      "D8-02-025"
+     ],
+     "tier": "core",
+     "title": "Keep process proportional to risk and size",
+     "claim": "Make process heavy only for rare or non-obviously risky work, keep the common path light, and add structure gradually as the group grows, neither too early nor too late.",
+     "mechanism": "Heavy process on frequent low-risk work drags productivity and gets sneaked around, so it stops protecting anyone. Processes are rarely followed perfectly, so their value should survive partial adoption. Communication and decision making degrade with size and each reversal must propagate to more people; structure usually arrives too late, but too much too early makes things heavy. Tight control of methods suits reliable execution but stifles innovation.",
+     "how": "Ask what risk a process manages and make the right way the easy way. Size structure to headcount, age and risk tolerance; introduce process when the pain appears, one coordination layer at a time; make fewer, firmer decisions as the team grows. Specify ends and means for execution, only ends and milestones for innovation.",
+     "limits": "Too early makes the organization sluggish, too late and it melts down; a rigid hierarchy on a five-person team gets worked around.",
+     "staff_eng": "Show a new change-management step applies only to the risky 5% (schema migrations, auth changes); when your group grows from 6 to 20, introduce a lightweight RFC process and stop revising the roadmap weekly.",
+     "situations": [
+      "written-proposal",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-045",
+      "D8-04-032"
+     ],
+     "tier": "core",
+     "title": "Fix the structure behind recurring problems",
+     "claim": "When a problem, friction or error keeps recurring, identify its class and change the system that produces it (standards, tooling, constraints, automation, structure) rather than fixing instances, sending reminders or removing a scapegoat.",
+     "mechanism": "Recurring failures show exactly where structure no longer fits; local fixes don't scale and the conditions recreate the problem. Reminders fail because people forget, and you can't outwork bad systems. Agreed standards depersonalize critique, and removing a 'bad apple' leaves incentives intact.",
+     "how": "Log the pattern behind each failure and propose the systemic fix with data. Agree team standards so feedback references rules; constrain inputs so the error becomes impossible; encode what you look for in review into automated checks; define vague processes on easy-to-measure indicators.",
+     "limits": "Don't overdesign structure for a small team that's working; removing someone is sometimes warranted, just not sufficient; automating review judgment, especially for AI-generated work, has no proven playbook yet.",
+     "staff_eng": "After the third outage from config drift, propose config validation with the incident data; if you leave the same comment on every PR, turn it into a linter rule.",
+     "situations": [
+      "incident-postmortem",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-059",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-04-028",
+      "D8-05-005",
+      "D8-03-118"
+     ],
+     "tier": "standard",
+     "title": "Prune process and toil; ask whether each step should exist",
+     "claim": "Regularly map processes, start from what 'done' requires, question why each step or repetitive task exists, and remove it before you optimize or automate it.",
+     "mechanism": "Steps persist through tradition and teams accrete process after every mistake; making every step visible typically removes 30-50%. The cheapest step is the one you never take. Speeding up or automating an old mechanism can lock it in, and automation is code to own forever; much toil is self-inflicted.",
+     "how": "Map every step, set a reduction target and challenge each; design new processes from the definition of done with minimal steps; treat annoying work as a design signal and remove it if possible; run fix-it weeks tracked like bugs; frame removal to managers as throughput and morale.",
+     "limits": "Teams with inexperienced engineers may need basic guardrails, ideally automated; sometimes the task really is required.",
+     "staff_eng": "Removing two approval steps from the deploy pipeline frees hours for every engineer weekly; move to auto-renewing certs instead of scripting the manual rotation.",
+     "situations": [
+      "written-proposal",
+      "1on1-manager",
+      "meeting-facilitation"
+     ],
+     "terms": [
+      "fix-it week"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-031",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-050",
+      "D8-04-030"
+     ],
+     "tier": "standard",
+     "title": "Let the people affected design the policy or process",
+     "claim": "Have the people who implement a plan, run a process or live under a policy draft it themselves, adapted to their context, and make clear they own it.",
+     "mechanism": "Detached planners produce plans nobody executes; people commit more to forecasts and agreements they made, and participation surfaces blind spots. Those doing the work know what must be communicated, and failures cluster at hand-offs. Diverse teams need explicit detail; some agreement beats none.",
+     "how": "Get delivering groups to produce their own forecasts; have people running each stage map the process end to end and examine hand-offs; get a lightweight agreement in place quickly, ideally proposed by a team member; don't copy another company's template unchanged.",
+     "limits": "Trying to fix too many processes at once exceeds the organization's capacity to absorb change.",
+     "staff_eng": "Instead of writing the on-call policy yourself, facilitate representatives of each rotation mapping the hand-offs; they'll follow what they built.",
+     "situations": [
+      "written-proposal",
+      "cross-team-alignment",
+      "meeting-facilitation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-025",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-02-064",
+      "D5-03-071"
+     ],
+     "tier": "standard",
+     "title": "Review early, and match review depth to the stage of the work",
+     "claim": "Review work, including delegated work, at its rough-draft stage, commenting on direction early and details late, so problems are rejected before more value is invested.",
+     "mechanism": "Work gains value as it moves through a process, so a defect caught late wastes everything invested after the point it could have been caught. Nitpicks on an early draft waste effort; big directional questions at final review come too late to act on.",
+     "how": "Ask for early drafts; review direction before polish; save naming and detail comments for the final pass.",
+     "limits": null,
+     "staff_eng": "Ask to see the one-page sketch before a teammate writes a full RFC, and on a first draft comment on the approach, not the names.",
+     "situations": [
+      "design-review",
+      "giving-feedback"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-065",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-05-036",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-026",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D10-02-083",
+      "D8-03-121"
+     ],
+     "tier": "standard",
+     "title": "Take shortcuts deliberately and log them openly",
+     "claim": "Treat expedient technical and people decisions as debt: take it on purpose, record every shortcut openly with a planned cleanup date, and judge work by whether it keeps succeeding after launch.",
+     "mechanism": "Shortcuts accrue interest until you pay a lump sum or go 'bankrupt'. Deliberate strategic debt can be survival; undocumented debt compounds and surfaces later as a surprise, while visible, scheduled debt reads as judgment and builds trust. Corners will be cut, so choose which on purpose.",
+     "how": "Distinguish strategic from reckless debt; keep a debt log with dates; write down the cuts.",
+     "limits": "Zero-debt purism is also waste; sometimes the trade-off makes sense.",
+     "staff_eng": "Add a 'deliberate shortcuts' section to the design or launch doc listing what was cut, with a cleanup ticket for next quarter.",
+     "situations": [
+      "design-review",
+      "written-proposal",
+      "deadline-pressure"
+     ],
+     "terms": [
+      "technical debt",
+      "management debt"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D4-02-009",
+      "D8-05-032"
+     ],
+     "tier": "standard",
+     "title": "Make tech debt payback owned, planned work",
+     "claim": "If you take a quick fix, own getting the proper fix done, and turn debt and legacy retirement into scheduled work with measurable goals, protected time and hard deadlines.",
+     "mechanism": "Debt tends never to be repaid unless someone owns it, and simple changes grow to take weeks. Without protected time maintenance never wins against features; without deadlines temporary compatibility becomes permanent; acknowledged debt without a plan paralyses teams. Repeated, consistent pushback on a fragile system makes its cost visible until the business funds the fix.",
+     "how": "Consider extending the timeline first; if you ship a quick fix, go back and do it properly. Negotiate protected cleanup time (fix-it weeks, a rotation, time each sprint) with measurable targets without arguing definitions. Set firm retirement milestones for legacy systems; explain a fragile system's risks and refuse additions each time.",
+     "limits": "Taking on debt for a quick fix risks the proper fix never getting done (P03455).",
+     "staff_eng": "After an incident hotfix, champion the real fix in planning, get a sunset date for the legacy API onto the roadmap, and keep declining features on the brittle billing service until leadership funds the rewrite.",
+     "situations": [
+      "incident-postmortem",
+      "scope-negotiation",
+      "saying-no"
+     ],
+     "terms": [
+      "technical debt",
+      "fix-it week"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-028",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-115",
+      "D8-04-069",
+      "D8-05-034"
+     ],
+     "tier": "standard",
+     "title": "Match complexity to the real scale and today's problem",
+     "claim": "Size a design to the team's real size, maintenance capacity, load and roadmap: design for the next order of magnitude, not infinity, and test proposals with 'is this a problem we have today or one we fear?'.",
+     "mechanism": "Without numbers, designs default to large-scale architecture; over-engineering for imagined scale burns tolerance for complexity before business logic, and a solution for an imaginary problem is worse than nothing. Speculative future-proofing serves ego or anxiety and burdens future readers. Extensibility pays off only if many additions are coming.",
+     "how": "Write team size, ops capacity and expected load into the design brief; spend a limited complexity budget only where it matters; frame scope cuts as intentional choices; rely on refactoring and tests for future change.",
+     "limits": "Where reliability is the product (fintech, healthcare, telecom), upfront investment can be justified.",
+     "staff_eng": "Push back on a 30-microservice design for a four-person team, or sharding a service with 1,000 users, with the numbers and the 'today or feared?' question, so it isn't personal.",
+     "situations": [
+      "design-review",
+      "pushback-from-senior"
+     ],
+     "terms": [
+      "complexity budget",
+      "YAGNI",
+      "over-engineering"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-116",
+      "D8-05-031"
+     ],
+     "tier": "standard",
+     "title": "Prefer small reversible steps over clean-slate rewrites",
+     "claim": "Be skeptical of replacing a complex working system with an elegant new one; build understanding first and change it in incremental, reversible steps.",
+     "mechanism": "The existing system encodes hidden requirements; rewrites underestimate them by an order of magnitude and bloat (the second-system effect). Ad-hoc cleanups become a hydra and blind changes cause fix-break loops, while small verified steps never lose ground.",
+     "how": "Ask what hidden requirements the old system satisfies; build safety nets, map dependencies, work outside-in and keep the system shippable throughout.",
+     "limits": null,
+     "staff_eng": "When someone proposes a rewrite in design review, ask for their inventory of edge cases the old system handles and an incremental strangler plan with a cost comparison.",
+     "situations": [
+      "design-review",
+      "written-proposal"
+     ],
+     "terms": [
+      "second-system effect",
+      "strangler"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-068",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-029",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-033",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-029",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-080",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-040",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-076",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-03-114",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-051",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D2-02-096",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-034",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-053",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-065",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-071",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D3-07-032",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-028",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-117",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-119",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-029",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-043",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-072",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-071",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-049",
+      "D8-04-038"
+     ],
+     "tier": "niche",
+     "title": "Protect slack and make buffers explicit",
+     "claim": "Keep teams below full utilization and, when resources are tight, lay out the trade-offs between capacity, people and buffers, keeping deliberate buffer in its cheapest, most flexible form.",
+     "mechanism": "As utilization approaches 100 percent, time to finish any new task approaches infinity. Capacity, people and inventory substitute for each other at different costs, and slack absorbs unpredictability but costs money.",
+     "how": "Plan capacity with explicit slack; write out the options and their costs and choose the cheapest combination.",
+     "limits": "Too much buffer is costly; relying on others' help makes results less predictable.",
+     "staff_eng": "Push back on a plan that books every engineer at 100%, and show the buffer held back for incidents so it's defended as a choice rather than discovered as slippage.",
+     "situations": [
+      "scope-negotiation",
+      "deadline-pressure"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-048",
+      "D10-02-056"
+     ],
+     "tier": "niche",
+     "title": "Add or rebalance capacity without moving people",
+     "claim": "Grow capacity by hiring net-new people, and rebalance by moving scope between teams or time-boxed rotations, rather than permanently pulling engineers off other teams.",
+     "mechanism": "People are not fungible and moving them resets team gelling and can drop a team below its fixed costs; debates over reassigning individuals turn political even among people who trust each other. Moving scope keeps teams intact.",
+     "how": "Argue for new headcount instead of negotiating for named engineers; shift ownership of a component or run time-boxed rotations.",
+     "limits": "Teams with very low fixed costs may follow different rules.",
+     "staff_eng": "When your initiative is understaffed, make the headcount case rather than lobbying to borrow specific engineers; when a team is overloaded, propose handing a service to a neighbouring team.",
+     "situations": [
+      "scope-negotiation",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D10-03-117",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-118",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-05-042",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-133",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-006",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-01-064",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D1-01-083",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-03-104",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Multiplying others: sponsorship, delegation and handing off",
+   "summary": "Grow other engineers by sponsoring them into visible opportunities, delegating real ownership and hard problems, letting owners reach their own answers, and systematically making yourself unnecessary.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-021",
+      "D10-03-089",
+      "D6-05-005",
+      "D8-05-022"
+     ],
+     "tier": "core",
+     "title": "Sponsor others into visible opportunities",
+     "claim": "Use your standing and title to put other engineers' work and voices in front of senior audiences, recommend them for career-making opportunities, give them the spotlight, then help them succeed there.",
+     "mechanism": "Careers advance on visibility to decision-makers and senior people control access; advocacy and opportunities move careers more than advice. Sponsorship (getting someone into a position to show bigger impact) differs from mentorship (helping them succeed there); doing both removes the risk. Small endorsements compound, and elevating others builds goodwill and a reputation as a generous senior.",
+     "how": "When critical work or a visible opportunity comes up, propose specific people, say why they fit and offer to mentor them through gaps. Bring junior engineers' ideas into decision forums, credit them by name, invite them to present; lend your name to efforts they drive.",
+     "limits": "Done mechanically to tick a career-ladder box, it misses the point.",
+     "staff_eng": "When asked to present the platform roadmap at the all-hands, propose the senior engineer who built its core and review her deck; in architecture reviews, champion a junior's proposal so it gets heard.",
+     "situations": [
+      "promo-case",
+      "calibration",
+      "presenting",
+      "networking",
+      "design-review"
+     ],
+     "terms": [
+      "sponsorship"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D10-01-056",
+      "D8-03-035"
+     ],
+     "tier": "core",
+     "title": "Delegate real ownership and hard problems as stretch opportunities",
+     "claim": "Make messy problems tractable, then hand ownership of outcomes (not just tasks) to engineers for whom it's a stretch, coach them, tell them why you think they can do it, and accept good-enough results.",
+     "mechanism": "Juniors become seniors only by solving harder problems, and someone who'd ace a task learns nothing; being trusted by a senior builds confidence. A senior who jumps on everything becomes a single point of failure, overshadows the team and starves its growth, while growing others shows you scale through people. Your time is expensive and some work only you can do.",
+     "how": "Do just enough to make a problem manageable, then delegate; pick a capable person slightly beyond their comfort zone, coach, and let them own it, including visible opportunities you'd otherwise take. Don't hoard interesting work, but don't take only the boring work either.",
+     "limits": "Pick someone who'll prepare; hovering defeats it.",
+     "staff_eng": "Scope an ambiguous cross-team migration into a clear plan, then hand it to a senior engineer as their promo-scale project and coach from behind.",
+     "situations": [
+      "promo-case",
+      "giving-feedback",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": "P12818 (YT theseriouscto) says match tasks to people's existing strengths and capacity, versus stretch delegation in P04172/P04614."
+    },
+    {
+     "merge": [
+      "D8-01-025",
+      "D8-02-004",
+      "D10-04-025"
+     ],
+     "tier": "core",
+     "title": "Set the goal and limits, then let owners reach their own answer",
+     "claim": "Tell people the problem, the outcome and the limits, draw out their solutions, and let the owners make the real calls and achieve the goal their own way, even when you'd do it differently.",
+     "mechanism": "Offered solutions trigger 'yes, but...' and you never know every detail of their situation; ideas people reach themselves get owned and acted on. Dictating details produces obedience, not ownership or judgment, and holding everyone to your exact vision caps progress around you. Ownership only develops people if they make the real calls.",
+     "how": "State the what and why, leave the how open; agree success criteria then step back as long as they'll meet them. When someone drops a problem on you, ask for possible solutions; when you know the answer, lead them toward it with questions. Bring skilled-but-disengaged people into decisions.",
+     "limits": "If people don't understand why the task matters, freedom over the method won't help.",
+     "staff_eng": "When the owning team's design differs from what you'd do but meets the requirements, approve it and ask the questions that expose the risk instead of rewriting their doc; they'll defend and maintain what they chose.",
+     "situations": [
+      "design-review",
+      "giving-feedback",
+      "cross-team-alignment"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-055",
+      "D8-05-007",
+      "D7-01-044",
+      "D9-02-015"
+     ],
+     "tier": "core",
+     "title": "Make yourself redundant to grow into bigger scope",
+     "claim": "Avoid being the only person who can run something: regularly inventory what you do, document and hand it off, build systems and grow others into long-term owners, and use the freed capacity for bigger problems.",
+     "mechanism": "If only you can run something it owns your time and makes you a bottleneck; from leadership's seat a single point of failure is risk, not leverage, so the indispensable person is kept in place and 'too good at your current role' can block promotion. A team that runs without you frees you for bigger scope and removes the org's excuse not to move you.",
+     "how": "List everything you do and who could take each piece; ask 'what would make this solvable without me next time?'; document, systematize and mentor; make growing owners an explicit project goal; design for maintainers rather than cleverness; if told you're too valuable where you are, name it.",
+     "limits": "It takes time and must stay aligned with the org's direction; real incidents and some migrations still need the person who understands the whole stack.",
+     "staff_eng": "When you're the only one who can debug the billing pipeline, write the runbooks, pair a mid-level co-owner who runs the next design review, and take on the multi-team platform problem.",
+     "situations": [
+      "promo-case",
+      "new-role",
+      "1on1-manager",
+      "incident-postmortem"
+     ],
+     "terms": [
+      "bus factor",
+      "hero engineer"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-03-005",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D12-05-110",
+      "D8-01-057"
+     ],
+     "tier": "standard",
+     "title": "Don't be the bottleneck, gatekeeper or hoarder",
+     "claim": "Give away the gatekeeping and go-to status that got you promoted; multiply the team rather than acting as the last filter or grabbing every tricky problem.",
+     "mechanism": "Being the go-to person feels powerful but a company that depends on you is limited by your limits. An under-used senior engineer answers every question and grabs every tricky problem, so juniors don't get experience; seniors buried in review queues triage instead of mentoring and knowledge leaves when they burn out.",
+     "how": "Delegate decisions and review ownership; check whether your scope needs Staff-level skills; protect senior capacity from review queues.",
+     "limits": "Some domains are deep enough to keep a Staff engineer busy for a career; be honest about whether yours is.",
+     "staff_eng": "If you're approving every PR on the team, delegate review ownership and widen your scope.",
+     "situations": [
+      "1on1-manager",
+      "scope-negotiation",
+      "promo-case"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-082",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-04-083",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D12-07-063",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-01-069",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D1-01-047",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D7-02-029",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-091",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D10-03-073",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  },
+  {
+   "title": "Staying grounded, managing your own load, and AI-era accountability",
+   "summary": "Keep enough hands-on depth and first-hand contact to judge well, learn new areas fast, budget your own energy and commitments, and stay accountable for anything you delegate to AI.",
+   "items": [
+    {
+     "merge": [
+      "D8-01-020",
+      "D8-03-039",
+      "D8-04-081"
+     ],
+     "tier": "core",
+     "title": "Stay hands-on, in planned bursts off the critical path",
+     "claim": "Keep a small, regular hands-on presence (including in other teams' code) so your strategy stays credible and grounded, spending limited coding on prototypes, hard parts and early patterns, not on critical-path work you'll block.",
+     "mechanism": "Friction is easier to feel than to read from metrics, engineers fully respect leaders they see doing the work, and detached architects make worse decisions; Staff+ who never touch code yet push changes onto others are seen as aloof. First examples of a pattern become templates others copy. But coding is comfortable and fast-feedback, so it pulls you from influence work, and owning critical-path code you can't maintain creates a bottleneck.",
+     "how": "Schedule coding bursts; do code review, small fixes and outages; occasionally work in dependent teams' systems; prototype and set patterns, then pair or hand off; plan a deliberate outlet (tools, prototypes) rather than grabbing tasks that leave bigger problems unowned.",
+     "limits": "Deep or blocking work slows the team; quick dips can make you overconfident in estimates; accept you'll be less in touch than you'd like.",
+     "staff_eng": "Write the first service on the new framework, then pair with the team on the second; fix a flaky test in a dependent team's pipeline once a quarter, but don't take the feature the release depends on while you're in planning meetings all week.",
+     "situations": [
+      "design-review",
+      "cross-team-alignment",
+      "new-role"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-03-038",
+      "D8-04-060",
+      "D8-02-012"
+     ],
+     "tier": "core",
+     "title": "Stay connected to ground truth as your scope grows",
+     "claim": "As you code less and move up, deliberately build first-hand channels: 1:1s and informal conversations with people doing the work at all levels, incident reports and postmortems, and networks across and outside the org, rather than relying on filtered reports.",
+     "mechanism": "Facts degrade and bad news gets scrubbed as information moves up; past a certain size your mental model quietly goes stale, and isolation creeps up when you lean on a few sources. Incidents show the gap between the real system and the ideal architecture. Engineers are candid with Staff engineers who don't control pay, and first-hand inputs reveal cross-team patterns. A senior observer changes behaviour and can hide the problem.",
+     "how": "Hold regular 1:1s across the company; read incident reports and old postmortems and join outage investigations; drop by where work happens; cross-check gossip against data; set up mechanisms like dev surveys; make it safe to bring bad news; add broadcast channels for your intent.",
+     "limits": "You can't go to the source for every decision; direct channels must not bypass and undermine the chain of command.",
+     "staff_eng": "Reading every Sev-1 postmortem and holding regular chats with tech leads across the org lets you spot that three teams hit the same deploy pain, which becomes your next project.",
+     "situations": [
+      "incident-postmortem",
+      "skip-level",
+      "cross-team-alignment",
+      "networking"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-01-019",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-056",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "tid": "D8-02-057",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D8-03-073",
+      "D8-04-070"
+     ],
+     "tier": "standard",
+     "title": "Learn a system through a compact model of its controls",
+     "claim": "Before leading changes, learn a system's architecture and controls by drawing a boxes-and-arrows model of at most about 12 boxes (data flows, where core logic lives, what drives which outcome) and mapping it onto patterns you know.",
+     "mechanism": "You can't plan or estimate changes to a system you don't understand; owners who know where latency comes from can steer it. Systems of the same kind share core patterns, so capturing the essence lets you pattern-match and only learn local names.",
+     "how": "Map connections, data stores and flows, core logic and which components drive key metrics; label relationships; compare to systems you've seen.",
+     "limits": "More than about 12 boxes means you're drowning in detail; similar systems still have subtleties.",
+     "staff_eng": "In a new org, a one-page diagram of the real payments flow lets you contribute to design reviews within weeks and earns the credibility to propose changes.",
+     "situations": [
+      "new-role",
+      "design-review"
+     ],
+     "terms": [
+      "conceptual model"
+     ],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D12-07-077",
+      "D8-02-080"
+     ],
+     "tier": "standard",
+     "title": "Weigh projects against your energy and personal resources",
+     "claim": "Before taking on a project, score its effect on your energy, social capital, credibility, skills and quality of life, not just its company value, and notice whether you have natural energy for it.",
+     "mechanism": "Each resource limits what you can take on next and nobody else will track them for you; a quick per-resource score shows trade-offs that 'is this important?' hides. Persistent lack of energy is often a sign of poor fit.",
+     "how": "Use +/- marks per resource and note the time shape; check your gut energy.",
+     "limits": "Don't overthink small tasks; there's no exact formula, and some things build energy only once started.",
+     "staff_eng": "Decline a high-visibility but draining exec request if it would spend social capital or energy you need for your main initiative.",
+     "situations": [
+      "saying-no",
+      "scope-negotiation"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "tid": "D8-04-090",
+     "tier": "standard",
+     "title": null
+    },
+    {
+     "merge": [
+      "D11-01-091",
+      "D8-03-040"
+     ],
+     "tier": "standard",
+     "title": "Build technical intuition by hands-on experiments with new tools",
+     "claim": "Keep current by personally using major new tools (including AI) on side projects and small weekly experiments from a small trusted intake, while keeping team investments in any one workflow short-term.",
+     "mechanism": "Hands-on users develop intuition months ahead of others and can be right when consensus is wrong; big-company guardrails hide what tools can do unconstrained. Trying to absorb every update causes fatigue. AI tooling shifts every few months, so betting a team on one pattern is a fool's errand, and most corporate 'AI plan' projects are weak uses of time.",
+     "how": "Follow one or two curators briefly each day; block weekly time to try one thing; take something from zero to one on the side and bring back what's reasonable; be selective about corporate AI projects.",
+     "limits": null,
+     "staff_eng": "Having actually built with a new AI coding tool lets you give leadership a grounded recommendation and frame an org-wide standard as a time-boxed experiment instead of repeating vendor claims.",
+     "situations": [
+      "written-proposal",
+      "design-review"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D11-02-025",
+      "D8-02-086",
+      "D8-04-075"
+     ],
+     "tier": "standard",
+     "title": "In the AI era, your value is judgment, supervision and meta-work",
+     "claim": "Define your job as solving problems, setting direction and directing and reviewing AI output, treating prioritizing, delegating to agents, arbitrating and building systems to test and cull experiments as core IC skills.",
+     "mechanism": "As AI takes over code production, the remaining value is judgment about what to build and why; AI lacks architecture, scaling and reliability judgment, so that experience becomes leverage as supervision. Reviewing AI work takes deep expertise, and knowing which steps can be delegated is the new productivity gap. If building is cheap, the bottleneck becomes deciding what reaches production and validating it.",
+     "how": "Shift time toward specifying and reviewing; build skill in critically reviewing generated code; practise judging what to delegate and comparing outputs; design eval and experiment systems; consider positioning as the fixer for troubled AI-built systems.",
+     "limits": "Engineers who love hands-on crafting may burn out in such roles; juniors can't yet supervise AI; prioritization moves up a level rather than disappearing.",
+     "staff_eng": "Frame your Staff contribution as direction and review quality, not lines written; building the eval harness and decision process for agent-generated changes multiplies a team more than writing code fastest.",
+     "situations": [
+      "design-review",
+      "promo-case",
+      "interview"
+     ],
+     "terms": [],
+     "tensions": null
+    },
+    {
+     "merge": [
+      "D8-02-084",
+      "D8-03-123",
+      "D8-05-037"
+     ],
+     "tier": "standard",
+     "title": "Use AI only where you can judge it, and stay accountable",
+     "claim": "Delegate to AI only work you could judge yourself, ship only what you can explain, keep specs as the primary artifact, and keep named humans accountable; never blame the tool.",
+     "mechanism": "AI produces plausible output that only someone with expertise can validate, and a machine can't be accountable; the director of the work is responsible for what ships. Unexplained code builds comprehension debt, AI doesn't know architectural intent, and passing unchecked output to reviewers shifts risk to others. Blaming the AI erodes trust in your judgment.",
+     "how": "Use AI visibly in your areas of expertise; write the spec first and check output against intent; review before handing work on; record who approved under what standard with what rollback; take responsibility publicly.",
+     "limits": "Don't use it for unfamiliar domains or volumes too large to review; gaming usage metrics is pointless; don't turn accountability into a bureaucratic prompt diary.",
+     "staff_eng": "Set the team norm that AI-generated changes need a spec and an approver who can explain them; if an AI-written migration script breaks production, own it in the postmortem as your review gap.",
+     "situations": [
+      "incident-postmortem",
+      "design-review"
+     ],
+     "terms": [
+      "comprehension debt"
+     ],
+     "tensions": null
+    },
+    {
+     "tid": "D8-02-098",
+     "tier": "niche",
+     "title": null
+    },
+    {
+     "tid": "D8-04-074",
+     "tier": "niche",
+     "title": null
+    }
+   ]
+  }
+ ],
+ "cross_domain": [
+  {
+   "tids": [
+    "D4-01-015",
+    "D4-01-035",
+    "D4-01-065",
+    "D4-02-009",
+    "D4-02-012"
+   ],
+   "note": "Negotiation-flavoured entries (problem behind the request, make requesters choose the trade-off, offer to do the work, debt payback, shared selection rules) were routed here; D4 likely has parallel scope-negotiation / saying-no entries to reconcile."
+  },
+  {
+   "tids": [
+    "D7-01-043",
+    "D7-02-014",
+    "D7-01-042",
+    "D8-02-077",
+    "D5-03-059"
+   ],
+   "note": "Sponsor management and acting as an exec's proxy overlap heavily with D7 managing up; decide which domain owns sponsorship mechanics."
+  },
+  {
+   "tids": [
+    "D10-01-056",
+    "D8-03-035",
+    "D8-01-021",
+    "D10-03-089",
+    "D10-04-025",
+    "D8-01-025"
+   ],
+   "note": "Delegation, stretch assignments and sponsorship are also core D10 (leading people) material; D8 versions are framed for people you don't manage. Tension P12818 (match tasks to strengths) vs stretch delegation should be reconciled with D10."
+  },
+  {
+   "tids": [
+    "D8-01-008",
+    "D3-05-067",
+    "D3-07-086",
+    "D8-02-010",
+    "D10-01-049"
+   ],
+   "note": "Disagree-and-commit, picking battles, refusing to sign off and candid pushback to leaders overlap with D3 (hard conversations) and D7 (pushback to seniors). Tension P00394 (48 Laws: frame changes as the leader's wishes) vs P04629 (state your view)."
+  },
+  {
+   "tids": [
+    "D12-07-077",
+    "D8-02-080",
+    "D8-04-090",
+    "D12-07-063",
+    "D12-07-065"
+   ],
+   "note": "Personal-resource scoring, load budgeting, 'snacking' and self-set direction overlap with D12 self-management; D8 should keep only the leverage framing."
+  },
+  {
+   "tids": [
+    "D9-01-015",
+    "D8-03-068",
+    "D8-05-035",
+    "D8-05-041",
+    "D8-02-047"
+   ],
+   "note": "Scope growth, glue work, prevented work and owning one metric are promotion-relevant (D9). Tension P05232 (glue work may hinder promotion) vs P03886 (important invisible work is the job)."
+  },
+  {
+   "tids": [
+    "D8-01-052",
+    "D5-03-066",
+    "D5-02-074",
+    "D5-03-073",
+    "D5-02-073",
+    "D5-04-011"
+   ],
+   "note": "Writing-to-scale, strategy-document structure and decision logs overlap with D5 (structuring what you write); D8 keeps the direction-setting purpose, D5 should own document craft."
+  },
+  {
+   "tids": [
+    "D8-02-063",
+    "D8-01-083",
+    "D8-03-082"
+   ],
+   "note": "Share rough work early vs P00225 (48 Laws: show only finished work to those who judge it); also relevant to D9 visibility and D1 politics."
+  },
+  {
+   "tids": [
+    "D8-03-006",
+    "D8-04-021",
+    "D8-04-022",
+    "D8-01-053",
+    "D8-03-010"
+   ],
+   "note": "Meeting design and facilitation also appear in D5/D6; D8 framing is facilitating from any seat without authority."
+  },
+  {
+   "tids": [
+    "D1-02-034",
+    "D8-03-114",
+    "D8-05-004",
+    "D8-03-034"
+   ],
+   "note": "Defence-awareness items (dominance contests, promotion-driven complexity, fake urgency, gatekeeping) overlap with D1 power & politics."
+  }
+ ],
+ "notes": "Built 13 sections (one more than the typical 5-12) because the domain is very broad (491 drafts). Unmerged items keep their draft text; no title edits applied."
+}

@@ -1,0 +1,1119 @@
+{
+  "unit": "hard-thing--04",
+  "source": {
+    "type": "book",
+    "title": "The Hard Thing About Hard Things",
+    "author": "Ben Horowitz",
+    "year": 2014
+  },
+  "principles": [
+    {
+      "claim": "Judge leadership, including your own, by how many good and varied people actually want to follow you; that depends on three things: a compelling vision, visible care for people's interests, and competence to deliver.",
+      "mechanism": "People follow someone when they buy the direction, trust that the leader is on their side, and believe the leader can get them there. Each trait strengthens the other two: trust makes people listen to a weaker vision, and competence earns trust.",
+      "how": "Audit yourself on all three: can you tell the vision compellingly, do people believe you put their interests ahead of yours, and do they trust you to deliver? Work on the weakest one; storytelling and competence can be learned through deliberate practice.",
+      "backfires_when": null,
+      "term": "Follow the leader (Steve Jobs / Bill Campbell / Andy Grove attributes)",
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [],
+      "quote": "the measure of the quality of a leader: the quantity, quality, and diversity of people who want to follow her.",
+      "where": "FOLLOW THE LEADER"
+    },
+    {
+      "claim": "Make it real, through your actions, that you care more about the people working with you than about your own credit and rewards; strong people will only work for someone who has their interests at heart.",
+      "mechanism": "When people believe the leader puts them first, they start treating the organization as their own and enforce quality standards on each other. A brilliant, ambitious person whom nobody good wants to work for ends up delivering far less than expected.",
+      "how": "Be willing to give up your own credit and rewards for the team, listen as if what people say matters (because it does), and follow through in actions. It has to be authentic; people can tell when it isn't.",
+      "backfires_when": "It cannot be faked; the author believes this trait is close to impossible to teach.",
+      "term": "The Bill Campbell attribute",
+      "evidence": "anecdote",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "Truly great leaders create an environment where the employees feel that the CEO cares more about the employees than she cares about herself.",
+      "where": "THE RIGHT KIND OF AMBITION: THE BILL CAMPBELL ATTRIBUTE"
+    },
+    {
+      "claim": "Be able to state a vision compelling enough that people stay with it when things go badly, not just when they go well.",
+      "mechanism": "The real test of a vision is when staying no longer makes rational or financial sense. Only a compelling story keeps talented people committed then.",
+      "how": "Practise telling the story of where the work is going and why it matters, and test whether it still holds up when the project is failing. Anyone can get much better at this with focus and hard work.",
+      "backfires_when": null,
+      "term": "The Steve Jobs attribute",
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "team-crisis"
+      ],
+      "quote": "Can the leader articulate a vision that’s interesting, dynamic, and compelling? More important, can the leader do this when things fall apart?",
+      "where": "THE ABILITY TO ARTICULATE THE VISION: THE STEVE JOBS ATTRIBUTE"
+    },
+    {
+      "claim": "Keep sharpening your core competence no matter how senior you are, because overconfidence is what stops improvement.",
+      "mechanism": "People follow someone into the unknown only if they believe that person can get them out. Confidence that turns into complacency slowly wears away the competence that trust rests on.",
+      "how": "Treat your craft as something you keep refining: study it, teach it, write about it (as Grove did with management at Intel). Have little patience for incompetence, including your own.",
+      "backfires_when": null,
+      "term": "The Andy Grove attribute",
+      "evidence": "anecdote",
+      "domain": "D12",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "Indeed, the enemy of competence is sometimes confidence. A CEO should never be so confident that she stops improving her skills.",
+      "where": "SO, ARE GREAT LEADERS BORN OR MADE?"
+    },
+    {
+      "claim": "Work out whether your team is in peacetime (a strong position, growing) or wartime (facing a threat to its survival), and switch management style to match: broad creativity and consensus in peace, strict focus and alignment on one mission in war.",
+      "mechanism": "In peacetime the job is to widen the opportunity, so broad contribution pays off. In wartime there is a single shot that must hit, so deviation and slow consensus can be fatal. Most management advice is written about companies at peace.",
+      "how": "Name which mode you are in. In peacetime, empower people, follow protocol, build consensus, reduce conflict and tolerate creative deviation. In wartime, care about every detail that threatens the main goal, break protocol when needed, sharpen disagreements and drop consensus-building. Know the standard rules well enough to know when to break them.",
+      "backfires_when": "Using wartime methods in peacetime (or the reverse) is a mismatch. Peacetime leaders often struggle when war starts (e.g. Chambers at Cisco), and the author admits he may have failed as a peacetime CEO.",
+      "term": "Peacetime CEO / Wartime CEO",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "team-crisis",
+        "deadline-pressure"
+      ],
+      "quote": "Mastering both wartime and peacetime skill sets means understanding the many rules of management and knowing when to follow them and when to violate them.",
+      "where": "PEACETIME CEO/WARTIME CEO"
+    },
+    {
+      "claim": "Expect leadership to require uncomfortable behaviour, like evaluating people's work and upsetting them in the short run, and practise it until it feels natural.",
+      "mechanism": "By instinct we do whatever makes people like us right now. Leadership needs the opposite (constant evaluation and feedback), and every harder skill (reviews, taking away territory, politics, compensation, firing) is built on top of it.",
+      "how": "Start with the basic unit, giving feedback, and practise it constantly. Feeling awkward or incompetent at first is normal; it is how the skill gets built, not a sign you lack talent.",
+      "backfires_when": null,
+      "term": "Mastering the unnatural",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "giving-feedback",
+        "new-role"
+      ],
+      "quote": "Yet to be a good CEO, in order to be liked in the long run, you must do many things that will upset people in the short run.",
+      "where": "MAKING YOURSELF A CEO"
+    },
+    {
+      "claim": "Don't depend on the scripted praise-criticism-praise 'feedback sandwich' beyond beginners; experienced people see through it.",
+      "mechanism": "The sandwich gets people to open up and keeps the focus on behaviour rather than the person. But it feels formal and scripted, stops sounding authentic after a couple of uses, and senior people spot it immediately.",
+      "how": "If you use it at all, use it with junior people. Keep the useful part (make clear you value the person, so the feedback is about behaviour) and drop the script, moving toward a direct style that fits your own personality.",
+      "backfires_when": "With senior people, or when repeated: they start bracing for the criticism whenever you praise them.",
+      "term": "The Shit Sandwich",
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "giving-feedback"
+      ],
+      "quote": "More senior executives will recognize the shit sandwich immediately and it will have an instant negative effect.",
+      "where": "THE SHIT SANDWICH"
+    },
+    {
+      "claim": "Give feedback only when you believe it and want the person to succeed, and let them feel that you are on their side.",
+      "mechanism": "People take in feedback from someone they believe is in their corner. Feedback meant to manipulate feelings, or coming from a wish to see them fail, gets rejected.",
+      "how": "Before giving feedback, check that you believe it and that your goal is their success. Say nothing just to manage their emotions.",
+      "backfires_when": null,
+      "term": "Be authentic / Come from the right place",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "giving-feedback"
+      ],
+      "quote": "If she feels you and you are in her corner, then she will listen to you.",
+      "where": "THE KEYS"
+    },
+    {
+      "claim": "Use feedback to help someone succeed, not to build a case for firing them; if you have decided to let them go, that is a separate conversation.",
+      "mechanism": "Feedback that is secretly groundwork for a firing feels personal and destroys trust. Feedback aimed at success can actually change behaviour.",
+      "how": "Keep coaching and firing separate. Give feedback that prepares the person to succeed; if they don't act on it, have a separate, explicit conversation about consequences.",
+      "backfires_when": null,
+      "term": "Don't get personal",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "giving-feedback",
+        "firing"
+      ],
+      "quote": "If you decide to fire somebody, fire her. Don’t prepare her to get fired. Prepare her to succeed.",
+      "where": "THE KEYS"
+    },
+    {
+      "claim": "Never embarrass someone in front of their peers; deliver sensitive feedback in private.",
+      "mechanism": "Public humiliation produces shame and resentment rather than learning, so the feedback has little effect beyond damaging the relationship.",
+      "how": "Some kinds of feedback are fine in a group, but anything that could embarrass the person belongs in a one-on-one.",
+      "backfires_when": "The author notes that wartime leaders sometimes break this rule on purpose (e.g. Grove publicly rebuking a latecomer).",
+      "term": "Don't clown people in front of their peers",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "giving-feedback",
+        "meeting-facilitation"
+      ],
+      "quote": "you should strive never to embarrass someone in front of their peers. If you do so, then your feedback will have little impact other than to cause the employee to be horribly ashamed and to hate your guts.",
+      "where": "THE KEYS"
+    },
+    {
+      "claim": "Match the tone of your feedback to the recipient's personality, not to your own mood.",
+      "mechanism": "People differ a lot in how sensitive they are to feedback. The same words land as useful with one person and crushing with another, and letting your mood set the tone makes it about you.",
+      "how": "Before giving feedback, consider how this person usually takes criticism and adjust your intensity and framing, while keeping the content honest.",
+      "backfires_when": null,
+      "term": "Feedback is not one-size-fits-all",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [
+        "giving-feedback"
+      ],
+      "quote": "Stylistically, your tone should match the employee’s personality, not your mood.",
+      "where": "THE KEYS"
+    },
+    {
+      "claim": "Be direct about what's wrong without being mean; diluted feedback misleads the person and can be worse than none.",
+      "mechanism": "Softened feedback gives a false signal, so the person doesn't learn what actually needs fixing. Harshness or showing off your superiority makes them defensive and shuts down the conversation.",
+      "how": "Say plainly what didn't work and why, with specific reasons. Don't pile on or try to look superior.",
+      "backfires_when": "When directness turns into beating people up or showing superiority, it defeats the purpose.",
+      "term": "Be direct, but not mean",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "giving-feedback",
+        "design-review"
+      ],
+      "quote": "Watered-down feedback can be worse than no feedback at all because it’s deceptive and confusing to the recipient.",
+      "where": "THE KEYS"
+    },
+    {
+      "claim": "Treat feedback as a two-way conversation: invite the person to challenge your judgment, because they may know more than you.",
+      "mechanism": "The person doing the work usually has more data about their area than the person giving feedback. Feedback that opens discussion holds high standards while letting you find out when you are wrong.",
+      "how": "After giving your view, ask them to push back, and argue it through to a conclusion. Apply heavy pressure for quality thinking while staying open to being wrong.",
+      "backfires_when": null,
+      "term": "Feedback is a dialogue, not a monologue",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D3",
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback",
+        "design-review"
+      ],
+      "quote": "your goal should be for your feedback to open up rather than close down discussion. Encourage people to challenge your judgment and argue the point to conclusion.",
+      "where": "FEEDBACK IS A DIALOGUE, NOT A MONOLOGUE"
+    },
+    {
+      "claim": "Give opinions and feedback constantly, on plans, presentations and even comments, so that feedback stops feeling personal and bad news becomes easy to discuss.",
+      "mechanism": "When feedback is routine, people stop reading hidden judgments into it and focus on the issues. Once people are used to discussing each other's mistakes, discussing the organization's mistakes becomes easy, so bad news travels fast.",
+      "how": "Have an opinion on every forecast, plan and presentation and say it: tell people when you like something and when you disagree. Make it normal and frequent rather than rare and loaded.",
+      "backfires_when": null,
+      "term": "High-frequency feedback",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback",
+        "meeting-facilitation"
+      ],
+      "quote": "If the CEO constantly gives feedback, then everyone she interacts with will just get used to it.",
+      "where": "HIGH-FREQUENCY FEEDBACK"
+    },
+    {
+      "claim": "Tell a clear, compelling story of why the effort exists and why it matters; goals and objectives are not the story, and an effort without a story usually has no strategy.",
+      "mechanism": "The story gives context that makes specific work meaningful, aligns interests, enables decisions and motivates people. Without it you hear complaints like 'they don't get it' or 'who owns the strategy here?'.",
+      "how": "Write the narrative that answers why: why join, why care, why buy, why the world is better for it. It doesn't need to be short (Bezos's three-page 1997 shareholder letter is the example). You don't have to invent it, but you must keep it clear and compelling.",
+      "backfires_when": null,
+      "term": "The strategy and the story",
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [
+        "D5",
+        "D2"
+      ],
+      "situations": [
+        "written-proposal",
+        "cross-team-alignment"
+      ],
+      "quote": "A company without a story is usually a company without a strategy.",
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "claim": "Be willing to make the big call on incomplete information, even when the people who matter most would vote against it.",
+      "mechanism": "Decisions are always made with a fraction of the information that hindsight analysis has. The most important decisions are often hard precisely because they are unpopular with key groups, so waiting for agreement or full data means not deciding.",
+      "how": "Judge yourself on how fast and how well you decide. Accept that you won't know for sure the direction is right, and commit anyway when your analysis supports it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "decision-request"
+      ],
+      "quote": "The most difficult decisions (and often the most important) are difficult precisely because they will be deeply unpopular with the CEO’s most important constituencies (employees, investors, and customers).",
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "claim": "Gather decision-relevant information continuously in every meeting and conversation, so you are ready when a decision suddenly arrives.",
+      "mechanism": "There is never time to stop and do exhaustive research before each of hundreds of decisions, so the quality of a decision depends on knowledge you built up beforehand.",
+      "how": "Use staff meetings, customer calls and one-on-ones to keep asking: what will competitors do, what's technically possible and when, what can the organization really do, what is the financial risk, what constraints does the architecture impose, how will people react?",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "decision-request",
+        "1on1-manager"
+      ],
+      "quote": "They embed their quest for intelligence into all of their daily actions from staff meetings to customer meetings to one-on-ones.",
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "claim": "Measure how well an organization runs by how easily an individual contributor can get their job done without fighting politics and broken processes.",
+      "mechanism": "In well-run organizations people trust that getting their work done leads to good things for them and the company. In badly run ones, effort goes into fighting organizational boundaries. This is where leaders most often fail to scale.",
+      "how": "Ask 'How easy is it for an IC to get their job done?' and fix the friction through org design, performance management, incentives and the communication structure.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [],
+      "quote": "In well-run organizations, people can focus on their work (as opposed to politics and bureaucratic procedures) and have confidence that if they get their work done, good things will happen both for the company and for them personally.",
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "claim": "Before judging results, check that the objectives were set correctly and suit this specific opportunity; then weigh 'does the person know what to do and can they get it done' above lagging results.",
+      "mechanism": "People skilled at managing expectations can 'succeed' by setting low goals, and strong performers can 'fail' by setting them too high. Results lag, while knowing what to do and being able to execute it predict future performance.",
+      "how": "When setting or reviewing goals, compare them to the real size of the opportunity, not to someone else's project. In evaluations, look at strategy, decision quality and execution ability, not just the scoreboard.",
+      "backfires_when": "Early on, objectives are especially misleading because nobody knows the true size of the opportunity.",
+      "term": "White-box vs black-box evaluation",
+      "evidence": "anecdote",
+      "domain": "D9",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "promo-case",
+        "calibration"
+      ],
+      "quote": "When measuring results against objectives, start by making sure the objectives are correct. CEOs who excel at board management can “succeed” by setting objectives artificially low.",
+      "where": "3. DID THE CEO ACHIEVE THE DESIRED RESULTS AGAINST AN APPROPRIATE SET OF OBJECTIVES?"
+    },
+    {
+      "claim": "Make the evaluation criteria explicit and share them in advance; people perform better when they know the questions.",
+      "mechanism": "Assessments done behind people's backs don't help them improve. Shared criteria let them aim at what actually matters.",
+      "how": "Write down and share the questions you will judge someone (or yourself) on. As a report, ask your manager for the criteria explicitly.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D10",
+        "D7"
+      ],
+      "situations": [
+        "promo-case",
+        "1on1-manager"
+      ],
+      "quote": "All people, including CEOs, will perform better on a test if they know the questions ahead of time.",
+      "where": "CLOSING THOUGHT"
+    },
+    {
+      "claim": "When something you counted on suddenly breaks unfairly, stop arguing that it shouldn't have happened and put your energy into dealing with the new reality.",
+      "mechanism": "Indignation and re-arguing the past use up time and emotion you need for the fix. Fast, resourceful action can still save most of the outcome.",
+      "how": "Calm down, ask once for a reasonable fix, and if refused, move quickly to the fastest workable path, using every relationship you have to make it happen.",
+      "backfires_when": null,
+      "term": "The sky is purple",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "team-crisis",
+        "deadline-pressure"
+      ],
+      "quote": "When this happens, it usually does no good to keep arguing that the sky is blue.",
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "claim": "In a negotiation, defend the premise your value rests on; accepting a discount can undo that premise and the whole deal.",
+      "mechanism": "If the other side is paying a premium because you are 'the best', agreeing to a cut signals you aren't, which undercuts their reason to deal at all. Holding firm keeps the premise intact.",
+      "how": "State why they offered the original number in their own terms ('you offered this because...'), then name a firm floor and hold it, even against nervous advisors.",
+      "backfires_when": "It is risky. The author's whole board advised the opposite, and he held firm while exhausted and unsure.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D4",
+      "domains2": [],
+      "situations": [
+        "comp-negotiation"
+      ],
+      "quote": "The second that we accept a discounted offer or in any other way suggest that we are not the gold standard, this deal falls apart.",
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "claim": "Balance accountability against creative risk-taking: start by assuming good intent, always hold people to effort and simple commitments, and judge missed results by seniority, difficulty and whether the risk was a smart one.",
+      "mechanism": "Prosecuting every missed commitment teaches people to protect themselves instead of tackling hard problems. Never holding anyone accountable makes the people who hit their deadlines feel like chumps.",
+      "how": "Effort: always check it. Simple promises (send the email, finish the doc): always hold people to them. Hard results: ask how senior the person is (seniors should estimate better), how hard the problem was, and whether the risk was reasonable or careless. Make it a teaching moment for juniors and a scoping problem to fix for seniors.",
+      "backfires_when": "Leaning too far either way: too strict kills innovation, too lenient demoralizes the people who deliver.",
+      "term": "Accountability vs. Creativity Paradox",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback",
+        "deadline-pressure"
+      ],
+      "quote": "It’s better to believe the former and assume that people have good intentions unless they prove otherwise. Still, you must hold people accountable to avoid the chump factor.",
+      "where": "SOLVING THE ACCOUNTABILITY VS. CREATIVITY PARADOX"
+    },
+    {
+      "claim": "To end a persistent conflict between two teams, have their leaders swap roles so each experiences the other side's constraints.",
+      "mechanism": "Each side's complaints come from not seeing the other's problems. Living the other job quickly shows the real causes, and the swapped leaders then fix the process between the teams.",
+      "how": "Swap the heads of the two feuding groups (the author did it permanently). Within about a week they diagnose the core issues and put simple processes in place. Lighter versions include shadowing or rotations.",
+      "backfires_when": null,
+      "term": "The Freaky Friday management technique",
+      "evidence": "first-hand",
+      "domain": "D3",
+      "domains2": [
+        "D10",
+        "D8"
+      ],
+      "situations": [
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "quote": "after just one week walking in the other’s moccasins, both executives quickly diagnosed the core issues causing the conflict.",
+      "where": "THE FREAKY FRIDAY MANAGEMENT TECHNIQUE"
+    },
+    {
+      "claim": "Hold the people you delegate to to a standard that rises as you learn: they must give you leverage, and if you are as busy as before you handed over the area, they are below standard.",
+      "mechanism": "You are biased to think a hire is great before they've done any work, and people who start excellent fall behind as things change. Leverage (taking work off your plate) is an objective test.",
+      "how": "Allow time for onboarding, then check whether your own load in that area has dropped. Raise the bar as you learn what's needed. Judge on performance now, not on what the role might become in two years.",
+      "backfires_when": "Taken too far, judging someone against a future version of the job (the 'scale anticipation fallacy').",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [],
+      "quote": "if you find yourself as busy as you were with that function before you hired or promoted the executive, then she is below standard.",
+      "where": "STAYING GREAT"
+    },
+    {
+      "claim": "When your organization or scope grows sharply, treat it as a new job and stop doing the old job that made you successful.",
+      "mechanism": "What worked at the old scale often doesn't carry over. Leaders most often fail by holding on to their previous job instead of moving to the new one.",
+      "how": "After a promotion or a big expansion of scope, explicitly redefine what your job now is and drop the activities from the old role. Tell your team that everyone, including you, will be re-evaluated against the new job.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D11",
+      "domains2": [
+        "D9",
+        "D10"
+      ],
+      "situations": [
+        "new-role",
+        "promo-case"
+      ],
+      "quote": "In fact, the number-one way that executives fail is by continuing to do their old job rather than moving on to their new job.",
+      "where": "ON EXPECTATIONS AND LOYALTY"
+    },
+    {
+      "claim": "Direct your loyalty to the people doing the work, who deserve excellent leadership, rather than to leaders who have fallen behind.",
+      "mechanism": "Keeping a leader who no longer fits out of gratitude passes the cost onto everyone who reports to them.",
+      "how": "When you're torn about replacing someone who helped get you here, ask what the people under them need. Being loyal to those people means giving them a world-class management team.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [],
+      "situations": [
+        "firing"
+      ],
+      "quote": "The answer is that your loyalty must go to your employees—the people who report to your executives.",
+      "where": "ON EXPECTATIONS AND LOYALTY"
+    },
+    {
+      "claim": "Take personal financial pressure out of big strategic decisions so they aren't driven by your own money situation.",
+      "mechanism": "Emotion and personal need warp choices like whether to sell, stay or leave. Removing the money pressure lets the logical analysis lead.",
+      "how": "Get paid fairly once the stakes are high (for a founder, a market salary). Transferred to a career: build a financial cushion so decisions about staying, leaving or accepting an offer aren't made out of desperation.",
+      "backfires_when": "Early on, investors prefer founders to be 'all in' with a low salary, because full financial commitment helps them keep going when things go poorly.",
+      "term": "Muting the emotions",
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [],
+      "quote": "so that the decision to keep or sell the company isn’t a direct response to the CEO’s personal financial situation",
+      "where": "THE EMOTIONAL"
+    },
+    {
+      "claim": "When asked a loaded question you can't honestly answer yes or no (e.g. 'are we being sold / cancelled?'), explain the criteria the decision depends on instead of dodging, staying silent or saying 'at the right price'.",
+      "mechanism": "Silence reads as yes, vague answers invite follow-up questions and assumptions, and a flat denial feels like betrayal later. Explaining the criteria is true, ties interests together, and doesn't leave you feeling you lied.",
+      "how": "Say, in effect: 'If X and Y hold, we'll stay the course; if not, we'll likely change course.' Give the real conditions that would drive the decision.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D3",
+        "D10"
+      ],
+      "situations": [
+        "layoffs",
+        "team-crisis"
+      ],
+      "quote": "One way to avoid these traps is to describe the analysis in the prior section",
+      "where": "THE EMOTIONAL"
+    },
+    {
+      "claim": "Hire for strengths that match what you need and for people who actually want that job, not for an absence of weaknesses or raw intelligence.",
+      "mechanism": "Being smart isn't enough. People who are excellent exactly where you need excellence, and who want the work, perform far better and stay motivated.",
+      "how": "Define where you need greatness, test for it, and check that the candidate wants this specific job and believes in the mission. Match people to the work they love doing.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D10",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "hiring"
+      ],
+      "quote": "I understood the importance of hiring for strength rather than for lack of weakness, and I understood the meaning of “fit.” There are lots of smart people in the world, but smart is not good enough.",
+      "where": "SOME EXPERIENCE NECESSARY"
+    },
+    {
+      "claim": "When you lack the track record to compete on the usual terms, change the criteria you are judged on by being both better and different, and do the opposite of what incumbents do where it helps.",
+      "mechanism": "Incumbents win on established measures like track record. Offering a different kind of value, and making it widely known, can get a newcomer past that barrier.",
+      "how": "Identify the specific gaps your audience has (for a16z: founders' CEO skills and network), build an offering that fills them, and promote it loudly where competitors stay quiet.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D2",
+      "domains2": [
+        "D9",
+        "D11"
+      ],
+      "situations": [],
+      "quote": "We needed to change the rules by which entrepreneurs evaluated VCs.",
+      "where": "SOME EXPERIENCE NECESSARY"
+    },
+    {
+      "claim": "Treat your unusual background and instincts as an edge rather than something to hide; they give you perspectives and moves nobody else has.",
+      "mechanism": "Hard situations have no recipe. What you uniquely bring is often what gets you through, and conforming to a generic leader template throws it away.",
+      "how": "Notice which parts of your background give you a different read on people or problems, and use them on purpose.",
+      "backfires_when": null,
+      "term": "Embrace the struggle",
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "Embrace your weirdness, your background, your instinct. If the keys are not in there, they do not exist.",
+      "where": "FINAL LESSON"
+    },
+    {
+      "claim": "In a leadership role, recognize that you have to project confidence in public, and remember that peers who seem to have everything under control are often struggling too.",
+      "mechanism": "Showing weakness publicly as the top leader is unfair to the people depending on you, so everyone hides their struggles. That makes each person think they are the only one struggling.",
+      "how": "Keep steady confidence in front of the team. Find private outlets (a mentor like Bill Campbell, trusted peers) where you can admit fears and ask for help. Discount the 'everything is fantastic' stories you hear from others.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D12",
+      "domains2": [
+        "D6"
+      ],
+      "situations": [],
+      "quote": "As CEO, I had to worry about what everybody else thought. In particular, I could not show weakness in public.",
+      "where": "FINAL LESSON"
+    },
+    {
+      "claim": "When interviewing a senior leader, find out whether they designed the processes they describe or only followed them.",
+      "mechanism": "Running someone else's system is a very different skill from building one, and senior roles usually need the builder.",
+      "how": "Ask: 'Did you run the process at your last company or did you write it?' Also ask them to describe a recent bad hire, how they test for the qualities they want, and whether their current team would follow them.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "hiring",
+        "interview"
+      ],
+      "quote": "There is a big difference between people who can write a game plan and people who can follow a game plan.",
+      "where": "QUESTIONS FOR HEAD OF ENTERPRISE SALES FORCE"
+    },
+    {
+      "claim": "Pair your metrics so that optimizing one doesn't quietly wreck another (e.g. speed paired with quality), and look for negative side effects.",
+      "mechanism": "A single metric invites gaming and neglect of what it doesn't measure.",
+      "how": "For each key indicator, name its leading and lagging versions and a counterweight metric, and ask what bad behaviour it could encourage.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "Are they appropriately paired? For example, do you value time, but not quality?",
+      "where": "OPERATIONAL EXCELLENCE QUESTIONS"
+    },
+    {
+      "claim": "When filling a top role, know the trade-off: promoting the obvious second-in-command may install a steady deputy rather than a leader, while promoting a strong leader from deep in the organization tends to trigger departures among the people passed over.",
+      "mechanism": "Natural top leaders often sit below the executive team. Promoting the number two can slow decisions and push the natural leaders out; jumping someone past their superiors causes mass turnover among them.",
+      "how": "Be aware of both failure modes and plan for the turnover or the slowdown. Don't assume the best candidate is on the current leadership team.",
+      "backfires_when": "In fast-moving tech companies, the high-turnover route is especially dangerous; there is no easy answer.",
+      "term": "Ones and Twos",
+      "evidence": "anecdote",
+      "domain": "D1",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "new-role"
+      ],
+      "quote": "It’s difficult for most board members to even conceive of the possibility that there is a One deep in the organization who is more qualified to run the company than anyone on the executive staff.",
+      "where": "WHAT HAPPENS AT SUCCESSION?"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Microsoft (2000) and GE (1981) each had to pick a new CEO. Microsoft promoted Bill Gates's number two, Steve Ballmer; GE reached two levels down and made Jack Welch its youngest-ever CEO.",
+      "roles": [
+        "Microsoft board",
+        "Steve Ballmer: Gates's number two",
+        "GE board",
+        "Jack Welch: executive two levels down"
+      ],
+      "what_happened": "Microsoft got a deputy-type leader, and natural leaders like Paul Maritz and Brad Silverberg eventually left. At GE, almost none of the original executives stayed under Welch.",
+      "lesson": "Every succession route has a cost: a promoted deputy risks slower decisions and losing the natural leaders, while a deep promotion causes mass executive turnover.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        35
+      ],
+      "domain": "D1",
+      "situations": [
+        "new-role"
+      ],
+      "where": "WHAT HAPPENS AT SUCCESSION?"
+    },
+    {
+      "situation": "Steve Jobs at NeXT after it lost its shine, and at Apple when Apple was weeks from bankruptcy.",
+      "roles": [
+        "Steve Jobs: CEO",
+        "talented employees with better options"
+      ],
+      "what_happened": "Jobs kept very talented people following him at NeXT long after it made sense to stay, then got Apple employees to buy into his vision near bankruptcy, and required precise execution of his plan.",
+      "lesson": "The real test of vision is keeping people committed when staying no longer makes rational sense.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        2,
+        4
+      ],
+      "domain": "D8",
+      "situations": [
+        "team-crisis"
+      ],
+      "where": "THE ABILITY TO ARTICULATE THE VISION: THE STEVE JOBS ATTRIBUTE"
+    },
+    {
+      "situation": "Bill Campbell ran many organizations; people who worked there call them 'my organization' or 'my company'.",
+      "roles": [
+        "Bill Campbell: leader",
+        "employees"
+      ],
+      "what_happened": "Campbell would happily give up his own money, fame and rewards for his employees, and showed it in his actions and follow-through. His employees acted like owners and held each other to high standards ('you are screwing up my company').",
+      "lesson": "Genuine care for people, shown in actions, creates ownership that scales quality across the organization.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        1
+      ],
+      "domain": "D10",
+      "situations": [],
+      "where": "THE RIGHT KIND OF AMBITION: THE BILL CAMPBELL ATTRIBUTE"
+    },
+    {
+      "situation": "Andy Grove led Intel's exit from memory chips, which employed 80% of staff, into microprocessors under threat from Japanese competitors.",
+      "roles": [
+        "Andy Grove: CEO",
+        "employee who attacked him aggressively"
+      ],
+      "what_happened": "An employee asked, 'Does it mean that you can conceive of Intel without being in the memory business?' Grove: 'Yes, I guess I can.' All hell broke loose. Grove credited others with reaching the strategic conclusion first, but led the transition quickly, and the company trusted him because of his competence.",
+      "lesson": "A record of competence earns the trust that lets you lead people through a radical, unpopular change.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        3,
+        4,
+        15
+      ],
+      "domain": "D8",
+      "situations": [
+        "pushback-from-senior",
+        "team-crisis"
+      ],
+      "where": "THE ABILITY TO ACHIEVE THE VISION: THE ANDY GROVE ATTRIBUTE"
+    },
+    {
+      "situation": "Bill Campbell, who also coached Jobs, Bezos and Schmidt, kept calling Horowitz the best CEO he worked with while Horowitz's company was failing.",
+      "roles": [
+        "Bill Campbell: coach",
+        "Ben Horowitz: CEO of a struggling company"
+      ],
+      "what_happened": "Ben challenged him: 'Do results not count?' Campbell answered that there are many good peacetime CEOs and many good wartime CEOs but almost none who can do both, and Ben could. Ben reckons he was a peacetime CEO for three days and a wartime CEO for eight years.",
+      "lesson": "Leadership quality depends on the mode; being able to switch between peacetime and wartime styles is rare.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        4
+      ],
+      "domain": "D8",
+      "situations": [],
+      "where": "PEACETIME CEO/WARTIME CEO"
+    },
+    {
+      "situation": "At Intel, an employee walked into a crowded meeting late.",
+      "roles": [
+        "Andy Grove: CEO",
+        "late employee"
+      ],
+      "what_happened": "Grove said in front of everyone: 'All I have in this world is time, and you are wasting my time.'",
+      "lesson": "Wartime management deliberately breaks peacetime rules like 'never embarrass someone in public'; techniques depend on context.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        4,
+        9
+      ],
+      "domain": "D10",
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "where": "DEFINITIONS AND EXAMPLES"
+    },
+    {
+      "situation": "Early in his career, Horowitz had to give critical feedback to a senior employee.",
+      "roles": [
+        "narrator: young manager",
+        "senior employee"
+      ],
+      "what_happened": "He delivered a carefully scripted praise-criticism-praise 'sandwich'. She looked at him like a little kid and said, 'Spare me the compliment, Ben, and just tell me what I did wrong.'",
+      "lesson": "Senior people see through scripted feedback techniques immediately; be direct and authentic.",
+      "mistake": "Using a formulaic feedback sandwich on an experienced person.",
+      "better_move": "Give direct, sincere feedback with specific reasons, coming from wanting them to succeed.",
+      "workplace_analog": null,
+      "principle_refs": [
+        6,
+        7,
+        11
+      ],
+      "domain": "D10",
+      "situations": [
+        "giving-feedback"
+      ],
+      "where": "THE SHIT SANDWICH"
+    },
+    {
+      "situation": "Horowitz decided to sell the Loudcloud business to EDS and turn the company into Opsware.",
+      "roles": [
+        "narrator: CEO",
+        "employees, investors, customers"
+      ],
+      "what_happened": "He calls it the best decision of his career, yet it would have lost by a landslide if put to a vote among employees, investors or customers.",
+      "lesson": "The most important decisions are often deeply unpopular with key groups; leaders need the courage to make them anyway.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        15
+      ],
+      "domain": "D8",
+      "situations": [
+        "decision-request"
+      ],
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "situation": "Robin Li, CEO of Baidu, on IPO day in 2005: priced at $27, the stock closed at $122.",
+      "roles": [
+        "Robin Li: CEO",
+        "investors and employees"
+      ],
+      "what_happened": "Instead of celebrating, Li sat at his desk terrified: he had been prepared to deliver results matching $27-$40, not $122. He put his head down on operations, technology and user experience, and delivered.",
+      "lesson": "Own results against the expectations actually set for you, even when they are inflated beyond your plan.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        18
+      ],
+      "domain": "D9",
+      "situations": [],
+      "where": "3. DID THE CEO ACHIEVE THE DESIRED RESULTS AGAINST AN APPROPRIATE SET OF OBJECTIVES?"
+    },
+    {
+      "situation": "In the middle of a bidding war for Opsware (HP vs BMC, about $14.25/share), Ernst & Young's national office overruled its own partner's accounting judgment and demanded a revenue restatement within 48 hours, which would have killed the $1.6B deal.",
+      "roles": [
+        "Ben Horowitz: CEO",
+        "E&Y national audit partner",
+        "Dave Price: E&Y partner who made the original call",
+        "Dave Conte: CFO, ex-E&Y",
+        "Mark Cranney: head of sales",
+        "Jordan Breslow: general counsel"
+      ],
+      "what_happened": "Ben calmed down and established a shared premise ('The accounting is meant to reflect the intent... correct?'), then proposed calling the customers to confirm intent. E&Y refused: 'Either amend the contracts or restate your revenue.' Ben disclosed the issue to the bidders, chose not to vent at his devastated CFO, and the team mapped every contact they had (board members' banks, sales reps) and stayed up all night. All three bank contracts were amended in under 24 hours. BMC withdrew anyway.",
+      "lesson": "When something you relied on breaks unfairly, stop arguing and mobilize every relationship to fix it quickly; venting at people who already feel terrible helps nothing.",
+      "mistake": "E&Y applied the letter of the rule to suit itself, ignoring the spirit and the client relationship.",
+      "better_move": "Ben's response: stay calm, propose a reasonable alternative, then switch fully to execution through the network.",
+      "workplace_analog": null,
+      "principle_refs": [
+        20
+      ],
+      "domain": "D12",
+      "situations": [
+        "team-crisis",
+        "deadline-pressure"
+      ],
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "situation": "After the accounting scare, HP cut its offer to $13.75. The board, including Bill Campbell, unanimously advised taking it.",
+      "roles": [
+        "Ben Horowitz: CEO, sleep-deprived",
+        "board, unanimous",
+        "John O'Farrell: ally",
+        "HP: acquirer"
+      ],
+      "what_happened": "Ben refused to take a nickel less than $14.25: 'They offered it because we are the premium company, the gold standard... The second that we accept a discounted offer... this deal falls apart.' The board uneasily agreed. He told HP $14.25 or nothing; after about a two-hour pause, HP accepted.",
+      "lesson": "Hold the price that reflects your value premise; a discount can destroy the reason the other side wanted the deal.",
+      "mistake": null,
+      "better_move": "Restate why they valued you in the first place, then name a firm floor.",
+      "workplace_analog": "In a comp or scope negotiation, if you were recruited as the top candidate, accepting a lowball after a hiccup signals you aren't; restate why they wanted you and hold your number.",
+      "principle_refs": [
+        21
+      ],
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation"
+      ],
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "situation": "An engineer spots an architecture weakness that will block scaling. Everyone agrees to a 3-month schedule slip to fix it; it actually slips 9 months, but she was right.",
+      "roles": [
+        "software engineer",
+        "CEO/manager deciding consequences"
+      ],
+      "what_happened": "The author asks whether to reward her creativity or hold her accountable. Answer: it depends. If she's the chief architect, she must get better at scoping; if junior, make it a teaching moment; if the problem was truly hard and the risk was right, thank her and don't second-guess.",
+      "lesson": "Weigh seniority, difficulty and the quality of the risk before deciding on consequences for a missed result.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        22
+      ],
+      "domain": "D10",
+      "situations": [
+        "deadline-pressure",
+        "giving-feedback"
+      ],
+      "where": "SOLVING THE ACCOUNTABILITY VS. CREATIVITY PARADOX"
+    },
+    {
+      "situation": "At Opsware, Customer Support and Sales Engineering, both with strong people and managers, were at war: SEs said support lacked urgency; support said SEs filed unqualified bugs and marked everything top priority.",
+      "roles": [
+        "narrator: CEO",
+        "head of Sales Engineering",
+        "head of Customer Support"
+      ],
+      "what_happened": "Inspired by the film Freaky Friday, Ben told the two heads they would switch jobs permanently. They reacted with horror, but within a week each diagnosed the core issues and put simple processes in place. The two groups became the best-collaborating teams in the company.",
+      "lesson": "Making leaders live each other's constraints resolves conflicts that no amount of mediation would.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        23
+      ],
+      "domain": "D3",
+      "situations": [
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "where": "THE FREAKY FRIDAY MANAGEMENT TECHNIQUE"
+    },
+    {
+      "situation": "In 1999, right after Loudcloud's first funding round, founding CEO Horowitz met his VC firm's full team.",
+      "roles": [
+        "narrator: founding CEO",
+        "David Beirne: senior partner at lead investor",
+        "cofounders"
+      ],
+      "what_happened": "In front of Ben's cofounders, Beirne asked, 'When are you going to get a real CEO?' Ben asked 'What do you mean?' hoping he would back off and let him save face; instead Beirne listed the skills and network Ben lacked. Ben admitted to himself that Beirne was partly right, and spent years building those skills with mentors like Campbell. The episode later inspired a16z.",
+      "lesson": "Public undermining stings, but it can show real gaps; close them through deliberate learning and mentorship.",
+      "mistake": "Beirne undermined the CEO in front of his team rather than raising it privately.",
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        9,
+        5
+      ],
+      "domain": "D12",
+      "situations": [
+        "receiving-criticism",
+        "pushback-from-senior"
+      ],
+      "where": "SOME EXPERIENCE NECESSARY"
+    },
+    {
+      "situation": "Scott Kupor worked for Horowitz for eight years at Opsware in roles (customer support, planning, field operations) that weren't what he loved: running things, strategy and deals.",
+      "roles": [
+        "narrator: boss",
+        "Scott Kupor: long-time report"
+      ],
+      "what_happened": "Kupor performed brilliantly but felt like a caged animal without deal work. When designing a16z, Ben's first thought was 'I finally found the perfect job for Kupor', and made him COO.",
+      "lesson": "Match people to the work they really want to do; strong performance in the wrong job hides untapped potential.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        30
+      ],
+      "domain": "D10",
+      "situations": [
+        "hiring"
+      ],
+      "where": "SOME EXPERIENCE NECESSARY"
+    },
+    {
+      "situation": "Horowitz and Andreessen launched a new VC firm with no track record in an industry where the same few firms always win the best deals.",
+      "roles": [
+        "Ben Horowitz and Marc Andreessen: founders",
+        "Michael Ovitz: CAA founder, advisor",
+        "Margit Wennmachers: PR"
+      ],
+      "what_happened": "They copied CAA's integrated-network model (specialist partners running networks of companies, executives, engineers, press and investors), aimed it at the gaps technical founders have, and broke the industry's no-PR norm with a big launch and a Fortune cover. Skeptics said 'This is Silicon Valley, not Hollywood.' Within four years they were among the most respected firms.",
+      "lesson": "A newcomer can beat entrenched players by changing the evaluation criteria: being both better and different, and making it known.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        31
+      ],
+      "domain": "D2",
+      "situations": [],
+      "where": "SOME EXPERIENCE NECESSARY"
+    },
+    {
+      "situation": "From 2003 to 2007, Horowitz grew Opsware's value from $29M to $1.65B, yet the press declared it dead and shareholders called for his resignation. Today he is seen as a management guru.",
+      "roles": [
+        "narrator: former CEO, now VC"
+      ],
+      "what_happened": "As CEO he couldn't show weakness in public and had to keep up unrelenting confidence. As a VC he can share fears and controversial views. He had thought he was the only CEO struggling, until peers who said everything was 'fantastic' went bankrupt.",
+      "lesson": "Perception lags reality and depends on position; leaders hide struggles, so don't assume you're the only one.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        33,
+        32
+      ],
+      "domain": "D12",
+      "situations": [],
+      "where": "FINAL LESSON"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "giving honest feedback on a presentation or doc that didn't work",
+      "line": "It’s really good, but could use one more pass to tighten up the conclusion.",
+      "avoid": true,
+      "instead": "I couldn’t follow it and I didn’t understand your point and here are the reasons why.",
+      "why": "Watered-down feedback misleads; direct feedback with reasons lets them actually fix it.",
+      "domain": "D10",
+      "situations": [
+        "giving-feedback",
+        "design-review"
+      ],
+      "where": "THE KEYS"
+    },
+    {
+      "use_when": "reviewing a strong performer while warning that rapid growth means their role, and the bar, will change",
+      "line": "You are doing a great job at your current job, but the plan says that we will have twice as many employees next year as we have right now. Therefore, you will have a new and very different job and I will have to reevaluate you on the basis of that job. If it makes you feel better, that rule goes for everyone on the team, including me.",
+      "avoid": false,
+      "instead": null,
+      "why": "Sets expectations honestly in advance and removes the personal sting by applying the rule to everyone, including the speaker.",
+      "domain": "D10",
+      "situations": [
+        "giving-feedback",
+        "1on1-manager"
+      ],
+      "where": "ON EXPECTATIONS AND LOYALTY"
+    },
+    {
+      "use_when": "a counterpart is rigidly applying a rule in a way that defeats its purpose",
+      "line": "The accounting is meant to reflect the intent of both us and our customers in the contract, correct?",
+      "avoid": false,
+      "instead": null,
+      "why": "Gets agreement on the rule's purpose first, so you can propose a fix that serves that purpose.",
+      "domain": "D3",
+      "situations": [
+        "pushback-from-senior"
+      ],
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "use_when": "after agreeing on purpose, proposing a lightweight way to settle the ambiguity",
+      "line": "So, why don’t we call all three customers on the phone and ask them their intent? If it’s what Dave Price reflected in our contracts, then we’ll leave them as they are. If it’s something else, we’ll restate revenue.",
+      "avoid": false,
+      "instead": null,
+      "why": "Offers a fair, checkable test with consequences committed in advance in both directions.",
+      "domain": "D3",
+      "situations": [
+        "decision-request"
+      ],
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "use_when": "the other side tries to lower an offer that was based on you being the premium option",
+      "line": "HP offered $14.25, a price that equals sixteen times trailing twelve months revenue for one reason and one reason only. They offered it because we are the premium company, the gold standard if you will in an important market. That is the entire premise of this deal.",
+      "avoid": false,
+      "instead": null,
+      "why": "Ties the price to the reason they want you, so a discount would contradict that reason.",
+      "domain": "D4",
+      "situations": [
+        "comp-negotiation"
+      ],
+      "where": "FIRST RULE OF ENTREPRENEURSHIP: THERE ARE NO RULES"
+    },
+    {
+      "use_when": "a senior person signals they want blunt feedback, not cushioning",
+      "line": "Spare me the compliment, Ben, and just tell me what I did wrong.",
+      "avoid": false,
+      "instead": null,
+      "why": "Shows how experienced people react to scripted praise; as a recipient, it is a way to ask for direct feedback.",
+      "domain": "D10",
+      "situations": [
+        "giving-feedback",
+        "receiving-criticism"
+      ],
+      "where": "THE SHIT SANDWICH"
+    },
+    {
+      "use_when": "a team member asks a loaded question like 'Are you selling the company?' or 'Is this project getting cancelled?'",
+      "line": "the company is not for sale",
+      "avoid": true,
+      "instead": "Describe the criteria: if we achieve product-market fit in a very large market and have an excellent chance to be number one, we'll likely stay independent; if not, we'll likely sell.",
+      "why": "A flat denial feels like betrayal if things change; explaining the criteria is true and ties interests together.",
+      "domain": "D5",
+      "situations": [
+        "layoffs",
+        "team-crisis"
+      ],
+      "where": "THE EMOTIONAL"
+    },
+    {
+      "use_when": "checking how healthy and well-run an organization is",
+      "line": "How easy is it for any given individual contributor to get her job done?",
+      "avoid": false,
+      "instead": null,
+      "why": "Exposes politics, bureaucracy and broken processes that a scoreboard hides.",
+      "domain": "D8",
+      "situations": [],
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "use_when": "hearing these complaints as signs that the team has no clear story or strategy",
+      "line": "We have great technology, but need marketing help.",
+      "avoid": true,
+      "instead": "Tell the story of why: why join, why buy, why the world is better for this existing.",
+      "why": "The author lists it (with 'These reporters don’t get it') as a symptom of a company failing to tell its story.",
+      "domain": "D8",
+      "situations": [
+        "written-proposal"
+      ],
+      "where": "HOW TO EVALUATE CEOs"
+    },
+    {
+      "use_when": "interviewing a senior leader candidate",
+      "line": "Did she run the process at her last company or did she write the process?",
+      "avoid": false,
+      "instead": null,
+      "why": "Separates people who can design a system from people who can only follow one.",
+      "domain": "D11",
+      "situations": [
+        "hiring",
+        "interview"
+      ],
+      "where": "QUESTIONS FOR HEAD OF ENTERPRISE SALES FORCE"
+    },
+    {
+      "use_when": "interviewing a manager about how they handle hard people problems",
+      "line": "How do you deal with chronic bad behavior from a top performer?",
+      "avoid": false,
+      "instead": null,
+      "why": "Shows whether they will confront a valuable person; pairs with 'If your best executive asks you for more territory, how do you handle it?'",
+      "domain": "D11",
+      "situations": [
+        "hiring",
+        "interview"
+      ],
+      "where": "OPERATIONAL EXCELLENCE QUESTIONS"
+    },
+    {
+      "use_when": "reviewing a team's metrics or OKRs",
+      "line": "Are they appropriately paired? For example, do you value time, but not quality?",
+      "avoid": false,
+      "instead": null,
+      "why": "Exposes metrics that can be gamed at the expense of what they don't measure.",
+      "domain": "D8",
+      "situations": [
+        "design-review"
+      ],
+      "where": "OPERATIONAL EXCELLENCE QUESTIONS"
+    }
+  ],
+  "notes": ""
+}

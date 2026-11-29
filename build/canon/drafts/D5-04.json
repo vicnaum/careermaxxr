@@ -1,0 +1,2631 @@
+{
+ "batch": "D5-04",
+ "domain": "D5",
+ "entries": [
+  {
+   "tid": "D5-04-001",
+   "title": "Lead with the answer",
+   "claim": "Open every update, email, deck or answer with the result, recommendation or status the reader cares about, then give the supporting points.",
+   "mechanism": "Busy readers, especially managers relaying to their own bosses, may only read the first line; executives want the final answer and maybe the key findings, not the work you did. Leading with the outcome lets them act or repeat it confidently; walking through the process chronologically buries it. Throat-clearing openers are just thinking time spoken aloud.",
+   "how": "Put the bottom line in the first sentence, then two or three supporting insights. Don't narrate chronologically in the order you did the work. Drop openers like 'great question, I've been thinking about this'. For a decision, use Point, Action, Result, Ask. Lead with the outcome you achieved, not the method, since an easy-sounding method makes the result look easy. Practise by summarizing others' rambling updates back to them in bottom-line-first form and answering even casual questions with a headline.",
+   "limits": null,
+   "staff_eng": "In an exec update or design-review summary, the first line should be the recommendation or the status ('we will slip two weeks; I need a decision on X'), not the history of the investigation.",
+   "terms": [
+    "BLUF",
+    "bottom line up front",
+    "Point-Action-Result-Ask"
+   ],
+   "situations": [
+    "exec-update",
+    "written-proposal",
+    "decision-request",
+    "1on1-manager"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05751",
+    "P06028",
+    "P05752",
+    "P06104",
+    "P05071",
+    "P12046",
+    "P12107"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05751",
+    "P06028"
+   ]
+  },
+  {
+   "tid": "D5-04-002",
+   "title": "Put the single ask first and alone",
+   "claim": "When you need something from a busy person, give exactly one call to action, in the first sentence and its own paragraph, with at most three bullets of context below.",
+   "mechanism": "Multiple asks mean the reader answers only one, usually the one you care least about, or drops the message entirely. Putting the action first lets readers act immediately and choose whether to read the background. Each message has a different job, and a message with one clear ask gets acted on.",
+   "how": "First paragraph: the requested action. Below it: up to three bullets of context. If a sequence of messages is needed (invite, confirmation, reminder), give each its own single ask.",
+   "limits": null,
+   "staff_eng": "When asking a director to approve headcount or unblock a cross-team dependency, one ask per message with the decision in line one gets a faster yes than a long thread with three questions.",
+   "terms": [
+    "call to action"
+   ],
+   "situations": [
+    "decision-request",
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04070",
+    "P05812",
+    "P05989"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04070",
+    "P05812"
+   ]
+  },
+  {
+   "tid": "D5-04-003",
+   "title": "Write status updates in a fixed, top-down shape",
+   "claim": "Structure recurring status updates top-down: status and slippage first, then blockers and help needed, in a short fixed format.",
+   "mechanism": "Readers care about a few things (on track or how late, blockers, what help you need), and low-level details take too much effort to parse. A short fixed shape gets read, shows both wins and problems so it reads as honest, and makes you look like the person in control. A content-free holding reply ('we're working on some problems') to an executive's status question invites immediate drill-down and loses trust as more leaders pile on.",
+   "how": "Options from members: 'here's what you need to know' (status color, blockers, help needed); for a project email, a one-line goal, an executive summary stating slippage against the original timeline, a timeline graphic marked 'we are here', then a milestone table; for a weekly leadership update, three top-line metrics, three highlights, three lowlights, under 300 words; for your manager, a win, a challenge and a new idea. Never reply to an exec status question with a vague placeholder; give the real state.",
+   "limits": "Jargon-heavy dumps of work items get ignored.",
+   "staff_eng": "For a multi-team migration, a weekly update with red/yellow/green, dates vs. plan and one explicit ask keeps VPs from pinging you individually and positions you as the owner.",
+   "terms": [
+    "highlights/lowlights",
+    "status color"
+   ],
+   "situations": [
+    "exec-update",
+    "1on1-manager",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05155",
+    "P04421",
+    "P06153",
+    "P05795",
+    "P04778"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05155",
+    "P04778"
+   ]
+  },
+  {
+   "tid": "D5-04-004",
+   "title": "Make shared project docs self-serve",
+   "claim": "Build trackers and shared docs so a newcomer understands them without asking you: key info and summary numbers on top, deadlines impossible to miss, inputs that can't be filled wrong.",
+   "mechanism": "Many stakeholders will ask questions and senior leaders want only high-level status, so pre-consolidating answers makes you fast and credible. Busy readers only look at the top. Visible deadlines remove the 'I didn't know' excuse and deep links stop people getting lost. Errors from other teams break downstream work, and constraints are cheaper than corrections. If people must ask where things are, the doc has failed.",
+   "how": "Put up front what you'd show your manager in five minutes: owner, instructions, links, and the few numbers seniors ask about. Make deadlines large and link people directly to their section. For shared inputs, add explanation rows, an example row and constrained choices with a catch-all. When someone asks a documentation question, fix the document rather than answering the person.",
+   "limits": "Organically grown docs get harder to keep organized.",
+   "staff_eng": "A cross-team migration tracker with a summary block, per-team deadlines and validated input columns saves you dozens of 1:1 pings and is what execs will open before a review.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05803",
+    "P05881",
+    "P05879",
+    "P05880",
+    "P12787"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05803",
+    "P12787"
+   ]
+  },
+  {
+   "tid": "D5-04-005",
+   "title": "Pitch as problem, cause, consequence, fix",
+   "claim": "When proposing something, state the problem, its cause, the consequence if nothing changes and your suggested fix; for seniors add the downside, the upside and your first step, and never bring an executive a problem without a proposed answer.",
+   "mechanism": "A fixed order gives the listener a story they can follow and remember; stating the consequence creates urgency before you ask. Naming the downside yourself shows leaders you are not naive; a concrete next step marks you as someone who acts. A problem without a proposal makes executives wonder whether they need someone more senior, and a room cannot align without a proposal to align behind.",
+   "how": "Four sentences: problem, cause, consequence, solution. For senior audiences extend to seven: add downside, upside, first step. Reuse the same structure for emails and as the storyline of a deck so spoken and written versions stay consistent.",
+   "limits": "As general advice for managers ('never bring a problem without a solution') the proposal rule is weaker; it matters most with executives (P03676).",
+   "staff_eng": "Pitching a platform investment to your VP: 'Deploys take 40 minutes (problem) because of the monolith build (cause); we lose ~2 eng-weeks a month (consequence); I propose splitting the build (fix) - it costs one quarter (downside), saves X (upside), and I'll start with a spike next sprint (first step).'",
+   "terms": [
+    "problem-cause-consequence-solution"
+   ],
+   "situations": [
+    "decision-request",
+    "exec-update",
+    "written-proposal",
+    "1on1-manager"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10211",
+    "P10214",
+    "P10216",
+    "P03676"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10214",
+    "P03676"
+   ]
+  },
+  {
+   "tid": "D5-04-006",
+   "title": "Turn a risk warning into a decision",
+   "claim": "Instead of a vague warning, present a risk as a decision-ready trade-off: what can't break, who owns the call, options with costs, and when and how to review or unwind it.",
+   "mechanism": "A vague warning gets heard as delay by product and ignored by sales; a shaped decision gives the company something to act on and leaves a record.",
+   "how": "Write down: the invariant that must not break, the decision owner, two or more options each with cost, and a review/unwind point.",
+   "limits": "Used for every reversible code change it becomes corporate theater; reserve it for choices that push cost or risk onto others.",
+   "staff_eng": "When you see a reliability or security risk in a launch plan, a one-page options memo with a named owner gets a real decision instead of 'engineering is blocking again'.",
+   "terms": [
+    "decision record"
+   ],
+   "situations": [
+    "decision-request",
+    "pushback-from-senior",
+    "written-proposal",
+    "saying-no"
+   ],
+   "domain": "D5",
+   "members": [
+    "P13060"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13060"
+   ]
+  },
+  {
+   "tid": "D5-04-007",
+   "title": "Raise the blocking risk early",
+   "claim": "If one risk could kill the whole proposal, address it right after the executive summary, not near the end.",
+   "mechanism": "Senior reviewers (legal, finance) won't engage with the rest of a pitch until the blocking risk is dealt with; handling it early keeps them listening.",
+   "how": "Identify the objection that would make a key reviewer stop reading and put your answer to it immediately after the summary.",
+   "limits": null,
+   "staff_eng": "If security will veto a design unless data residency is solved, put the residency answer in section two of the design doc, not the appendix.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P06147"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06147"
+   ]
+  },
+  {
+   "tid": "D5-04-008",
+   "title": "Translate technical work into business impact",
+   "claim": "Describe technical problems and work to leaders in their terms: revenue, users, cost, risk, time, lost productivity, delayed launches.",
+   "mechanism": "Leaders and your manager's manager cannot tell elegant code from duct tape; they act on problems stated in terms they care about and can weigh cost against return and risk. 'Complex pipeline' gets nodded at, quantified lost developer time gets bandwidth. Vague work items leave product owners unable to explain why the work matters. Without the business's vocabulary you may be smart but no one understands you.",
+   "how": "State effort, expected result and risk, ideally in money or percentages. Write technical work items as problem, solution approach and measurable outcome tied to business impact. Learn the business vocabulary (CAC, LTV, churn, retention, margins, ROI).",
+   "limits": null,
+   "staff_eng": "Arguing for tech-debt paydown at planning: 'flaky CI costs each engineer ~3 hours a week, about 2 headcount, and delayed the last two launches' wins where 'the pipeline is complex' does not.",
+   "terms": [
+    "business impact"
+   ],
+   "situations": [
+    "exec-update",
+    "1on1-manager",
+    "skip-level",
+    "promo-case",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04821",
+    "P13084",
+    "P13143",
+    "P12845",
+    "P12859"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04821",
+    "P13084"
+   ]
+  },
+  {
+   "tid": "D5-04-009",
+   "title": "Pitch the message at your audience's altitude",
+   "claim": "Decide the depth, length and version of a message from the audience: bottom line for executives, takeaways plus context for the team, full detail for reference docs.",
+   "mechanism": "Executives need brevity, analogies and actionable choices; engineers need detail and terminology; one deck rarely serves both. Busy people won't read long documents, which sit unread in tabs. Brilliant work explained in the weeds lands as zero. Senior people value their time, so pre-filtered data gets faster review. A message built from what the situation needs fits better than one cast in a fixed mode in advance.",
+   "how": "Prepare separate executive and technical versions. Make documents skimmable and concrete and offer shorter versions. Send seniors data already filtered to what they need. Don't consider work done until you can say why it matters in 10 seconds. Decide whether to inform or persuade after analysing audience, goals and occasion.",
+   "limits": null,
+   "staff_eng": "A design proposal often needs a one-page exec brief with options and costs plus the full RFC for reviewers; sending execs the RFC means it won't be read.",
+   "terms": [
+    "altitude"
+   ],
+   "situations": [
+    "exec-update",
+    "design-review",
+    "written-proposal",
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P03811",
+    "P06125",
+    "P04838",
+    "P05744",
+    "P03977",
+    "P10083"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04838",
+    "P03811"
+   ]
+  },
+  {
+   "tid": "D5-04-010",
+   "title": "Show the alternatives you rejected and why",
+   "claim": "In a proposal or decision write-up, document the alternatives you considered and rejected and the trade-offs and downsides of what you chose.",
+   "mechanism": "People need to feel heard and to see you did thorough research rather than picking the first option. Recorded alternatives answer 'did you think of X?' objections, show dissenters their arguments were understood, stop newcomers reopening the decision, and reduce a decision-maker's decision fatigue. Showing alternatives proves you're solving the problem rather than chasing an exciting solution. A scorecard against explicit weighted criteria makes reasoning checkable rather than trusted.",
+   "how": "Always include an alternatives-considered section (or one slide for decks) with why each was rejected; write down the disadvantages of the chosen option and how you reached it. Seek feedback early. If an existing internal system could plausibly do the job, send the design to its owners. For big choices, score options against explicit weighted criteria.",
+   "limits": null,
+   "staff_eng": "In an RFC, an honest 'alternatives considered' section, including the existing platform team's system, defuses the 'why not use X?' thread in design review and avoids turf politics.",
+   "terms": [
+    "alternatives considered",
+    "decision matrix"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal",
+    "decision-request",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P03799",
+    "P03967",
+    "P04044",
+    "P06105",
+    "P06166"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04044",
+    "P03967"
+   ]
+  },
+  {
+   "tid": "D5-04-011",
+   "title": "Keep a written decision log",
+   "claim": "Record decisions, their context, owners and the 'obvious' knowledge behind them in a searchable written log.",
+   "mechanism": "Written owners and decisions prevent drift and re-litigation and make accountability explicit. Turnover erases the people who remember why things are the way they are; written records let future engineers understand and avoid repeated mistakes.",
+   "how": "Keep a decision log with named owners committed in writing; write down context and tacit knowledge where people will search for it.",
+   "limits": null,
+   "staff_eng": "ADRs or a decision log for your area let you point to 'we decided this in March, owner X, because Y' instead of re-arguing it every reorg.",
+   "terms": [
+    "decision log",
+    "ADR"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "design-review",
+    "new-role"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03812",
+    "P04132"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03812"
+   ]
+  },
+  {
+   "tid": "D5-04-012",
+   "title": "Don't treat silence as agreement; write it down",
+   "claim": "Confirm shared understanding explicitly in writing, including what key words like 'done' mean, rather than assuming no objections means agreement.",
+   "mechanism": "Colleagues may not have internalized a verbally described plan, so their silence means little; a written design is a cheap iteration that exposes misunderstandings. Each role silently means a different stage by 'done'; when the word leaks to someone who assumes 'in production', they make promises that can't be kept.",
+   "how": "Write the plan down and circulate it. Agree explicitly with the team what 'done' means (code complete, tested, QA signed off, deployed, client notified) before anyone uses the word.",
+   "limits": null,
+   "staff_eng": "After a verbal alignment meeting across teams, send a written plan and ask for explicit sign-off; define 'done' before anyone tells sales a feature is shipped.",
+   "terms": [
+    "definition of done"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "meeting-facilitation",
+    "design-review"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04040",
+    "P12771"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04040",
+    "P12771"
+   ]
+  },
+  {
+   "tid": "D5-04-013",
+   "title": "Pin down the goal before you start",
+   "claim": "Before analysing, building or preparing, nail down the decision, goal or success criterion the work must serve, and agree the outline first for complex deliverables.",
+   "mechanism": "Without a stated goal you produce work that is correct but answers the wrong question. Mismatched deliverables come from under-specified requests plus builders who don't ask questions. A named target is more likely to be hit, and without a success criterion work feels endless and morale wears down. A goal decides what material is relevant, turning a summary into an argument. Reviewing the blueprint catches wrong scope before effort is sunk.",
+   "how": "Ask what decision the analysis feeds. Clarify requests with probing questions and concrete visuals or examples. Define the outcome that would make a presentation a success before preparing. Define success up front. When condensing a report, give the summary a specific goal or hypothesis. For complex documents, agree outline and success metrics, then flesh out.",
+   "limits": null,
+   "staff_eng": "When a VP asks for 'an analysis of our infra costs', first ask what decision it informs (cut, migrate, budget) and share an outline before spending two weeks on it.",
+   "terms": [
+    "success criteria"
+   ],
+   "situations": [
+    "decision-request",
+    "1on1-manager",
+    "written-proposal",
+    "presenting",
+    "scope-negotiation"
+   ],
+   "domain": "D5",
+   "members": [
+    "P06112",
+    "P12812",
+    "P06132",
+    "P10348",
+    "P12795",
+    "P06089"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06112",
+    "P12812"
+   ]
+  },
+  {
+   "tid": "D5-04-014",
+   "title": "State a design goal as the problem, not the solution",
+   "claim": "In a design doc, state the goal as the problem to solve, free of implementation details, so reviewers can judge whether the approach is right.",
+   "mechanism": "A goal that embeds the solution smuggles in unjustified design decisions and prevents reviewers from evaluating fit.",
+   "how": "Rewrite goal statements until they name no technology or mechanism; move any solution content into the design section.",
+   "limits": null,
+   "staff_eng": "'Goal: migrate to Kafka' hides the real question; 'Goal: deliver events to consumers within 1s with no loss' lets design review compare Kafka to alternatives.",
+   "terms": [
+    "design doc"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04041"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04041"
+   ]
+  },
+  {
+   "tid": "D5-04-015",
+   "title": "Name the actor and the noun",
+   "claim": "Write with an explicit actor for every verb and replace bare 'this'/'that' with a noun, even at the cost of extra words.",
+   "mechanism": "Passive voice and ambiguous pronouns make readers guess who does what and which thing is meant, hiding gaps in the design.",
+   "how": "Review drafts for passive constructions and vague pronouns; rewrite as 'Service A sends X to B'.",
+   "limits": null,
+   "staff_eng": "In a design doc, 'the request is validated' hides which service validates; naming it exposes ownership gaps reviewers would otherwise miss.",
+   "terms": [
+    "active voice"
+   ],
+   "situations": [
+    "design-review",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04043"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04043"
+   ]
+  },
+  {
+   "tid": "D5-04-016",
+   "title": "Test docs on real readers",
+   "claim": "Test documents meant for many teams as you would test a product: watch real readers go through them.",
+   "mechanism": "Different teams come at a shared design from different angles, so different framings land with each; watching readers shows where the document fails.",
+   "how": "Sit with a reader from each audience while they read; note where they stall or misread, then revise.",
+   "limits": null,
+   "staff_eng": "Before circulating an org-wide technical strategy, watch an engineer from two other teams read it; their confusion predicts the comments you'd otherwise get in review.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P03721"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03721"
+   ]
+  },
+  {
+   "tid": "D5-04-017",
+   "title": "Strip jargon for non-specialists",
+   "claim": "Act as a translator: remove jargon, acronyms and excess detail so a non-expert could follow, and when a technical term is unavoidable keep the rest of the sentence simple.",
+   "mechanism": "The curse of knowledge and the urge to signal expertise make messages confusing, long and distancing, so listeners tune out; jargon also makes the writer look unaware of their audience. Listeners have limited processing capacity: one necessary hard word is manageable, but surrounded by other demanding words it gets lost.",
+   "how": "Reread for acronyms and specialist terms when the audience is cross-functional. Keep only essential terms, and put each one in an otherwise plain sentence.",
+   "limits": "Pushing accessibility too far can seem like dumbing down the message (P04304).",
+   "staff_eng": "Writing for product, finance or execs, replace 'p99 regression due to GC pauses in the ingest tier' with plain impact, keeping one key term if it matters.",
+   "terms": [
+    "curse of knowledge"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04304",
+    "P06021",
+    "P10675"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04304",
+    "P10675"
+   ]
+  },
+  {
+   "tid": "D5-04-018",
+   "title": "Explain complex things one layer at a time",
+   "claim": "To explain something deep, start from what the listener already knows and go one layer deeper at a time, using a narrative map, a simple diagram and defined terms.",
+   "mechanism": "Each step links to something already understood, so nothing is lost and nothing said is wrong. A story with a map gives newcomers a mental model of why things are the way they are, which outlasts a list of components. A visual model plus plain wording reduces mental effort.",
+   "how": "Follow only the branch that matters; add precision later. For a system, name the few high-level flows, go deep on one representative flow, and define ambiguous terms. When words alone fail, draw a simple diagram and strip the language down.",
+   "limits": "When the person eventually needs the formal, precise version, the simplified model may need reworking (P04945).",
+   "staff_eng": "Onboarding a new team onto your architecture: walk one request end to end on a whiteboard instead of listing services.",
+   "terms": [],
+   "situations": [
+    "new-role",
+    "presenting",
+    "design-review"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04945",
+    "P04428",
+    "P12135"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership beyond the ma",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04945",
+    "P04428"
+   ]
+  },
+  {
+   "tid": "D5-04-019",
+   "title": "Cut what the listener doesn't need",
+   "claim": "Say only the minimum needed to be clear: cut details the listener doesn't need and anything they already have from other sources.",
+   "mechanism": "Each mentioned detail makes the listener brace to track it and work out whether it matters; if it turns out irrelevant you've wasted their attention. Audiences fill gaps from context and enjoy going from not knowing to knowing. Wasted words dilute the message.",
+   "how": "Remove distinctions that don't affect the point. Make every sentence earn its place. Improve focus one dimension at a time (precision, relevance, accessibility, concision) and don't push any to an extreme.",
+   "limits": "Giving too little information confuses people (P04308); each dimension overdone becomes a flaw: rigid, narrow, dumbed down, cryptic (P04310).",
+   "staff_eng": "In an incident summary for leadership, drop the bucket names and byte counts unless they change the decision.",
+   "terms": [
+    "concision"
+   ],
+   "situations": [
+    "exec-update",
+    "written-proposal",
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04308",
+    "P05060",
+    "P05760",
+    "P04310"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05060",
+    "P04308"
+   ]
+  },
+  {
+   "tid": "D5-04-020",
+   "title": "Rambling silently costs you credibility",
+   "claim": "Say it once, clearly, in short sentences, and notice when you've talked too long; listeners won't tell you but will downgrade you.",
+   "mechanism": "Politeness norms make listeners play along while privately concluding you can't read cues or organize your thoughts. Long windy sentences and repetition read as inefficient and uninfluential. Over-explaining loses respect, while curt replies read as cold.",
+   "how": "Use short sentences and state the point once. Watch for signs of over-length: circling, losing the original question, disengaged faces. Be concise without being curt; avoid over-explaining and oversharing.",
+   "limits": "Intentional repetition of your single core idea is still useful (P11914).",
+   "staff_eng": "In a design review or exec meeting, a 30-second answer that stops beats a five-minute ramble; long-windedness is one of the quiet reasons Staff candidates get read as 'not senior enough'.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "meeting-facilitation",
+    "1on1-manager"
+   ],
+   "domain": "D5",
+   "members": [
+    "P09906",
+    "P11914",
+    "P07949",
+    "P08513"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09906",
+    "P08513"
+   ]
+  },
+  {
+   "tid": "D5-04-021",
+   "title": "Boil it down to one takeaway",
+   "claim": "Reduce many points or features to one memorable takeaway or short slogan, and make trade-offs about what to cut, even others' work.",
+   "mechanism": "Audiences retain one message, not a list; a single takeaway is what spreads. A direction works only if people follow it when you're not in the room, and a slogan sticks and gets retold. Everything feels important and there's social pressure to include each contributor, but including everything dilutes the key message.",
+   "how": "Lead with the single strongest insight. Compress a strategy into a short, repeatable phrase.",
+   "limits": null,
+   "staff_eng": "A technical strategy needs a one-line version ('one way to deploy') engineers can quote in design reviews when you're absent.",
+   "terms": [
+    "slogan"
+   ],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05914",
+    "P06067",
+    "P03973"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03973",
+    "P05914"
+   ]
+  },
+  {
+   "tid": "D5-04-022",
+   "title": "Report results against goals, then next steps",
+   "claim": "Report results against the objectives set at the start, numbers first, then end with explicit next steps and a capped set of highlights and lowlights.",
+   "mechanism": "Results against pre-agreed targets read as an unbiased view of performance. Leaders want to know what results imply for decisions, not just what happened. Owners are so invested everything feels important, so recaps bloat; filtering keeps what mattered.",
+   "how": "Numbers first, commentary second, with a benchmark. Close with whether the project continues, why, benefits and risks. In takeaways include only what addressed the original pain point, max three highlights and three lowlights.",
+   "limits": null,
+   "staff_eng": "A project retro for your director: targets vs. actuals, three highlights, three lowlights, and a clear 'continue / stop' recommendation.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "promo-case",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05831",
+    "P05832",
+    "P05833"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05831",
+    "P05832"
+   ]
+  },
+  {
+   "tid": "D5-04-023",
+   "title": "Own misses plainly",
+   "claim": "When a target is missed or a change fails, say so plainly in the next update, name what you'll change or try next, and drop corporate filler.",
+   "mechanism": "Spin like 'valuable insights will fuel further optimization' reads as evasive; owning the miss and showing what you'll change reads as confident and credible. Publicly owning a clean failure builds more trust than a quiet one.",
+   "how": "State the result, roll back if needed, name concrete improvements and next attempt.",
+   "limits": null,
+   "staff_eng": "After a failed rollout, the next status says 'rollout of X failed due to Y, rolled back, retrying Tuesday with Z' - not a vague 'learnings' paragraph.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "incident-postmortem",
+    "being-blamed"
+   ],
+   "domain": "D5",
+   "members": [
+    "P06025",
+    "P12906"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06025",
+    "P12906"
+   ]
+  },
+  {
+   "tid": "D5-04-024",
+   "title": "Never show a number without its benchmark",
+   "claim": "Present every metric with the comparison that makes it meaningful, and scale your claim to what the data actually shows.",
+   "mechanism": "A number alone carries no meaning; 10% growth is weak or strong depending on market, trend or peer. Stretching one statistic into a big conclusion creates a visible break in logic that loses the audience.",
+   "how": "Pair each number with a baseline (history, peer, target). Check that the claim doesn't outrun the evidence.",
+   "limits": null,
+   "staff_eng": "'Latency dropped to 120ms' means little; 'from 300ms, vs. a 150ms SLO' makes the win legible in a review or promo packet.",
+   "terms": [
+    "benchmark"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "promo-case"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05706",
+    "P06068",
+    "P10062"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06068",
+    "P10062"
+   ]
+  },
+  {
+   "tid": "D5-04-025",
+   "title": "Use countable numbers, not size words",
+   "claim": "Communicate scope and magnitude with countable numbers, ratios and relative comparisons people can picture, not adjectives or team-relative units.",
+   "mechanism": "Size words run out and mean nothing; '20 partner teams' or 'last year a similar project took 4 months, we had 4 weeks' lets anyone grasp the magnitude. Precise technical figures make people switch off; numbers in context are understood and acted on.",
+   "how": "Replace 'big' and story points with counts and comparisons; translate technical figures into simple ratios.",
+   "limits": null,
+   "staff_eng": "In a promo case, 'coordinated 14 teams across 3 orgs' beats 'large cross-org effort'.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "exec-update",
+    "interview"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05023",
+    "P11917"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05023"
+   ]
+  },
+  {
+   "tid": "D5-04-026",
+   "title": "Show impact with facts, not adjectives",
+   "claim": "Replace self-praise with concrete results and story details so the listener reaches the conclusion themselves.",
+   "mechanism": "Adjective-laden self-description ('delivered exceptional results') is unverifiable, unconvincing and forgettable; a hard number or concrete detail is objectively strong and needs no adjective.",
+   "how": "Strip adjectives about yourself; substitute the measurable outcome or what actually happened.",
+   "limits": null,
+   "staff_eng": "In a promo doc, 'reduced on-call pages 70%' replaces 'drove outstanding reliability improvements'.",
+   "terms": [
+    "show, don't tell"
+   ],
+   "situations": [
+    "promo-case",
+    "interview",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04459",
+    "P06039"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06039",
+    "P04459"
+   ]
+  },
+  {
+   "tid": "D5-04-027",
+   "title": "Verify and source every number",
+   "claim": "Verify, source and double-check every statistic in material an executive will see or quote, and have a critical reviewer hunt for contradictions.",
+   "mechanism": "An unsourced or slightly wrong number repeated in a board meeting damages the executive's credibility and yours. Weak or uncited figures undermine the rational appeal. Condensing and auto-generation silently drop qualifiers and context. Sections written by different authors often contradict each other, and leadership will catch it.",
+   "how": "Trace figures to an original credible source, name it, and use its exact metric. Check condensed or generated decks against raw data. Before a multi-team deck goes up, have a deliberately critical reviewer look for storytelling gaps and contradictions.",
+   "limits": null,
+   "staff_eng": "Before your numbers go into a VP's quarterly review, re-pull them from the dashboard and reconcile with other teams' sections.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P06148",
+    "P10061",
+    "P06106",
+    "P06135"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06148",
+    "P06135"
+   ]
+  },
+  {
+   "tid": "D5-04-028",
+   "title": "Pick the chart for the comparison",
+   "claim": "Choose the chart type from the question the data must answer, such as a waterfall for how one number becomes another, or side-by-side for a contrast.",
+   "mechanism": "Each chart type makes one kind of comparison visible at a glance; a mismatched type makes the audience work out the relationship and they may focus on the wrong thing. A before/after bar hides drivers; a waterfall shows each contributor and risk. A physical split mirrors a conceptual contrast.",
+   "how": "Structure/process: flow or org chart; share of whole: pie; change between two numbers: waterfall; two contrasting parts: side by side on one slide or consecutive slides.",
+   "limits": null,
+   "staff_eng": "To explain why the infra budget grew, a waterfall of drivers (traffic, new region, savings) answers 'how did we get here?' before it's asked.",
+   "terms": [
+    "waterfall chart"
+   ],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04415",
+    "P05770",
+    "P11055"
+   ],
+   "sources": [
+    {
+     "source": "The Minto Pyramid Principle (3rd ed.)",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04415",
+    "P05770"
+   ]
+  },
+  {
+   "tid": "D5-04-029",
+   "title": "Give each visual one focal point",
+   "claim": "Make the visual hierarchy match the argument: one focal point per chart, color used to highlight the takeaway, call-outs linking takeaways to data.",
+   "mechanism": "Brains spot what's out of the ordinary; one standout element directs attention, several compete. Points given equal visual weight read as equally important. The eye goes to color first and then looks for its explanation. Without explicit links, readers must match bullets to cells in a dense table.",
+   "how": "Highlight one element per chart and reveal multiple data sets in stages. Make the punchline visibly dominate. Use color to highlight, group and aid readability. Use numbered call-out boxes to tie takeaways to data.",
+   "limits": "A deck designed to be read standalone without a presenter can justify denser slides (P05765).",
+   "staff_eng": "In a quarterly review slide, grey out everything except the one service whose error rate you want funded.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05765",
+    "P06149",
+    "P06029",
+    "P06066"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05765",
+    "P06149"
+   ]
+  },
+  {
+   "tid": "D5-04-030",
+   "title": "Prefer visuals that make a point",
+   "claim": "Default to images, charts and diagrams over text, but only when they make a point, and respect the associations shapes and colors already carry.",
+   "mechanism": "A well-chosen picture communicates faster and is more memorable than bullets; visuals let people grasp structure and change instantly, and a trend line toward a goal makes the need visceral. Decorative images add nothing.",
+   "how": "Replace bullet lists with a diagram or chart where possible; drop any image that doesn't carry the point; don't use red/green or shapes against convention.",
+   "limits": "Casual use of shapes or colors against existing conventions misleads readers (P04039).",
+   "staff_eng": "Show a graph of on-call load trending toward burnout rather than a paragraph arguing it.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P11067",
+    "P04039"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11067",
+    "P04039"
+   ]
+  },
+  {
+   "tid": "D5-04-031",
+   "title": "Keep deck style consistent and quiet",
+   "claim": "Keep formatting consistent across a presentation, keep animations minimal, and invest in small visual polish.",
+   "mechanism": "Audiences look for patterns; changing conventions between slides forces them to relearn how to read each chart. Flashy transitions distract. Audiences judge content quality partly by presentation, so small polish raises perceived quality.",
+   "how": "Same highlight color, headers and sort order throughout; no or subtle-fade transitions; small touches like framing screenshots. Follow brand guidelines externally; internal decks can show personality.",
+   "limits": null,
+   "staff_eng": "For a leadership readout, consistent colors per team across all charts let execs compare at a glance.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05767",
+    "P11045",
+    "P05839",
+    "P05805"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05767"
+   ]
+  },
+  {
+   "tid": "D5-04-032",
+   "title": "Never manipulate chart axes",
+   "claim": "Start chart axes at zero where you can and clearly mark when you have zoomed in.",
+   "mechanism": "A truncated axis exaggerates change; when the audience notices, your credibility takes the hit.",
+   "how": "Default to zero baselines; label any zoomed axis explicitly.",
+   "limits": null,
+   "staff_eng": "A latency chart with a truncated axis that makes a 3% win look like 50% will be caught by a sharp director and taint the rest of your review.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05769"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05769"
+   ]
+  },
+  {
+   "tid": "D5-04-033",
+   "title": "Label drafts as drafts",
+   "claim": "Mark slides with status labels (Work in Progress, For Discussion, Preliminary, Illustrative) to set expectations.",
+   "mechanism": "A label tells reviewers how to read the slide, so rough or partial content isn't mistaken for a final claim and you aren't held to numbers you never committed to.",
+   "how": "Add a visible sticker to any slide with draft, approximate or illustrative content.",
+   "limits": null,
+   "staff_eng": "Early estimates in a planning deck labeled 'Preliminary' prevent them becoming committed dates in someone else's roadmap.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "design-review"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05771"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05771"
+   ]
+  },
+  {
+   "tid": "D5-04-034",
+   "title": "Answer: one line, one example, why it matters",
+   "claim": "Answer questions directly: a one-sentence answer that matches the question, one concrete example, and why it matters to the asker (or what you're doing to fix it).",
+   "mechanism": "A direct answer signals transparency; concrete details are remembered; spelling out relevance shows competence. A reply that doesn't logically correspond to the question is the first thing that makes you look evasive. When a question exposes a weakness, turning relevance into remediation shifts focus to your forward action.",
+   "how": "Answer exactly what was asked first. Add one short example. Close with relevance; if the question exposes a problem, say what you're doing about it.",
+   "limits": "Too much detail in the example bores and distracts; keep it to a few sentences (P04343).",
+   "staff_eng": "Asked by a VP 'why is the migration late?', answer the cause in one line, one concrete example, then the recovery plan.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "pushback-from-senior",
+    "interview",
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04343",
+    "P04345",
+    "P10369"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04343",
+    "P10369"
+   ]
+  },
+  {
+   "tid": "D5-04-035",
+   "title": "Rehearse the hard questions",
+   "claim": "Before senior audiences, list likely and toughest questions and practise answers aloud; when you don't know, say so and commit to a follow-up time.",
+   "mechanism": "Pre-mapped answers let you respond convincingly and reinforce your themes; reps make you fluent in the audience's language and less likely to freeze. Admitting ignorance with a concrete promise preserves credibility. Enterprise buyers always ask about system limits, and not knowing signals a prototype.",
+   "how": "Generate likely questions, practise aloud and record yourself. Have key facts (e.g. your system's limits) ready. If stumped: 'I don't know; I'll get back to you by Thursday.'",
+   "limits": null,
+   "staff_eng": "Before presenting an architecture proposal to the CTO, rehearse the five hardest questions (cost, risk, why not buy) out loud.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "presenting",
+    "design-review",
+    "pushback-from-senior"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04346",
+    "P12499",
+    "P12778"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04346",
+    "P12499"
+   ]
+  },
+  {
+   "tid": "D5-04-036",
+   "title": "Run Q&A with boundaries",
+   "claim": "Control Q&A: set limits up front instead of asking 'any questions?', assign a router when presenting as a group, and ask a multi-question asker which matters most.",
+   "mechanism": "Preset parameters give legitimate grounds to decline off-topic questions; open-ended invites invite tangents. Without coordination nobody answers or several compete. Bundled questions usually mean the asker hasn't prioritised; handing it back buys time and removes pressure.",
+   "how": "Open Q&A by restating time, number and topic limits. For co-presenters, name one person to route questions. When fired several questions, ask which one to answer first.",
+   "limits": null,
+   "staff_eng": "In a joint design review with another team, agree who routes questions so you don't talk over each other in front of the director.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "meeting-facilitation",
+    "design-review"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04348",
+    "P04350",
+    "P11763"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04348",
+    "P11763"
+   ]
+  },
+  {
+   "tid": "D5-04-037",
+   "title": "Carry a few portable structures",
+   "claim": "Master two or three simple all-purpose structures so you can improvise inside them instead of rambling.",
+   "mechanism": "A known frame removes the need to invent organization on the fly, so you attend to the moment while listeners get a logic they can follow. A small practised repertoire is retrievable under pressure; a large untested one isn't. Nobody knows how many points you planned, so building a list as you go buys time.",
+   "how": "Pick structures for your common situations. On the spot, use 3-2-1 (three steps, two types, one thing). If no answer is ready, start with the first point and grow a list while you talk.",
+   "limits": "Trying to script the spontaneous encounter itself goes too far (P04282).",
+   "staff_eng": "When a director asks you cold in a meeting for your view, 'two risks and one recommendation' gives a crisp answer without prep.",
+   "terms": [
+    "3-2-1"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "exec-update",
+    "pushback-from-senior",
+    "interview"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04282",
+    "P04292",
+    "P11719",
+    "P11652"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04282",
+    "P11652"
+   ]
+  },
+  {
+   "tid": "D5-04-038",
+   "title": "Frame the topic and intent up front",
+   "claim": "Open any conversation or talk by naming the topic, what you need from them, your headline, and a brief road map.",
+   "mechanism": "Listeners silently ask 'what are you talking about, why are you telling me, what's your point?' and until answered they spend attention guessing and jump to conclusions. When people know what's coming, they relax and follow.",
+   "how": "In the first few words, name the topic. Then three sentences: context, intent, key message. For longer talks, say where you're going and not going.",
+   "limits": null,
+   "staff_eng": "Starting a 1:1 with your manager: 'Quick one about the Q3 plan - I need your call on staffing - my recommendation is to delay feature X.'",
+   "terms": [
+    "context-intent-message",
+    "road map"
+   ],
+   "situations": [
+    "1on1-manager",
+    "presenting",
+    "meeting-facilitation",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10659",
+    "P11330",
+    "P04283"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10659",
+    "P11330"
+   ]
+  },
+  {
+   "tid": "D5-04-039",
+   "title": "Signpost transitions and close the loop",
+   "claim": "Bridge between ideas with transitions that recap and preview, and end by restating the structure.",
+   "mechanism": "Without explicit bridges listeners lose the thread; filler like 'next' or 'so' doesn't help. Restating the overall shape consolidates the idea and helps retention.",
+   "how": "Use recap-plus-preview sentences between sections; end with a brief summary of the structure.",
+   "limits": null,
+   "staff_eng": "In a long design walkthrough, 'that covers the write path; now the read path, where the risk is' keeps reviewers located.",
+   "terms": [
+    "signposting"
+   ],
+   "situations": [
+    "presenting",
+    "design-review"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04285",
+    "P12136"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04285"
+   ]
+  },
+  {
+   "tid": "D5-04-040",
+   "title": "Organize into about three consistent points",
+   "claim": "Organize a talk into about three main points split along one consistent variable, choosing the organizing pattern before the thesis.",
+   "mechanism": "Three is the smallest number that forms a pattern; it sounds complete and memorable, and the struggle to cut forces decisions about what matters. Mixing variables breaks the pattern and makes the talk feel illogical. The right ordering of the body makes the central idea obvious.",
+   "how": "Cut to three points. Make each a part of the same whole, split by one variable. For prepared talks, pick the pattern for the main points first, then derive the thesis.",
+   "limits": null,
+   "staff_eng": "A tech strategy talk organized as 'reliability, cost, velocity' holds together; adding 'and also hiring' breaks it.",
+   "terms": [
+    "rule of three"
+   ],
+   "situations": [
+    "presenting",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10351",
+    "P11939",
+    "P09892",
+    "P10884"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10351",
+    "P09892"
+   ]
+  },
+  {
+   "tid": "D5-04-041",
+   "title": "Break vague problems into MECE parts",
+   "claim": "Attack an ambiguous problem by stating assumptions, splitting it into non-overlapping, complete parts, gathering information per part, and summarizing with a bottom-line recommendation.",
+   "mechanism": "Explicit assumptions turn an unanswerable question into tangible sub-problems; a complete, non-overlapping split is easy to follow and check. A structure prevents panic and directly generates next steps.",
+   "how": "State assumptions; segment MECE; ask targeted questions per part; end with a BLUF recommendation.",
+   "limits": null,
+   "staff_eng": "Handed 'why is our cloud bill up?', split by service, environment and pricing change, investigate each, and come back with one recommendation.",
+   "terms": [
+    "MECE"
+   ],
+   "situations": [
+    "decision-request",
+    "exec-update",
+    "new-role"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05821",
+    "P05943"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05943",
+    "P05821"
+   ]
+  },
+  {
+   "tid": "D5-04-042",
+   "title": "Synthesize findings into explicit conclusions",
+   "claim": "After an investigation, write a brief rollup that gathers scattered facts and states explicit conclusions, even uncomfortable ones, so others see their significance.",
+   "mechanism": "Synthesizing separate facts surfaces implications nobody connected; stating them clearly gives everyone a chance to react and course-correct, where ambiguity hides problems. Raw findings don't drive decisions; people act on insight laid out as clear evidence.",
+   "how": "Switch from investigator to storyteller: collect the facts, connect them, and state what they imply.",
+   "limits": null,
+   "staff_eng": "After digging through several teams' incident data, a one-page rollup concluding 'our deploy process is the common root cause' can move an org where scattered tickets never did.",
+   "terms": [
+    "rollup"
+   ],
+   "situations": [
+    "incident-postmortem",
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D8",
+   "members": [
+    "P04074",
+    "P12833"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04074"
+   ]
+  },
+  {
+   "tid": "D5-04-043",
+   "title": "Send objectives ahead and keep meetings on one topic",
+   "claim": "Send a meeting's objective and context ahead in the invite, keep the discussion to one topic and park others, and in exec meetings favour engaged discussion over covering every item.",
+   "mechanism": "A clear objective lets senior people scan and move on while others dig into the pre-read. Topic drift kills productivity; labeling an issue as a separate conversation validates it without derailing. Much of the value of executive meetings is relationship building, which a rigid march through the agenda sacrifices.",
+   "how": "Put the objective in email and invite with an optional pre-read. Explicitly park off-topic issues. In exec meetings, set an agenda but let discussion run.",
+   "limits": null,
+   "staff_eng": "For an architecture decision meeting, the invite states the decision needed; side debates get parked to a follow-up thread.",
+   "terms": [
+    "pre-read",
+    "parking lot"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "exec-update",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05897",
+    "P08740",
+    "P03673"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05897",
+    "P08740"
+   ]
+  },
+  {
+   "tid": "D5-04-044",
+   "title": "Send short recaps with named actions",
+   "claim": "After meetings, send a short summary with key takeaways and action items tied to names, and use the same purpose/state/next-steps shape to restart stalled threads.",
+   "mechanism": "A short, consistent summary is a record people actually read, and named action items keep people accountable. Purpose, current state and next actions are the minimum context needed to re-orient. A familiar company format reads as house style; drafting in a shared doc invites review and input and becomes a template.",
+   "how": "One line of pleasantries, one or two takeaways, named actions. Reuse the recap format already circulating. Draft in a shared doc. To revive a thread: original purpose, where things stand, concrete next steps.",
+   "limits": null,
+   "staff_eng": "After a cross-team alignment meeting, a five-line recap with owners and dates is what people will cite next month when someone claims nothing was agreed.",
+   "terms": [
+    "meeting recap"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P05902",
+    "P05829",
+    "P05815",
+    "P06170"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 4
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05902",
+    "P06170"
+   ]
+  },
+  {
+   "tid": "D5-04-045",
+   "title": "State the story's lesson out loud",
+   "claim": "In a business setting, signal what a story will teach, tell it, then explicitly connect it to this audience ('The reason I'm telling you this is...').",
+   "mechanism": "Without the link, listeners can't see why the story matters, and it feels pointless. An upfront signal tells listeners what to watch for; the closing link ensures nobody misses it. The 'you' line signals information becoming insight. Delivering the moral as a character's quoted line lands harder than a lecture-style summary.",
+   "how": "Sandwich: preview, story, connection. Bridge with 'The reason I'm telling you this is because...'. Where possible, let a character's line carry the moral.",
+   "limits": null,
+   "staff_eng": "Telling a past outage story in a design review only works if you finish with 'which is why I want a kill switch here.'",
+   "terms": [
+    "story sandwich"
+   ],
+   "situations": [
+    "presenting",
+    "design-review",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10138",
+    "P11436",
+    "P10409",
+    "P10562"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11436",
+    "P10409"
+   ]
+  },
+  {
+   "tid": "D5-04-046",
+   "title": "Make change the centre of the story",
+   "claim": "Build stories, including about your own work's impact, around a clear before and after, starting in the state opposite the turning point.",
+   "mechanism": "Change is what fascinates people; contrast and transformation create tension and a hook, while 'I did this project and here are the outcomes' is flat. Starting near the turning point removes filler; describing the start as an absence leaves room for it to change.",
+   "how": "Show the before state, what you did, the outcome. Start as close in time to the turning point as possible. Phrase the starting state as a lack ('we didn't have...').",
+   "limits": null,
+   "staff_eng": "In a promo narrative, 'deploys took a day and failed 1 in 5 times; after the pipeline rewrite, 20 minutes and 1 in 200' beats a feature list.",
+   "terms": [
+    "before/after"
+   ],
+   "situations": [
+    "promo-case",
+    "interview",
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10403",
+    "P10481",
+    "P09088",
+    "P09101"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10481",
+    "P10403"
+   ]
+  },
+  {
+   "tid": "D5-04-047",
+   "title": "Open with action, not preamble",
+   "claim": "Start a talk or story in motion: skip pleasantries and background and drop listeners into the action, signalled with a past-time phrase.",
+   "mechanism": "A spoken story is like a river: action aimed at a destination grabs attention while static set-up lets listeners drift. Long thanks and in-jokes lose the audience in the first seconds. 'About a month ago...' is the adult 'once upon a time' that makes listeners expect something interesting.",
+   "how": "Begin with an action or mid-scene moment; cut opening thanks; use a phrase like 'About a month ago...' to cue a story.",
+   "limits": null,
+   "staff_eng": "Open an all-hands tech talk with 'At 2am last Tuesday, checkout went down' rather than an agenda slide and thank-yous.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P09089",
+    "P12281",
+    "P10861"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09089",
+    "P12281"
+   ]
+  },
+  {
+   "tid": "D5-04-048",
+   "title": "Build suspense with plans and setups",
+   "claim": "Create tension by telling the audience the plan before it goes wrong, planting a confident prediction the story later breaks, and planting details that pay off.",
+   "mechanism": "Knowing the goal lets the audience track progress and feel the derailment; a false prediction creates suspense and a satisfying reversal; a barely-noticed setup produces an 'oh' moment and makes the story feel crafted.",
+   "how": "State the plan or assumption early; plant a casual detail; pay both off later.",
+   "limits": null,
+   "staff_eng": "A postmortem talk becomes gripping when it states the rollout plan first, then shows where it broke.",
+   "terms": [
+    "setup and payoff"
+   ],
+   "situations": [
+    "presenting",
+    "incident-postmortem"
+   ],
+   "domain": "D5",
+   "members": [
+    "P09092",
+    "P09093",
+    "P09095"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09092",
+    "P09095"
+   ]
+  },
+  {
+   "tid": "D5-04-049",
+   "title": "Link beats with 'but' and 'therefore'",
+   "claim": "Connect story beats with 'but' and 'so/therefore' instead of 'and then'.",
+   "mechanism": "Causal and contrastive connectors create tension and flow; 'and then... and then' sounds like a dull trip down memory lane.",
+   "how": "Review your story outline; replace 'and then' links with causal or contrastive ones.",
+   "limits": null,
+   "staff_eng": "Narrating a project in an interview: 'we shipped v1, but adoption stalled, so we...' instead of a chronology.",
+   "terms": [
+    "but/therefore"
+   ],
+   "situations": [
+    "interview",
+    "promo-case",
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P09098"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09098"
+   ]
+  },
+  {
+   "tid": "D5-04-050",
+   "title": "Keep listeners inside the story",
+   "claim": "Give scenes a concrete but small set of locations and avoid anything that reminds listeners they're hearing a story.",
+   "mechanism": "Locations let listeners picture scenes like a film, but too many exceed cognitive capacity. Absorption breaks when the teller steps outside the story, and attention drops.",
+   "how": "Anchor each scene in a place; keep places few; don't break the frame with meta-comments.",
+   "limits": "Too many locations overload the audience (P09099).",
+   "staff_eng": "When telling an incident story to execs, 'in the war room' and 'on the call with the customer' are enough scenes.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P09099",
+    "P09104"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09099"
+   ]
+  },
+  {
+   "tid": "D5-04-051",
+   "title": "Pick stories for the audience, keep them honest",
+   "claim": "Choose stories that speak to your audience's current problem, source fresh ones from your own life, and embellish only harmlessly and never to make yourself the hero.",
+   "mechanism": "People pay attention when you address their problems, and a speaker who does seems more credible. Your photo reel indexes emotionally memorable moments. Light embellishment keeps stories engaging; harmful or self-aggrandising fabrication damages others and your credibility.",
+   "how": "Start from the listener's problem, then find a story. Mine your photo reel for fresh material. Withhold or colour details only if no one is harmed and you don't come out heroic.",
+   "limits": "Additions that cause harm or make you look heroic cross the line (P12496).",
+   "staff_eng": "Pitching observability to a product director, tell the story of the launch their team lost a week debugging, not your favourite tooling anecdote.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "networking",
+    "interview"
+   ],
+   "domain": "D6",
+   "members": [
+    "P10478",
+    "P12763",
+    "P12496"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10478"
+   ]
+  },
+  {
+   "tid": "D5-04-052",
+   "title": "Pair information with story",
+   "claim": "Balance information with inspiration: put must-know facts in writing and build the spoken part around a story and its lesson.",
+   "mechanism": "A talk of pure tips is forgotten and pure entertainment is called fluffy; people remember more when they feel something. Written handouts mean nobody can say they didn't get the information, freeing meeting time; stories make ideas stick.",
+   "how": "Send details as a handout or doc; use speaking time for one story and its lesson.",
+   "limits": "Going all-in on entertainment makes you seem lightweight (P12248).",
+   "staff_eng": "For an engineering all-hands on a new on-call policy, send the policy doc, and spend the talk on the incident that motivated it.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "meeting-facilitation"
+   ],
+   "domain": "D6",
+   "members": [
+    "P12248",
+    "P07511"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07511",
+    "P12248"
+   ]
+  },
+  {
+   "tid": "D5-04-053",
+   "title": "Tell career stories as a U-shape",
+   "claim": "In interviews and promo stories, anchor your level and responsibilities, pile on real obstacles and constraints, overcome them, and end with what you learned.",
+   "mechanism": "Where the U starts and ends signals your level; how deep it dips signals the size of problems you handle. Most technical tasks sound routine; constraints are what make work impressive. A real quoted pushback line makes the obstacle vivid. STAR spends too long on background and stops at results; learnings show reflection.",
+   "how": "Anchor on status using the job description's terms; name the constraints (keeping it running, deadlines, dependencies); quote actual pushback; resolve; finish with learnings. Use STAR only as a checklist.",
+   "limits": "Small challenges invite a down-level conversation (P04458); rigid acronym use sounds robotic (P05674).",
+   "staff_eng": "In a Staff promo packet or interview, 'migrated auth with zero downtime, under a 6-week regulatory deadline, while the owning team said \"we don't have bandwidth\"' signals scope.",
+   "terms": [
+    "STAR",
+    "U-shaped story"
+   ],
+   "situations": [
+    "promo-case",
+    "interview",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P04458",
+    "P05674",
+    "P05061",
+    "P05043"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04458",
+    "P05061"
+   ]
+  },
+  {
+   "tid": "D5-04-054",
+   "title": "Make the key line vivid",
+   "claim": "Make a key point stick with a vivid or unexpected image, a backup analogy, personification, amplification, a well-chosen quote or, sparingly, a rhyme.",
+   "mechanism": "An odd image forces the brain to decode it, making it memorable. Different listeners relate to different images, so a second analogy widens reach. Personification gives abstractions character. Restating with an added qualifier clarifies and adds weight. Crafted quotations cut through more than improvised phrasing. A rhyme makes a conclusion pop.",
+   "how": "Pick one device for the decisive point; follow a main analogy with a shorter one from another domain; combine devices for force.",
+   "limits": "Overused or forced rhymes sound cheesy and undermine credibility (P10163).",
+   "staff_eng": "Describing tech debt to execs as 'paying interest on a loan we never chose' sticks better than a metrics table.",
+   "terms": [
+    "analogy",
+    "amplification"
+   ],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P10273",
+    "P10274",
+    "P10167",
+    "P10165",
+    "P10058",
+    "P10163"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 5
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10273",
+    "P10274"
+   ]
+  },
+  {
+   "tid": "D5-04-055",
+   "title": "Open with the audience's pain",
+   "claim": "Open any pitch, post or written case with the audience's biggest pain, ordered from greatest to least, and craft the hook last from what you found while preparing.",
+   "mechanism": "A familiar problem grabs attention and makes people want the fix; people pay to remove pain, and most readers only take in the first reason. Research surfaces the best hooks; combining hook types amplifies impact. Packaging a statistic in a rhetorical question engages more than stating it.",
+   "how": "Lead with the largest pain; write the opening last; consider combining story, question, quote, statistic or visual, keeping it concise.",
+   "limits": null,
+   "staff_eng": "Open a proposal for a new on-call tool with 'Last quarter we paged engineers 1,400 times at night' rather than the tool's features.",
+   "terms": [
+    "hook"
+   ],
+   "situations": [
+    "written-proposal",
+    "presenting",
+    "decision-request"
+   ],
+   "domain": "D5",
+   "members": [
+    "P13187",
+    "P13146",
+    "P10507",
+    "P09850"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P13187",
+    "P13146"
+   ]
+  },
+  {
+   "tid": "D5-04-056",
+   "title": "Your order reveals your ranking",
+   "claim": "Mention priorities in the order you actually rank them.",
+   "mechanism": "Listeners read the order you mention things as your real ranking; 'growth, and of course our people' sounds like people are an afterthought.",
+   "how": "Check the order of lists of priorities or values before you speak or publish.",
+   "limits": null,
+   "staff_eng": "In a tech strategy, listing 'velocity, then reliability' tells teams which wins ties; order deliberately.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "written-proposal",
+    "team-crisis"
+   ],
+   "domain": "D5",
+   "members": [
+    "P10300"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10300"
+   ]
+  },
+  {
+   "tid": "D5-04-057",
+   "title": "In a crisis, define the moment first",
+   "claim": "When a crisis hits, open by explicitly naming the situation and the purpose of your address, even if it replaces the planned agenda.",
+   "mechanism": "A crisis creates a felt need for someone to speak; naming what the moment is about acknowledges reality and sets the frame for what follows.",
+   "how": "Drop the agenda; start with 'Here's what happened and why we're here.'",
+   "limits": null,
+   "staff_eng": "If a major outage or layoff lands before your planned review, open by acknowledging it rather than ploughing through slides.",
+   "terms": [],
+   "situations": [
+    "team-crisis",
+    "incident-postmortem",
+    "layoffs"
+   ],
+   "domain": "D6",
+   "members": [
+    "P10278"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10278"
+   ]
+  },
+  {
+   "tid": "D5-04-058",
+   "title": "Structure toasts and introductions",
+   "claim": "Structure celebratory remarks and introductions as: why we're here, how you're connected, one story or lesson, then thanks.",
+   "mechanism": "Naming the purpose focuses the room; stating your connection gives you standing; one concrete story makes it memorable; thanks closes warmly.",
+   "how": "Use the four-part order and keep to one story.",
+   "limits": null,
+   "staff_eng": "Farewell remarks for a departing tech lead or a launch celebration toast.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P04322"
+   ],
+   "sources": [
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04322"
+   ]
+  },
+  {
+   "tid": "D5-04-059",
+   "title": "Earn concision by explaining it repeatedly",
+   "claim": "Get concise by working the idea through: write about it, explain it repeatedly, and test it on a layperson and on an expert.",
+   "mechanism": "Concise delivery comes from practice, not talent. Making it engaging for someone uninterested tests clarity; surviving an expert tests accuracy.",
+   "how": "Write it out, explain it several times before you need it, tell it to a non-expert and to an expert who will say you're wrong.",
+   "limits": null,
+   "staff_eng": "Before pitching an architecture direction to the CTO, explain it to a PM friend and a skeptical principal engineer.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update",
+    "design-review"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04501",
+    "P09074"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04501",
+    "P09074"
+   ]
+  },
+  {
+   "tid": "D5-04-060",
+   "title": "Teach AI with examples, not adjectives",
+   "claim": "When using AI or delegating writing, give real examples of good output and samples of the target voice rather than describing them, and use AI to structure brain-dumps or fix tone.",
+   "mechanism": "An example carries structure, length and tone at once, which a spec struggles to convey; adjectives like 'punchy' mean different things to different people. Turning loose thoughts into structure is hard and models are good at it; people often can't hear their own default tone.",
+   "how": "Keep a library of excellent past work products and have AI extract what makes them good. When writing in someone's voice, work from their real samples. Dictate a messy brain-dump for AI to structure; run an email through it to remove an apologetic tone.",
+   "limits": "Asking a model what's annoying about your tone fails because models are sycophantic (P04851).",
+   "staff_eng": "Drafting a VP's org announcement, feed in three of their past posts; for your own design docs, start from the best RFC in the company.",
+   "terms": [
+    "few-shot examples"
+   ],
+   "situations": [
+    "written-proposal",
+    "exec-update"
+   ],
+   "domain": "D5",
+   "members": [
+    "P04851",
+    "P06133",
+    "P06137",
+    "P06168"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P08097 (YT JeffersonFisher, research) says write important communications yourself so you can own and recall them.",
+   "quote_ids": [
+    "P06168",
+    "P06137"
+   ]
+  },
+  {
+   "tid": "D5-04-061",
+   "title": "Write important messages yourself",
+   "claim": "Write important communications yourself rather than having AI produce them if you need to own and recall the content later.",
+   "mechanism": "Effort produces encoding: in an MIT study, students who wrote essays with ChatGPT showed the least brain engagement and recalled their essays worst.",
+   "how": "Use AI for support, but draft the core of messages you'll have to defend.",
+   "limits": null,
+   "staff_eng": "Write your own promo self-review and design rationale; you'll be questioned on them live.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "written-proposal"
+   ],
+   "domain": "D5",
+   "members": [
+    "P08097"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": "P04851, P06133 (YT ALifeEngineered, YT JeffSu) recommend using AI to structure and draft.",
+   "quote_ids": [
+    "P08097"
+   ]
+  },
+  {
+   "tid": "D5-04-062",
+   "title": "Match email tone to its purpose",
+   "claim": "Decide whether an email is for connection or formal business and write accordingly; personalize messages sent to many people.",
+   "mechanism": "Most people write every email formally, losing warmth where the goal is relationship. Recipient-specific details make a message feel relevant rather than spam, and a self-test catches merge errors.",
+   "how": "Conversational for connection, formal for business. For mass sends, personalize per recipient and send a test to yourself first.",
+   "limits": "Personalized mass greetings to managers and directors purely to curry favour come across as sucking up (P05837).",
+   "staff_eng": "A thank-you note to a peer team after a launch should read human, not like a status report.",
+   "terms": [],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D5",
+   "members": [
+    "P12027",
+    "P05837"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12027"
+   ]
+  },
+  {
+   "tid": "D5-04-063",
+   "title": "Async: acknowledge properly, batch your pings",
+   "claim": "Send complete long-form async messages rather than streams of pings, and don't answer a meaningful message with only an emoji; acknowledge and say when you'll reply.",
+   "mechanism": "Every ping taxes focus; a full message lets people answer when ready. A thumbs-up to a meaningful prompt signals it isn't worth your effort; a short acknowledgment reassures them.",
+   "how": "Write one complete message. If you can't respond now, say you've seen it and when you'll reply.",
+   "limits": null,
+   "staff_eng": "When a junior engineer posts a design question in Slack, 'saw this, will reply properly by tomorrow' beats a thumbs-up.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "giving-feedback"
+   ],
+   "domain": "D5",
+   "members": [
+    "P12958",
+    "P07599"
+   ],
+   "sources": [
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12958",
+    "P07599"
+   ]
+  },
+  {
+   "tid": "D5-04-064",
+   "title": "Use 'you' to engage, not to blame",
+   "claim": "Use 'you' to make a message feel relevant to a broad audience, but avoid it where it implies the listener is at fault.",
+   "mechanism": "'You' cuts through noise and personalizes content when people aren't looking for anything, but when someone already has a problem it reads as blame.",
+   "how": "In broad communications use 'you'; in tense or personal conversations rephrase around the problem or 'we'.",
+   "limits": "Overused in personal or tense conversations, it implies blame (P09454).",
+   "staff_eng": "In a postmortem, 'the deploy skipped canary' instead of 'you skipped canary'.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "giving-feedback",
+    "presenting"
+   ],
+   "domain": "D5",
+   "members": [
+    "P09454"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09454"
+   ]
+  },
+  {
+   "tid": "D5-04-065",
+   "title": "Use keyword cards, not a script",
+   "claim": "Speak from a few numbered keyword cards or one notepad page so you never lose your place but stay free to connect.",
+   "mechanism": "Small keyword cards are a safety net while removing the temptation to read, letting you move and keep eye contact.",
+   "how": "Reduce your outline to keywords on a few numbered cards.",
+   "limits": "Speaking from a full outline leads to reading and losing your place (P10575).",
+   "staff_eng": "For a tech talk or exec readout, a single page of keywords keeps you fluent without reading slides.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P10575"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10575"
+   ]
+  },
+  {
+   "tid": "D5-04-066",
+   "title": "Chunk hard conversations: facts, feelings, fixes",
+   "claim": "Break a hard conversation into chunks: facts first, then feelings, then fixes.",
+   "mechanism": "Trying to explain everything in one breath piles pressure on the outcome; small segments give quick wins that build confidence.",
+   "how": "Plan the three segments and move through them in order.",
+   "limits": null,
+   "staff_eng": "Telling a peer their team's service caused an outage: agree the facts, acknowledge frustration, then discuss fixes.",
+   "terms": [
+    "facts-feelings-fixes"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "giving-feedback",
+    "incident-postmortem"
+   ],
+   "domain": "D3",
+   "members": [
+    "P08706"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08706"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P12394",
+   "reason": "platitude"
+  }
+ ],
+ "notes": ""
+}

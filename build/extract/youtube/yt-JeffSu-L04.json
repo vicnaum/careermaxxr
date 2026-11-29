@@ -1,0 +1,125 @@
+{
+  "unit": "yt-JeffSu-L04",
+  "source": {"type": "youtube", "title": "Jeff Su", "author": "Jeff Su", "year": 2021},
+  "principles": [
+    {
+      "claim": "When you travel to another office, book face-to-face catch-ups with the cross-functional colleagues you depend on, even though nobody requires it.",
+      "mechanism": "In-person time builds goodwill and familiarity that make later remote collaboration with those people smoother and faster.",
+      "how": "Before the trip, check your calendar, list the colleagues you work with in that location, and schedule short catch-ups around the main purpose of the trip; an informal drink at the end of the week counts too.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": ["D1"],
+      "situations": ["cross-team-alignment", "networking"],
+      "quote": "find it's small things like this that make marketing campaigns run that much",
+      "where": "oeiCU99kujo [01:10]"
+    },
+    {
+      "claim": "Keep a status-at-a-glance view of your project so you can answer your manager's random 'how is it going?' instantly.",
+      "mechanism": "A fast, concrete answer to an unscheduled check-in signals control of the project and builds the manager's trust.",
+      "how": "Put the key on-track indicators (e.g. RSVPs vs capacity) in a dedicated, clearly marked section at the front of your planning doc, separate from working tabs, so you can pull them up in seconds.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D7",
+      "domains2": ["D5"],
+      "situations": ["1on1-manager", "exec-update"],
+      "quote": "if my manager ping me randomly asking how the event planning is going, I can",
+      "where": "oeiCU99kujo [05:13]"
+    },
+    {
+      "claim": "Publicly credit the colleague who actually did the work, even when you are the one presenting it.",
+      "mechanism": "Naming the real owner builds trust and loyalty with peers and keeps you from looking like you take credit for others' work.",
+      "how": "When describing a project you are part of, explicitly name who planned or built it ('by me, I really mean my colleague May, who planned it from scratch').",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D9",
+      "domains2": ["D1"],
+      "situations": ["credit-stolen", "exec-update"],
+      "quote": "my amazing colleague May, who planned the event from scratch",
+      "where": "oeiCU99kujo [03:12]"
+    },
+    {
+      "claim": "Spell out team acronyms in documents shared with cross-functional partners and new team members.",
+      "mechanism": "Insider jargon confuses readers outside your team and slows them down or makes them feel excluded.",
+      "how": "Replace your most common acronyms with the full term (e.g. 'PO' becomes 'purchase order'); tools like auto-replace can do this for you as you type.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D5",
+      "domains2": [],
+      "situations": ["cross-team-alignment", "new-role"],
+      "quote": "i tend to use a lot of acronyms at work that confuse",
+      "where": "UDJkGkzTUYw [02:02]"
+    },
+    {
+      "claim": "Share a deliberately rough draft of an idea early to get initial feedback before investing real time in it.",
+      "mechanism": "Early low-fidelity concepts surface direction problems cheaply and invite input instead of defensiveness about polished work.",
+      "how": "Sketch the concept quickly inside the doc you are already sharing (no separate tool or link), label it as a rough draft, and ask teammates for initial reactions.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": ["D5"],
+      "situations": ["written-proposal", "design-review"],
+      "quote": "rough draft that i just want my teammates initial feedback on",
+      "where": "UDJkGkzTUYw [05:05]"
+    },
+    {
+      "claim": "When asking your manager to review something, minimize the effort it takes them to open and read it.",
+      "mechanism": "Every extra click or download is friction that delays busy reviewers; making it effortless gets faster responses.",
+      "how": "Embed the document's content directly in the email (or send a link that opens/downloads it immediately) with a short custom message such as 'Hi, please review'.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D7",
+      "domains2": ["D5"],
+      "situations": ["decision-request", "1on1-manager"],
+      "quote": "to minimize friction you can go to file",
+      "where": "UDJkGkzTUYw [08:05]"
+    },
+    {
+      "claim": "Talk about the routine you will follow to reach a goal rather than the outcome you expect to achieve.",
+      "mechanism": "Focusing on systems and processes keeps attention on what you control and sustains progress better than fixation on the end goal.",
+      "how": "When setting or sharing goals, describe the concrete recurring process (what you will do each day/week) instead of the result.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D12",
+      "domains2": [],
+      "situations": [],
+      "quote": "Talk about the routine you want to follow to hit your goal, not what you're",
+      "where": "oeiCU99kujo [02:11]"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "Jeff, a product marketing manager, flies to Beijing for a two-day client training event that his colleague May planned; he also works a lot with cross-functional colleagues based there.",
+      "roles": ["narrator: product marketing manager", "May: colleague who planned the event", "manager: occasionally pings for status", "Beijing cross-functional colleagues"],
+      "what_happened": "He schedules optional face-to-face catch-ups with Beijing colleagues, keeps a red 'key information' section in the planning sheet so he can answer his manager's status pings instantly, credits May for planning the event from scratch, and ends the week with colleagues over a drink to catch up and meet new people. The event ran without a hitch.",
+      "lesson": "Small relationship investments, visible status, and crediting colleagues make cross-functional work run smoother.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [0, 1, 2],
+      "domain": "D8",
+      "situations": ["cross-team-alignment", "networking"],
+      "where": "oeiCU99kujo [01:10]"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "you feel the urge to call an idea stupid in a shared doc or meeting",
+      "line": "let's take this offline",
+      "avoid": false,
+      "instead": null,
+      "why": "Moves a heated disagreement out of the public forum and protects your image instead of showing impatience.",
+      "domain": "D3",
+      "situations": ["conflict-with-peer", "meeting-facilitation"],
+      "where": "UDJkGkzTUYw [02:02]"
+    }
+  ],
+  "notes": ""
+}

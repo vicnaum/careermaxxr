@@ -1,0 +1,4143 @@
+{
+ "batch": "D12-05",
+ "domain": "D12",
+ "entries": [
+  {
+   "tid": "D12-05-001",
+   "title": "Keep protected learning time and stretch into intimidating areas",
+   "claim": "Treat your current skills as temporary: reserve regular time for learning, and periodically spend a stretch on something that intimidates you.",
+   "mechanism": "Knowledge decays and tools disappear; experts who only teach what they know coast on past experience, sit at a local maximum and lose market value. Steady input of distilled knowledge compounds into better mental models.",
+   "how": "Block recurring learning time (one source suggests about 30% of your time on books, courses, workshops); pick something intimidating, give it ~30 days and build one small thing; build the meta-skill of becoming useful fast in unfamiliar territory.",
+   "limits": null,
+   "staff_eng": "A Staff Engineer who is the go-to expert can stop learning without noticing; protect a learning block and take on an unfamiliar area (a new stack, ML, a business domain) before it becomes urgent.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04639",
+    "P05086",
+    "P11615",
+    "P13119"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05086",
+    "P13119"
+   ]
+  },
+  {
+   "tid": "D12-05-002",
+   "title": "Teach from one step ahead, and stay a beginner somewhere",
+   "claim": "You can teach while still learning by sharing as a fellow traveller one step ahead, and if you explain things for a living, regularly become a beginner at something.",
+   "mechanism": "People learn well from someone one level ahead, so you don't need to be the all-knowing expert, which also eases impostor feelings. Staying in expert mode makes you forget how beginners learn, so your explanations stop fitting newcomers.",
+   "how": "Frame your knowledge-sharing as 'here is what I learned on the same path'; take up a new skill as a novice to re-experience being confused.",
+   "limits": null,
+   "staff_eng": "Write the onboarding doc or tech talk even if you are not the deepest expert; and when mentoring, remember what was confusing to you, not what is obvious now.",
+   "terms": [
+    "impostor syndrome"
+   ],
+   "situations": [
+    "presenting",
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05964",
+    "P11402"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05964"
+   ]
+  },
+  {
+   "tid": "D12-05-003",
+   "title": "Keep your expertise portable",
+   "claim": "Don't rely on your employer to build deep skills; learn fundamentals yourself and check that your skills would transfer outside the company.",
+   "mechanism": "Mature companies solve hard problems with internal tools, so you can operate without understanding them; years on a proprietary stack (plus golden handcuffs) can leave you uncompetitive if you must leave suddenly. Companies also try to capture knowledge as company property, shifting power toward them.",
+   "how": "Learn key topics from first principles; periodically ask 'would this skill count at another employer?'; keep enough ownership of your knowledge to stay in a fair exchange.",
+   "limits": "One source flags the knowledge-capture point as more complicated than presented.",
+   "staff_eng": "Staff Engineers deep in internal platforms should keep fluency in the open-source/industry equivalents, so their leverage survives a reorg or layoff.",
+   "terms": [
+    "golden handcuffs"
+   ],
+   "situations": [
+    "layoffs",
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P04715",
+    "P04845",
+    "P10022"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04845"
+   ]
+  },
+  {
+   "tid": "D12-05-004",
+   "title": "Reassess your whole situation and its trade-offs on purpose",
+   "claim": "Step back on a regular cadence to reassess your career and life, and make career-versus-life trade-offs deliberately with a long lens.",
+   "mechanism": "Inertia keeps you on the same path; each late night feels one-off but compounds over years. Building power takes time from family, friends and hobbies, and people close to you often notice unhappiness before you do.",
+   "how": "Schedule a periodic whole-life review; decide explicitly which personal costs you accept for an ambition; listen when people close to you say you seem unhappy.",
+   "limits": null,
+   "staff_eng": "Before saying yes to a Staff+ scope with heavy on-call or travel, name what it costs outside work and decide if the trade is worth it.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P04815",
+    "P02834",
+    "P04784"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04784"
+   ]
+  },
+  {
+   "tid": "D12-05-005",
+   "title": "Choose an inner circle that tells you the truth",
+   "claim": "Pick the people closest to you on purpose: people who believe in you and tell you hard truths, and notice how you feel after time with each.",
+   "mechanism": "Moods spread; people leave an emotional residue that either energizes you or drains your confidence in your ideas.",
+   "how": "Notice energy after interactions; invest more in people who are both supportive and honest.",
+   "limits": "This is not about surrounding yourself with yes-people.",
+   "staff_eng": "Have a couple of trusted peers who will tell you a design or promo case is weak before the committee does.",
+   "terms": [],
+   "situations": [
+    "networking"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06820"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06820"
+   ]
+  },
+  {
+   "tid": "D12-05-006",
+   "title": "Limit work in progress and clear what others wait on",
+   "claim": "Keep only two or three work streams in parallel, clear the queue others are blocked on first thing, and protect blocks for work only you can do.",
+   "mechanism": "Having a second item to switch to keeps you productive when blocked, but too many threads cause draining context switching (one source cites up to 40% of productive time lost, pushing hidden cost into bugs). When you're the bottleneck, your unique work slips while meetings fill the calendar.",
+   "how": "Start the day with reviews and decisions others are waiting on; then a protected maker block; at team level limit WIP and stop treating every interruption as equally urgent.",
+   "limits": "You cannot avoid all interruptions: real emergencies and market windows need fast response.",
+   "staff_eng": "A Staff Engineer is often the review/decision bottleneck for several teams: clear that queue each morning, then defend the deep-work block for the design only you can write.",
+   "terms": [
+    "WIP limits",
+    "maker time"
+   ],
+   "situations": [
+    "deadline-pressure"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05213",
+    "P05238",
+    "P13157"
+   ],
+   "sources": [
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05238",
+    "P13157"
+   ]
+  },
+  {
+   "tid": "D12-05-007",
+   "title": "Don't sit on decisions others depend on",
+   "claim": "Make the tough calls people are waiting on instead of hiding in other work or telling yourself it's not the right time.",
+   "mechanism": "An absent decision acts as a no and stops work across the organisation; hard calls with incomplete information invite unconscious delay, and delayed problems grow tougher.",
+   "how": "List pending decisions others are blocked on; notice when busywork is cover for avoiding one; set a date to decide.",
+   "limits": null,
+   "staff_eng": "If two teams are waiting on your call about an API or migration path, every week of delay is idle engineering time; decide with what you have and revisit if needed.",
+   "terms": [
+    "negative leverage"
+   ],
+   "situations": [
+    "decision-request",
+    "cross-team-alignment"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01337",
+    "P01748"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01748"
+   ]
+  },
+  {
+   "tid": "D12-05-008",
+   "title": "Know your one most important task and always deliver it",
+   "claim": "Get clear on the single most important piece of work for today and the week, block time for it, and use it as the test for every distraction.",
+   "mechanism": "Without a clear goal everything feels equally legitimate and you drift; something only counts as a distraction relative to a known priority. Finishing everything except the top item reads as unreliable, while always delivering it earns a 'gets things done' reputation and bigger scope.",
+   "how": "Name the top task; turn priorities into time blocks and honour them; tie work to a bigger purpose; do solo deep work in protected time rather than withdrawing from people entirely.",
+   "limits": null,
+   "staff_eng": "Pick the one deliverable that matters this week (the RFC, the migration plan) and guard it even if it means declining review requests.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure",
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P03331",
+    "P03349",
+    "P08858",
+    "P09154",
+    "P09031",
+    "P08922"
+   ],
+   "sources": [
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03331",
+    "P09154"
+   ]
+  },
+  {
+   "tid": "D12-05-009",
+   "title": "Decide tomorrow's main work the night before and do it early",
+   "claim": "Plan the next day's most important work the evening before and schedule demanding deep work early, before willpower runs down.",
+   "mechanism": "Decisions made in advance remove morning indecision; self-control declines over the day and idle time defaults to the easiest stimulus.",
+   "how": "End each day by writing tomorrow's first task; start the morning on it before email and meetings.",
+   "limits": null,
+   "staff_eng": "Put design writing or hard debugging in the first hours; leave reviews and syncs for later.",
+   "terms": [
+    "deep work"
+   ],
+   "situations": [
+    "deadline-pressure"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08861",
+    "P08862",
+    "P09646"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09646"
+   ]
+  },
+  {
+   "tid": "D12-05-010",
+   "title": "Close open loops, starting with the scariest",
+   "claim": "Finish or decide the things hanging over you (unsent messages, unmade decisions, avoided boundaries), starting with the one you fear most.",
+   "mechanism": "Unfinished tasks stay in memory as tension that drains energy and pulls attention, so you are distracted in conversations; prolonged uncertainty hurts more than facing it.",
+   "how": "List open loops; close the scariest first; do important focused work before social time so you can be present.",
+   "limits": null,
+   "staff_eng": "Send the awkward message to the peer team or make the deferred call before your 1:1s, so you are not half-present in them.",
+   "terms": [
+    "open loops",
+    "Zeigarnik effect"
+   ],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09037",
+    "P09614"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09614"
+   ]
+  },
+  {
+   "tid": "D12-05-011",
+   "title": "Give interrupters a better channel instead of hiding",
+   "claim": "Funnel interruptions into one predictable channel (rotation, office hours, batched questions, standard answers, findable docs) and block focus time.",
+   "mechanism": "Interrupters have legitimate problems that pile up if you hide; shoulder taps are a leading time thief in growing orgs, and centralizing them protects everyone's focus.",
+   "how": "Set office hours; create a rotation or help channel; write standard answers to repeated questions and delegate them; invest in documentation.",
+   "limits": "It feels uncomfortable because people want to be helpful; documentation culture is hard to bootstrap.",
+   "staff_eng": "If you're pinged constantly about your system, publish an FAQ, run weekly office hours and point questions to a help channel staffed by rotation.",
+   "terms": [
+    "office hours"
+   ],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01038",
+    "P01763"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle: Systems of Engineerin",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01763"
+   ]
+  },
+  {
+   "tid": "D12-05-012",
+   "title": "Push 'got five minutes?' to a scheduled slot",
+   "claim": "When someone springs a drop-in that will run long, say no for now and schedule it; refuse vague meeting requests and use explicit time limits.",
+   "mechanism": "'Five minutes' is never five minutes; people impose their timing on you, and a delay often lets the issue resolve without you. Doing others' work rewards dependence.",
+   "how": "'Can we grab 15 minutes at 3?'; ask for an agenda for vague invites; state the time you have at the start.",
+   "limits": null,
+   "staff_eng": "Defer the hallway 'quick question about the architecture' to a slot, and often it gets answered in the channel first.",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06446",
+    "P08421",
+    "P08508"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08421"
+   ]
+  },
+  {
+   "tid": "D12-05-013",
+   "title": "Busyness is usually a boundary problem",
+   "claim": "Chronic busyness usually means you say yes to everything; create margin by saying no, and guard time from others' affairs, especially after a promotion.",
+   "mechanism": "Without boundaries your schedule runs you; newly powerful people get flooded with flattering requests from people whose support they need. Others' conflicts multiply and absorb your energy.",
+   "how": "Practise no as a discipline; block your own priorities before others fill the calendar; help others by choice, not by default.",
+   "limits": "Some busyness is good for business; the aim is intentional, not empty, calendars.",
+   "staff_eng": "After a Staff promotion, invitations multiply; block design and thinking time first, then accept meetings.",
+   "terms": [
+    "margin"
+   ],
+   "situations": [
+    "saying-no",
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P07164",
+    "P07971",
+    "P08809",
+    "P02833",
+    "P00130"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07971",
+    "P02833"
+   ]
+  },
+  {
+   "tid": "D12-05-014",
+   "title": "Decline optional things without justifying",
+   "claim": "If something is genuinely optional, decline without a long explanation; point to the invitation's own wording if pressed.",
+   "mechanism": "Accepting a demand to justify a voluntary choice turns opt-in into soft obligation; the stated opt-in terms end the discussion.",
+   "how": "'Thanks, I'll pass this time.' If pushed: 'It was listed as optional.'",
+   "limits": null,
+   "staff_eng": "Skip the optional offsite social or extra guild meeting without inventing reasons.",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05362",
+    "P05414",
+    "P05491"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05491"
+   ]
+  },
+  {
+   "tid": "D12-05-015",
+   "title": "Turn after-hours availability into a defined, paid arrangement",
+   "claim": "Hold the boundary of your hours; when after-hours availability is needed, propose a defined on-call arrangement with its cost instead of informal availability or a flat no.",
+   "mechanism": "Informal 'team player' availability has no limits and no pay; naming the price reframes guilt into a business trade-off and ties the boundary to the company's own rules, so it looks fair, not personal.",
+   "how": "Point to contracted hours and policy; propose specific hours, pay and equipment for on-call.",
+   "limits": "The employer may decline the paid version, which in effect confirms your boundary.",
+   "staff_eng": "If you're becoming the unofficial 24/7 pager for a system, propose a formal rotation with compensation instead of silently absorbing it.",
+   "terms": [
+    "on-call"
+   ],
+   "situations": [
+    "saying-no",
+    "scope-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P05388",
+    "P05461",
+    "P05586"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05461"
+   ]
+  },
+  {
+   "tid": "D12-05-016",
+   "title": "Hand back work that belongs to someone else's role",
+   "claim": "Decline tasks that are your manager's responsibility, saying plainly whose job it is.",
+   "mechanism": "Managers sometimes push coordination work down; accepting once makes it an expectation every time, while naming the owner ends it without a long argument.",
+   "how": "'Arranging cover is a staffing call, so I'll leave it with you.'",
+   "limits": "The manager may simply insist.",
+   "staff_eng": "Watch for staffing, hiring-loop scheduling or program-management chores drifting onto you by default; name the owner early.",
+   "terms": [],
+   "situations": [
+    "saying-no",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P05406",
+    "P05547",
+    "P05609"
+   ],
+   "sources": [
+    {
+     "source": "YT GPlusAnimation",
+     "evidence": "anecdote",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P05406"
+   ]
+  },
+  {
+   "tid": "D12-05-017",
+   "title": "End conversations with a stated time limit",
+   "claim": "State up front when you need to leave, and use a time limit tied to real work to end a monologue or drop-in, delivered during your own turn.",
+   "mechanism": "Monologuers keep going as long as they have an audience; a pre-announced hard stop makes leaving expected, not rude, and ordinary leave-taking cues are widely recognized. Invented excuses can be caught.",
+   "how": "'I've got ten minutes before I need to get back to X.' Combine cues: time limit, packing up, warm closing line; don't interrupt to end it or over-apologize.",
+   "limits": null,
+   "staff_eng": "In a 1:1 with a peer who dominates, open with 'I have a hard stop at :30 for the incident review' and hold it.",
+   "terms": [
+    "hard stop"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "being-interrupted"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06313",
+    "P06900",
+    "P06956",
+    "P09968",
+    "P12570",
+    "P12675"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P06313",
+    "P12675"
+   ]
+  },
+  {
+   "tid": "D12-05-018",
+   "title": "Separate fear from gut intuition; treat unease as a cue to pause",
+   "claim": "Before a tense conversation, tell the fearful voice apart from real gut sense, and when something feels off, pause rather than answer immediately.",
+   "mechanism": "The fear centre makes you paranoid and overreactive, especially when tired; the body's constant safety check flags attempts to control you through guilt or manipulation.",
+   "how": "Check sleep and fatigue before reading your fear as truth; when uneasy, say you'll get back to them.",
+   "limits": "The alarm can be a false positive.",
+   "staff_eng": "If a senior leader pressures you for a quick commitment and something feels off, buy time: 'Let me look at the numbers and come back tomorrow.'",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "decision-request"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06355",
+    "P07704"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07704"
+   ]
+  },
+  {
+   "tid": "D12-05-019",
+   "title": "Check your gut when re-examining a commitment",
+   "claim": "To test whether you are sticking with a past decision out of mere consistency, ask 'knowing what I know now, would I choose this again?' and attend to your first gut flash.",
+   "mechanism": "Feelings register a split second before rationalizations, which pile up behind commitments; people also find gut language easier to cite than abstract arguments, so it opens conversations about whether something is right.",
+   "how": "Ask the question and note the first reaction; in groups ask 'what is our gut telling us?'",
+   "limits": "Feelings are not always more trustworthy than thoughts, and much of what you 'know now' may itself be rationalization.",
+   "staff_eng": "Use it on a long-running project you championed: would you start it again today? Ask the team the same in a retro.",
+   "terms": [
+    "foolish consistency"
+   ],
+   "situations": [
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02160",
+    "P02208",
+    "P10191"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02160"
+   ]
+  },
+  {
+   "tid": "D12-05-020",
+   "title": "You don't have to respond to every jab",
+   "claim": "Choosing not to answer, or to answer at your own pace, is a legitimate move under hostile questioning.",
+   "mechanism": "Believing you must always respond hands control to whoever pushes; nobody can make you speak faster than you choose.",
+   "how": "Let some zingers pass; pause; answer the substantive part only.",
+   "limits": null,
+   "staff_eng": "When someone takes a dig in a design review, you can ignore the barb and address only the technical point.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "being-blamed",
+    "design-review"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06439",
+    "P07426",
+    "P07730"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07730"
+   ]
+  },
+  {
+   "tid": "D12-05-021",
+   "title": "Build self-worth through small wins of standing up for yourself",
+   "claim": "Grow self-worth by stacking small successful acts of asserting yourself and acting as if a new self-image were already true, while noticing whose voice you are listening to.",
+   "mechanism": "Critics only sting when they echo doubts you already hold; each manufactured but real success adds evidence for the new identity and makes the next attempt easier.",
+   "how": "Pick small, winnable assertions; notice when the inner doubt is talking; recall the bodily feeling of a trait you already like and bring it to the one you want.",
+   "limits": "Recalling past achievements in a bad mood is harder because mood limits access to positive memories.",
+   "staff_eng": "Start by holding a small position in a review (a naming or scope point) and noticing it went fine; build up to pushing back on a director.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "receiving-criticism"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06617",
+    "P06768",
+    "P07393",
+    "P01022",
+    "P09300"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07393"
+   ]
+  },
+  {
+   "tid": "D12-05-022",
+   "title": "Courage and boldness are habits you practise",
+   "claim": "Build courage through small daily choices to do the hard, right thing; use boldness deliberately at the right moment rather than as a constant default.",
+   "mechanism": "Fear doesn't leave, but each hard right decision makes the next easier and each easy wrong one makes you more cowardly; timidity is an acquired habit. Consuming others' bold stories gives vicarious courage without building any.",
+   "how": "Take one small uncomfortable action daily; practise first on negotiations over your own price; plan carefully, then be bold as the final step.",
+   "limits": "Constant audacity is exhausting and offends; uncontrolled boldness can look cruel.",
+   "staff_eng": "Practise courage on small things (raising a risk in standup) so you can do the big one (calling a failing project) when it matters.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "comp-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01668",
+    "P08980",
+    "P00215",
+    "P00217"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01668"
+   ]
+  },
+  {
+   "tid": "D12-05-023",
+   "title": "Recall a past moment to summon the emotion or quality you need",
+   "claim": "When you need a state you don't currently feel, recall a specific time you genuinely felt it or got through the same difficulty.",
+   "mechanism": "Recalling the event brings back the associated feelings, so the display is authentic emotion from another time; remembering prior coping breaks emotional gridlock.",
+   "how": "Before the meeting, recall a time you felt confident; in a hard emotion, recall what quality (courage, tenacity) got you through last time.",
+   "limits": null,
+   "staff_eng": "Before a tense exec review, recall the incident you handled well to bring that steadiness into the room.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02791",
+    "P09420"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09420"
+   ]
+  },
+  {
+   "tid": "D12-05-024",
+   "title": "Don't match someone's anger on demand",
+   "claim": "Treat pressure to get as upset as someone else as a warning sign, not an obligation, without overcorrecting into shutting them out.",
+   "mechanism": "Demanding an emotional match is often a way to self-soothe or to manipulate, making you dependent on their state.",
+   "how": "Stay calm and present; acknowledge their feeling without mirroring it.",
+   "limits": "Don't overcorrect into closing off.",
+   "staff_eng": "When a peer in an incident says 'why aren't you as alarmed as I am?', stay level and focus on actions.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "team-crisis"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06637",
+    "P07448",
+    "P07811"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07448"
+   ]
+  },
+  {
+   "tid": "D12-05-025",
+   "title": "Decline honestly, never with invented excuses or ghosting",
+   "claim": "Turn things down truthfully and directly, even if the truth is only that you can't fit it in.",
+   "mechanism": "Invented excuses can be found out, feel insincere and come from people-pleasing; people prefer a frustration head-on to slow disappointing discovery.",
+   "how": "'I can't fit this in this quarter.' Cancel explicitly rather than fading out.",
+   "limits": "The other person may react badly; the source accepts that cost.",
+   "staff_eng": "Tell a team plainly you can't join their working group rather than going quiet after saying 'maybe'.",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P06808",
+    "P07279",
+    "P09052"
+   ],
+   "sources": [
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07279"
+   ]
+  },
+  {
+   "tid": "D12-05-026",
+   "title": "State your view or need without self-cancelling",
+   "claim": "Say plainly what you want or recommend, and don't undercut it with 'whatever you want' or 'it doesn't matter'.",
+   "mechanism": "Self-cancelling tags tell people your needs are unimportant and build resentment; 'whatever you want' hands back the whole analytic burden. A stated view plus explicit autonomy gives them something to react to, and clarity filters out bad fits.",
+   "how": "'I'd go with option B because X; your call.' State needs without hedging tags or avoidant body language.",
+   "limits": "Being clear may drive some people away; the source sees this as a useful filter.",
+   "staff_eng": "When a team lead asks your opinion on their design, give a recommendation with reasons and leave the decision with them.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "decision-request",
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08835",
+    "P09150",
+    "P09508"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08835"
+   ]
+  },
+  {
+   "tid": "D12-05-027",
+   "title": "Treat a surge of excitement or urgency as a cue to slow down",
+   "claim": "Don't make big decisions on a wave of excitement or scarcity pressure; use the rush as a signal to step back and check what you're missing.",
+   "mechanism": "Excitement and scarcity-driven arousal narrow attention onto the upside and suppress analysis; arguing with yourself while aroused rarely works.",
+   "how": "Pause and calm down first; ask whether you want the thing for its use or merely to have it; decide on long-term interest.",
+   "limits": null,
+   "staff_eng": "An exploding offer or a shiny new team pitch is exactly when to sleep on it.",
+   "terms": [
+    "scarcity"
+   ],
+   "situations": [
+    "new-role",
+    "comp-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08844",
+    "P08976",
+    "P09765",
+    "P02125",
+    "P02127"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08976",
+    "P02125"
+   ]
+  },
+  {
+   "tid": "D12-05-028",
+   "title": "Talk or write a problem through to find what you think",
+   "claim": "Process a tangled problem or hard decision by talking it through aloud (ideally on a walk) and writing it down.",
+   "mechanism": "Articulating forces vague thoughts into words and separates logic from anxiety; writing captures and tests the conclusion. Writing out a past bad experience until you understand it stops it replaying as self-talk.",
+   "how": "Walk and talk or record yourself explaining; then write the reasoning or a letter to yourself; write daily.",
+   "limits": "Don't write about a painful past episode while anxious or irritable; expect a low mood before improvement.",
+   "staff_eng": "Before a contentious design decision, write a one-page reasoning doc for yourself; it often becomes the RFC.",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "decision-request"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08857",
+    "P08877",
+    "P12412",
+    "P01662",
+    "P08955",
+    "P09082"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 4
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01662",
+    "P08877"
+   ]
+  },
+  {
+   "tid": "D12-05-029",
+   "title": "Connect people's tasks to the bigger purpose",
+   "claim": "Tie day-to-day work to a clear, compelling larger 'why' so small tasks feel significant.",
+   "mechanism": "Nobody wants to feel they're grinding out tasks; the larger story gives meaning to effort.",
+   "how": "When assigning or reviewing work, explain what it enables and for whom.",
+   "limits": null,
+   "staff_eng": "When asking a team to do migration toil, explain how it unblocks the product goal.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D10",
+   "members": [
+    "P11187",
+    "P11359"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11187"
+   ]
+  },
+  {
+   "tid": "D12-05-030",
+   "title": "Aim for your best today, not perfection",
+   "claim": "Separate high standards from perfectionism; aim for a rough first draft and today's best, then improve in passes.",
+   "mechanism": "Perfectionism is rooted in fear of shame and blame; comparing real work to an imagined perfect version causes procrastination, overwork and self-criticism.",
+   "how": "Openly target a rough first version; judge by effort today; notice when self-worth rides on flawless outcomes.",
+   "limits": "'Do your best' must not become an excuse to half-ass.",
+   "staff_eng": "Ship a rough RFC draft for early comments rather than polishing it alone for weeks.",
+   "terms": [
+    "perfectionism"
+   ],
+   "situations": [
+    "written-proposal"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08867",
+    "P08893",
+    "P09290"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08893"
+   ]
+  },
+  {
+   "tid": "D12-05-031",
+   "title": "Say no calmly, with ready phrases and an alternative",
+   "claim": "Have several ready ways to decline and deliver them calmly, citing your current focus and redirecting to another time or person.",
+   "mechanism": "Most overcommitment comes from lacking ready words; a calm, priority-grounded no preserves the relationship, while defensive or disdainful refusals invite pushback. A visible commitments list turns a new request into a concrete trade-off, and a referral turns a no into a lead.",
+   "how": "Prepare a go-to phrase; options: plain no, reflect-then-no, no with reason, rain check, broken record; thank, express regret, suggest someone else; show your list and ask what should drop.",
+   "limits": null,
+   "staff_eng": "'I'm focused on the storage migration this quarter; Priya knows that area well.' Or show your manager the list and ask which item to drop.",
+   "terms": [
+    "broken record"
+   ],
+   "situations": [
+    "saying-no",
+    "scope-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08876",
+    "P09149",
+    "P09929",
+    "P07970",
+    "P02009",
+    "P03387",
+    "P03248"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Software Engineer's Guidebook",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09929",
+    "P03248"
+   ]
+  },
+  {
+   "tid": "D12-05-032",
+   "title": "Desensitize nerves through graded exposure",
+   "claim": "Name the situations that make you freeze, then expose yourself to them often in small escalating steps.",
+   "mechanism": "Anxiety is highest in situations you rarely face; labelling the trigger reduces it and repetition makes it familiar. Blanking with senior people is often fear of judgment that regular contact lowers.",
+   "how": "List triggers; start in low-stakes settings; meet more strangers; talk with people above you more often.",
+   "limits": null,
+   "staff_eng": "If you freeze in front of VPs, seek more small interactions with them (skip-levels, short updates) so they become routine.",
+   "terms": [
+    "exposure"
+   ],
+   "situations": [
+    "presenting",
+    "skip-level",
+    "exec-update"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08883",
+    "P11740",
+    "P11888",
+    "P11590",
+    "P11512"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11888"
+   ]
+  },
+  {
+   "tid": "D12-05-033",
+   "title": "Train thinking on your feet with scaffolded reps",
+   "claim": "Build impromptu speaking as a skill: rehearse likely questions with scaffolding, then shrink prep time; use improv for low-stakes pressure reps.",
+   "mechanism": "Every Q&A is improvisation; the skill only develops with reps under pressure, and practising where mistakes cost nothing lets you separate nerve stumbles from knowledge gaps.",
+   "how": "Generate likely questions, answer each on camera, review why you stumbled; allow pen and paper and longer pauses at first; take an improv class.",
+   "limits": null,
+   "staff_eng": "Before a design review, list the ten toughest questions and answer them aloud; review which ones were knowledge gaps.",
+   "terms": [
+    "improv"
+   ],
+   "situations": [
+    "presenting",
+    "design-review",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P11742",
+    "P12326",
+    "P11651",
+    "P11709",
+    "P11764"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 3
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11709"
+   ]
+  },
+  {
+   "tid": "D12-05-034",
+   "title": "Prevent blanking with rehearsal and outward focus",
+   "claim": "Fix the fear of going blank by knowing your content thoroughly and by shifting attention from yourself to the people you serve.",
+   "mechanism": "Blanking and rushing come from fearing you won't know what to say and from self-focused inner dialogue; deep familiarity and outward focus leave no room for it.",
+   "how": "Rehearse until content is as automatic as counting; in the moment ask 'what do they need?'",
+   "limits": null,
+   "staff_eng": "In an exec update, focus on what the VP needs to decide, not on how you sound.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P12277",
+    "P12690"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P12690"
+   ]
+  },
+  {
+   "tid": "D12-05-035",
+   "title": "Use a mantra or a simple task when panic hits",
+   "claim": "Keep a few short calming phrases ready, or absorb yourself in a small simple task, when panic rises before or during a high-stakes moment.",
+   "mechanism": "In panic the brain can only retrieve simple phrases; a mind absorbed in a familiar action has no room for anxiety, and the calm shows.",
+   "how": "Pick phrases that resonate for you; focus fully on a small task, then return to the problem.",
+   "limits": "Some phrases grate on some people.",
+   "staff_eng": "Ten minutes before a big incident briefing, focus on arranging your notes and repeat your phrase.",
+   "terms": [
+    "mantra"
+   ],
+   "situations": [
+    "presenting",
+    "incident-postmortem"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00439",
+    "P08884"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00439"
+   ]
+  },
+  {
+   "tid": "D12-05-036",
+   "title": "Beat overwhelm with a small first action",
+   "claim": "When overwhelmed or low on energy, do the first obvious physical action or small easy tasks to build momentum toward the big one.",
+   "mechanism": "A completed small action gives energy that carries into the next step; leading with the hardest task when depleted guarantees avoidance. Impulsive energy can be aimed at starting things.",
+   "how": "Identify the next physical step; sequence wins of increasing intensity; put guard rails around impulsive starts.",
+   "limits": "This contrasts with 'eat the frog', which suits non-depleted states; unchecked impulsivity spirals.",
+   "staff_eng": "On a dreaded doc, start by opening the template and writing headings.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08900",
+    "P09559",
+    "P09649"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": "P09559 rejects doing the hardest thing first when depleted, while P08862 (other entry) says schedule hardest work early.",
+   "quote_ids": [
+    "P08900"
+   ]
+  },
+  {
+   "tid": "D12-05-037",
+   "title": "Set a pace you can sustain indefinitely",
+   "claim": "Commit to a small, non-negotiable daily amount and stop before depletion, rather than intense bursts; invest extra when conditions are favourable.",
+   "mechanism": "Intensity swings between motivation and burnout; modest daily effort compounds regardless of mood. High energy suits high-payoff situations, low mood saves energy where there's little to gain.",
+   "how": "Pick a daily amount you could keep forever; stop deliberately; surge only when the opportunity is real.",
+   "limits": "Low mood can persist even when opportunities are present.",
+   "staff_eng": "Over a long migration, keep a steady weekly cadence rather than heroics followed by burnout; push hard during the launch window.",
+   "terms": [],
+   "situations": [
+    "deadline-pressure"
+   ],
+   "domain": "D12",
+   "members": [
+    "P08965",
+    "P09174",
+    "P09766",
+    "P09414"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P08965"
+   ]
+  },
+  {
+   "tid": "D12-05-038",
+   "title": "Never miss twice in a row",
+   "claim": "After you slip on a habit, restart with a step small enough to actually do, and never let a single miss become two.",
+   "mechanism": "One miss is normal; two in a row is where a lapse becomes a dropped habit. Insisting on your old level after a lapse invites intimidation and self-criticism.",
+   "how": "Shrink the re-entry step; protect the next day.",
+   "limits": null,
+   "staff_eng": "If you skip your weekly writing hour, do 15 minutes next week rather than abandoning it.",
+   "terms": [],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09080",
+    "P09197",
+    "P09579"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09579"
+   ]
+  },
+  {
+   "tid": "D12-05-039",
+   "title": "Pre-commit to a long effort window",
+   "claim": "For a long-horizon goal, commit up front to a fixed window and judge yourself on consistency, not early results.",
+   "mechanism": "Early results are discouraging and nonlinear; growth may be flat for years and then compound, so many people quit before it kicks in.",
+   "how": "Set the window; treat follow-through as the win; learn one new thing each cycle; drop perfectionism.",
+   "limits": null,
+   "staff_eng": "Building influence through writing or talks: commit to a year of monthly posts before judging impact.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P10419",
+    "P10541",
+    "P10702"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P10702"
+   ]
+  },
+  {
+   "tid": "D12-05-040",
+   "title": "Act toward the feeling you want",
+   "claim": "To shift an unhelpful emotion, label it, accept its message, then act opposite to its urge and toward the state you want to build.",
+   "mechanism": "Mood follows action: acting on an emotion's urge strengthens it, acting against starves it; a calm baseline is built by daily practice, each action a vote for that state.",
+   "how": "Name the emotion and its urge; do the opposite (approach instead of avoid); cultivate the opposite feeling through actions.",
+   "limits": "Not for real danger or before the emotion's message is received; long-festering emotions may need going deeper instead.",
+   "staff_eng": "If dread makes you want to avoid a hard review comment thread, open it and reply first.",
+   "terms": [
+    "opposite action"
+   ],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P08984",
+    "P09263",
+    "P09307",
+    "P08999"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09307"
+   ]
+  },
+  {
+   "tid": "D12-05-041",
+   "title": "Find the discomfort behind escape habits",
+   "claim": "When you catch yourself procrastinating or scrolling, find the feeling it escapes and address that; first just log occurrences.",
+   "mechanism": "Escape behaviours serve a purpose (avoiding loneliness, fatigue, stress); avoidance grows the unmet need, while self-monitoring makes the urge visible and reveals triggers.",
+   "how": "Record each occurrence on a time grid without trying to stop; look for patterns; face the avoided feeling.",
+   "limits": "Cold turkey tends to relapse; change must be gradual.",
+   "staff_eng": "If you scroll Slack whenever the design doc gets hard, note it; the trigger is the hard part, so break it into smaller questions.",
+   "terms": [],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09000",
+    "P09084",
+    "P09755"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09000"
+   ]
+  },
+  {
+   "tid": "D12-05-042",
+   "title": "Listen to and soothe emotions before reasoning with them",
+   "claim": "Treat emotions as feedback: soothe a strong reaction before reasoning it away, deal with the emotion under self-critical thoughts, and rest before you're exhausted.",
+   "mechanism": "The emotional brain is stronger than the rational one and wants attention and security; suppressed emotions come back as self-sabotage.",
+   "how": "Ask what feeling sits under the thought; calm it first; schedule rest before a breakdown forces it.",
+   "limits": null,
+   "staff_eng": "After a harsh promo-committee outcome, acknowledge the disappointment before drafting the rebuttal.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "calibration"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09005",
+    "P09225",
+    "P09471"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09225"
+   ]
+  },
+  {
+   "tid": "D12-05-043",
+   "title": "Don't bottle or mask emotions; rethink them",
+   "claim": "Don't suppress strong emotions or hide them behind a neutral face as a habit; change the thinking behind them, and express feelings earlier if you tend to blow up.",
+   "mechanism": "Trying not to feel has essentially zero effect; masking disrupts conversation, lowers rapport and raises the other person's heart rate and blood pressure; bottled feelings leak as sarcasm or explode.",
+   "how": "Let natural reactions show; express smaller feelings sooner; work on the story that drives the feeling.",
+   "limits": "Masking is occasionally right at work, but as a default it harms the relationship.",
+   "staff_eng": "Rather than a stone face while a peer criticizes your proposal, let mild concern show and name it if needed.",
+   "terms": [
+    "emotional suppression"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "receiving-criticism"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00603",
+    "P00811",
+    "P09658",
+    "P11230",
+    "P11248"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11248"
+   ]
+  },
+  {
+   "tid": "D12-05-044",
+   "title": "Share feelings deliberately, including when you're struggling",
+   "claim": "Decide whether to share a feeling based on purpose and impact; tell people when you're stuck, and if you're in a bad mood, say it isn't about them.",
+   "mechanism": "Others can't help if they don't know, and naming emotions reduces their power; people watch a leader's mood and assume they caused it unless told otherwise. Some feelings are better handled privately or later.",
+   "how": "'I'm stuck on X, can you help?' 'I'm in a rough mood today, nothing to do with you.'",
+   "limits": "Some feelings shared in the moment distract, harm or are unethical.",
+   "staff_eng": "Tell your manager early that a project is stuck rather than powering through; in a team sync, flag your bad mood so juniors don't read it as about them.",
+   "terms": [],
+   "situations": [
+    "1on1-manager",
+    "team-crisis"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00814",
+    "P04560",
+    "P03117"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04560"
+   ]
+  },
+  {
+   "tid": "D12-05-045",
+   "title": "Set the decision's time budget first",
+   "claim": "Before working on a big decision, establish how much time you really have, step back to clear your head, then lay out what happened and at most three outcomes.",
+   "mechanism": "A known time frame bounds information-gathering and removes false urgency; a full mind can't absorb more, and distance counters over-weighting the first thing you heard.",
+   "how": "Ask 'when must this be decided?'; take a break before gathering more; write a short story and three scenarios.",
+   "limits": null,
+   "staff_eng": "When an incident or reorg lands, ask when the decision is actually due before diving into every Slack thread.",
+   "terms": [],
+   "situations": [
+    "decision-request",
+    "incident-postmortem"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09015",
+    "P09429",
+    "P09763",
+    "P09017"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09429"
+   ]
+  },
+  {
+   "tid": "D12-05-046",
+   "title": "Choose the least-bad option you can live with",
+   "claim": "Drop the hunt for the best decision; compare downsides, pick which struggles you're willing to sustain, and choose before the worst option is forced on you.",
+   "mechanism": "No option solves every problem, so seeking perfection causes paralysis; comparing downsides is more grounded.",
+   "how": "List each option's costs; ask which problems you'd rather have; set a decision date.",
+   "limits": null,
+   "staff_eng": "Between two imperfect architectures, pick the one whose failure modes the team can live with and write that down.",
+   "terms": [
+    "satisficing"
+   ],
+   "situations": [
+    "design-review",
+    "decision-request"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09016",
+    "P09117",
+    "P09439"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09439"
+   ]
+  },
+  {
+   "tid": "D12-05-047",
+   "title": "Defuse comparison and envy",
+   "claim": "Notice when you compare yourself to others or optimize for the best option, and defuse it; when you envy someone's position, look at their whole situation.",
+   "mechanism": "Comparing pulls you out of the present, optimizing creates anxiety and envy shows in body language; comparison picks one shiny part of someone's life.",
+   "how": "Name the comparison; consider the stress and costs that come with the envied role.",
+   "limits": null,
+   "staff_eng": "Envying a peer's promotion to Principal? Look at their on-call load and politics before deciding you want that path.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00418",
+    "P09002"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09002"
+   ]
+  },
+  {
+   "tid": "D12-05-048",
+   "title": "Lower the stakes in your head before a big moment",
+   "claim": "Reduce anticipatory anxiety by downplaying an event's importance beforehand (treat it as a rehearsal), then be fully engaged while it happens.",
+   "mechanism": "Anxiety scales with perceived importance: actors are calm in rehearsal and nervous on opening night with the same lines.",
+   "how": "Tell yourself 'it's not that important' or 'it's practice'; switch to full enthusiasm in the moment.",
+   "limits": null,
+   "staff_eng": "Treat the promo panel or exec demo as one more design review.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "interview",
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09372",
+    "P09741"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09741"
+   ]
+  },
+  {
+   "tid": "D12-05-049",
+   "title": "Separate what happened from the story you added",
+   "claim": "Before reacting, split what you observed from your interpretation, and when results are bad, retrace behaviour, feelings, story and facts.",
+   "mechanism": "Emotions follow your interpretation, not the event; event-interpretation-emotion-impulse runs so fast that the story feels like fact. Slowing down interrupts the adrenaline.",
+   "how": "Log trigger, interpretation, emotion; ask 'what did I actually see?'; rewrite the interpretation.",
+   "limits": "Doing it for every minor interaction leads to analysis paralysis.",
+   "staff_eng": "When a peer reverts your change, separate 'they reverted it' from 'they think I'm careless' before replying.",
+   "terms": [
+    "Path to Action",
+    "reappraisal"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "being-blamed"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09022",
+    "P11227",
+    "P11244",
+    "P00608"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11244"
+   ]
+  },
+  {
+   "tid": "D12-05-050",
+   "title": "Don't assume ambiguous signals are about you",
+   "claim": "A cold look, impatient tone or slow reply is usually about the other person's state, not you.",
+   "mechanism": "Faces show internal discomfort (hunger, fatigue, self-doubt); low self-acceptance makes everything feel personal and the resulting stories can create the rejection you fear.",
+   "how": "Generate other explanations; check before concluding.",
+   "limits": null,
+   "staff_eng": "A VP frowning during your demo may just be tired; don't derail your presentation over it.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00423",
+    "P07431"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00423"
+   ]
+  },
+  {
+   "tid": "D12-05-051",
+   "title": "Hold your memories of charged events loosely",
+   "claim": "Be sceptical of vivid, confident memories of an emotional interaction; they're often wrong.",
+   "mechanism": "Stress hormones narrow attention and memories are rewritten each time you recall or retell them, so the version drifts while certainty stays high.",
+   "how": "Check notes or others' accounts before acting on your recollection.",
+   "limits": null,
+   "staff_eng": "In a postmortem or conflict, rely on logs and written records rather than your replayed memory of who said what.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00816",
+    "P00950"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00950"
+   ]
+  },
+  {
+   "tid": "D12-05-052",
+   "title": "Open a loop to hold attention, then close it",
+   "claim": "Raise a question or teaser early in a talk and deliver the answer later to keep attention.",
+   "mechanism": "The brain dislikes unfinished threads and stays alert until closure.",
+   "how": "Pose the puzzle up front; pay it off.",
+   "limits": "You must actually deliver the payoff.",
+   "staff_eng": "Open a tech talk with 'why did this outage take 6 hours?' and answer it at the end.",
+   "terms": [
+    "open loop"
+   ],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P11945"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11945"
+   ]
+  },
+  {
+   "tid": "D12-05-053",
+   "title": "Wanting and liking are different",
+   "claim": "Low desire to do something effortful doesn't predict whether you'll enjoy it, and cravings often overpromise.",
+   "mechanism": "Craving (anticipation) and liking (enjoyment) run on separate brain systems.",
+   "how": "When reluctant to go to an event or start a task, discount the reluctance and go.",
+   "limits": null,
+   "staff_eng": "Not feeling like attending the cross-team offsite is weak evidence you'll get nothing out of it.",
+   "terms": [],
+   "situations": [
+    "networking"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09083",
+    "P09337",
+    "P09488"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09488"
+   ]
+  },
+  {
+   "tid": "D12-05-054",
+   "title": "Get out of a slump by admitting where you are",
+   "claim": "Accept without condemnation that you're stuck, name what's wrong, and shrink the goal to something doable now.",
+   "mechanism": "Self-condemnation adds weight; honest admission is the 'you are here' marker; measuring against your highest potential makes the gap feel impossible.",
+   "how": "Say the truth to yourself; ask what it points you to do; set a small immediate goal.",
+   "limits": "Ambitious people may need a high goal; tiny goals can leave nothing to strive for.",
+   "staff_eng": "After a missed promo, admit plainly what's off, then pick one concrete next step rather than a full reinvention.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09189",
+    "P09192",
+    "P09737"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09737"
+   ]
+  },
+  {
+   "tid": "D12-05-055",
+   "title": "Test your fear of saying no with small experiments",
+   "claim": "Find the belief that makes refusing feel dangerous, and test it with low-stakes nos without explaining.",
+   "mechanism": "Difficulty refusing rests on a learned rule ('if I say no, they'll think I'm lazy'); acting anyway gives evidence that no is safe.",
+   "how": "One low-stakes no this week; notice the belief that surfaces; replace it.",
+   "limits": null,
+   "staff_eng": "Decline one optional review request without an excuse and notice nothing bad happens.",
+   "terms": [],
+   "situations": [
+    "saying-no"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09220",
+    "P09223",
+    "P09677"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09677"
+   ]
+  },
+  {
+   "tid": "D12-05-056",
+   "title": "Notice when old authority patterns are driving you",
+   "claim": "Watch for caving because someone reminds you of an early authority figure, and for sliding back into habits you once rejected as you gain power.",
+   "mechanism": "People project childhood experiences onto bosses, making ordinary demands feel impossible to refuse; old patterns creep back once you stop guarding against them.",
+   "how": "Ask 'who does this person remind me of?'; periodically compare your behaviour to what you once criticized.",
+   "limits": null,
+   "staff_eng": "If you can't push back on one director only, check whether it's the role or the resemblance.",
+   "terms": [
+    "projection"
+   ],
+   "situations": [
+    "toxic-boss",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09214",
+    "P00329"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09214"
+   ]
+  },
+  {
+   "tid": "D12-05-057",
+   "title": "Vent privately, move, then review",
+   "claim": "Discharge frustration privately (walk and talk it out, move, then relax) and switch to rational review once calm, not onto the people around you.",
+   "mechanism": "The emotional brain calms by expressing itself, not by being argued with; anger wants movement and rumination feeds it.",
+   "how": "Walk and say it out loud; stop once calm; then review what happened.",
+   "limits": "Venting past the point of calm, or when logic would suffice, winds you up further.",
+   "staff_eng": "After a bruising meeting, take a walk before replying on the thread.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "receiving-criticism"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09226",
+    "P09308",
+    "P09667"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09667"
+   ]
+  },
+  {
+   "tid": "D12-05-058",
+   "title": "Rewrite your 'shoulds'",
+   "claim": "Write down unhelpful 'should' beliefs, pair each with a realistic replacement, and reread the list daily for weeks.",
+   "mechanism": "Should-thoughts carry unrealistic, often inherited expectations; rehearsal makes the replacement automatic.",
+   "how": "Keep a two-column list; reread daily.",
+   "limits": "Old beliefs return; deeply hardwired ones are harder to change.",
+   "staff_eng": "'I should know every system' becomes 'I should know where to find answers.'",
+   "terms": [],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09229",
+    "P09306",
+    "P09441"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 3
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09229"
+   ]
+  },
+  {
+   "tid": "D12-05-059",
+   "title": "Make distant payoffs concrete and reward milestones",
+   "claim": "Keep motivation for far-off goals by spelling out vividly what you'll get, rewarding real milestones, and keeping the drive mostly intrinsic.",
+   "mechanism": "A vivid reason lets a later reward beat immediate temptation; distant promises motivate weakly while concrete rewards are felt; external rewards can crowd out intrinsic interest and predictable ones lose effect.",
+   "how": "Write the concrete benefit; celebrate milestones; vary rewards.",
+   "limits": "Token rewards are much less attractive than substantial ones.",
+   "staff_eng": "For a year-long platform effort, define visible milestones and celebrate each, and tell the team concretely what changes for them.",
+   "terms": [
+    "intrinsic motivation"
+   ],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09336",
+    "P09338",
+    "P10065"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": "P10065 favours frequent concrete rewards; P09338 warns not to reward every time and to keep motivation intrinsic.",
+   "quote_ids": [
+    "P10065"
+   ]
+  },
+  {
+   "tid": "D12-05-060",
+   "title": "Design your environment instead of relying on willpower",
+   "claim": "Remove temptations, pre-write the consequences of bad habits, and protect willpower with sleep, movement and less drama.",
+   "mechanism": "Willpower tires and is overridden by stress and habit; the prefrontal cortex goes offline first under fatigue, so a note written earlier restores the long view.",
+   "how": "Physically remove distractions; keep a written consequences note; sleep, move, avoid late caffeine and arguments.",
+   "limits": "Harder for things you can't remove (online content).",
+   "staff_eng": "Close Slack and email during design blocks rather than resisting each notification.",
+   "terms": [
+    "willpower"
+   ],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09339",
+    "P09593",
+    "P09641"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09339"
+   ]
+  },
+  {
+   "tid": "D12-05-061",
+   "title": "Pre-decide responses with if-then plans",
+   "claim": "Before a situation you expect to be difficult, decide 'if X happens, then I will Y'.",
+   "mechanism": "The response is chosen before the impulse; pre-committed plans have a large effect on emotional outcomes, and even a planned pause often dissolves a hasty urge.",
+   "how": "Write two or three specific if-then plans before the meeting.",
+   "limits": "Vague plans are weaker.",
+   "staff_eng": "'If the director dismisses the estimate, I'll ask what assumption they'd change.'",
+   "terms": [
+    "implementation intentions"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "design-review"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09342",
+    "P11234",
+    "P11252"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11252"
+   ]
+  },
+  {
+   "tid": "D12-05-062",
+   "title": "Use a cue word to catch yourself",
+   "claim": "Prepare a short, verb-led personal cue tied to your goal for a conversation and use it to catch yourself slipping.",
+   "mechanism": "Words shape mindset; a concrete action cue recalls the behaviour better than an abstract affirmation and creates a pause before the impulse.",
+   "how": "Write the cue ('listen first') where you can see it.",
+   "limits": null,
+   "staff_eng": "Put 'ask, don't tell' on your notes before a tense review.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02645",
+    "P09402"
+   ],
+   "sources": [
+    {
+     "source": "The Next Conversation",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02645"
+   ]
+  },
+  {
+   "tid": "D12-05-063",
+   "title": "Negotiate with your impulses instead of crushing them",
+   "claim": "Treat urges and your inner critic as parties to negotiate with: find what they want and agree a small concrete concession.",
+   "mechanism": "A part that's overridden complies at first and then undermines the plan; swinging between tyrant and slave creates inner conflict.",
+   "how": "Ask what need the urge serves; offer a compromise; ask the critic for one small concession.",
+   "limits": "If you renegotiate the same issue daily without success, set a rule or habit instead.",
+   "staff_eng": "If you keep avoiding the doc, agree with yourself to write 20 minutes then take a break.",
+   "terms": [],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09345",
+    "P09456",
+    "P09769"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09456"
+   ]
+  },
+  {
+   "tid": "D12-05-064",
+   "title": "Run quick questions when triggered",
+   "claim": "When something triggers you, pause and ask: what am I feeling, why, what is it telling me, and what will I do; check whether the thought is true.",
+   "mechanism": "The first reaction is automatic, and thoughts follow feelings; a few seconds of structured thought turn reflex into choice, and emotions carry information (anger signals unfairness, anxiety risk). The instinctive people reactions are usually wrong.",
+   "how": "Pause before the natural impulse; run the questions; think of the moment after and the bigger issue behind the issue (you can't unring the bell); act on the answer.",
+   "limits": "The steps are a practical synthesis, not separate brain processes.",
+   "staff_eng": "When a reviewer's comment stings, run the four questions before replying.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "conflict-with-peer"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09400",
+    "P11226",
+    "P11241",
+    "P01907",
+    "P08058"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11241"
+   ]
+  },
+  {
+   "tid": "D12-05-065",
+   "title": "Measure days by presence and done work, not the endless list",
+   "claim": "Keep a done list, zoom out to your purpose, and appreciate small present things rather than measuring worth by tasks ticked off.",
+   "mechanism": "The to-do list never ends, creating 'productivity debt'; looking at what's finished brings appreciation; gratitude for concrete present things grounds you, whereas 'should be grateful' backfires.",
+   "how": "Keep a done list; weekly zoom-out to purpose; notice specific good things.",
+   "limits": "Telling yourself you should be grateful produces guilt.",
+   "staff_eng": "Keep a done log; it also feeds your brag doc for promo.",
+   "terms": [
+    "done list"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09409",
+    "P09499",
+    "P09708",
+    "P00445"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 2
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09708"
+   ]
+  },
+  {
+   "tid": "D12-05-066",
+   "title": "Celebrate your progress deliberately",
+   "claim": "Regularly recall, even out loud, things you're proud of.",
+   "mechanism": "People who push hard focus on what's next and rarely acknowledge progress, leading to chronic dissatisfaction.",
+   "how": "Set a recurring moment to name wins.",
+   "limits": "Avoiding self-celebration for fear of seeming egotistic is the trap.",
+   "staff_eng": "Close each quarter by listing what shipped thanks to you.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09628"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09628"
+   ]
+  },
+  {
+   "tid": "D12-05-067",
+   "title": "Recover quickly from a gaffe",
+   "claim": "After a flub (or a win), stop the self-criticism fast and put your attention on the next play.",
+   "mechanism": "Self-berating triggers fight-or-flight and blinds you to the present; audiences admire calm recovery.",
+   "how": "Reframe the mistake, breathe, recall a triumph, move on.",
+   "limits": null,
+   "staff_eng": "If you misstate a number in the exec review, correct it briefly and continue.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00551",
+    "P04260"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04260"
+   ]
+  },
+  {
+   "tid": "D12-05-068",
+   "title": "Pause or postpone rather than half-engage",
+   "claim": "If you're too knocked off balance or distracted to listen well, ask for a break or reschedule instead of faking it.",
+   "mechanism": "Half-attention signals the issue doesn't matter and damages the conversation more than a delay; even ten minutes lets you regain balance.",
+   "how": "'This matters and I can't give it full attention now; can we talk at 4?'",
+   "limits": null,
+   "staff_eng": "If hard feedback arrives right before an incident call, reschedule the conversation.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "1on1-manager"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00845",
+    "P00886",
+    "P09282"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09282"
+   ]
+  },
+  {
+   "tid": "D12-05-069",
+   "title": "Schedule time to do nothing",
+   "claim": "Book regular device-free stretches with no input or tasks, especially after big events or when overwhelmed.",
+   "mechanism": "Constant input crowds out the idle processing that digests experience, generates ideas and lowers stress; busyness can be avoidance.",
+   "how": "15–20 minutes a day of boredom; longer after transitions.",
+   "limits": "Not an argument against productivity, only against using it to avoid what needs attention.",
+   "staff_eng": "Leave gaps between meetings for unplugged thinking; architecture insights often come there.",
+   "terms": [],
+   "situations": [],
+   "domain": "D12",
+   "members": [
+    "P09497",
+    "P09745",
+    "P12922"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "first-hand",
+     "n": 2
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09497"
+   ]
+  },
+  {
+   "tid": "D12-05-070",
+   "title": "Choose curiosity when bored",
+   "claim": "When a topic or speaker bores you, deliberately choose curiosity about the topic and compassion for the speaker.",
+   "mechanism": "Interest is a choice; judging delivery shuts you off; visibly tuning out when the topic shifts looks bad.",
+   "how": "Ask yourself what's interesting here; focus on the person.",
+   "limits": null,
+   "staff_eng": "In cross-team meetings off your area, stay engaged; you will learn context others lack.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "cross-team-alignment"
+   ],
+   "domain": "D12",
+   "members": [
+    "P09957",
+    "P10730",
+    "P10750"
+   ],
+   "sources": [
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09957"
+   ]
+  },
+  {
+   "tid": "D12-05-071",
+   "title": "Change speaking habits with constant cheap reminders",
+   "claim": "Replace an ingrained speaking habit with frequent visible reminders and practice in every conversation, after first exaggerating the bad version.",
+   "mechanism": "Old habits run on autopilot; exaggeration brings them into awareness and hundreds of daily reps make the new behaviour default.",
+   "how": "Put a cue where you look often; practise in small talk; exaggerate the bad habit once.",
+   "limits": null,
+   "staff_eng": "To cut filler words, put a sticky note on your monitor and practise in standups.",
+   "terms": [],
+   "situations": [
+    "presenting"
+   ],
+   "domain": "D6",
+   "members": [
+    "P11384",
+    "P11761",
+    "P12351"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11384"
+   ]
+  },
+  {
+   "tid": "D12-05-072",
+   "title": "Reflect weekly on what worked and what didn't",
+   "claim": "Review your interactions and meetings regularly in writing: wins, mistakes, lessons, and learn from others' experience too; let go of grudges.",
+   "mechanism": "Without reflection, experience doesn't become learning ('one year repeated 20 times'); writing imprints the lessons; dwelling on past injuries clouds judgment.",
+   "how": "Weekly: one win, one lesson, one memory; note specifics after significant meetings; study others' mistakes.",
+   "limits": "Don't focus only on what went wrong.",
+   "staff_eng": "After each design review or exec meeting, jot what landed and what didn't.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation",
+    "exec-update"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01906",
+    "P05886",
+    "P02732",
+    "P04293",
+    "P00026",
+    "P00063"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Think Faster, Talk Smarter",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02732"
+   ]
+  },
+  {
+   "tid": "D12-05-073",
+   "title": "Know your own stress defaults",
+   "claim": "Build daily self-awareness and learn your default stress pattern (silence or force), checking it against how others see you.",
+   "mechanism": "Under stress people lose self-monitoring; a concrete checklist and observing how others handle key moments make your defaults visible.",
+   "how": "Morning free-writing or meditation; audit yourself against concrete behaviours (sarcasm, cutting off, changing subject); ask people who know you.",
+   "limits": "Meditation isn't a cure-all; self-assessments reflect the scenario you imagined.",
+   "staff_eng": "Ask a trusted peer whether you go quiet or steamroll in heated reviews.",
+   "terms": [
+    "silence vs violence"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "design-review"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02462",
+    "P04512",
+    "P00627",
+    "P04377"
+   ],
+   "sources": [
+    {
+     "source": "The Manager's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Crucial Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Crucial Conversations: Tools for Talking",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00627"
+   ]
+  },
+  {
+   "tid": "D12-05-074",
+   "title": "Stay unhurried and composed, especially after setbacks",
+   "claim": "Avoid visible hurry and project that you'll prevail, particularly after a setback.",
+   "mechanism": "Hurry signals anxiety and lack of control; others read ambiguous situations from your presentation and back apparent winners.",
+   "how": "Slow your pace; talk about next steps confidently.",
+   "limits": "Patience must not become cover for fear of acting when the moment arrives.",
+   "staff_eng": "After a failed launch, present the recovery plan calmly rather than apologetically.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "exec-update"
+   ],
+   "domain": "D6",
+   "members": [
+    "P00027",
+    "P00273",
+    "P02829"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00273"
+   ]
+  },
+  {
+   "tid": "D12-05-075",
+   "title": "Pick your battles and argue as a fellow judge",
+   "claim": "Don't fight unimportant points, and when you do persuade, treat the other person as a co-judge of a joint decision rather than an opponent.",
+   "mechanism": "Energy spent winning unimportant points is wasted and events will persuade better; debating to win spectators invites blame and raised voices.",
+   "how": "Ask whether the point matters long-term; frame 'let's figure out what's right'.",
+   "limits": null,
+   "staff_eng": "Let go of naming nits in review; on the big call, work through the options with the other lead.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P00074",
+    "P01390"
+   ],
+   "sources": [
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00074"
+   ]
+  },
+  {
+   "tid": "D12-05-076",
+   "title": "Stay out of the spotlight while building",
+   "claim": "Keep a low profile while building, because visibility brings costly scrutiny.",
+   "mechanism": "Scrutiny adds stress that hurts complex work, eats time in impression management and pushes toward risk-averse choices.",
+   "how": "Delay public announcements until there's substance.",
+   "limits": null,
+   "staff_eng": "Prototype a risky idea quietly before pitching it broadly.",
+   "terms": [],
+   "situations": [
+    "written-proposal"
+   ],
+   "domain": "D1",
+   "members": [
+    "P02830"
+   ],
+   "sources": [
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02830"
+   ]
+  },
+  {
+   "tid": "D12-05-077",
+   "title": "Judge new situations freshly but respect past reasons",
+   "claim": "Use your fresh view in a new role, judge with your own eyes, but assume there were good reasons for the current state.",
+   "mechanism": "Newcomers see problems clearly; old playbooks may not fit; judging past decisions in hindsight insults those who made them.",
+   "how": "Ask why things are as they are before criticizing.",
+   "limits": null,
+   "staff_eng": "In a new org, ask about the history of the odd architecture before proposing to replace it.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P03892",
+    "P00398"
+   ],
+   "sources": [
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The 48 Laws of Power",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03892"
+   ]
+  },
+  {
+   "tid": "D12-05-078",
+   "title": "Find and compensate for your blind spots",
+   "claim": "Identify problem types you naturally avoid (often political or cultural for technical people) and deliberately work on them.",
+   "mechanism": "Preferred skills strengthen while neglected ones atrophy; skills that got you the job may not succeed in it.",
+   "how": "List functions and problem types you avoid; seek help or practice there.",
+   "limits": null,
+   "staff_eng": "A Staff Engineer strong technically should deliberately invest in stakeholder politics.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P01183",
+    "P06011"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffSu",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01183"
+   ]
+  },
+  {
+   "tid": "D12-05-079",
+   "title": "Admit mistakes and reverse calls early",
+   "claim": "Accept in advance that you'll be wrong, admit mistakes quickly, and be willing to reverse an early call.",
+   "mechanism": "Refusing to admit mistakes keeps you arguing and makes losses grow; the longer you defend a failing course the costlier the reversal; people who take mistakes in stride look more confident.",
+   "how": "Say 'I was wrong about X'; set checkpoints to revisit decisions; accept others' valid approaches.",
+   "limits": null,
+   "staff_eng": "If your recommended design is failing in production, call it early in the review.",
+   "terms": [],
+   "situations": [
+    "design-review",
+    "incident-postmortem"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00839",
+    "P01125",
+    "P01335"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The First 90 Days",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00839"
+   ]
+  },
+  {
+   "tid": "D12-05-080",
+   "title": "Introduce change gently to stability-seekers",
+   "claim": "With people who value stability, acknowledge the change and promise a comfortable pace and support instead of pushing urgency.",
+   "mechanism": "Pressure triggers resistance in harmony-seekers; reassurance lowers it.",
+   "how": "Name the shift; give a timeline and support.",
+   "limits": null,
+   "staff_eng": "When migrating a conservative team, offer a phased plan and help.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11904"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11904"
+   ]
+  },
+  {
+   "tid": "D12-05-081",
+   "title": "Stop rumination: plan, then let go or distract",
+   "claim": "Once you've planned for outcomes, release the rumination; in the heat of the moment, use a positive distraction and process later.",
+   "mechanism": "Processing every thought while flooded is overwhelming; shifting state makes later reflection productive.",
+   "how": "Plan, then mentally hand off the outcome; distract now, reflect later.",
+   "limits": "It doesn't remove the uncertainty.",
+   "staff_eng": "After submitting your promo packet, stop rereading it.",
+   "terms": [
+    "rumination"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00417",
+    "P07428"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07428"
+   ]
+  },
+  {
+   "tid": "D12-05-082",
+   "title": "Sit with discomfort and remember it passes",
+   "claim": "When discomfort rises, focus on physical sensations instead of the story, and remind yourself it will pass.",
+   "mechanism": "Attending to sensations distracts from 'this is unbearable'; noting how quickly it faded weakens the belief next time.",
+   "how": "Notice sensations; afterwards note how distant it feels.",
+   "limits": null,
+   "staff_eng": "In an awkward silence in a negotiation, notice your body rather than filling the gap.",
+   "terms": [],
+   "situations": [
+    "comp-negotiation",
+    "presenting"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00432",
+    "P00433"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00433"
+   ]
+  },
+  {
+   "tid": "D12-05-083",
+   "title": "Anxiety is a normal, outdated alarm",
+   "claim": "Treat anxiety and self-doubt as a normal universal reaction, not a sign something is wrong with you.",
+   "mechanism": "Feeling bad about feeling bad adds a second layer; recognizing it as common removes it.",
+   "how": "Tell yourself 'this is normal'.",
+   "limits": null,
+   "staff_eng": "Pre-review nerves are normal even for Principals.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "interview"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00421",
+    "P00422"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Charisma Myth",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00422"
+   ]
+  },
+  {
+   "tid": "D12-05-084",
+   "title": "Discount your negativity bias",
+   "claim": "Treat negative thoughts as possibly inaccurate and don't let a few negative reactions outweigh many positive ones.",
+   "mechanism": "Attention is limited and skewed toward danger, amplifying anxiety and rushed decisions.",
+   "how": "Count positives and negatives explicitly.",
+   "limits": null,
+   "staff_eng": "One critical comment on an RFC with ten approvals is not a failed proposal.",
+   "terms": [
+    "negativity bias"
+   ],
+   "situations": [
+    "receiving-criticism",
+    "written-proposal"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00424",
+    "P04636"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P04636"
+   ]
+  },
+  {
+   "tid": "D12-05-085",
+   "title": "Quiet the inner critic mid-interaction",
+   "claim": "Manage self-criticism during conversations, using self-compassion visualizations to counter it.",
+   "mechanism": "Self-attack triggers a threat response that impairs thinking, and a wince at yourself is read by others as about them.",
+   "how": "Visualize being accepted by a caring figure; practise even when awkward.",
+   "limits": "Often feels awkward.",
+   "staff_eng": "Don't visibly wince after a weak answer in an interview; it reads as judgment of the interviewer.",
+   "terms": [
+    "self-compassion"
+   ],
+   "situations": [
+    "interview",
+    "presenting"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00419",
+    "P00452"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00419"
+   ]
+  },
+  {
+   "tid": "D12-05-086",
+   "title": "Consult an imagined board of advisors",
+   "claim": "Imagine a personal council of admired people to give you a pep talk or to stress-test an idea.",
+   "mechanism": "Imagined encouragement works via placebo; imagining specific reactions borrows their perspectives.",
+   "how": "Pick 3–5 figures; ask what each would say.",
+   "limits": null,
+   "staff_eng": "Before pitching, ask 'what would my sharpest former tech lead object to?'",
+   "terms": [],
+   "situations": [
+    "written-proposal",
+    "presenting"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00444",
+    "P09434"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09434"
+   ]
+  },
+  {
+   "tid": "D12-05-087",
+   "title": "Write about yourself in the third person",
+   "claim": "Write your self-review or daily narrative in the third person.",
+   "mechanism": "People are more generous reviewing someone else, and the outside view makes positives feel real and builds a coherent story of value.",
+   "how": "Draft 'Alex led...' then convert.",
+   "limits": null,
+   "staff_eng": "Draft your promo self-review in third person to avoid underselling.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "domain": "D9",
+   "members": [
+    "P00446",
+    "P03740"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03740"
+   ]
+  },
+  {
+   "tid": "D12-05-088",
+   "title": "Protect your routines and warm-up so stress doesn't make you erratic",
+   "claim": "Know the routine that keeps you centered and protect it most when stress is high, and warm up before high-stakes events.",
+   "mechanism": "Under stress you lose capacity to learn and care; erratic leaders leave people unsure; your state is shaped by what came before.",
+   "how": "Avoid draining encounters before big events; keep sleep and routine.",
+   "limits": "Don't overdo self-care.",
+   "staff_eng": "Block a quiet hour before the exec presentation; keep exercise during crunch.",
+   "terms": [],
+   "situations": [
+    "presenting",
+    "team-crisis"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00455",
+    "P04126",
+    "P03105",
+    "P03106"
+   ],
+   "sources": [
+    {
+     "source": "The Charisma Myth",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "The Staff Engineer's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "Radical Candor",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03106"
+   ]
+  },
+  {
+   "tid": "D12-05-089",
+   "title": "Notice identity threat behind outsized reactions",
+   "claim": "When feedback or a conversation knocks you off balance, consider that it threatened your self-image, and check the same in others.",
+   "mechanism": "Either-or self-images make imperfection feel like attack; we treat disapproval as danger and react defensively.",
+   "how": "Ask 'what part of my identity feels threatened?'",
+   "limits": "Real financial or physical threats warrant fear.",
+   "staff_eng": "If a review comment provokes anger, ask whether it challenged your sense of being 'the expert'.",
+   "terms": [
+    "identity quake"
+   ],
+   "situations": [
+    "receiving-criticism"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00684",
+    "P01382"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Conversations",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Getting to Yes: Negotiating Agreement Wi",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00684"
+   ]
+  },
+  {
+   "tid": "D12-05-090",
+   "title": "Your likelier mistake is staying silent",
+   "claim": "Assume the bigger risk is not speaking up; watch for self-sabotage and conflict-avoidance when you're ambivalent.",
+   "mechanism": "People usually fail to speak when they should; fear of conflict drives folding, delaying and softening hard calls.",
+   "how": "Interrogate your motives when you delay or soften; avoid hinting or 'just kidding'.",
+   "limits": null,
+   "staff_eng": "Raise the risk in the design review instead of hoping someone else does.",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "design-review"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00733",
+    "P00904",
+    "P02327",
+    "P02615"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Accountability (excerpt, ch.1, b",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Difficult Conversations",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Manager's Path",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Never Split the Difference",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00733"
+   ]
+  },
+  {
+   "tid": "D12-05-091",
+   "title": "Replace 'what if' with 'what would I do if'",
+   "claim": "Turn dread into a plan by asking what you'd do if the worst happened; check if you're chaining unlikely disasters.",
+   "mechanism": "Severity distorts probability; 'even if' assumes you'll cope and restores control.",
+   "how": "Write the worst case and your response.",
+   "limits": null,
+   "staff_eng": "Before a risky pushback on a VP: 'Even if they say no, I'll still have raised it.'",
+   "terms": [],
+   "situations": [
+    "pushback-from-senior",
+    "layoffs"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00738",
+    "P01554",
+    "P07694"
+   ],
+   "sources": [
+    {
+     "source": "Crucial Accountability (excerpt, ch.1, b",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01554"
+   ]
+  },
+  {
+   "tid": "D12-05-092",
+   "title": "Drop all-or-nothing self-labels",
+   "claim": "Read criticism or rejection as information about the situation, not proof of a fixed identity.",
+   "mechanism": "Binary self-images force you to deny criticism or be crushed by it.",
+   "how": "Ask 'what does this tell me about this situation?'",
+   "limits": null,
+   "staff_eng": "A rejected RFC isn't proof you're a bad architect.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism",
+    "calibration"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00835",
+    "P09299"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00835"
+   ]
+  },
+  {
+   "tid": "D12-05-093",
+   "title": "Release grievances without dropping what matters",
+   "claim": "Letting go of anger doesn't mean you stop caring; if you leave over a grievance, explain it calmly.",
+   "mechanism": "Holding conflict can feel like proof of caring; leaving vindictively burns relationships.",
+   "how": "Separate care from grievance; give calm feedback on exit.",
+   "limits": null,
+   "staff_eng": "Explain the real reasons professionally in your exit conversation.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer",
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P00862",
+    "P13118"
+   ],
+   "sources": [
+    {
+     "source": "Difficult Conversations",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT theseriouscto",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P00862"
+   ]
+  },
+  {
+   "tid": "D12-05-094",
+   "title": "Audit your calendar quarterly",
+   "claim": "Categorize where your time actually went and reset your target allocation.",
+   "mechanism": "Actual time drifts from priorities and toward impulses.",
+   "how": "Quarterly calendar review; block target allocation.",
+   "limits": null,
+   "staff_eng": "Check how much time went to reviews vs. strategy and rebalance.",
+   "terms": [],
+   "situations": [
+    "1on1-manager"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01085",
+    "P09065"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01085"
+   ]
+  },
+  {
+   "tid": "D12-05-095",
+   "title": "Attend meetings only where you add value",
+   "claim": "Question whether a meeting and your presence are worth the cost; keep decision meetings small.",
+   "mechanism": "High-status invitations feel productive but may achieve nothing; spectators slow decisions.",
+   "how": "Decline or kill pointless meetings early; cap decision meetings at about seven.",
+   "limits": "Attend when conveying context to your team is valuable.",
+   "staff_eng": "Skip the exec staff meeting you only observe; send a delegate or ask for notes.",
+   "terms": [],
+   "situations": [
+    "meeting-facilitation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01088",
+    "P01778",
+    "P01779"
+   ],
+   "sources": [
+    {
+     "source": "An Elegant Puzzle",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01088"
+   ]
+  },
+  {
+   "tid": "D12-05-096",
+   "title": "Give appreciation with no strings attached",
+   "claim": "Praise specifically and without a following request; senior people crave it too.",
+   "mechanism": "Praise as a lead-in to a request is felt as manipulation; high-status people get less genuine interest.",
+   "how": "Describe action, feeling, effect; don't pair with asks.",
+   "limits": "Praise followed by a request becomes a transaction.",
+   "staff_eng": "Thank a VP specifically for unblocking you, without an ask.",
+   "terms": [],
+   "situations": [
+    "giving-feedback"
+   ],
+   "domain": "D2",
+   "members": [
+    "P01947",
+    "P09240",
+    "P01949"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09240"
+   ]
+  },
+  {
+   "tid": "D12-05-097",
+   "title": "Stabilize home life during a job transition",
+   "claim": "Manage the family side of a job change or relocation so you aren't fighting on two fronts.",
+   "mechanism": "Family disruption adds emotional load and slows ramp-up.",
+   "how": "Plan timing, spouse career, support services and routines.",
+   "limits": "Delaying for the school year costs separation strain.",
+   "staff_eng": "When relocating for a Staff role, plan the move to protect your first 90 days.",
+   "terms": [],
+   "situations": [
+    "new-role"
+   ],
+   "domain": "D11",
+   "members": [
+    "P01347",
+    "P01348"
+   ],
+   "sources": [
+    {
+     "source": "The First 90 Days",
+     "evidence": "anecdote",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01347"
+   ]
+  },
+  {
+   "tid": "D12-05-098",
+   "title": "Set stretch goals",
+   "claim": "Aim high, with objectives you have roughly a 50% chance of hitting.",
+   "mechanism": "Aspiration predicts results; people produce more reaching beyond their grasp.",
+   "how": "Set ambitious but feasible goals.",
+   "limits": "Hopeless causes waste resources; if failure is punished, people set safe goals.",
+   "staff_eng": "Set quarterly OKRs with real stretch for platform reliability.",
+   "terms": [
+    "stretch goals"
+   ],
+   "situations": [
+    "promo-case",
+    "comp-negotiation"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01531",
+    "P01825"
+   ],
+   "sources": [
+    {
+     "source": "Getting to Yes",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01825"
+   ]
+  },
+  {
+   "tid": "D12-05-099",
+   "title": "Don't let fear of failure or judgment steer your career",
+   "claim": "Watch for fear of failure, guilt or 'not the right time' excuses driving your choices.",
+   "mechanism": "Constant fear makes ambitious people conservative; protective voices magnify risk.",
+   "how": "Notice the excuse; act when objectively ready.",
+   "limits": "Specific fear can spur effort.",
+   "staff_eng": "If you're ready for a Staff+ role but keep saying 'next cycle', apply now.",
+   "terms": [],
+   "situations": [
+    "promo-case",
+    "new-role"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01829",
+    "P07371",
+    "P07441"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT JeffersonFisher",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P07441"
+   ]
+  },
+  {
+   "tid": "D12-05-100",
+   "title": "Focus on solutions, not odds or reasons for failure",
+   "claim": "When things are bad, spend energy on what you can still do rather than odds or reasons for failure.",
+   "mechanism": "Dwelling saps energy; anger at crude decisions changes nothing.",
+   "how": "Ask 'what can I do now?'",
+   "limits": "Skipping contingency plans carries risk.",
+   "staff_eng": "During layoffs, focus on making your impact visible rather than fuming.",
+   "terms": [],
+   "situations": [
+    "layoffs",
+    "team-crisis"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01580",
+    "P01609",
+    "P05251"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "YT ALifeEngineered",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01609"
+   ]
+  },
+  {
+   "tid": "D12-05-101",
+   "title": "Watch your optimist's bias",
+   "claim": "Don't act on good-news signals while explaining away bad-news ones.",
+   "mechanism": "Builders ignore leading indicators of bad news and react late.",
+   "how": "Apply the same evidence bar to good and bad signals.",
+   "limits": "Optimism is still necessary.",
+   "staff_eng": "Treat a rising error rate as seriously as a positive metric in a launch review.",
+   "terms": [],
+   "situations": [
+    "incident-postmortem",
+    "exec-update"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01606",
+    "P01721"
+   ],
+   "sources": [
+    {
+     "source": "The Hard Thing About Hard Things",
+     "evidence": "anecdote",
+     "n": 1
+    },
+    {
+     "source": "High Output Management",
+     "evidence": "anecdote",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P01721"
+   ]
+  },
+  {
+   "tid": "D12-05-102",
+   "title": "Come prepared, and defer gracefully when you aren't",
+   "claim": "Never be unprepared where you're key; if caught out, defer to a dedicated follow-up and then learn it.",
+   "mechanism": "Unpreparedness wastes everyone's time; time scarcity is an acceptable reason to defer.",
+   "how": "Prepare; 'that needs more time than we have; let's follow up Thursday.'",
+   "limits": "Use deferral only as emergency.",
+   "staff_eng": "If asked about a metric you don't know in an exec review, schedule a follow-up.",
+   "terms": [],
+   "situations": [
+    "exec-update",
+    "meeting-facilitation"
+   ],
+   "domain": "D6",
+   "members": [
+    "P01747",
+    "P11659"
+   ],
+   "sources": [
+    {
+     "source": "High Output Management",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11659"
+   ]
+  },
+  {
+   "tid": "D12-05-103",
+   "title": "Filter criticism through your priorities",
+   "claim": "Invest in criticism only if it affects what you want to get better at; improve yourself before others.",
+   "mechanism": "You can't fix everything; self-improvement is in your control and safe.",
+   "how": "Check feedback against your growth priorities.",
+   "limits": null,
+   "staff_eng": "If feedback targets slides but your goal is technical strategy, note it but prioritize.",
+   "terms": [],
+   "situations": [
+    "receiving-criticism"
+   ],
+   "domain": "D12",
+   "members": [
+    "P01895",
+    "P09990"
+   ],
+   "sources": [
+    {
+     "source": "How to Win Friends and Influence People",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "YT alexanderlyon",
+     "evidence": "first-hand",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09990"
+   ]
+  },
+  {
+   "tid": "D12-05-104",
+   "title": "Let natural consequences do the work",
+   "claim": "Be assertive by allowing someone's behavior to lead to its natural consequence, optionally stating 'If you X, then Y'.",
+   "mechanism": "Requests to change provoke resistance; natural consequences make the other person own it.",
+   "how": "Name the consequence calmly.",
+   "limits": "Can become an ultimatum; some situations need real conflict resolution.",
+   "staff_eng": "If a team keeps missing API deadlines, let the dependency slip be visible rather than cover it.",
+   "terms": [],
+   "situations": [
+    "conflict-with-peer"
+   ],
+   "domain": "D3",
+   "members": [
+    "P09387"
+   ],
+   "sources": [
+    {
+     "source": "YT NewelOfKnowledge",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P09387"
+   ]
+  },
+  {
+   "tid": "D12-05-105",
+   "title": "Recognise reciprocity pressure",
+   "claim": "Accept favors in good faith, but recognize compliance tactics and feel no obligation to repay them.",
+   "mechanism": "Reciprocity works below awareness; relabeling a trick removes its pull.",
+   "how": "Ask whether the favor was a tactic.",
+   "limits": "Rejecting all favors causes friction.",
+   "staff_eng": "A vendor's freebie shouldn't sway a tech choice.",
+   "terms": [
+    "reciprocity"
+   ],
+   "situations": [
+    "comp-negotiation"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02034",
+    "P02042"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02042"
+   ]
+  },
+  {
+   "tid": "D12-05-106",
+   "title": "Similarity sways requests",
+   "claim": "Shared connections increase compliance, so mention genuine ones, and be wary when someone stresses similarity.",
+   "mechanism": "Even trivial similarities produce liking and are easy to fake.",
+   "how": "Mention real shared connections; scrutinize others' similarity pitches.",
+   "limits": null,
+   "staff_eng": "Mention a shared former team when asking a stranger for help; be wary of recruiters overplaying it.",
+   "terms": [
+    "liking"
+   ],
+   "situations": [
+    "networking",
+    "cross-team-alignment"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02049",
+    "P02752"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "assertion",
+     "n": 1
+    },
+    {
+     "source": "Power: Why Some People Have It and Other",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": "P02752 recommends using shared connections; P02049 warns to be on guard against it.",
+   "quote_ids": [
+    "P02049"
+   ]
+  },
+  {
+   "tid": "D12-05-107",
+   "title": "Check authority before deferring",
+   "claim": "Before deferring to titles or trappings, check whether the expertise is real and relevant.",
+   "mechanism": "Symbols trigger automatic deference.",
+   "how": "Ask 'is this person expert on this question?'",
+   "limits": "Authorities usually do know; don't become blanket resistant.",
+   "staff_eng": "A VP's opinion on database choice merits checking against the data.",
+   "terms": [
+    "authority bias"
+   ],
+   "situations": [
+    "pushback-from-senior",
+    "design-review"
+   ],
+   "domain": "D2",
+   "members": [
+    "P02096",
+    "P02106"
+   ],
+   "sources": [
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 2
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02106"
+   ]
+  },
+  {
+   "tid": "D12-05-108",
+   "title": "Do a two-second body scan",
+   "claim": "During a hard conversation, take one breath to scan for tension and name the emotion.",
+   "mechanism": "Stress hides in the body; locating it restores clear thinking invisibly.",
+   "how": "One breath: jaw, shoulders, breath, label.",
+   "limits": null,
+   "staff_eng": "Mid-escalation call, scan and drop your shoulders before responding.",
+   "terms": [
+    "body scan"
+   ],
+   "situations": [
+    "conflict-with-peer",
+    "pushback-from-senior"
+   ],
+   "domain": "D12",
+   "members": [
+    "P02643",
+    "P04410"
+   ],
+   "sources": [
+    {
+     "source": "The Next Conversation",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "The Next Conversation: Argue Less, Talk",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P02643"
+   ]
+  },
+  {
+   "tid": "D12-05-109",
+   "title": "Give a little more to build reciprocity",
+   "claim": "Go slightly beyond what's owed, and build relationships on gratitude, not just obligation; stop with people who never reciprocate.",
+   "mechanism": "Most people reciprocate; gratitude deepens relationships.",
+   "how": "Overdeliver slightly; express appreciation.",
+   "limits": "Some people take advantage.",
+   "staff_eng": "Help a peer team beyond scope; they'll back you later.",
+   "terms": [],
+   "situations": [
+    "cross-team-alignment",
+    "networking"
+   ],
+   "domain": "D2",
+   "members": [
+    "P11489",
+    "P02199"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "first-hand",
+     "n": 1
+    },
+    {
+     "source": "Influence: The Psychology of Persuasion",
+     "evidence": "research",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11489"
+   ]
+  },
+  {
+   "tid": "D12-05-110",
+   "title": "Give away gatekeeping power",
+   "claim": "Give away the recognition and gatekeeping that got you promoted; a company that depends on you is limited by your limits.",
+   "mechanism": "Being the go-to person feels powerful but holds the company back.",
+   "how": "Delegate decisions; grow others.",
+   "limits": null,
+   "staff_eng": "Let others own technical direction areas.",
+   "terms": [],
+   "situations": [
+    "promo-case"
+   ],
+   "domain": "D8",
+   "members": [
+    "P03663"
+   ],
+   "sources": [
+    {
+     "source": "Staff Engineer: Leadership Beyond the Ma",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P03663"
+   ]
+  },
+  {
+   "tid": "D12-05-111",
+   "title": "Address an over-intense boss",
+   "claim": "When a boss is too intense, briefly mirror it so they notice, or raise it calmly the next day.",
+   "mechanism": "A glimpse lets high-EQ people self-correct; cooled emotions avoid irrational reactions.",
+   "how": "Pick a calm time.",
+   "limits": "Mirroring with low authority can get you fired.",
+   "staff_eng": "Raise a heated exchange in next day's 1:1.",
+   "terms": [],
+   "situations": [
+    "toxic-boss",
+    "1on1-manager"
+   ],
+   "domain": "D7",
+   "members": [
+    "P11568"
+   ],
+   "sources": [
+    {
+     "source": "YT askvinh",
+     "evidence": "assertion",
+     "n": 1
+    }
+   ],
+   "tensions": null,
+   "quote_ids": [
+    "P11568"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "P00230",
+   "reason": "dubious"
+  },
+  {
+   "id": "P00187",
+   "reason": "platitude"
+  },
+  {
+   "id": "P00389",
+   "reason": "platitude"
+  }
+ ],
+ "notes": ""
+}

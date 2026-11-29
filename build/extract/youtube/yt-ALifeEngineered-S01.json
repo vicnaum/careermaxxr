@@ -1,0 +1,1665 @@
+{
+ "unit": "yt-ALifeEngineered-S01",
+ "source": {
+  "type": "youtube",
+  "title": "A Life Engineered",
+  "author": "Steve Huynh",
+  "year": 2026
+ },
+ "principles": [
+  {
+   "claim": "When joining a new team, keep a structured ramp-up document with terminology, concepts and historical context for each organization involved, not just a list of unknown terms.",
+   "mechanism": "Real understanding depends on knowing which organization owns what and why things are the way they are; a bare glossary misses that context.",
+   "how": "Make a template with sections for terminology, concepts and historical context; copy it for your team, adjacent teams, the broader org and the industry. Update the right section in self-contained terms whenever you learn something; share it with the next new hire.",
+   "backfires_when": null,
+   "term": "ramp up dossier",
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "create a template that has space for terminology Concepts and historical context now copy and paste this template into the same document to create sections for each organization",
+   "where": "nlRNc2YbwR4 [00:00]"
+  },
+  {
+   "claim": "Keep a running brag document of your accomplishments so you can recall them at review, promotion and resume time.",
+   "mechanism": "People forget their own impact quickly; reviews and promo packets reward specifics you can no longer reconstruct months later.",
+   "how": "Use any cloud tool. Log impactful or influential work, times you went above and beyond, process improvements that saved money, and favours you can call in later, with just enough detail to remember the situation. It takes about 30 seconds per entry.",
+   "backfires_when": "Going overboard on detail; you only need enough to remember the situation later.",
+   "term": "brag document",
+   "evidence": "first-hand",
+   "domain": "D9",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "quote": "a brag document is a way to record your accomplishments at work so you can easily recall things later like during end of year reviews promotion documents or when you need to refresh your resume",
+   "where": "gbkv8Asadh0 [00:00]"
+  },
+  {
+   "claim": "In layoff and calibration decisions you are reduced to a few bullet points written from the decision-makers' perspective, so make sure those bullets are strong and visible.",
+   "mechanism": "Obvious high and low performers are slotted first; the people in the middle are judged on short lists of memorable interactions and achievements, not a nuanced picture of their work.",
+   "how": "Ask what your bullets would say from your manager's and their peers' point of view. If they are weak or missing because nobody sees your work, focus on output quality, visibility and your relationship with your manager.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D9",
+    "D7"
+   ],
+   "situations": [
+    "layoffs",
+    "calibration"
+   ],
+   "quote": "if you're in the middle list know that you're going to get reduced to bullet points and these bullet points are going to be the difference between having a job or getting laid off",
+   "where": "fH99mhxpMAc [00:00]"
+  },
+  {
+   "claim": "Get on your manager's good side even if you don't like them, because ending up on a let-go list usually means your manager didn't want to fight for you.",
+   "mechanism": "In cut-line discussions the manager is your advocate; people managers don't particularly care for are slotted out early.",
+   "how": "Treat the manager relationship as part of job security: deliver reliably, cooperate, and fix any friction before layoff season.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D7",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "layoffs",
+    "1on1-manager"
+   ],
+   "quote": "if you're slotted in the let go list more than likely it's because your manager doesn't want to fight for you so you need to get on your manager's good side even if you don't like them",
+   "where": "fH99mhxpMAc [00:00]"
+  },
+  {
+   "claim": "When layoffs are looming, shore up your current work before reaching for new scope.",
+   "mechanism": "Chasing new opportunities while your core work slips creates negative bullet points like 'seems distracted, code quality has gone down'.",
+   "how": "Fix weak spots in your current deliverables and quality first; only seek extra scope once your plate is clean.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "layoffs"
+   ],
+   "quote": "now is not the time to distract yourself by searching for potential places where you can add value and have more scope",
+   "where": "fH99mhxpMAc [00:00]"
+  },
+  {
+   "claim": "Understand that layoffs typically run top-down and recursively: whole subtrees are kept or cut, and only mixed groups get individual decisions.",
+   "mechanism": "Each leader sorts direct reports' orgs into safe, cut, or 'needs finer cuts'; only the last group recurses down to individuals, which is where your actions matter.",
+   "how": "Figure out which group your org is likely in. If whole-org safe, keep it that way; if whole-org cut, it was not about you; if mixed, work on the individual factors (bullets, manager relationship, quality).",
+   "backfires_when": null,
+   "term": "layoff algorithm",
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "layoffs"
+   ],
+   "quote": "the layoff algorithm is recursive and takes an organization or suborganization as input it starts at the top your job is to put your direct reports into three groups",
+   "where": "gUKW-X-If9g [00:00]"
+  },
+  {
+   "claim": "Don't spend energy being angry that layoff decisions are crude; spend it on what you can do to stay off the list.",
+   "mechanism": "The reductive process is a business necessity run by imperfect people, not personal; anger changes nothing while action can.",
+   "how": "Accept the bullet-point process as given and redirect effort to strengthening the inputs to it.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "layoffs"
+   ],
+   "quote": "I wouldn't spend energy getting mad that this is the process it's just the world that we live in I would spend that energy on doing what I could not to get laid off",
+   "where": "Hbywsg5zlhE [00:00]"
+  },
+  {
+   "claim": "Frame requirements as 'the system should do X so that customers can do Y', and as an engineer don't take a product manager's proposed solution at face value.",
+   "mechanism": "The 'so that' context lets engineers find better solutions in complex systems; accepting the solution without the goal leads to building the wrong thing.",
+   "how": "PMs: state the capability plus the customer outcome. Engineers: clarify what the PM actually wants to achieve before committing to their solution.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D8",
+   "domains2": [
+    "D5"
+   ],
+   "situations": [
+    "cross-team-alignment",
+    "written-proposal"
+   ],
+   "quote": "write requirements in the form of I'd like the system to do X so that customers can do y that context is super helpful when dealing with big complicated software",
+   "where": "sglsqMSHkeA [00:00]"
+  },
+  {
+   "claim": "When a project slips there are only three levers: cut scope, add people and resources, or move the date; say upfront which ones you'll pull and how far.",
+   "mechanism": "Naming the levers explicitly turns a vague 'we're late' into a concrete trade-off decision stakeholders can make.",
+   "how": "Use the schedule as a tool to determine the launch date; when it slips, present the combination of scope cut, added resources and date move you propose and to what extent.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D4",
+   "domains2": [
+    "D5"
+   ],
+   "situations": [
+    "scope-negotiation",
+    "deadline-pressure",
+    "exec-update"
+   ],
+   "quote": "if a project is slipping you can only do a combination of three things you can cut scope you can add more people and resources to the project or you can move the date",
+   "where": "sglsqMSHkeA [00:00]"
+  },
+  {
+   "claim": "Keep your interview skills warm continuously instead of letting them atrophy between job searches.",
+   "mechanism": "Relearning is much faster than learning from scratch (the forgetting curve), and repeated review keeps skills retained longer; a strong engineer can still bomb an unprepared interview.",
+   "how": "Set aside a little time every day to review things you should already know. Test yourself: if you got a callback tomorrow, could you interview within a week? If not, prepare more.",
+   "backfires_when": "Letting the pendulum swing too far: you still need to dedicate time to finding jobs, and pushing off an interview to cram costs you because companies fill roles quickly.",
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "you have to keep your interviewing skills warm even if you aren't getting any call backs",
+   "where": "OKMhTDvvIRw [00:00]"
+  },
+  {
+   "claim": "Work on landing interviews and preparing for them in parallel, weighted by whichever is your bottleneck.",
+   "mechanism": "Interviews without preparation won't convert, but preparation for interviews that never happen is wasted; the job process is sequential but preparation shouldn't be.",
+   "how": "Split time intentionally; if you land interviews easily, focus on preparation; if you're in top interviewing shape, focus on landing interviews.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "intentionally split your time between Landing interviews and preparing for them don't prepare sequentially just because the job getting process happens that way prepare in parallel",
+   "where": "oGm2IKquhiw [00:00]"
+  },
+  {
+   "claim": "Before quitting over burnout, tell your manager the workload is unsustainable and give them a chance to change it.",
+   "mechanism": "The fix for burnout is sustainable work, not no work; managers can often remove the most taxing parts if they know.",
+   "how": "Raise it explicitly in a 1:1. If they already knew and nothing changes, then leave. If you leave, check you aren't trading one problem for another.",
+   "backfires_when": "The manager already knows the load is unsustainable and does nothing; then resigning is the move.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "1on1-manager"
+   ],
+   "quote": "before you put in your notice I would recommend talking to your manager and sharing that your current workload is unsustainable",
+   "where": "hM7tW_OL3xw [00:00]"
+  },
+  {
+   "claim": "You can't work around an unsupportive or incompetent manager for promotion; if you have one, move to another team.",
+   "mechanism": "Promotion requires the manager to initiate and champion your case; if they won't, no amount of performance gets you through, and the lost years compound in compensation.",
+   "how": "Treat a manager who won't even start your promotion process as a signal to leave the team rather than waiting it out.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D7",
+   "domains2": [
+    "D9",
+    "D11"
+   ],
+   "situations": [
+    "toxic-boss",
+    "promo-case"
+   ],
+   "quote": "you can't work around an unsupportive or incompetent manager for promotion if you have one you need to find another team",
+   "where": "hc8X6RDh4ns [00:00]"
+  },
+  {
+   "claim": "Beat procrastination by committing to just five focused minutes, writing out stuck problems before asking for help, and breaking overwhelming work into one-sitting tasks.",
+   "mechanism": "Starting is the hardest part; written problem statements produce options and make help requests concrete; small tasks remove overwhelm.",
+   "how": "Unmotivated: distraction-free place, notifications off, 5 minutes. Stuck: write the problem in detail, brainstorm three solutions, try them, then show someone what you've done. Overwhelmed: list major steps and split until each fits one sitting.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [],
+   "situations": [],
+   "quote": "write down the problem in detail the more specific the better brainstorm three solutions and then try them if you still need some help from somebody you can show them what you've done",
+   "where": "KbwH0bbppeI [00:00]"
+  },
+  {
+   "claim": "Prepare for interviews with a structured problem set, start immediately rather than after a course, and prepare behavioral answers too.",
+   "mechanism": "Delaying until you've 'learned the fundamentals' only lengthens preparation; behavioral answers are evaluated as seriously as coding.",
+   "how": "Use a list like Grind 75 / NeetCode 75, track attempts and last-solved date, do a little daily, and prepare answers to 'tell me about yourself' and 'hardest project you've worked on'.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "also do Behavioral or soft questions as well you need to prepare for questions like so tell me about yourself or what's the hardest project that you've ever worked on",
+   "where": "Iuni7rj6OlQ [00:00]"
+  },
+  {
+   "claim": "Networking means strengthening connections you already have and asking them for advice, leads and referrals, not begging strangers for jobs.",
+   "mechanism": "A referral from someone you know is the path of least resistance to an interview; people help because the tables may turn later, but they can't help if you don't tell them.",
+   "how": "Tell family and non-tech contacts you're looking; reach out to college or bootcamp peers for advice and leads; if they work somewhere relevant, ask for a referral.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D1"
+   ],
+   "situations": [
+    "networking"
+   ],
+   "quote": "networking isn't about contacting everybody you know and asking and begging for a job it's about making sure your connections are strong for people that you already know",
+   "where": "vNXY9DhdLIY [00:00]"
+  },
+  {
+   "claim": "Before applying anywhere, find someone in your network who knows an employee there, get an introduction, then ask for a referral.",
+   "mechanism": "Internally referred candidates get much higher callback rates than cold applicants, and an introduction makes the referral request comfortable.",
+   "how": "Check your network for a link to the company, ask for an intro, and after being introduced ask them to refer you to the specific role.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "networking",
+    "interview"
+   ],
+   "quote": "if you're about to apply to a job see if anybody in your network knows anybody that works at that company chances are you do if that's the case ask for an introduction",
+   "where": "25DGvh1Tgtc [00:00]"
+  },
+  {
+   "claim": "In networking conversations, ask 'tell me about yourself' instead of 'what do you do' and then show interest in the answer.",
+   "mechanism": "The open question lets people talk about what's actually on their mind, leading to a deeper conversation than a job-title exchange.",
+   "how": "Swap the opener, then follow up with genuine interest in whatever they choose to share.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D6",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "networking",
+    "small-talk"
+   ],
+   "quote": "instead of asking people so what do you do instead what you should say is so tell me about yourself it gives them an opportunity to actually tell you what's on their mind",
+   "where": "_x8cv-rSKPg [00:00]"
+  },
+  {
+   "claim": "Keep dormant connections warm with light, personal check-ins that reference a shared good memory or humour.",
+   "mechanism": "Recalling a shared positive moment reliably gets a warm response; humour (e.g. a birthday meme) forges more connection than a boring text.",
+   "how": "Send 'was thinking about you the other day, remember when [good time]? What are you up to?' or a meme on their birthday.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "networking"
+   ],
+   "quote": "hey was thinking about you the other day remember when we insert time that you had great time with the other person what are you up to",
+   "where": "MEbpm-Xo1Eg [00:00]"
+  },
+  {
+   "claim": "To grow your network, go to in-person networking events, ideally with a friend so you can cross-introduce each other.",
+   "mechanism": "Everyone at such events is also trying to meet people, lowering awkwardness; bringing a partner roughly doubles the people each of you meets.",
+   "how": "Attend IRL events; bring someone along and introduce them to everyone you meet and vice versa.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "networking"
+   ],
+   "quote": "bring somebody else along with you that way you can introduce them to everybody that you've met and vice versa therefore doubling the amount of people that you would meet per event",
+   "where": "YxWEaTTZTqY [00:00]"
+  },
+  {
+   "claim": "When a job-search approach isn't working, change the approach rather than repeating it harder.",
+   "mechanism": "Repeating the same failing method is demoralizing and yields nothing new; the untried options are often the uncomfortable ones that work.",
+   "how": "Apply on company sites instead of job boards, work through companies in a radius, try remote and out-of-area roles, message recruiters or hiring managers directly, go to events, or build something original. Ask why you haven't tried the uncomfortable option yet.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "networking"
+   ],
+   "quote": "persistence isn't about knocking on the same door 100 times it's about knocking on 100 different doors",
+   "where": "KvkcBsudNBs [00:00]"
+  },
+  {
+   "claim": "Choose side projects that are presentable, time-boxed, focused on learning one big thing, and documented publicly.",
+   "mechanism": "This maximizes resume/portfolio value per unit of effort, and explaining what you learned proves understanding.",
+   "how": "Scope small, set a deadline, pick one major learning goal, and build in public; content that would have helped you before you started counts.",
+   "backfires_when": "Being overly ambitious.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [],
+   "quote": "one it needs to be presentable two it needs to be time boxed three learn one big thing from the project don't be overly ambitious four document your project and learning by building in public",
+   "where": "blsDqix1xSI [00:00]"
+  },
+  {
+   "claim": "If you get no bites for your target role, take an adjacent role to get inside a real company and learn.",
+   "mechanism": "Professional experience and exposure to the development lifecycle beat waiting for the perfect role, and adjacent roles are more doors to knock on.",
+   "how": "Consider testing, support engineering, project management, SRE, sysadmin or security roles and evaluate all opportunities, even non-primary ones.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [],
+   "quote": "if you're not getting any bites for the role that you're looking for try looking for adjacent roles",
+   "where": "vAPCmsapB7Q [00:00]"
+  },
+  {
+   "claim": "In a long job search, focus on the inputs you control and treat rejection as not personal.",
+   "mechanism": "Most effort will fail for reasons outside your control; expectations of instant results make normal timelines feel like failure, and taking rejections personally stops you putting yourself out there.",
+   "how": "Expect months, not weeks. Control effort and attitude, learn from mistakes, keep going, and apply even to companies you doubt you'd get into.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "we don't control the economy and hiring but we do control our inputs we control our effort and our attitudes",
+   "where": "B9edjT0Y3DU [00:00]"
+  },
+  {
+   "claim": "While pushing for promotion, keep meeting the expectations of your current level; don't spend 100% on next-level work.",
+   "mechanism": "Most companies rate you on expectations at level but promote on next-level work, so neglecting current duties produces a bad review that sets the promotion back.",
+   "how": "Reserve a slice of time for current responsibilities, which should be cheap for a strong performer, alongside next-level projects.",
+   "backfires_when": null,
+   "term": "the promotion donut",
+   "evidence": "first-hand",
+   "domain": "D9",
+   "domains2": [],
+   "situations": [
+    "promo-case",
+    "calibration"
+   ],
+   "quote": "most companies rate you on expectations at level but promote you based on Next Level work which means that you could get a bad performance review because you focus only on the next level",
+   "where": "76ezA79C7GY [00:00]"
+  },
+  {
+   "claim": "Pick promotion projects based on what your company currently needs and values, not what sounds promotion-worthy in the abstract.",
+   "mechanism": "Promotions reward impact the organization values; a shiny framework or platform no one needs doesn't move the needle.",
+   "how": "Figure out first what impact matters where you are (it could be automation, or it could be shipping features while taking on tech debt), then commit.",
+   "backfires_when": "You commit before knowing what the company values and do a lot of work that doesn't progress your promotion.",
+   "term": "a nose for impact",
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "don't pick a promotion project just because it sounds promotion worthy in a vacuum you might be tempted to create a framework or a new platform just because it sounds like the type of project that will get you promoted",
+   "where": "9Xl7LIzJM5c [00:00]"
+  },
+  {
+   "claim": "Run a job search with structure and tracking rather than mass-applying blindly.",
+   "mechanism": "Job searching is ambiguous and chaotic; structure and discipline counter that and keep you ready when the market turns.",
+   "how": "Track applications in a spreadsheet, log networking and referral follow-ups, be systematic about practice problems and learn the concepts behind ones that trip you up; a couple of serious hours a day is enough.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "you combat ambiguity and Chaos with structure and discipline",
+   "where": "k3yaAMXSflo [00:00]"
+  },
+  {
+   "claim": "After layoffs or reorgs, look for the opportunities they open up.",
+   "mechanism": "Like earthquakes, layoffs and reorgs cause damage but start a rebuilding stage with gaps and new needs; high performers are usually kept.",
+   "how": "Rather than freezing up with worry, look for newly ownerless areas and rebuilding work you can take on.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "layoffs"
+   ],
+   "quote": "whenever there are layoffs or reorganizations that uncovers opportunity if people are looking for it",
+   "where": "oPeGEigcUa8 [00:00]"
+  },
+  {
+   "claim": "Don't match toxic coworkers' lying or backstabbing; stay calm and let their reputation catch up with them.",
+   "mechanism": "Reputation takes a long time to build and collapses fast; over a decades-long career, toxic tactics eventually get exposed and hurt reviews and promotions.",
+   "how": "When you notice the behaviour, take a breath, don't get triggered, don't take the bait, and play the long game.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D1",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "conflict-with-peer"
+   ],
+   "quote": "don't stoop to the level of toxic co-workers no matter how tempting it may be it's just not a winning strategy for your life and career",
+   "where": "h3HbppcET2E [00:00]"
+  },
+  {
+   "claim": "If you repeatedly clash with superiors, study your past flashpoints and learn to catch the trigger in the moment.",
+   "mechanism": "Behaviour change starts with awareness of the situations that trigger the default reaction; the same triggers often show up outside work too.",
+   "how": "List critical interactions where you were insubordinate; for each, note what you could have done or said differently and how others react in similar situations. Watch for the trigger and reroute. Consider therapy.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D12",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "pushback-from-senior"
+   ],
+   "quote": "make a list of the critical interactions where you were insubordinate what could you have done differently what could you have said differently how do other people react in similar situations",
+   "where": "rqb-UKaoboI [00:00]"
+  },
+  {
+   "claim": "In a disagreement, speak up, state your case clearly while understanding the other side, and commit gracefully if you don't get your way.",
+   "mechanism": "This is what 'have backbone; disagree and commit' evaluates: courage to object, empathy for the opposing view, and maturity after the decision.",
+   "how": "Structure disagreement stories (and real disagreements) in three beats: you spoke up, you understood why others disagreed, and you leaned in after the call went the other way.",
+   "backfires_when": null,
+   "term": "have backbone; disagree and commit",
+   "evidence": "assertion",
+   "domain": "D3",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "interview",
+    "pushback-from-senior"
+   ],
+   "quote": "during disagreements it's important to clearly State your case but also to understand why the other side disagrees with you",
+   "where": "w1fasv4ffuY [00:00]"
+  },
+  {
+   "claim": "When speaking to senior people, lead with the bottom line and make sure you know your stuff before you speak.",
+   "mechanism": "Building up to the point loses busy listeners; starting with the conclusion tells them why it matters, and clarity of thought makes communication easy.",
+   "how": "Open with the most important point (BLUF), then support it; only speak when you have something to say.",
+   "backfires_when": null,
+   "term": "BLUF (bottom line up front)",
+   "evidence": "assertion",
+   "domain": "D5",
+   "domains2": [
+    "D6"
+   ],
+   "situations": [
+    "exec-update",
+    "presenting"
+   ],
+   "quote": "A lot of people want to build up to their point, but that's backwards. Start with the most important part, the bottom line, so people know why what you have to say is important.",
+   "where": "V73JYZ--J0M [00:00]"
+  },
+  {
+   "claim": "Practice speaking by recording yourself for a minute at a time and watching it back.",
+   "mechanism": "Repeated exposure dulls the nerves and the cringe, and playback shows what to fix.",
+   "how": "Hit record on your phone, talk for a minute, watch it; repeat over time.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D6",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "presenting"
+   ],
+   "quote": "Grab your phone and hit the record button for a minute and just start talking. You'll be nervous at first, but the point is that you'll get used to it.",
+   "where": "V73JYZ--J0M [00:00]"
+  },
+  {
+   "claim": "Build your manager's trust by taking work off their plate and delivering assigned work quickly and to a high standard, then use that trust to ask for promotion-worthy work.",
+   "mechanism": "Promotions and raises are at the manager's discretion and require them to stick their neck out, which they only do for people they like and trust; reliable delivery is what earns that trust.",
+   "how": "Ask in a 1:1 what you can take off their plate and do it well; do assigned work fast and well, ask for more, repeat. Once trust is high, ask for work that will land a promotion, and for a raise at review time.",
+   "backfires_when": null,
+   "term": "solid delivery is the currency of trust",
+   "evidence": "assertion",
+   "domain": "D7",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "1on1-manager",
+    "promo-case",
+    "comp-negotiation"
+   ],
+   "quote": "getting promoted requires that your boss sticks their neck out for you they don't do that to people that they don't like",
+   "where": "6SVg2qtRKc4 [00:00]"
+  },
+  {
+   "claim": "Expect to demonstrate next-level performance before promotion, and recognize that the next level is often a different job (e.g. leadership), not more of the same.",
+   "mechanism": "To avoid promoting people to incompetence, companies require operating at the next level first; when that level needs leadership, being a great coder isn't sufficient and it feels like doing two jobs.",
+   "how": "Identify what the next level actually requires and rethink how you spend your current time so you can do it, rather than piling it on top.",
+   "backfires_when": null,
+   "term": "anti-Peter Principle",
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "you have to operate at the next level for some amount of time before you're considered for a promotion the problem is when the next level requires you to do a different job",
+   "where": "Y-q6IP0_Gbg [00:00]"
+  },
+  {
+   "claim": "Stand out by being distinctly different on one meaningful dimension rather than slightly better on the standard ones.",
+   "mechanism": "Reviewers facing hundreds of identical candidates (same degrees, stacks, side projects, certificates) suffer choice paralysis; only a clear outlier draws the eye.",
+   "how": "Stop adding more of what everyone has (to-do apps, framework lists, standard certs); pick one dimension that matters and become notably different there.",
+   "backfires_when": null,
+   "term": "outlier",
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "interview"
+   ],
+   "quote": "you don't have to be an outlier in every Dimension you don't need to be the best at everything you just need to be notably different in one meaningful way",
+   "where": "m6FowNMjoes [00:00]"
+  },
+  {
+   "claim": "When onboarding, sort what you learn into facts, procedures, concepts and questions as you take notes.",
+   "mechanism": "Different kinds of knowledge need different handling, and the brain is bad at structuring information after the fact; questions reveal assumptions and gaps.",
+   "how": "Keep four headings in your notes; categorize each new item as you hear it; if unsure, put it in questions.",
+   "backfires_when": null,
+   "term": "four buckets of knowledge",
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "When you're taking notes, create four distinct headings: facts, procedures, concepts, and questions.",
+   "where": "0lOgFcMnJeI [01:01]"
+  },
+  {
+   "claim": "Learn team procedures by shadowing or doing them with an expert watching, not by passively reading runbooks.",
+   "mechanism": "Procedures are learned by doing; experienced people see the time as an investment and suddenly make time, and they share what isn't written down.",
+   "how": "Ask to shadow the next time they do the task, or better, ask to drive while they watch; ask questions and fix the docs on the spot.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "When it comes to procedure, the best way to learn is by doing, not passively reading about how to do it.",
+   "where": "vuHe7pKT67c [00:00]"
+  },
+  {
+   "claim": "To learn a complex system fast, sketch your current understanding first and ask an expert to correct the diagram.",
+   "mechanism": "Experts don't know what you know; a diagram exposes your model so they can spot what's wrong or missing. Experts love correcting diagrams but hate drawing from scratch.",
+   "how": "Draw boxes and connections before the meeting, present the diagram, ask where you're off, and hand them the pen. Accept looking ignorant; get to this stage as early as possible.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "new-role",
+    "design-review"
+   ],
+   "quote": "Experts love correcting diagrams and they hate creating them from scratch.",
+   "where": "PIVxP3li-Kc [01:00]"
+  },
+  {
+   "claim": "Managers judge potential by your performance trend, so own mistakes and show a consistent upward trajectory.",
+   "mechanism": "Managers project trend lines into the future; steady improvement after a rough start reads as high potential, while inconsistency and blame-shifting make the trend unreadable.",
+   "how": "Treat early mistakes as a baseline, own them, visibly improve project over project and avoid regressing; never blame others.",
+   "backfires_when": "Performance is inconsistent; then no trend line can be drawn.",
+   "term": "potential",
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [
+    "promo-case",
+    "calibration",
+    "receiving-criticism"
+   ],
+   "quote": "Potential is about your relative performance trend over time.",
+   "where": "pURzxK34hP8 [00:00]"
+  },
+  {
+   "claim": "Show ownership through small acts of follow-through, such as finding the answer to a question outside your area.",
+   "mechanism": "People who visibly care about outcomes get labelled high performers and remembered as reliable, and it takes little extra work; caring also protects against burnout and resentment.",
+   "how": "Instead of 'not my department', say you'll find out who knows and follow up by a set time; do existing work with craft, care and attention to detail.",
+   "backfires_when": null,
+   "term": "ownership",
+   "evidence": "first-hand",
+   "domain": "D9",
+   "domains2": [
+    "D12"
+   ],
+   "situations": [],
+   "quote": "People who take ownership at work are always labeled as high performers. This doesn't mean doing more work. It just means demonstrating that you care about your work, not just doing it.",
+   "where": "Vx4-6cDYvAs [00:00]"
+  },
+  {
+   "claim": "When you don't know something at work, admit it and then show how quickly you can close the gap.",
+   "mechanism": "High potential is read as learning speed, not existing knowledge; faking it keeps you lost and can push you to give up.",
+   "how": "Tell your manager you're lost, get connected with a senior engineer, crash-course docs and diagrams and ask many questions until you can contribute.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [
+    "D9",
+    "D11"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "When you don't know something at work, don't hide it. Own it, then demonstrate how quickly you can close that gap.",
+   "where": "KvAdErRPCvE [01:01]"
+  },
+  {
+   "claim": "Faced with an ambiguous mandate, first decide what type of clarity would help (a metric, a framing question, boundaries, priorities) and work backwards from that.",
+   "mechanism": "Random research hoping direction appears just spins; knowing the form of clarity you need tells you which action produces it.",
+   "how": "Ask what would make this clear. Need a metric: list candidate metrics. Need constraints: check with stakeholders. Need principles: sponsor a workshop.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [],
+   "situations": [
+    "decision-request"
+   ],
+   "quote": "Dealing with ambiguity isn't about having the feeling of ambiguity go away. Instead, ask yourself, what type of thing would make the situation clear?",
+   "where": "HloBAAWg5e4 [00:00]"
+  },
+  {
+   "claim": "Turn a vague goal into actions by listing how you would guarantee failure, inverting each item, and repeating on any item that is still vague.",
+   "mechanism": "Failure modes are easier to name than a plan; inverting them yields concrete actions, and recursing stops when everything is doable right now.",
+   "how": "List ways to fail (e.g. pick tech before understanding problems, ignore cost, no success metric, skip testing), invert each into a to-do, recurse until each becomes something you could schedule (e.g. shadowing a specific person).",
+   "backfires_when": null,
+   "term": "recursive inversion",
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [],
+   "situations": [
+    "decision-request",
+    "written-proposal"
+   ],
+   "quote": "Keep recursing until every item becomes a concrete action plan you could do right now. That's your recursive base case.",
+   "where": "0nWg4rBXVGI [01:01]"
+  },
+  {
+   "claim": "Navigate ambiguity by logging every question with its answer and who might know, then use the chain of answers to bring others along.",
+   "mechanism": "Each good question eliminates possibilities; unanswered questions mark the boundary of current knowledge; answers spawn sharper questions, and the chain makes good source material for a doc or presentation.",
+   "how": "Three columns: question, answer, who might know. List 15-20 questions (e.g. why now, what triggered this, build or buy), chase owners, and turn the resulting chain into a document that shows people the path forward.",
+   "backfires_when": null,
+   "term": "20 questions framework",
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D5"
+   ],
+   "situations": [
+    "decision-request",
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "quote": "All you have to do is create three columns. the question, the answer, and who might know.",
+   "where": "aZpQaJEnfng [00:00]"
+  },
+  {
+   "claim": "Say yes to rare opportunities such as a management role when they appear, since they don't wait and are often reversible.",
+   "mechanism": "Openings like a team needing a manager come and go quickly; trying it gives you information, and you can usually return to the IC track.",
+   "how": "If you're a credible candidate (e.g. already tech lead), try it, using your own list of bad-manager behaviours to avoid.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "And the second reason I I I said yes because these opportunities don't come often.",
+   "where": "Z5YVjVKAqJw [00:00]"
+  },
+  {
+   "claim": "To catch management's eye, first crush your assigned work, then make sure extra activities help your team and company rather than just you.",
+   "mechanism": "Managers reward reliable delivery and contributions tied to team or business goals; self-promotional extras like unrelated conference talks don't count at promotion time.",
+   "how": "Onboard fast, get feedback, emulate the best engineers, deliver reliably; tie any visible extra work (talks, initiatives) to a team goal such as recruiting.",
+   "backfires_when": "The extra work, however impressive, doesn't help your team or business; it won't count.",
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D9",
+   "domains2": [
+    "D7"
+   ],
+   "situations": [
+    "promo-case"
+   ],
+   "quote": "The key thing is you're interested in helping the team and helping the company.",
+   "where": "IH3lL6qxSSI [00:00]"
+  },
+  {
+   "claim": "Treat energy as a key resource: seek high-energy teams and environments, and do the things that refill you.",
+   "mechanism": "With energy, people get things done with or without tools; high-energy companies ship faster, and in-person time or hands-on work can recharge people.",
+   "how": "When choosing a company, gauge its energy; refill your own bank through in-person interactions or doing work yourself that you enjoy.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D12",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [],
+   "quote": "join a company like how much energy do they have cuz if you're at a high energy place you'll go so much further.",
+   "where": "9LPIIrAS3Gw [01:00]"
+  },
+  {
+   "claim": "Do the minimum a task actually requires instead of gold-plating low-value work, and use the saved time to do more.",
+   "mechanism": "Efficiency lets you take on more projects, which gets you labelled higher-level; over-careful process on trivial tasks burns days.",
+   "how": "Judge how much rigor each task deserves; dispatch small items quickly rather than writing detailed estimates for each.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [],
+   "quote": "Doing the bare minimum in many cases is critical to being efficient.",
+   "where": "iRij6nd1DgI [00:00]"
+  },
+  {
+   "claim": "Go deep and understand every step of what you work on, even manually, to become the expert people call into the room.",
+   "mechanism": "Deep understanding is undervalued and slow but compounds into staff-level expertise that looks like magic to others.",
+   "how": "Rather than delegating understanding to AI or frameworks, trace each step yourself and do things manually when it builds understanding.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "anecdote",
+   "domain": "D8",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [],
+   "quote": "when you go down and understand every single step it takes longer but eventually you will become that expert and suddenly you become this senior and staff level engineer",
+   "where": "iLBe0LVp-9I [00:00]"
+  },
+  {
+   "claim": "Managers of technical teams should be able to go deep into the work their people do.",
+   "mechanism": "Working with developers is much harder when you can't get into the details; non-technical managers often struggle and burn out.",
+   "how": "Learn what your team does well enough to explain any outage, without stepping in to take over their work.",
+   "backfires_when": "Mindset matters more than background; some curious non-technical managers succeed, but it's much harder.",
+   "term": "go deep",
+   "evidence": "anecdote",
+   "domain": "D10",
+   "domains2": [],
+   "situations": [
+    "incident-postmortem"
+   ],
+   "quote": "if you cannot do the work that people do under you, you're going to have a problem.",
+   "where": "qn6tuqCfjXc [01:00]"
+  },
+  {
+   "claim": "Don't assume managers have been trained; most engineering managers learned on the job.",
+   "mechanism": "Engineers often expect managers to have secret training, but most had little or none and are suddenly authority figures, often lonelier and less candid than before.",
+   "how": "Calibrate expectations of your manager; they're figuring it out too. If you become one, find peer managers to talk honestly with.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D7",
+   "domains2": [
+    "D10"
+   ],
+   "situations": [
+    "1on1-manager",
+    "new-role"
+   ],
+   "quote": "Most managers, most engineering managers you meet have probably had zero training and even if they would, it's kind of like ad hoc.",
+   "where": "UJXZdUCPaFc [00:00]"
+  },
+  {
+   "claim": "Invest in relationships and trust, because people open doors for those they like and trust over those who are merely smartest or right.",
+   "mechanism": "Decision-makers favour people they feel a connection with; technical people undervalue this because they identify with what they know.",
+   "how": "Deliberately build relationships with the people who make decisions and open doors, alongside technical skill.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D1",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "networking"
+   ],
+   "quote": "they will open them for the person they like and trust more than the person who's smartest or the or quote unquote right because they don't know that person. They don't feel a connection.",
+   "where": "DnAhFNv21oE [00:00]"
+  },
+  {
+   "claim": "Accept some risk-taking if you want to be seen as a high performer; the always-safe path gets eclipsed.",
+   "mechanism": "Some risk-takers succeed through skill or luck and claim it as skill, moving up faster than those who played safe.",
+   "how": "Deliberately take on some bets with uncertain outcomes, accepting that some will fail.",
+   "backfires_when": "Some risk-takers fail and may be judged poorly.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [],
+   "situations": [],
+   "quote": "If you don't take any risks, you will be eclipsed by people who do.",
+   "where": "xsDgipDQhUM [00:00]"
+  },
+  {
+   "claim": "Bring ideas to senior leaders collaboratively, not with an 'I've got it all figured out' attitude, and show you're thinking about improving the wider system.",
+   "mechanism": "Execs find arrogance off-putting even with good ideas; curiosity plus thinking beyond your assigned box signals talent.",
+   "how": "Frame ideas as invitations ('I have this interesting idea, do you think it's cool too?') and show how it improves the system you work in, not just your piece.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D2",
+   "domains2": [
+    "D7",
+    "D8"
+   ],
+   "situations": [
+    "exec-update",
+    "skip-level"
+   ],
+   "quote": "You can have a very smart person who brings you what is a good idea but with a chip on their shoulder of I've got this all figured out and you need to do this.",
+   "where": "pXZw6zyrKl0 [00:00]"
+  },
+  {
+   "claim": "Set goals ambitious enough that you'd hit roughly 70% and miss 30%; 100% success means you aimed too low.",
+   "mechanism": "Hitting everything signals sandbagging and limits growth; some failure is the price of stretch.",
+   "how": "Calibrate goals so a sizeable share is uncertain, and be comfortable reporting some misses.",
+   "backfires_when": null,
+   "term": "70/30 rule",
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "exec-update"
+   ],
+   "quote": "So we roughly expect you to fail 30% of your goals and succeed in 70% of your goals.",
+   "where": "VVoBJbf6EBA [00:00]"
+  },
+  {
+   "claim": "Growth past senior levels comes from building relationships and influencing larger scopes, not just writing better code.",
+   "mechanism": "Every engineering job is ultimately about interacting with other humans; larger scope requires influence across people.",
+   "how": "Deliberately work on relationship building and on influencing progressively bigger scopes.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [],
+   "quote": "any job even being a software engineer at the end of the day is is about interacting with other human beings. So you have to figure out how do you build relationships.",
+   "where": "tQJ33dY8xiY [00:00]"
+  },
+  {
+   "claim": "Leaders can pressure-test a team's assumptions by floating a credible-but-unlikely opposing idea and seeing whether people push back.",
+   "mechanism": "Holding the opposite opinion forces the group to articulate its reasoning and shows whether they'll challenge the boss.",
+   "how": "Propose an idea in the realm of credible but probably wrong; listen to the argument and how hard they push back. As an IC, recognize this test and push back with reasons.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D10",
+   "domains2": [
+    "D3"
+   ],
+   "situations": [
+    "meeting-facilitation",
+    "pushback-from-senior"
+   ],
+   "quote": "I like to pressure test the assumptions that my team is making. It is a good position to hold the opposite opinion of the group.",
+   "where": "MsCUdW6WFAg [00:00]"
+  },
+  {
+   "claim": "To change an org-wide policy, first confirm others agree it's a problem, then write a policy proposal.",
+   "mechanism": "Gathering agreement builds a coalition and evidence; a written proposal gives leadership something concrete to decide on.",
+   "how": "Ask stakeholders 'do people agree this is bad?', collect supporters and data, write the doc, and get it to the decision-makers.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D8",
+   "domains2": [
+    "D2",
+    "D1"
+   ],
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "quote": "I think I started with Do people agree that this is bad? And a bunch of our HRs chimed in saying, \"I agree it's bad.\"",
+   "where": "BHgA8wlL1DA [00:00]"
+  },
+  {
+   "claim": "Lean into where the industry's growth is heading and keep up with it hands-on.",
+   "mechanism": "Being immersed where growth is happening drives fast career growth; dismissing fast-changing tech on stale impressions leaves you behind.",
+   "how": "Use new tools regularly, see how others use them, follow the news, and have opinions on how to make you and your team faster.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D8"
+   ],
+   "situations": [],
+   "quote": "If you really want fast career growth, you figure out how you make yourself and your team the fastest possible and have opinions on it.",
+   "where": "79bFC3V19V4 [00:00]"
+  },
+  {
+   "claim": "When you have someone's attention by default (an internship, a new role), use it to be impressive in whatever way is distinctly you.",
+   "mechanism": "The attention window is temporary; squandering it forfeits the easiest chance to make an impression.",
+   "how": "Apply yourself during that window in your own strength, whether depth, presentation or something else.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [
+    "D9"
+   ],
+   "situations": [
+    "new-role"
+   ],
+   "quote": "you have somebody's attention right now. And so, like, don't squander it.",
+   "where": "4fGHDelVqu8 [00:00]"
+  },
+  {
+   "claim": "Increase your surface area by doing visible work in public so opportunities can find you.",
+   "mechanism": "People can't hire or pick someone they never see; public work turns a random lottery into one you can improve your odds in.",
+   "how": "Stream, post work, participate in communities; stay pleasant and easy to talk to.",
+   "backfires_when": null,
+   "term": "surface area",
+   "evidence": "assertion",
+   "domain": "D9",
+   "domains2": [
+    "D11"
+   ],
+   "situations": [
+    "networking"
+   ],
+   "quote": "try to participate in things so that you can be seen because we don't have a way to find you otherwise",
+   "where": "2wAqjd-lgI8 [00:00]"
+  },
+  {
+   "claim": "When job hunting while employed, break preparation into small subtasks and form a mock-interview group with peers.",
+   "mechanism": "Small subtasks make a huge task achievable; a study group provides practice and accountability.",
+   "how": "Find coworkers or friends also interviewing, run mock interviews for each other, and schedule small chunks.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "we would give each other mock interviews and that really helped maintain accountabilities.",
+   "where": "3yaCq3HP5X0 [00:00]"
+  },
+  {
+   "claim": "In interviews, mention a concrete task where you used AI to show you work smart, while not depending on it blindly.",
+   "mechanism": "It signals both technical skill and efficiency to interviewers looking for AI fluency.",
+   "how": "In project stories, name one task where AI helped and how; be selective about tools and skeptical of output.",
+   "backfires_when": "Depending on AI 100% or 'vibe coding'.",
+   "term": null,
+   "evidence": "assertion",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [
+    "interview"
+   ],
+   "quote": "If you're able to like share in that interview that where you used AI to solve one task in the project, you're not only um showing your technical skills, but you're also showing that you work smart.",
+   "where": "HVZ-vEyQt5k [00:00]"
+  },
+  {
+   "claim": "Protect personal time with hard boundaries, because work expands to fill whatever time you give it.",
+   "mechanism": "Parkinson's law: freed-up capacity gets consumed by new commitments; without strict boundaries overwork erodes relationships.",
+   "how": "Set firm rules (e.g. phone down when out with family) and be deliberate about what new commitments you say yes to.",
+   "backfires_when": null,
+   "term": "Parkinson's law",
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [],
+   "situations": [
+    "saying-no"
+   ],
+   "quote": "there's this thing called Parkinson's law which is the idea that work expands to fill up all of the empty space",
+   "where": "VODqG1zx_-o [00:00]"
+  },
+  {
+   "claim": "Social skills can be learned like programming; small gestures like smiling and saying hi to colleagues open doors.",
+   "mechanism": "Many strong programmers hit career blocks from weak people skills; small warm signals start relationships.",
+   "how": "Greet people you know with a smile or hello; consider structured help such as CBT if social situations are hard.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D12",
+   "domains2": [
+    "D6"
+   ],
+   "situations": [
+    "small-talk"
+   ],
+   "quote": "if you see somebody that you know, just smiling at them or just saying hi, then it just opens up a lot of doors. I think anything can be learned.",
+   "where": "jlkV_-hW8pk [00:00]"
+  },
+  {
+   "claim": "If you want to found a company early in your career, first spend a year or two at an organization you admire.",
+   "mechanism": "That's where you meet future co-founders and first hires, and an established organization lends credibility a lone entrepreneur lacks.",
+   "how": "Join a respected company, build relationships with great people, then go out.",
+   "backfires_when": null,
+   "term": null,
+   "evidence": "first-hand",
+   "domain": "D11",
+   "domains2": [],
+   "situations": [],
+   "quote": "I would absolutely focus on finding an organization that you look up to and spending a year or two there because that's where you're going to meet your potential co-founder.",
+   "where": "DBU_GxjDnMA [00:00]"
+  }
+ ],
+ "cases": [
+  {
+   "situation": "In 2016 Steve was, by his account, the best engineer in his org and ready for promotion to principal engineer, but his manager wouldn't click the single button to start the promotion process.",
+   "roles": [
+    "narrator: senior engineer at Amazon",
+    "manager: unsupportive",
+    "later manager: supportive"
+   ],
+   "what_happened": "He ignored the signal to leave and stayed. Three years later a great manager, before leaving, properly transferred his packet and put in a good word, and he was promoted shortly after. He estimates the 2.5-year delay cost well over $500,000 in compensation.",
+   "lesson": "An unsupportive manager blocks promotion no matter how good you are; change teams instead of waiting.",
+   "mistake": "Staying under a manager who wouldn't even initiate the promotion.",
+   "better_move": "Find another team as soon as the manager shows they won't sponsor you.",
+   "workplace_analog": null,
+   "principle_refs": [
+    12
+   ],
+   "domain": "D7",
+   "situations": [
+    "toxic-boss",
+    "promo-case"
+   ],
+   "where": "hc8X6RDh4ns [00:00]"
+  },
+  {
+   "situation": "Steve interviewed a candidate who had taken six months off for mental health and travel after maintaining a messy codebase; the move made sense and he expected a slam dunk.",
+   "roles": [
+    "narrator: interviewer",
+    "candidate: experienced coder returning from a break"
+   ],
+   "what_happened": "The candidate clearly knew how to code but hadn't prepared and completely bombed the interview.",
+   "lesson": "Interview skills atrophy; keep them warm with regular review even when not actively searching.",
+   "mistake": "Assuming coding ability alone would carry the interview after a long gap.",
+   "better_move": "Review interview material a little every day so relearning is quick.",
+   "workplace_analog": null,
+   "principle_refs": [
+    9
+   ],
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "OKMhTDvvIRw [00:00]"
+  },
+  {
+   "situation": "Thought experiment: Bob blasts his resume to hundreds of openings and isn't sure where he applied; Alice tracks every application, networking contact and practice problem in a spreadsheet.",
+   "roles": [
+    "Bob: unstructured job seeker",
+    "Alice: structured job seeker"
+   ],
+   "what_happened": "Alice also studies the core concepts behind problems that trip her up, spending a couple of serious hours a day. Steve bets on Alice.",
+   "lesson": "Structure and discipline counter the chaos of job searching and keep you ready for when the market picks up.",
+   "mistake": "Mass-applying without tracking.",
+   "better_move": "Track applications, outreach and practice systematically.",
+   "workplace_analog": null,
+   "principle_refs": [
+    26
+   ],
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "k3yaAMXSflo [00:00]"
+  },
+  {
+   "situation": "Three early-career candidates: Alice builds tutorial side projects, Bob keeps learning popular languages and frameworks, Charlie collects standard certificates.",
+   "roles": [
+    "Alice: side-project builder",
+    "Bob: framework collector",
+    "Charlie: certificate collector"
+   ],
+   "what_happened": "None of them gets hired faster. Their projects, stacks and certificates are what thousands of others have; a hiring manager won't notice someone 5% more colorful.",
+   "lesson": "Working hard at being identical doesn't differentiate you; become an outlier on one dimension that matters.",
+   "mistake": "Piling on the same credentials everyone has.",
+   "better_move": "Pick one meaningful dimension and be notably different on it.",
+   "workplace_analog": null,
+   "principle_refs": [
+    35
+   ],
+   "domain": "D11",
+   "situations": [
+    "interview"
+   ],
+   "where": "8HZVjWvbzJo [00:00]"
+  },
+  {
+   "situation": "Three employees: Alice is a consistent high performer; Bob is inconsistent and blames others when he messes up; Chad started badly but his last five projects trend upward.",
+   "roles": [
+    "Alice: consistent high performer",
+    "Bob: inconsistent, blames others",
+    "Chad: rough start, improving"
+   ],
+   "what_happened": "Steve says Chad is seen as the highest potential because managers project his upward trend into the future; Alice is high performance but low potential, and Bob's inconsistency prevents any trend line.",
+   "lesson": "Own mistakes and show steady improvement; potential is judged on trajectory.",
+   "mistake": "Bob's blame-shifting and inconsistency.",
+   "better_move": "Treat early mistakes as a baseline and demonstrate a non-regressing upward trend.",
+   "workplace_analog": null,
+   "principle_refs": [
+    39
+   ],
+   "domain": "D9",
+   "situations": [
+    "calibration",
+    "promo-case"
+   ],
+   "where": "pURzxK34hP8 [00:00]"
+  },
+  {
+   "situation": "At 12, Steve delivered newspapers in rainy Seattle and always bagged them and put them face-up on the doormat. Two weeks after he quit, customers complained about soaked papers thrown into bushes by his replacement.",
+   "roles": [
+    "narrator: paperboy",
+    "replacement: careless paperboy",
+    "customers"
+   ],
+   "what_happened": "His extra care took about five minutes but left customers happy, and they noticed immediately when it disappeared. He contrasts 'I don't know, not my department' with 'I don't know off the top of my head, but let me find out who can answer that and then I'll follow up by end of day over email.'",
+   "lesson": "Ownership means visibly caring about outcomes, not doing much more work, and it gets you remembered as reliable.",
+   "mistake": "The replacement rushed and didn't care about the customer outcome.",
+   "better_move": "Small extra steps that guarantee the result, such as following up on an unanswered question.",
+   "workplace_analog": "An engineer who, when asked something outside their area in a meeting, finds the owner and follows up by EOD gets labelled a high performer.",
+   "principle_refs": [
+    40
+   ],
+   "domain": "D9",
+   "situations": [],
+   "where": "Vx4-6cDYvAs [00:00]"
+  },
+  {
+   "situation": "In his first year at Amazon, Steve was put on the ordering system with no distributed-systems experience, surrounded by people fluent in load balancing and sharding.",
+   "roles": [
+    "narrator: new engineer",
+    "manager: supportive",
+    "senior engineer: mentor"
+   ],
+   "what_happened": "He first faked it and felt lost for weeks, then told his manager, 'I don't think I'm cut out for this. Maybe I should switch teams.' The manager replied that nobody was born with that knowledge and connected him with a senior engineer; after a two-week crash course he contributed by month end, and the project earned his first promotion.",
+   "lesson": "Admit gaps and show learning speed; high potential is about how quickly you get up to speed.",
+   "mistake": "Faking knowledge and nearly switching teams.",
+   "better_move": "Own the gap early and ask for a mentor and crash course.",
+   "workplace_analog": null,
+   "principle_refs": [
+    41
+   ],
+   "domain": "D12",
+   "situations": [
+    "new-role"
+   ],
+   "where": "KvAdErRPCvE [00:00]"
+  },
+  {
+   "situation": "A manager says 'figure out how we can use AI' with no specifics. Steve applies recursive inversion.",
+   "roles": [
+    "narrator: engineer given vague mandate",
+    "manager"
+   ],
+   "what_happened": "Failure list: pick the coolest tech without understanding problems, ignore cost, never define success, skip testing. Inverted into actions; 'interview users' was still vague, so he inverted again (only talking to managers or enthusiasts, asking leading questions), producing: shadow the people doing the work, map pain points before mentioning AI, talk to skeptics. The end result is a calendar invite to shadow Jennifer in customer service.",
+   "lesson": "Recursive inversion turns paralyzing ambiguity into concrete next steps.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    43
+   ],
+   "domain": "D8",
+   "situations": [
+    "decision-request"
+   ],
+   "where": "0nWg4rBXVGI [00:00]"
+  },
+  {
+   "situation": "At Microsoft the guest had a seemingly great, supportive manager who always gave a 'thumbs up, good job' when asked for feedback in 1:1s.",
+   "roles": [
+    "narrator: engineer at Microsoft (later EM at Uber)",
+    "manager 1: hands-off, no real feedback",
+    "manager 2: micromanager"
+   ],
+   "what_happened": "At review time he got an absolutely average rating, and when he asked what he could do better, the manager couldn't say anything. The next manager micromanaged. He kept a list of things not to do and, when offered management at Uber, took it as his chance to be the manager he wished he'd had.",
+   "lesson": "Vague positive feedback can hide a mediocre rating; and if you're offered the chance to manage, take it rather than just complain about managers.",
+   "mistake": "Taking 'good job' at face value without probing for specifics before review time.",
+   "better_move": "Push for concrete feedback and expectations well before reviews.",
+   "workplace_analog": null,
+   "principle_refs": [
+    45
+   ],
+   "domain": "D7",
+   "situations": [
+    "1on1-manager",
+    "calibration"
+   ],
+   "where": "PZavRz8ZRho [00:00]"
+  },
+  {
+   "situation": "An engineer gave two external conference talks presenting their company and expected it to help at promotion time.",
+   "roles": [
+    "narrator: engineer (later manager)",
+    "manager"
+   ],
+   "what_happened": "The manager rated them 'meets expectations'. Later, as a manager, they realized the talks didn't help the team or business, while staff engineers' talks were tied to a goal like driving recruitment.",
+   "lesson": "Visible extras only count when they serve team or business goals.",
+   "mistake": "Doing talks for personal visibility with no team goal.",
+   "better_move": "Tie external work to a team objective (e.g. recruiting) and make the link explicit.",
+   "workplace_analog": null,
+   "principle_refs": [
+    46
+   ],
+   "domain": "D9",
+   "situations": [
+    "promo-case"
+   ],
+   "where": "IH3lL6qxSSI [00:00]"
+  },
+  {
+   "situation": "The speaker and an office mate regularly got identical assignments of about 52 small items.",
+   "roles": [
+    "narrator: engineer",
+    "office mate"
+   ],
+   "what_happened": "The narrator did all of them in 45 minutes; the office mate spent two days, six hours a day, carefully writing detailed estimates for each.",
+   "lesson": "Matching effort to the task's value, sometimes doing the bare minimum, frees capacity that gets you seen as higher level.",
+   "mistake": "Over-processing trivial tasks.",
+   "better_move": "Do small items quickly and move on.",
+   "workplace_analog": null,
+   "principle_refs": [
+    48
+   ],
+   "domain": "D12",
+   "situations": [],
+   "where": "iRij6nd1DgI [00:00]"
+  },
+  {
+   "situation": "Booking.com reportedly decided engineering managers didn't need to be technical and hired a mix of former engineers and non-technical managers.",
+   "roles": [
+    "company: Booking.com",
+    "non-technical engineering managers"
+   ],
+   "what_happened": "A few years later most non-technical managers were struggling, and many went on months-long burnout leave because managing developers without being able to go into details was so much harder.",
+   "lesson": "Being able to go deep into your team's work matters for managers.",
+   "mistake": "Assuming management skills fully substitute for technical depth.",
+   "better_move": "Managers should learn enough to understand their team's work and outages.",
+   "workplace_analog": null,
+   "principle_refs": [
+    50
+   ],
+   "domain": "D10",
+   "situations": [
+    "hiring"
+   ],
+   "where": "qn6tuqCfjXc [01:00]"
+  },
+  {
+   "situation": "A guest who worked at Amazon then Facebook attended a Facebook performance review meeting.",
+   "roles": [
+    "narrator: engineer/manager",
+    "Facebook managers in calibration"
+   ],
+   "what_happened": "A manager proposed promoting an engineer who led two projects; a couple of quick questions were answered and the promotion was agreed in about 45 seconds, versus Amazon's promo documents that take dozens of hours. The guest argues promoting slightly early is less harmful than losing a high-potential person who gives up after cycles of hoop-jumping.",
+   "lesson": "Promotion processes differ widely by company; know your company's bar and process and adjust your evidence to it.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [],
+   "domain": "D9",
+   "situations": [
+    "calibration",
+    "promo-case"
+   ],
+   "where": "ZjwmnXzfKHs [00:00]"
+  },
+  {
+   "situation": "AWS's weekly ops meeting included top leadership, every distinguished and principal engineer and L7 manager, roughly $45,000 per hour of people in the room, reviewing ops issues across AWS.",
+   "roles": [
+    "AWS leadership",
+    "dev teams"
+   ],
+   "what_happened": "A 'wheel' was spun across every AWS dev team; whoever it landed on had to present, and people who weren't technical and got called out would be 'destroyed'.",
+   "lesson": "In high-stakes exec reviews, always be prepared to present your operational state in depth.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [],
+   "domain": "D5",
+   "situations": [
+    "exec-update",
+    "incident-postmortem",
+    "presenting"
+   ],
+   "where": "PdM0CGAGkbE [00:00]"
+  },
+  {
+   "situation": "Amazon had a policy that kept employees stuck on a team for 12 months, so organizational problems were only resolved by people quitting.",
+   "roles": [
+    "narrator: bar raiser",
+    "HR partners",
+    "Jeff Bezos and his team"
+   ],
+   "what_happened": "He asked HR colleagues whether they agreed the transfer policy was bad; many said yes. He wrote a policy proposal, HR compiled it into a doc that went to Jeff and his team, and the policy changed to freedom of movement.",
+   "lesson": "Build agreement that a problem exists, then put a written proposal in front of decision-makers.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    58
+   ],
+   "domain": "D8",
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "where": "BHgA8wlL1DA [00:00]"
+  },
+  {
+   "situation": "Steve quit his 18-year Amazon job expecting lots of free time as a full-time creator.",
+   "roles": [
+    "narrator: ex-principal engineer, creator"
+   ],
+   "what_happened": "His days filled up just as much: hiring a team, more content, a book, a studio, more projects.",
+   "lesson": "Work expands to fill available time; freed capacity doesn't become leisure without deliberate boundaries.",
+   "mistake": "Assuming removing one job would free time automatically.",
+   "better_move": null,
+   "workplace_analog": "Clearing your calendar by dropping a project won't give you focus time unless you protect it; new asks will fill it.",
+   "principle_refs": [
+    64
+   ],
+   "domain": "D12",
+   "situations": [
+    "saying-no"
+   ],
+   "where": "VODqG1zx_-o [00:00]"
+  },
+  {
+   "situation": "Steve's first job was being Chuck E. Cheese in costume, dealing with excited, troublemaking and scared kids.",
+   "roles": [
+    "narrator: costumed mascot",
+    "kids of different temperaments"
+   ],
+   "what_happened": "He adapted to each: high fives for excited kids, redirection toward parents for troublemakers, slow gentle approaches for scared ones. He later applied the same lesson as a principal engineer designing e-commerce systems.",
+   "lesson": "Understand your diverse audiences and tailor the experience to each.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": "Adjust how you approach each stakeholder: enthusiastic ones get momentum, resistant ones get redirection, anxious ones get a slower, gentler approach.",
+   "principle_refs": [],
+   "domain": "D2",
+   "situations": [],
+   "where": "W6CRToLYHig [00:00]"
+  },
+  {
+   "situation": "At Amazon, new engineers routinely got access to hundreds of pages of runbooks and architecture docs.",
+   "roles": [
+    "new engineers",
+    "experienced teammates"
+   ],
+   "what_happened": "They disappeared for weeks reading and still didn't feel ready. Steve's alternative is to ask, 'Hey, next time you need to do that thing, can I shadow you?' or 'Can I drive while you watch?'; teammates who had no time for knowledge transfer suddenly make time.",
+   "lesson": "Learn procedures by doing alongside experts, not by passive reading.",
+   "mistake": "Weeks of passive documentation reading.",
+   "better_move": "Ask to shadow or drive while an expert watches.",
+   "workplace_analog": null,
+   "principle_refs": [
+    37
+   ],
+   "domain": "D11",
+   "situations": [
+    "new-role"
+   ],
+   "where": "vuHe7pKT67c [00:00]"
+  },
+  {
+   "situation": "A guest was rejected 47 times before landing a first internship as a college freshman, and hundreds of times since.",
+   "roles": [
+    "narrator: software engineer"
+   ],
+   "what_happened": "She came to see rejection as not personal (a bad day, more qualified candidates), which made her comfortable applying even to companies she thought were out of reach and got her more opportunities.",
+   "lesson": "Depersonalizing rejection keeps you putting yourself out there.",
+   "mistake": null,
+   "better_move": null,
+   "workplace_analog": null,
+   "principle_refs": [
+    23
+   ],
+   "domain": "D12",
+   "situations": [
+    "interview"
+   ],
+   "where": "5EonFsXaZSg [00:00]"
+  }
+ ],
+ "phrasings": [
+  {
+   "use_when": "In a 1:1, looking to build trust and take load off your manager",
+   "line": "is there something I can do for you so that you don't have to",
+   "avoid": false,
+   "instead": null,
+   "why": "Taking things off the manager's plate and then delivering to a high standard builds the trust that leads to promotion-worthy work.",
+   "domain": "D7",
+   "situations": [
+    "1on1-manager"
+   ],
+   "where": "6SVg2qtRKc4 [00:00]"
+  },
+  {
+   "use_when": "Asked in a meeting about something you don't know or don't own",
+   "line": "I don't know. That's not my department.",
+   "avoid": true,
+   "instead": "I don't know off the top of my head, but let me find out who can answer that and then I'll follow up by end of day over email.",
+   "why": "The ownership version costs one question and one email but gets you remembered as helpful and reliable.",
+   "domain": "D9",
+   "situations": [],
+   "where": "Vx4-6cDYvAs [01:00]"
+  },
+  {
+   "use_when": "New on a team that has documented procedures you need to learn",
+   "line": "Hey, next time you need to do that thing, can I shadow you?",
+   "avoid": false,
+   "instead": null,
+   "why": "Experienced people see teaching as an investment and make time, sharing the unwritten knowledge.",
+   "domain": "D11",
+   "situations": [
+    "new-role"
+   ],
+   "where": "vuHe7pKT67c [00:00]"
+  },
+  {
+   "use_when": "Learning a procedure from an expert",
+   "line": "Can I drive while you watch?",
+   "avoid": false,
+   "instead": null,
+   "why": "Doing beats reading; the expert corrects you live and points out what matters.",
+   "domain": "D11",
+   "situations": [
+    "new-role"
+   ],
+   "where": "vuHe7pKT67c [01:00]"
+  },
+  {
+   "use_when": "Getting facetime with an expert on a system you're learning, with your own sketch prepared",
+   "line": "Here's my current highle understanding of how all of these pieces fit together. Can you tell me where I'm off?",
+   "avoid": false,
+   "instead": null,
+   "why": "Experts don't know what you know; a diagram to correct gets you a targeted explanation fast.",
+   "domain": "D8",
+   "situations": [
+    "new-role",
+    "design-review"
+   ],
+   "where": "PIVxP3li-Kc [00:00]"
+  },
+  {
+   "use_when": "Opening a conversation at a networking event",
+   "line": "so what do you do",
+   "avoid": true,
+   "instead": "so tell me about yourself",
+   "why": "The open question lets people share what's on their mind and leads to a deeper conversation.",
+   "domain": "D6",
+   "situations": [
+    "networking",
+    "small-talk"
+   ],
+   "where": "_x8cv-rSKPg [00:00]"
+  },
+  {
+   "use_when": "Reconnecting with someone you haven't talked to in a while",
+   "line": "hey was thinking about you the other day remember when [shared good time] what are you up to",
+   "avoid": false,
+   "instead": null,
+   "why": "Recalling a shared good moment reliably gets a positive response.",
+   "domain": "D11",
+   "situations": [
+    "networking"
+   ],
+   "where": "MEbpm-Xo1Eg [00:00]"
+  },
+  {
+   "use_when": "Writing or reviewing product requirements",
+   "line": "I'd like the system to do X so that customers can do Y",
+   "avoid": false,
+   "instead": null,
+   "why": "The customer context lets engineers choose good solutions in complex systems.",
+   "domain": "D8",
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "where": "sglsqMSHkeA [00:00]"
+  },
+  {
+   "use_when": "Handed a vague mandate and unsure where to start",
+   "line": "How would I guarantee failure?",
+   "avoid": false,
+   "instead": null,
+   "why": "Listing failure modes and inverting them produces a concrete action plan.",
+   "domain": "D8",
+   "situations": [
+    "decision-request"
+   ],
+   "where": "0nWg4rBXVGI [00:00]"
+  },
+  {
+   "use_when": "Investigating an ambiguous initiative from leadership",
+   "line": "Why AI now? What triggered this?",
+   "avoid": false,
+   "instead": null,
+   "why": "Asking what triggered the mandate surfaces the real problem and who to ask.",
+   "domain": "D8",
+   "situations": [
+    "decision-request",
+    "exec-update"
+   ],
+   "where": "aZpQaJEnfng [00:00]"
+  },
+  {
+   "use_when": "Pitching an idea to a senior leader",
+   "line": "I've got this all figured out and you need to do this.",
+   "avoid": true,
+   "instead": "I have this really interesting idea. Do you think it's cool too?",
+   "why": "Execs find arrogance off-putting; a collaborative framing signals talent.",
+   "domain": "D2",
+   "situations": [
+    "exec-update",
+    "skip-level"
+   ],
+   "where": "pXZw6zyrKl0 [00:00]"
+  },
+  {
+   "use_when": "Starting a campaign to change a broken org policy",
+   "line": "Do people agree that this is bad?",
+   "avoid": false,
+   "instead": null,
+   "why": "Confirming shared pain builds a coalition before you write the proposal.",
+   "domain": "D8",
+   "situations": [
+    "written-proposal",
+    "cross-team-alignment"
+   ],
+   "where": "BHgA8wlL1DA [00:00]"
+  },
+  {
+   "use_when": "A new hire tells you they feel out of their depth and want to switch teams",
+   "line": "none of these people were born with that knowledge. It'd actually be really weird if you knew what you were doing.",
+   "avoid": false,
+   "instead": null,
+   "why": "It normalizes the learning gap, keeping a promising person on the team long enough to ramp up.",
+   "domain": "D10",
+   "situations": [
+    "new-role",
+    "giving-feedback"
+   ],
+   "where": "KvAdErRPCvE [00:00]"
+  }
+ ],
+ "notes": ""
+}

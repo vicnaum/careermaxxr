@@ -1,0 +1,530 @@
+[
+  {
+    "id": "s01",
+    "query": "principal eng from platform torched my design doc in review, called the event-sourcing approach 'resume-driven' in front of like 15 people. I think he's wrong on the merits but I froze and said 'fair point'. round two is thursday, how do I handle it",
+    "situation": "pushback-from-senior",
+    "expected": [
+      "D3.060",
+      "D8.188",
+      "D3.132",
+      "D2.041",
+      "D8.105",
+      "D6.113"
+    ],
+    "acceptable": [
+      "D3.131",
+      "D3.137",
+      "D1.124",
+      "D2.067",
+      "D8.189",
+      "D3.222",
+      "D2.040",
+      "D3.142"
+    ]
+  },
+  {
+    "id": "s02",
+    "query": "Our migration has been blocked for 6 weeks on the identity team shipping one API change. Their EM keeps saying it's 'on the roadmap' and my director keeps asking me why we're late. I don't want to go nuclear but I'm running out of patience.",
+    "situation": "cross-team-alignment",
+    "expected": [
+      "D8.152",
+      "D8.264",
+      "D1.076",
+      "D7.034",
+      "D4.013",
+      "D2.095"
+    ],
+    "acceptable": [
+      "D7.061",
+      "D1.075",
+      "D7.040",
+      "D3.104",
+      "D4.014",
+      "D2.099",
+      "D7.079",
+      "D8.265"
+    ]
+  },
+  {
+    "id": "s03",
+    "query": "I have 10 minutes with our VP Eng on Monday to update her on the storage re-platform. We're about 6 weeks behind, the risk is real, and last time she cut me off two slides in. How should I structure it?",
+    "situation": "exec-update",
+    "expected": [
+      "D5.011",
+      "D5.095",
+      "D3.185",
+      "D7.076",
+      "D5.080",
+      "D7.075"
+    ],
+    "acceptable": [
+      "D5.103",
+      "D5.062",
+      "D2.097",
+      "D5.053",
+      "D6.254",
+      "D7.042",
+      "D6.230",
+      "D7.034"
+    ]
+  },
+  {
+    "id": "s04",
+    "query": "I've been Staff for 3 years and honestly think I'm already operating at Principal - I drove the org-wide API strategy and mentor four seniors. How do I ask for the promo without sounding entitled, and what does the case actually need?",
+    "situation": "promo-case",
+    "expected": [
+      "D9.031",
+      "D9.018",
+      "D9.019",
+      "D9.043",
+      "D9.065",
+      "D9.032"
+    ],
+    "acceptable": [
+      "D9.073",
+      "D9.074",
+      "D9.020",
+      "D9.085",
+      "D9.064",
+      "D7.080",
+      "D9.075",
+      "D9.088"
+    ]
+  },
+  {
+    "id": "s05",
+    "query": "My manager keeps saying 'you're doing great' in 1:1s, but when I asked about putting me up for promo this cycle he went vague and said 'maybe next half'. That's the third time. I'm starting to think he's never going to go to bat for me.",
+    "situation": "1on1-manager",
+    "expected": [
+      "D7.081",
+      "D9.033",
+      "D9.043",
+      "D7.087",
+      "D11.037",
+      "D9.031"
+    ],
+    "acceptable": [
+      "D9.032",
+      "D9.038",
+      "D9.027",
+      "D11.001",
+      "D9.020",
+      "D7.065",
+      "D7.082",
+      "D9.075"
+    ]
+  },
+  {
+    "id": "s06",
+    "query": "We got a new director last month and she's now my skip-level. Zero contact so far except one all-hands. I have a 30 minute intro skip-level with her next week - what should I actually do with it?",
+    "situation": "skip-level",
+    "expected": [
+      "D7.074",
+      "D9.043",
+      "D2.001",
+      "D9.053",
+      "D7.078",
+      "D2.050"
+    ],
+    "acceptable": [
+      "D5.053",
+      "D2.064",
+      "D9.048",
+      "D7.077",
+      "D1.044",
+      "D9.100",
+      "D5.163",
+      "D9.037"
+    ]
+  },
+  {
+    "id": "s07",
+    "query": "senior EM talks over me in every architecture sync, I'm mid-sentence and he just starts 'yeah so what we should do is...' - 4 times yesterday and people noticed. how do I make it stop without looking petty?",
+    "situation": "being-interrupted",
+    "expected": [
+      "D6.137",
+      "D3.322",
+      "D6.143",
+      "D6.142",
+      "D6.140"
+    ],
+    "acceptable": [
+      "D3.325",
+      "D6.141",
+      "D3.321",
+      "D6.085",
+      "D6.139",
+      "D6.144",
+      "D3.236",
+      "D12.009"
+    ]
+  },
+  {
+    "id": "s08",
+    "query": "The postmortem draft for last week's outage basically says my config change caused it. It was a contributing factor, but the real problem is the infra team skipped the canary stage. Review meeting is tomorrow with my director in the room and I'm furious.",
+    "situation": "being-blamed",
+    "expected": [
+      "D12.113",
+      "D3.284",
+      "D3.290",
+      "D3.285",
+      "D12.005",
+      "D3.119"
+    ],
+    "acceptable": [
+      "D3.120",
+      "D3.302",
+      "D12.114",
+      "D3.288",
+      "D3.289",
+      "D8.306",
+      "D3.301",
+      "D3.283"
+    ]
+  },
+  {
+    "id": "s09",
+    "query": "Our PM keeps adding 'small' asks to the Q3 launch - this week it's SSO and audit logs, 'should be quick'. We're already at capacity and the date isn't moving. I'm the tech lead and need to push back without becoming the 'no' guy.",
+    "situation": "scope-negotiation",
+    "expected": [
+      "D4.073",
+      "D4.080",
+      "D8.276",
+      "D8.233",
+      "D12.143",
+      "D4.074"
+    ],
+    "acceptable": [
+      "D8.039",
+      "D12.145",
+      "D7.066",
+      "D4.013",
+      "D2.144",
+      "D7.034",
+      "D12.142",
+      "D8.263"
+    ]
+  },
+  {
+    "id": "s10",
+    "query": "Got an offer from another company, roughly 30% more total comp. I actually like my team, and when I told my manager she said she'll 'see what she can do' on a counter. How do I play this without burning the relationship, and should I even take a counter?",
+    "situation": "comp-negotiation",
+    "expected": [
+      "D4.001",
+      "D4.002",
+      "D11.015",
+      "D4.063",
+      "D11.035",
+      "D12.293"
+    ],
+    "acceptable": [
+      "D4.003",
+      "D11.042",
+      "D11.152",
+      "D4.092",
+      "D11.038",
+      "D11.033",
+      "D4.064",
+      "D11.153"
+    ]
+  },
+  {
+    "id": "s11",
+    "query": "in the quarterly review a staff peer presented the caching redesign as 'his team's idea' - it was literally my RFC from Feb, he even reused my diagrams, and my director was nodding along. I'm livid, do I say something??",
+    "situation": "credit-stolen",
+    "expected": [
+      "D3.293",
+      "D3.105",
+      "D1.063",
+      "D9.053",
+      "D12.025",
+      "D1.086"
+    ],
+    "acceptable": [
+      "D3.028",
+      "D12.005",
+      "D9.073",
+      "D9.071",
+      "D3.104",
+      "D1.085",
+      "D9.054",
+      "D12.003"
+    ]
+  },
+  {
+    "id": "s12",
+    "query": "Another staff engineer on my team leaves really condescending code review comments - two juniors told me privately they dread his reviews. He's not my report and he's well respected. I think I need to say something to him directly.",
+    "situation": "giving-feedback",
+    "expected": [
+      "D3.165",
+      "D10.033",
+      "D3.001",
+      "D10.029",
+      "D3.036",
+      "D10.032"
+    ],
+    "acceptable": [
+      "D3.178",
+      "D3.011",
+      "D10.035",
+      "D3.046",
+      "D3.105",
+      "D10.052",
+      "D3.330",
+      "D10.043"
+    ]
+  },
+  {
+    "id": "s13",
+    "query": "I'm presenting our platform roadmap at the company all-hands next Thursday - 800 people, CEO introducing me. I'm already losing sleep over it. Last time I spoke to a big room my voice shook and I rushed through everything.",
+    "situation": "presenting",
+    "expected": [
+      "D12.064",
+      "D12.065",
+      "D12.066",
+      "D6.228",
+      "D6.036",
+      "D6.235"
+    ],
+    "acceptable": [
+      "D12.067",
+      "D6.229",
+      "D12.071",
+      "D6.191",
+      "D12.069",
+      "D6.236",
+      "D6.130",
+      "D6.129"
+    ]
+  },
+  {
+    "id": "s14",
+    "query": "spent a month on a 25 page technical strategy for our data platform, shared it 2 weeks ago and got four comments, all typos. teams are still making exactly the decisions it argues against - what did I do wrong",
+    "situation": "written-proposal",
+    "expected": [
+      "D8.105",
+      "D5.028",
+      "D8.087",
+      "D8.073",
+      "D2.059",
+      "D8.079"
+    ],
+    "acceptable": [
+      "D5.002",
+      "D8.114",
+      "D8.107",
+      "D8.108",
+      "D5.011",
+      "D8.080",
+      "D8.082",
+      "D8.089"
+    ]
+  },
+  {
+    "id": "s15",
+    "query": "My manager yells in our 1:1s, rewrites history about what he asked for, and last week told me in front of the team that my work was 'amateur hour'. I've been here 8 months. Is this fixable or do I just leave?",
+    "situation": "toxic-boss",
+    "expected": [
+      "D7.090",
+      "D7.086",
+      "D1.085",
+      "D7.087",
+      "D12.225",
+      "D12.049"
+    ],
+    "acceptable": [
+      "D7.065",
+      "D3.320",
+      "D3.253",
+      "D3.263",
+      "D12.226",
+      "D11.034",
+      "D12.370",
+      "D3.191"
+    ]
+  },
+  {
+    "id": "s16",
+    "query": "rumors that another layoff round is coming in january and my org's main product missed targets two quarters straight, I can't focus. should I be quietly interviewing, and is there anything I can do to stay off the list?",
+    "situation": "layoffs",
+    "expected": [
+      "D11.179",
+      "D11.180",
+      "D12.294",
+      "D11.001",
+      "D9.028",
+      "D12.117"
+    ],
+    "acceptable": [
+      "D11.181",
+      "D9.068",
+      "D11.039",
+      "D1.051",
+      "D12.122",
+      "D12.221",
+      "D9.073",
+      "D11.057"
+    ]
+  },
+  {
+    "id": "s17",
+    "query": "Week 2 as a Staff Engineer at a new company. Everyone keeps asking what I think of their architecture and I can already see a bunch of problems. I don't want to be the new guy who trashes everything, but I was hired to raise the bar.",
+    "situation": "new-role",
+    "expected": [
+      "D11.155",
+      "D8.132",
+      "D11.157",
+      "D11.154",
+      "D11.158",
+      "D8.032"
+    ],
+    "acceptable": [
+      "D11.160",
+      "D11.164",
+      "D11.162",
+      "D11.163",
+      "D11.159",
+      "D7.023",
+      "D11.166",
+      "D11.167"
+    ]
+  },
+  {
+    "id": "s18",
+    "query": "There's a decision in three weeks on whether we standardize on Kafka or keep our homegrown queue. I'm not the decider - the infra director is - but I'm convinced the homegrown thing will sink us. How do I get my view to actually count?",
+    "situation": "decision-request",
+    "expected": [
+      "D8.111",
+      "D1.011",
+      "D8.105",
+      "D2.097",
+      "D2.042",
+      "D8.162"
+    ],
+    "acceptable": [
+      "D1.012",
+      "D8.106",
+      "D2.155",
+      "D2.098",
+      "D5.083",
+      "D2.041",
+      "D8.109",
+      "D2.161"
+    ]
+  },
+  {
+    "id": "s19",
+    "query": "Last time I presented the migration plan at eng leadership review, a director asked 'why should we trust this estimate when your team missed the last two?' and I got flustered and over-defended. I present the next phase in two weeks and I know he'll do it again.",
+    "situation": "presenting",
+    "expected": [
+      "D3.278",
+      "D6.113",
+      "D3.281",
+      "D6.230",
+      "D12.002",
+      "D10.007"
+    ],
+    "acceptable": [
+      "D3.279",
+      "D5.070",
+      "D6.073",
+      "D3.282",
+      "D5.102",
+      "D7.043",
+      "D6.064",
+      "D6.055"
+    ]
+  },
+  {
+    "id": "s20",
+    "query": "My manager said in my review that I 'over-explain' - apparently I give a five minute answer to a yes/no question and execs tune out. I know I do it, I just feel like if I don't give all the context people will misunderstand.",
+    "situation": null,
+    "expected": [
+      "D5.041",
+      "D5.061",
+      "D5.062",
+      "D5.011",
+      "D5.044",
+      "D6.057"
+    ],
+    "acceptable": [
+      "D5.043",
+      "D5.048",
+      "D6.268",
+      "D5.063",
+      "D6.073",
+      "D5.068",
+      "D5.042",
+      "D6.064"
+    ]
+  },
+  {
+    "id": "s21",
+    "query": "working till 10pm most nights, I'm the one everyone pings when anything breaks, calendar wall to wall, and I haven't written a line of the design I'm supposed to own this quarter. sunday nights I feel sick",
+    "situation": null,
+    "expected": [
+      "D12.222",
+      "D7.064",
+      "D9.103",
+      "D12.183",
+      "D12.180",
+      "D8.357"
+    ],
+    "acceptable": [
+      "D12.223",
+      "D12.189",
+      "D12.188",
+      "D12.219",
+      "D8.005",
+      "D12.181",
+      "D12.143",
+      "D12.144"
+    ]
+  },
+  {
+    "id": "s22",
+    "query": "My director said at mid-year that I need to 'show up more like a Staff engineer' and have 'more presence in the room'. My technical work is solid. I honestly don't know what she means or what I'm supposed to change.",
+    "situation": null,
+    "expected": [
+      "D3.294",
+      "D6.128",
+      "D12.316",
+      "D6.001",
+      "D9.002",
+      "D10.001"
+    ],
+    "acceptable": [
+      "D6.136",
+      "D8.188",
+      "D10.010",
+      "D6.030",
+      "D6.266",
+      "D9.135",
+      "D9.033",
+      "D10.005"
+    ]
+  },
+  {
+    "id": "s23",
+    "query": "every time we get in a room on the API versioning thing everyone nods, we agree on a plan, and 2 weeks later each team is doing its own thing like the meeting never happened. this is round 3",
+    "situation": null,
+    "expected": [
+      "D5.155",
+      "D8.273",
+      "D8.164",
+      "D2.139",
+      "D8.162",
+      "D2.057"
+    ],
+    "acceptable": [
+      "D8.073",
+      "D5.156",
+      "D8.088",
+      "D8.179",
+      "D8.087",
+      "D8.174",
+      "D1.011",
+      "D8.221"
+    ]
+  }
+]

@@ -1,0 +1,1215 @@
+{
+  "unit": "software-engineers-guidebook--06",
+  "source": {
+    "type": "book",
+    "title": "The Software Engineer's Guidebook",
+    "author": "Gergely Orosz",
+    "year": 2023
+  },
+  "principles": [
+    {
+      "claim": "Set the team's standards through your own hands-on work: the quality of your code, tests, reviews and oncall behaviour becomes the bar everyone else follows.",
+      "mechanism": "Junior colleagues treat senior engineers' output as the example; if the most senior person cuts corners, it legitimizes lower standards for everyone.",
+      "how": "Stay hands-on enough to plan, code, review and join oncall. When you do write code, make it count: well-documented, tested pull requests that model what good looks like, never sloppy half-baked PRs rushed out while 'in the zone'.",
+      "backfires_when": null,
+      "term": "lead by example",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [],
+      "quote": "If you want to maintain a high quality bar across the team, the best way is to lead by example and produce high-quality work.",
+      "where": "TAKEAWAYS"
+    },
+    {
+      "claim": "As a lead, aim for a team that can decide without you rather than one that waits for your decisions.",
+      "mechanism": "Teams where everyone feels they have a valid say regardless of title are more productive; independence removes the lead as a bottleneck.",
+      "how": "Take the lead when needed, but deliberately create space for others to voice ideas, take initiative and make decisions; measure yourself by team and project success, not by how often people turn to you.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [],
+      "quote": "A team in which people are more independent will almost always be more efficient than one where everyone waits for the tech lead to decide.",
+      "where": "TAKEAWAYS"
+    },
+    {
+      "claim": "Judge a staff+ title by the company's full career ladder, the business impact of the role, and its blast radius, not by the title itself.",
+      "mechanism": "Titles above senior vary widely between companies; the same title can mean influence over 10 engineers or 100+, and systems worth $1M or $500M.",
+      "how": "When comparing roles or offers, map the whole ladder (e.g. via Levels.fyi, with caution), ask what revenue/customers the role's systems touch, and how many engineers it typically affects.",
+      "backfires_when": "Comparison sites can make two positions look more comparable than they are; the devil lies in the details.",
+      "term": "blast radius",
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "interview",
+        "comp-negotiation"
+      ],
+      "quote": "These two positions are identical in title, but very different in expectations!",
+      "where": "ROLE-MODEL STAFF AND PRINCIPAL ENGINEERS"
+    },
+    {
+      "claim": "Treat yourself as a peer partner of your engineering and product managers and actively invest in that partnership, even though nobody will tell you to.",
+      "mechanism": "Staff+ engineers usually sit at the same level as EMs and senior PMs; the partnership expectation is real but unspoken, so it only happens if you build the trust.",
+      "how": "Put in the work alongside EMs and PMs on what matters, communicate openly, and take on shared strategy and roadmap work.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "This expectation is oftentimes unspoken, and it’s down to the staff+ engineer to put in the work and invest in strengthening this partnership.",
+      "where": "Staff+ is a partner of EMs and PMs"
+    },
+    {
+      "claim": "Learn the business vocabulary of North Stars, KPIs and OKRs so you can speak the same language as managers and translate goals into what engineers should care about.",
+      "mechanism": "Across many teams you can't reason project by project; leadership and PMs coordinate through these abstractions, and engineers tune out unless someone translates them.",
+      "how": "Understand what each goal and metric means and why it matters, then explain to your team in plain terms what to care about and why; use the same terms with EMs and PMs when shaping strategy and roadmap.",
+      "backfires_when": null,
+      "term": "North Star, KPIs, OKRs",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "As a staff+ engineer, you need to understand why these concepts are important and what they mean, and translate this for engineers on your team, so they understand what to care about and why.",
+      "where": "1. NORTHSTARS, KPIS, OKRS"
+    },
+    {
+      "claim": "Start from the objectives leadership cares about and work out how your team contributes, then co-write team OKRs with your PM and EM.",
+      "mechanism": "Team goals that ladder up to top-level objectives get support and make engineering work legible to the business.",
+      "how": "Read the company/org OKRs top-down, map your team's work to them, and help craft team OKRs that make business sense and that engineers understand, translating corporate jargon where needed.",
+      "backfires_when": "Obsessing over OKRs makes the team fixate on hitting a number rather than building the right thing for customers.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "cross-team-alignment"
+      ],
+      "quote": "If your company uses OKRs, understand which objectives and key results the leadership cares about, by starting at the top. Figure out how your team contributes to which objectives.",
+      "where": "1. NORTHSTARS, KPIS, OKRS"
+    },
+    {
+      "claim": "Question every metric and target brought to the table: is it the right thing, how could it be gamed, and what counter-metrics keep it honest?",
+      "mechanism": "Any target can be hit without real improvement; standout teams have engineers who challenge product's KPIs and OKRs rather than accept them.",
+      "how": "Ask (1) if this improves, will the business result follow? (2) how could a team hit it without real change? (3) which balancing metrics (benchmarks, p50/p95 latency, etc.) should be tracked alongside? Keep the bigger picture of customer satisfaction and churn in view.",
+      "backfires_when": "Focusing only on easily measured system characteristics can lose sight of harder-to-measure customer frustration and conversion.",
+      "term": "countermeasures",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "design-review",
+        "pushback-from-senior"
+      ],
+      "quote": "Question every single measurement brought to the table and investigate it from several angles:",
+      "where": "Are the right things being measured?"
+    },
+    {
+      "claim": "If your team has no product manager, do the product work yourself; if it has one, partner with them on it.",
+      "mechanism": "Product activities (knowing customers, measuring satisfaction, getting their roadmap input) still need doing; platform teams without PMs often have a knowledge gap here.",
+      "how": "Identify customers and personas, measure satisfaction via surveys or conversations with customer teams, and personally engage customers for roadmap input.",
+      "backfires_when": null,
+      "term": "product manager hat",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [],
+      "quote": "In the absence of a dedicated product manager, put on your product manager hat, and get to work on the activities mentioned above.",
+      "where": "Put on a product manager hat"
+    },
+    {
+      "claim": "Move from solving assigned problems to finding problems worth solving, by putting yourself in the customer's shoes.",
+      "mechanism": "Problem finding is a key differentiator between senior and staff+; you can only find real problems by experiencing how customers operate.",
+      "how": "Become a user of your product (test stores, test accounts for internal customers), read support tickets, listen to support calls, talk to support staff about common issues, join sales calls and user research sessions, read reviews, and volunteer for support triage.",
+      "backfires_when": null,
+      "term": "problem finding",
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [],
+      "quote": "Both senior engineers and staff+ engineers are expected to solve challenging problems: but staff+ engineers are also expected to find problems that are worth solving.",
+      "where": "Put yourself in the customer’s shoes"
+    },
+    {
+      "claim": "Research competitors yourself and share what you learn in a written comparison or SWOT document.",
+      "mechanism": "Engineers spot gaps product people and metrics miss; writing it up spreads the knowledge and forces strategic, business-owner thinking.",
+      "how": "Sign up to competitor products where possible; produce a comparison doc (UX flows with screenshots, features side by side, strategy, user feedback) or a SWOT analysis, and share it with your product counterpart and team for feedback.",
+      "backfires_when": null,
+      "term": "comparison document; SWOT",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D5"
+      ],
+      "situations": [
+        "written-proposal"
+      ],
+      "quote": "A great way to share your observations is to create a “comparison document” featuring your product and the competition.",
+      "where": "Know why customers use your product"
+    },
+    {
+      "claim": "Find out exactly why the business funds your team and what return it expects, and don't settle for shallow answers.",
+      "mechanism": "Knowing whether you are a profit or cost center and how your KPIs map to revenue, growth and cost tells you what work matters and how your team is valued.",
+      "how": "Ask your PM or EM, then dig: direct and indirect revenue/cost savings now and later, contribution to customer growth, effect on churn and retention.",
+      "backfires_when": null,
+      "term": "profit centers vs cost centers",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [],
+      "quote": "Don’t accept shallow answers and dig deep to understand why the business invests in your product and team.",
+      "where": "Understand the product’s business value"
+    },
+    {
+      "claim": "Hold 1:1s directly with the business stakeholders who depend on your product instead of relying solely on your PM.",
+      "mechanism": "You get unfiltered context, can stand in for the PM, and stakeholders start pinging you with engineering issues the PM would filter out; stakeholders welcome it because they feel neglected by engineering.",
+      "how": "With your PM's help, identify teams that use your product (ops, support, sales, marketing, finance) and reach out saying you want to learn about their area and how engineering might help them; give them undivided attention.",
+      "backfires_when": "If you have an excellent PM with strong stakeholder relationships, an extra contact may only add overhead. At political, low-trust companies, going to the business when your manager doesn't can be seen as rocking the boat.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "cross-team-alignment",
+        "networking"
+      ],
+      "quote": "However, it’s often the case that meeting business stakeholders and giving them your undivided attention in a 1:1, is an incredibly high-leverage activity you should do because:",
+      "where": "Have 1:1s with business stakeholders"
+    },
+    {
+      "claim": "Build relationships beyond engineering and product, including with groups that have nothing to do with your work.",
+      "mechanism": "Other disciplines and business areas give perspective and future collaborators; even unconnected groups broaden your view and form personal connections.",
+      "how": "Talk with design, data science, TPM, security, legal, the business teams you support, comms/PR, and occasionally unrelated groups. Create cheap serendipitous meetings: sit with strangers at lunch or coffee, get to know attendees at trainings, and ask what their area is, what's hard, and whether engineering can help.",
+      "backfires_when": "These conversations rarely pay off short-term; keep them cheap in time.",
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "networking",
+        "small-talk"
+      ],
+      "quote": "A mistake some staff+ people make is to only connect with engineers and product people while ignoring the wider business.",
+      "where": "Talk with people outside of engineering and product"
+    },
+    {
+      "claim": "Read leadership communications for the real, indirect message and verify your interpretation with managers afterwards.",
+      "mechanism": "Executives deliver sensitive news (e.g. deprioritization) through omission and hints rather than plain statements.",
+      "how": "Watch for clues: an area missing from listed investment areas, casual 'do more with less' remarks, cost-saving initiatives framed as 'the first of more'. After big announcements, check with PMs and EMs that you understood the real message, then translate it for your team.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "layoffs"
+      ],
+      "quote": "a CEO will rarely say an area is to get a lower priority in the coming period, even if it will",
+      "where": "Pay attention to communication from leadership"
+    },
+    {
+      "claim": "Ask to shadow product and business strategy meetings you aren't normally invited to.",
+      "mechanism": "Staff+ engineers usually get a seat at engineering planning only; sitting in on product/business strategy broadens understanding, and a listen-and-learn request is rarely refused.",
+      "how": "Ask your manager or product manager to let you attend a session purely to listen and learn.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "1on1-manager"
+      ],
+      "quote": "Talk to your manager or produc manager, and ask to attend a session where you can listen and learn. They’re unlikely to reject such a request!",
+      "where": "Get involved in strategy discussions"
+    },
+    {
+      "claim": "Seek out cross-functional projects, framing the request to your manager as helping the team execute, with team work first.",
+      "mechanism": "Cross-team work is the fastest route to business understanding and network; framing it as team-first avoids it looking like personal ambition.",
+      "how": "Tell your manager team projects come first but you'd be glad to help on cross-team initiatives; if trust is high, add that it helps you grow. Also talk to other teams, monitor RFCs/design docs and offer part-time help, and mentor engineers on other teams.",
+      "backfires_when": "How much you share about personal growth depends on the trust you've built with your manager.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "1on1-manager",
+        "cross-team-alignment"
+      ],
+      "quote": "Tell them your goal is to help the company and your team to execute better, meaning you put team projects first, and that if there are cross-team initiatives your team can help with, you’d be thrilled to.",
+      "where": "Work on cross-functional projects"
+    },
+    {
+      "claim": "Proactively hold 1:1s across your management chain, skip-levels, their peers and other engineering leaders to learn what leadership cares about.",
+      "mechanism": "Leaders reveal priorities and pain points in 1:1s, which surfaces high-value, low-hanging projects and helps you prioritize; leaders also often want input from engineers.",
+      "how": "Ask your manager about parts of the business you don't understand; set up 1:1s with skip-levels and visiting leaders without waiting for your manager to arrange them; connect other engineers with those leaders afterwards.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D7",
+      "domains2": [
+        "D8",
+        "D1"
+      ],
+      "situations": [
+        "skip-level",
+        "1on1-manager",
+        "networking"
+      ],
+      "quote": "they had 1:1s with pretty much their whole management chain, and the peers of their skip-level managers, in an effort to understand the business, and what mattered to engineering’s leadership.",
+      "where": "Have 1:1s with your manager and leadership chain"
+    },
+    {
+      "claim": "Regularly read product requirement documents in your area to anticipate business direction in your technical decisions.",
+      "mechanism": "PRDs capture upcoming business goals; seeing several together tells you how infrastructure needs to evolve before it is asked of you.",
+      "how": "Carve out dedicated time to read relevant PRDs and ask questions about anything unclear; where PRDs don't exist, get direction from conversations with product people.",
+      "backfires_when": null,
+      "term": "PRDs",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [],
+      "quote": "Spend time reading PRDs relevant for your business area: and ask questions when you find something unclear.",
+      "where": "Carve out dedicated time to read PRDs"
+    },
+    {
+      "claim": "Use the company's financial disclosures and leadership access to understand priorities and decide what to say yes to.",
+      "mechanism": "Earnings calls and analyst questions reveal information not communicated internally; at startups, founders, board priorities and pitch decks reveal goals directly.",
+      "how": "At public companies, review quarterly results and earnings call transcripts (numbers, highlighted investment areas, analyst questions, forward commitments). At startups, ask for business metrics, hold occasional catch-ups with founders about investor and board priorities, and ask to see the fundraising pitch deck.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "Knowing those goals will make it easier to decide which work to say “yes” to, and what to deprioritize.",
+      "where": "5. STARTUPS"
+    },
+    {
+      "claim": "Aim to be seen as influential, not political: gather support for things that benefit the team or org, not primarily yourself.",
+      "mechanism": "Influence and politics are the same activity; colleagues judge which it is by whether you appear to benefit at others' expense.",
+      "how": "Pair strong technical contribution with support-building for initiatives whose beneficiaries are visibly the team and organization; avoid making others' lives harder to help yourself or your in-group.",
+      "backfires_when": null,
+      "term": "influential vs political",
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [],
+      "quote": "That’s why if you want to support your team and progress your career as a software engineer, it’s helpful to be seen as influential, but not political.",
+      "where": "1. INTERNAL POLITICS"
+    },
+    {
+      "claim": "Assume people will fill gaps in context with the worst motive, and manage how your actions are perceived.",
+      "mechanism": "Colleagues not in the room can't see your reasons, so even selfless or impartial actions get read as self-serving.",
+      "how": "When an action could be misread (e.g. recusing yourself from a decision about a teammate), proactively supply the context behind it.",
+      "backfires_when": null,
+      "term": "perception matters",
+      "evidence": "anecdote",
+      "domain": "D1",
+      "domains2": [],
+      "situations": [
+        "calibration",
+        "promo-case"
+      ],
+      "quote": "In practice, people fill knowledge gaps with assumptions. That’s why perception and context matter!",
+      "where": "Perception matters"
+    },
+    {
+      "claim": "Avoid hogging projects or credit; being seen to push colleagues aside to climb the ladder destroys goodwill.",
+      "mechanism": "People won't help someone who only cares about their own work and advancement, and blocking others' contributions reads as naked self-interest.",
+      "how": "Open your projects to others' contributions and give back to colleagues' work.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [],
+      "situations": [
+        "credit-stolen"
+      ],
+      "quote": "an engineer who hogs a project and blocks contributions from others so they can get all the credit, should not be surprised if teammates perceive them negatively.",
+      "where": "Problematic perceptions"
+    },
+    {
+      "claim": "Argue proposals on their merits and stay flexible; never pull rank.",
+      "mechanism": "Inflexibility and appeals to title signal a personal agenda and erode influence.",
+      "how": "Use rational arguments and show willingness to move when discussing proposals instead of asserting authority.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "This is especially true if they pull rank rather than use rational arguments, with words to the effect: “I’m a staff engineer and this is how it should be because I say so.”",
+      "where": "Problematic perceptions"
+    },
+    {
+      "claim": "Say the same thing about a topic to everyone; tailoring contradictory messages to different audiences wrecks trust.",
+      "mechanism": "Once people notice inconsistency they infer manipulation and a hidden agenda, and trust plummets.",
+      "how": "Keep your stated position consistent across individuals and forums.",
+      "backfires_when": null,
+      "term": "being two-faced",
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [],
+      "situations": [],
+      "quote": "Saying different or contradictory things about a topic to different people can create an impression of being manipulative and of pursuing a personal agenda.",
+      "where": "Problematic perceptions"
+    },
+    {
+      "claim": "Don't use 'disagree and commit' to force a commitment when there is no real agreement.",
+      "mechanism": "Disagree-and-commit is meant to let people disagree before a decision and commit after; weaponized, it bulldozes people and costs goodwill.",
+      "how": "Reserve forcing decisions through for genuine 'wartime' urgency; otherwise let disagreement be aired before asking for commitment.",
+      "backfires_when": "Forcing through can be efficient short-term or in wartime mode, but rarely wins friends.",
+      "term": "disagree and commit",
+      "evidence": "assertion",
+      "domain": "D1",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "decision-request",
+        "conflict-with-peer"
+      ],
+      "quote": "However, this approach can become weaponized, when someone forces a commitment in the absence of agreement.",
+      "where": "Problematic perceptions"
+    },
+    {
+      "claim": "Once you delegate work, don't take it back just because the less experienced engineer is doing it unconventionally.",
+      "mechanism": "Reclaiming work signals distrust, and less experienced engineers then stop seeking your advice.",
+      "how": "Let delegated work proceed in the other person's style; guide rather than reclaim.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [],
+      "quote": "Doing this fosters a perception of a lack of trust in colleagues, and can create a negative perception, meaning less experienced engineers may avoid seeking advice and guidance from their highly experienced colleague.",
+      "where": "Problematic perceptions"
+    },
+    {
+      "claim": "Help colleagues who come across as political by giving them feedback, choosing the channel by your relationship to them.",
+      "mechanism": "People rarely intend to seem political; they usually just lack feedback on how their actions are perceived.",
+      "how": "As a peer, give feedback directly (or to your manager if trust is low). As someone senior, give direct feedback on specific actions, hear their side, and suggest changes if intent differed from perception. As someone junior, take it to your manager.",
+      "backfires_when": "Direct peer feedback is hard when there is a lack of trust.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D3",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "giving-feedback",
+        "conflict-with-peer"
+      ],
+      "quote": "Missing out on feedback is a common reason why engineers behave in ways that others perceive as political. And they often have no idea they’re perceived like this!",
+      "where": "Giving feedback on “bad” politics"
+    },
+    {
+      "claim": "Build 'trust capital' deliberately: people listen to you in proportion to how much they trust you.",
+      "mechanism": "Trust comes from title, tenure, expertise, track record and visibility of work; one formulation is credibility plus reliability plus authenticity, divided by perceived self-interest.",
+      "how": "Get things done over time, but accelerate by raising credibility, reliability and authenticity and lowering any appearance of self-interest.",
+      "backfires_when": null,
+      "term": "trust capital; trust equation (Anne Raimondi)",
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": [
+        "D1",
+        "D8"
+      ],
+      "situations": [],
+      "quote": "She defines trust as the sum of credibility, reliability, and authenticity; divided by the perception of self-interest.",
+      "where": "Earn “trust capital”"
+    },
+    {
+      "claim": "When new or lacking expertise, openly position yourself as the learner, ask many questions and listen actively.",
+      "mechanism": "Curiosity speeds learning and makes you look down-to-earth rather than an aloof know-it-all, which builds trust with engineers.",
+      "how": "Set the expectation that you'll ask a lot, then ask, listen, follow up and add comments.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D11",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "new-role"
+      ],
+      "quote": "Invite colleagues to share their views and expertise so you can learn from them. This is especially useful if you lack information or expertise, such as when joining a new company.",
+      "where": "Ask questions and be an active listener"
+    },
+    {
+      "claim": "Structure proposals as problem, then preferred solution, then known unknowns and tradeoffs, aligning people on the problem before the solution.",
+      "mechanism": "Agreement on the problem makes buy-in for a solution easier; laying out tradeoffs openly builds credibility.",
+      "how": "In RFCs and initial proposals: 1) the problem as you see it, 2) your preferred solution, 3) known unknowns and tradeoffs. For pull requests, summarize the problem solved, edge cases, and what's out of scope. Be willing to champion someone else's better option.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "written-proposal",
+        "design-review"
+      ],
+      "quote": "You’ll want to get people aligned with the problem first, then get buy-in for a solution, given the known unknowns and tradeoffs.",
+      "where": "Explain your point of view"
+    },
+    {
+      "claim": "Champion a colleague's better option over your own proposal when it fits better; it builds more trust than winning.",
+      "mechanism": "Showing you care about the best outcome rather than ownership lowers perceived self-interest.",
+      "how": "Judge proposals on fit and publicly back the strongest one, even if it isn't yours.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": [
+        "D1"
+      ],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "Indeed, you can often build more trust by not going with your proposal, but encouraging or championing another option by someone else that’s a better fit.",
+      "where": "Explain your point of view"
+    },
+    {
+      "claim": "In design debates, take a side and explain your reasoning instead of staying a silent arbiter.",
+      "mechanism": "Voicing a preference with reasons makes you an active participant and builds credibility.",
+      "how": "State your preference and the why; get invited to the rooms where these discussions happen by asking teammates and your manager.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "design-review"
+      ],
+      "quote": "Rather than staying silent like a disinterested arbiter, why not voice your preference and reasoning?",
+      "where": "Take sides in design discussions and explain your reasoning"
+    },
+    {
+      "claim": "Make your work visible to your manager chain, teammates and stakeholders; good work does not speak for itself.",
+      "mechanism": "Work counts for less when managers and peers don't know what it was, how it was done and its impact.",
+      "how": "Keep a work log and review it in 1:1s with your manager; share business impact, challenges and learnings. As a leader, send weekly '5-15' updates: 15 minutes to write, 5 minutes to read.",
+      "backfires_when": null,
+      "term": "work log; 5-15 updates",
+      "evidence": "assertion",
+      "domain": "D9",
+      "domains2": [
+        "D7"
+      ],
+      "situations": [
+        "exec-update",
+        "1on1-manager",
+        "promo-case"
+      ],
+      "quote": "A mistake software engineers tend to make is assuming their work will speak for itself. This is often not the case.",
+      "where": "Earn “trust capital”"
+    },
+    {
+      "claim": "Earn trust by clarifying expectations for your role, exceeding them, and leading initiatives through to shipping.",
+      "mechanism": "Each successfully shipped project adds to your track record, the strongest source of trust for those without title or tenure.",
+      "how": "Clarify what's expected at your level and match or exceed it; spot opportunities, evaluate why they matter, make a plan, and involve supporters.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [],
+      "quote": "With every successfully led and shipped project, you build more trust and acquire trust capital.",
+      "where": "Take the lead and ship initiatives"
+    },
+    {
+      "claim": "Support peers' initiatives selflessly, and keep corrective feedback out of public settings where possible.",
+      "mechanism": "Focusing only on your own work makes trust hard; public criticism damages it, while well-meant constructive feedback builds it.",
+      "how": "Back peers in discussions and planning and give honest positive feedback; deliver disagreement privately and make clear you're trying to help.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": [
+        "D3"
+      ],
+      "situations": [
+        "giving-feedback",
+        "conflict-with-peer"
+      ],
+      "quote": "Of course, there’s a place for corrective feedback when you disagree with an approach, but tread lightly and avoid negative feedback in public, if possible.",
+      "where": "Support others selflessly"
+    },
+    {
+      "claim": "Invest in writing, because at staff+ level it is how you reach and influence people beyond your immediate team.",
+      "mechanism": "Written messages are read by many more people and make decisions durable in large organizations.",
+      "how": "Write to grab attention and explain your thinking clearly and concisely.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D5",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "written-proposal"
+      ],
+      "quote": "By writing well, you scale your ability to communicate effectively with multiple teams and organizations across the company.",
+      "where": "Become a better writer"
+    },
+    {
+      "claim": "Make it obvious to engineering managers that you're on their side, and settle any overlap in authority privately.",
+      "mechanism": "Staff+ engineers and EMs share spheres of influence; visible clashes confuse less experienced engineers and break the partnership.",
+      "how": "Talk to the EMs whose teams you support about how they work and how to collaborate. If your decisions conflict, take it offline and agree how to row in the same direction.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D3",
+        "D1"
+      ],
+      "situations": [
+        "conflict-with-peer",
+        "cross-team-alignment"
+      ],
+      "quote": "take the discussion private and talk through how the two of you can “row in the same direction.” It’s smart to avoid these differences playing out in front of less experienced engineers.",
+      "where": "3. COLLABORATING WITH MANAGERS"
+    },
+    {
+      "claim": "Build trust with your own manager by explicitly offering to take part of their workload.",
+      "mechanism": "Proving you can be relied on turns the manager relationship into a partnership.",
+      "how": "Have a frank discussion about responsibilities; offer to coordinate an engineering effort, lead a project, or unblock a tricky dependency; state you want to be a true ally on engineering matters.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D7",
+      "domains2": [],
+      "situations": [
+        "1on1-manager"
+      ],
+      "quote": "Have a frank discussion about responsibilities, and figure out where you can take on some of their workload, be it coordinating an engineering effort, leading a project, or unblocking the team with a tricky dependency.",
+      "where": "3. COLLABORATING WITH MANAGERS"
+    },
+    {
+      "claim": "Build personal relationships with fellow staff+ engineers, and start a staff+ community if none exists.",
+      "mechanism": "Peers face the same ambiguous role and can help each other; personal relationships go a long way when you later need allies.",
+      "how": "Introduce yourself in person or on video, learn what they do and how you can help each other; organize a regular discussion session for immediate peers.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "anecdote",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "networking"
+      ],
+      "quote": "If your company does not yet have a staff+ community, consider organizing one for your immediate peers, at least.",
+      "where": "4. COLLABORATING WITH STAFF+ PEERS"
+    },
+    {
+      "claim": "Identify which staff archetype you and each peer fit (tech lead, architect, solver, right hand) and adjust how you collaborate.",
+      "mechanism": "Each archetype has a different scope and source of authority, so working with them differs.",
+      "how": "Figure out your own archetype and which peers to align with accordingly.",
+      "backfires_when": null,
+      "term": "staff engineer archetypes (Will Larson)",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [],
+      "quote": "Collaborating with a tech lead who leads projects is different from working with an architect or right hand.",
+      "where": "4. COLLABORATING WITH STAFF+ PEERS"
+    },
+    {
+      "claim": "Keep finding mentors and advisors even at staff+ level, including non-engineers and executives.",
+      "mechanism": "Advisors become allies when you need to get things done.",
+      "how": "Find mentors informally by working on projects with more experienced colleagues, or via formal programs; consider engineering leaders, product people or the CTO.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D12"
+      ],
+      "situations": [
+        "networking"
+      ],
+      "quote": "Even as a staff+ engineer, you should still seek people to learn from, who can be advisors or allies when you need to get things done.",
+      "where": "Find yourself a mentor in the organization"
+    },
+    {
+      "claim": "Network by spending extended time working with people on other teams rather than by 'networking'.",
+      "mechanism": "Shared projects and shared experiences like trainings create trust naturally and spark later conversations.",
+      "how": "Join cross-team projects and make time to get to know people; attend internal (especially in-person and managerial) trainings; talk to colleagues at events, offsites, ERGs and lunch.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "first-hand",
+      "domain": "D8",
+      "domains2": [
+        "D11"
+      ],
+      "situations": [
+        "networking",
+        "cross-team-alignment"
+      ],
+      "quote": "The best way to network is to not “network,” but just spend extended time with people in other teams.",
+      "where": "Work on cross-team projects"
+    },
+    {
+      "claim": "Build your network over years by helping people and getting things done; it pays off well beyond your current job.",
+      "mechanism": "A network is accumulated goodwill and trust; it enables influence internally and referrals and unlisted interviews externally.",
+      "how": "Help colleagues, do good work, and use influence positively consistently over time.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D11",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "networking"
+      ],
+      "quote": "The best way to build a strong network today is to help people, do good work, and build a reputation as someone who gets things done, helps those around them, and uses influence positively.",
+      "where": "Network and influence are connected"
+    },
+    {
+      "claim": "Mentor others informally and expect nothing in return.",
+      "mechanism": "Mentoring sharpens your teaching and explaining, and over time earns a reputation as the person seniors come to for advice.",
+      "how": "Start simply, e.g. offer to help new joiners get up to speed.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [],
+      "quote": "By getting into the habit of helping others grow – while expecting nothing in return – you will improve your ability to teach and explain.",
+      "where": "Mentor others"
+    },
+    {
+      "claim": "Use your position to sponsor engineers: actively advocate for them where decisions about their careers are made.",
+      "mechanism": "Staff+ influence reaches managers and closed rooms that the engineer cannot access themselves.",
+      "how": "Bring visibility to their work (invite them to present), tell their manager and other managers they're ready for promotion, bring them into planning rooms, advocate for them to lead projects (offer partial involvement if the manager pushes back), and make sure their achievements aren't overlooked in calibrations.",
+      "backfires_when": null,
+      "term": "sponsorship",
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "calibration",
+        "promo-case"
+      ],
+      "quote": "Sponsoring takes things a step further than mentoring; it means advocating for someone and leveraging your position to benefit their career.",
+      "where": "Sponsor others"
+    },
+    {
+      "claim": "Protect hands-on time by coding in planned bursts rather than never coding at all.",
+      "mechanism": "Staff+ engineers who never touch the code or oncall yet push changes onto engineers are seen as aloof and political; bursts keep you credible within limited time.",
+      "how": "Book a few weeks of hands-on coding aligned with a project's start or key phase; stay involved through reviews otherwise; push back on some non-coding commitments to make room.",
+      "backfires_when": null,
+      "term": "code in bursts",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D1",
+        "D12"
+      ],
+      "situations": [
+        "saying-no"
+      ],
+      "quote": "Still, staff-and-above engineers who never touch the codebase, are never oncall, and push through changes which impact engineers in ways they disagree with, will often be seen negatively; as aloof and hands-off in decision-making.",
+      "where": "Problematic perceptions"
+    },
+    {
+      "claim": "When pairing with less experienced engineers, nudge rather than lead.",
+      "mechanism": "Letting your partner drive takes longer but levels them up, which improves the team's skill and makes pairing high-leverage.",
+      "how": "Hold back from doing it the 'right' way yourself; guide your pairing buddy with hints in the right direction.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [],
+      "quote": "When pairing, don’t lead things, and instead nudge your pairing buddy in the right direction.",
+      "where": "Pair during coding bursts"
+    },
+    {
+      "claim": "Step into struggling projects to help, but leave sustainable fixes, not drive-by hacks.",
+      "mechanism": "Rescuing an at-risk team is often the highest-impact use of your time, but a senior person who swoops in, dumps a hack and leaves is resented.",
+      "how": "Code, pair and review on the team that needs it most; commit sustainable work and stay long enough to be useful.",
+      "backfires_when": "When the team experiences it as 'seagull management'.",
+      "term": "seagull management",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [
+        "team-crisis",
+        "deadline-pressure"
+      ],
+      "quote": "so long as the team doesn’t see your intervention as a case of “seagull management” where someone from above intervenes in a team and “poops” on its work",
+      "where": "Jump into struggling projects"
+    },
+    {
+      "claim": "When joining a team temporarily, adapt to its practices rather than reshaping it around your preferences.",
+      "mechanism": "Colleagues respect someone who adapts, and changes owned by team members stick better than imposed ones.",
+      "how": "Follow the team's styles and tooling; support members in proposing their own sensible improvements.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D2"
+      ],
+      "situations": [
+        "new-role",
+        "cross-team-alignment"
+      ],
+      "quote": "When not deeply embedded in a team, aim to adapt to it rather than reshape it around you.",
+      "where": "Adapt your style to the team"
+    },
+    {
+      "claim": "Choose your limited coding strategically: hard parts, wide-impact changes, and the early phase of projects, then step back.",
+      "mechanism": "First examples of a framework, test type, CI rule or tool become templates others follow; early decisions on architecture matter most.",
+      "how": "Take challenging pieces and lead by example; write the first PRs for a new framework or test type, CI/CD improvements, or team tooling; be very hands-on early, then make space for others.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [],
+      "situations": [],
+      "quote": "Get involved in the early coding phase of a project, then make space for others.",
+      "where": "Be strategic"
+    },
+    {
+      "claim": "Improve a team's quality by facilitating a session where they agree their own written 'definition of done'.",
+      "mechanism": "Everyone holds a slightly different notion of done; a standard the team set itself becomes a bar they hold each other accountable to.",
+      "how": "Set the goal as agreeing the bare-minimum criteria for done; have each person describe their definition (sticky notes, whiteboard), give everyone a say, push for agreement, and write it down. Revisit it as projects change.",
+      "backfires_when": "The definition must differ by context, e.g. a deadline-driven proof of concept vs a long-lived system.",
+      "term": "Definition of Done (DoD)",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "quote": "Congratulations; team members have now set their own bar and there’s a target for them to hold each other accountable to.",
+      "where": "Define “done”"
+    },
+    {
+      "claim": "Raise the quality of code reviews by modelling good ones and giving feedback on others' reviews.",
+      "mechanism": "As one of the most experienced engineers you can see review dynamics and nudge behaviour.",
+      "how": "Lead by example in your own reviews; comment on others' reviews, praising good parts and pointing out improvements.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D10",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "giving-feedback"
+      ],
+      "quote": "Another approach is to give feedback on other code reviews; praising the good parts and pointing out how engineers could improve them.",
+      "where": "Code reviews"
+    },
+    {
+      "claim": "Instead of persuading a whole organization to adopt a change, pilot it on one or two teams and collect data.",
+      "mechanism": "A small trial is cheaper than an org-wide persuasion campaign, and real data from the pilot informs and convinces the wider org.",
+      "how": "Trial with one or two teams; measure concrete outcomes (build/test times, perceived productivity, time spent fixing environments); share the results to inform the broader decision.",
+      "backfires_when": "Don't trial solutions that don't address an actual top bottleneck.",
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": [
+        "D8"
+      ],
+      "situations": [
+        "written-proposal",
+        "decision-request"
+      ],
+      "quote": "It can be daunting to persuade a whole engineering organization to trial a CDE. But do you really need to do this? It can be much more efficient to trial a CDE solution on one or two teams, and gather feedback.",
+      "where": "Cloud development environments"
+    },
+    {
+      "claim": "In build-vs-buy decisions, account for engineers' bias toward building because building is rewarded in performance reviews.",
+      "mechanism": "Building and adopting are more fun and more recognized at promotion time than negotiating with vendors, which skews recommendations.",
+      "how": "Treat it like any major engineering choice: gather information, fill gaps, and prototype alternatives before deciding.",
+      "backfires_when": "Conventional wisdom (own the core, buy the rest) is often ignored by successful companies; there is no universal rule.",
+      "term": "buy, build, or adopt",
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D9"
+      ],
+      "situations": [
+        "decision-request"
+      ],
+      "quote": "Engineers have a bias for building, and this or adopting a solution are activities that tend to be recognized more positively during performance reviews and promotions.",
+      "where": "Buy, build, or adopt?"
+    },
+    {
+      "claim": "To get investment in reliability, bring data and the expected return to the engineering managers who own the systems.",
+      "mechanism": "EMs are accountable for their teams' systems and control bandwidth; a staff+ engineer can spot the problem but must partner with EMs to move the needle.",
+      "how": "Own measurement and improvement plans within your sphere, express goals as OKRs with measurable targets, and advocate for bandwidth with data on why it matters and its ROI.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D2",
+      "domains2": [
+        "D8",
+        "D7"
+      ],
+      "situations": [
+        "written-proposal",
+        "decision-request"
+      ],
+      "quote": "You can – and should! – bring data to engineering managers to highlight why it’s important to invest in reliability, and what the return on this investment would be.",
+      "where": "1. OWNING RELIABILITY"
+    },
+    {
+      "claim": "When a team lacks a shared practice, get a lightweight agreement in place quickly, ideally proposed by a team member, and make clear the team owns it.",
+      "mechanism": "Some agreement beats none, and ownership means the team will maintain and evolve it.",
+      "how": "Talk to a few engineers, empower one of them to draft a proposal (or do it yourself), and state the team can change it.",
+      "backfires_when": null,
+      "term": null,
+      "evidence": "assertion",
+      "domain": "D8",
+      "domains2": [
+        "D10"
+      ],
+      "situations": [],
+      "quote": "For logging basics, agreeing on something is better than nothing, as long as the team knows it owns this guide and can change it.",
+      "where": "Make your logging practices explicit"
+    }
+  ],
+  "cases": [
+    {
+      "situation": "At Uber, the author's organization mandated that all endpoints reach 99.9% reliability; another time the target was to reduce HTTP 500 responses.",
+      "roles": [
+        "narrator: engineer in the org",
+        "teams below target",
+        "org leadership setting targets"
+      ],
+      "what_happened": "Several teams below the reliability target simply changed how they measured reliability and hit the target with no code changes. Under the 500-reduction target, one team changed failure responses to 200 codes and moved the error message into the response body.",
+      "lesson": "Any metric target can be gamed; ask how it could be gamed and add counter-metrics before adopting it.",
+      "mistake": "Setting a single metric target without countermeasures.",
+      "better_move": "Pair targets with balancing metrics and question whether the metric reflects real improvement.",
+      "workplace_analog": null,
+      "principle_refs": [
+        6
+      ],
+      "domain": "D8",
+      "situations": [
+        "design-review"
+      ],
+      "where": "Are the right things being measured?"
+    },
+    {
+      "situation": "A staff engineer sits on a promotions committee deciding the compensation package of a senior engineer on their own team.",
+      "roles": [
+        "staff engineer: committee member",
+        "senior engineer: teammate up for a raise",
+        "teammates outside the room"
+      ],
+      "what_happened": "The proposal was rejected after the staff engineer didn't endorse it. Colleagues assumed sabotage or a hidden political motive; in reality the staff engineer likely recused themselves due to conflict of interest, acting impartially.",
+      "lesson": "Without context, people fill gaps with assumptions about motive; perception and context matter.",
+      "mistake": "Leaving colleagues without context for an action that could be misread.",
+      "better_move": "Proactively explain context (such as recusal) where it can be shared.",
+      "workplace_analog": null,
+      "principle_refs": [
+        20
+      ],
+      "domain": "D1",
+      "situations": [
+        "calibration",
+        "promo-case"
+      ],
+      "where": "Perception matters"
+    },
+    {
+      "situation": "Bryan Dove joined Skyscanner as a senior VP of engineering, new to the company.",
+      "roles": [
+        "Bryan Dove: new SVP Eng",
+        "Skyscanner engineers"
+      ],
+      "what_happened": "He told colleagues he was objectively the least knowledgeable person in the room and that he'd ask many questions. He did, listened actively, followed up and added comments. He later became CTO and then CEO.",
+      "lesson": "Asking many questions early speeds learning and builds trust; engineers saw him as curious and down-to-earth, not an aloof know-it-all.",
+      "mistake": null,
+      "better_move": "Explicitly set the expectation that you'll ask lots of questions, then listen actively.",
+      "workplace_analog": null,
+      "principle_refs": [
+        28
+      ],
+      "domain": "D11",
+      "situations": [
+        "new-role"
+      ],
+      "where": "Ask questions and be an active listener"
+    },
+    {
+      "situation": "At Uber, a VP of Engineering heading the developer platform, an org the author worked with but wasn't part of, visited the author's office.",
+      "roles": [
+        "narrator: engineer",
+        "VP Eng, developer platform",
+        "staff engineer on narrator's team"
+      ],
+      "what_happened": "The author set up a 1:1; the VP wanted to hear about developer tooling pain points on his team. The author learned how dev tools worked and ways to help each other, then asked the VP to also do a 1:1 with a staff engineer on his team, which the VP happily did and which the staff engineer found very valuable.",
+      "lesson": "Leaders outside your chain often welcome 1:1s and want input; you can also broker such conversations for others.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        16
+      ],
+      "domain": "D7",
+      "situations": [
+        "skip-level",
+        "networking"
+      ],
+      "where": "Have 1:1s with your manager and leadership chain"
+    },
+    {
+      "situation": "An experienced staff engineer joined the author's organization at Uber.",
+      "roles": [
+        "new staff engineer",
+        "management chain and skip-level peers"
+      ],
+      "what_happened": "Without waiting for their manager, they set up 1:1s with nearly their entire management chain and the peers of their skip-level managers to understand the business and what engineering leadership cared about. They identified low-hanging-fruit projects and figured out what to prioritize.",
+      "lesson": "Proactive 1:1s up and across the chain quickly reveal where a staff+ engineer can have the most impact.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        16,
+        28
+      ],
+      "domain": "D7",
+      "situations": [
+        "new-role",
+        "skip-level"
+      ],
+      "where": "Have 1:1s with your manager and leadership chain"
+    },
+    {
+      "situation": "Shopify developers build a B2B commerce platform for merchants, where engineers aren't natural customers.",
+      "roles": [
+        "Shopify developers"
+      ],
+      "what_happened": "Many developers set up their own stores on the platform, listing digital products no external users see, to experience setup as a merchant, and test flows like purchasing from the merchant side.",
+      "lesson": "Even for B2B products you can find ways to experience the customer's journey, which is how you find problems worth solving.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        8
+      ],
+      "domain": "D8",
+      "situations": [],
+      "where": "Put yourself in the customer’s shoes"
+    },
+    {
+      "situation": "Amazon in its early years needed its principal engineers to stay connected across the company.",
+      "roles": [
+        "Amazon principal engineers"
+      ],
+      "what_happened": "Amazon built a strong principal engineering community: all principal engineers met at an annual offsite, had weekly lunches, and ran a company-wide tech talk series.",
+      "lesson": "A staff+ community gives peers regular contact and support; if none exists, start one.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        38
+      ],
+      "domain": "D8",
+      "situations": [
+        "networking"
+      ],
+      "where": "4. COLLABORATING WITH STAFF+ PEERS"
+    },
+    {
+      "situation": "At Uber, the author attended internal training sessions, including ones with managers from non-tech areas.",
+      "roles": [
+        "narrator: engineer",
+        "managers from non-tech areas"
+      ],
+      "what_happened": "Talking with them opened his eyes to how other parts of the business worked, and he made connections he could later reach out to and share ideas with.",
+      "lesson": "Internal trainings provide a shared experience that springboards cross-business relationships.",
+      "mistake": null,
+      "better_move": null,
+      "workplace_analog": null,
+      "principle_refs": [
+        41
+      ],
+      "domain": "D8",
+      "situations": [
+        "networking"
+      ],
+      "where": "Attend internal trainings"
+    }
+  ],
+  "phrasings": [
+    {
+      "use_when": "Reaching out cold to a business stakeholder team to set up a 1:1",
+      "line": "I’m interested in learning about your business area, and how engineering might be able to help you.",
+      "avoid": false,
+      "instead": null,
+      "why": "Framing it as learning and helping means business teams, who often feel neglected by engineering, virtually never decline.",
+      "domain": "D8",
+      "situations": [
+        "networking",
+        "cross-team-alignment"
+      ],
+      "where": "Have 1:1s with business stakeholders"
+    },
+    {
+      "use_when": "Arguing for your position in a technical disagreement",
+      "line": "I’m a staff engineer and this is how it should be because I say so.",
+      "avoid": true,
+      "instead": "Use rational arguments and show flexibility.",
+      "why": "Pulling rank makes you look like you're pursuing a personal agenda.",
+      "domain": "D1",
+      "situations": [
+        "design-review",
+        "conflict-with-peer"
+      ],
+      "where": "Problematic perceptions"
+    },
+    {
+      "use_when": "Starting a new senior role where you lack context",
+      "line": "I'm objectively the least knowledgeable person in the room, so expect me to ask a lot of questions.",
+      "avoid": false,
+      "instead": null,
+      "why": "Sets expectations for curiosity and signals humility, building trust with engineers.",
+      "domain": "D11",
+      "situations": [
+        "new-role"
+      ],
+      "where": "Ask questions and be an active listener"
+    },
+    {
+      "use_when": "Asking your manager to let you join cross-team initiatives",
+      "line": "My goal is to help the company and our team execute better. Team projects come first, but if there are cross-team initiatives our team can help with, I'd be thrilled to.",
+      "avoid": false,
+      "instead": null,
+      "why": "Frames the request around team and company benefit rather than personal ambition.",
+      "domain": "D7",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "Work on cross-functional projects"
+    },
+    {
+      "use_when": "Building a partnership with your own manager",
+      "line": "My goal is to be a true ally in engineering-related matters. Where can I take some of your workload?",
+      "avoid": false,
+      "instead": null,
+      "why": "Positions you as a partner who reduces their load, which builds trust.",
+      "domain": "D7",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "3. COLLABORATING WITH MANAGERS"
+    },
+    {
+      "use_when": "Wanting exposure to product or business strategy discussions you're not invited to",
+      "line": "Could I attend one of the product strategy sessions, just to listen and learn?",
+      "avoid": false,
+      "instead": null,
+      "why": "A low-stakes listen-and-learn request is unlikely to be rejected.",
+      "domain": "D8",
+      "situations": [
+        "1on1-manager"
+      ],
+      "where": "Get involved in strategy discussions"
+    },
+    {
+      "use_when": "Opening a team session to agree a definition of done",
+      "line": "The goal of this session is to agree on the bare minimum criteria of 'done' for quality work.",
+      "avoid": false,
+      "instead": null,
+      "why": "Setting a minimal, concrete goal up front makes agreement achievable.",
+      "domain": "D8",
+      "situations": [
+        "meeting-facilitation"
+      ],
+      "where": "Define “done”"
+    },
+    {
+      "use_when": "A manager pushes back on letting the engineer you sponsor lead a project",
+      "line": "What if I get partially involved myself to support them while they lead it?",
+      "avoid": false,
+      "instead": null,
+      "why": "Reduces the manager's perceived risk while keeping the opportunity for your sponsee.",
+      "domain": "D10",
+      "situations": [
+        "promo-case"
+      ],
+      "where": "Sponsor others"
+    },
+    {
+      "use_when": "Your startup is raising a funding round and you want to understand its goals",
+      "line": "Could I see the pitch deck for this round?",
+      "avoid": false,
+      "instead": null,
+      "why": "The deck shows where the company is and where it aims to go, which clarifies what to prioritize.",
+      "domain": "D8",
+      "situations": [
+        "saying-no"
+      ],
+      "where": "5. STARTUPS"
+    }
+  ],
+  "notes": ""
+}
