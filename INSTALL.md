@@ -13,10 +13,8 @@ Ground rules:
 ## 0. Check prerequisites
 
 ```bash
-git --version; gh --version; gh auth status; uv --version; python3 --version
+git --version; uv --version; python3 --version
 ```
-- **gh** must be logged in with an account that can see the private repo `vicnaum/careermaxxr`. If it isn't, ask the
-  user to run `! gh auth login` themselves, because it's interactive.
 - **uv**: if it's missing, install it with `brew install uv` (macOS) or
   `curl -LsSf https://astral.sh/uv/install.sh | sh`, then open a new shell.
 - **python3**: you need 3.11 or newer. uv will fetch one if needed.
@@ -25,7 +23,7 @@ git --version; gh --version; gh auth status; uv --version; python3 --version
 
 Default location: `~/github/careermaxxr`. Use another path only if the user asks for one.
 ```bash
-mkdir -p ~/github && gh repo clone vicnaum/careermaxxr ~/github/careermaxxr
+mkdir -p ~/github && git clone https://github.com/vicnaum/careermaxxr.git ~/github/careermaxxr
 # already installed? update instead:  git -C ~/github/careermaxxr pull --ff-only
 ```
 
