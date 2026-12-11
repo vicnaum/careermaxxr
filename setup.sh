@@ -1,16 +1,21 @@
 #!/bin/bash
 # careermaxxr setup: build the local search index and link the skill into Claude Code.
-#   bash setup.sh            core index (~4 min) + book layer if books are present (~10 min more)
+#   bash setup.sh            core index (downloaded from the release, or ~4 min to build) + book layer if books are present (~10 min more)
 #   bash setup.sh --no-books skip the book layer even if books are present
 # Requires uv (https://docs.astral.sh/uv/). Books are optional and never committed — see README "Plugging in the books".
 set -e
 cd "$(dirname "$0")"
 command -v uv >/dev/null || { echo "Install uv first: https://docs.astral.sh/uv/"; exit 1; }
 
-echo "1/4 embedding cases and phrasings (bge-base-en-v1.5, downloaded once)..."
-uv run build/embed.py cases phrasings
-echo "2/4 building the core search index..."
-uv run build/index.py
+echo "1/4 core index: prebuilt download from the GitHub release, if one matches these inputs..."
+if bash scripts/fetch_index.sh; then
+  echo "2/4 core index downloaded; skipping the embedding step"
+else
+  echo "    embedding cases and phrasings (bge-base-en-v1.5, downloaded once)..."
+  uv run build/embed.py cases phrasings
+  echo "2/4 building the core search index..."
+  uv run build/index.py
+fi
 
 echo "3/4 book layer (optional)..."
 if [ "${1:-}" = "--no-books" ]; then

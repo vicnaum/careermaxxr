@@ -28,3 +28,6 @@ build/extract/*-check.txt
 
 # --- books zip (private, never commit) ---
 *.zip
+
+# --- download scratch (setup.sh, scripts/fetch_index.sh) ---
+.scratch/

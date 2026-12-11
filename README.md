@@ -75,9 +75,18 @@ export CAREERMAXXR_HOME=~/somewhere/private   # optional; default ~/.careermaxxr
 ```
 
 `setup.sh` does three things:
-1. Embeds the cases and phrasings. The model is downloaded once.
-2. Builds `data/index/`.
+1. Downloads the prebuilt core index (`data/index/` plus the case and phrasing vectors) from the GitHub release whose
+   tag matches the current inputs (`scripts/fetch_index.sh`). If none matches, it embeds the cases and phrasings and
+   builds `data/index/` locally, which takes about 4 minutes.
+2. Indexes the books, if any are present. The book index is never published, because it holds book passages.
 3. Symlinks the repo to `~/.claude/skills/careermaxxr`.
+
+After changing the canon, cases or phrasings, publish a new core index: run `bash setup.sh`, then
+`bash scripts/fetch_index.sh --pack`, and create a release named by `bash scripts/fetch_index.sh --tag` with
+`.scratch/index-core.tar.gz` attached.
+
+The embedding model stays `bge-base-en-v1.5`. On 11 Dec 2026 it beat Qwen3-Embedding 0.6B and 4B and three rerankers
+on cost and quality: see `build/eval/model-comparison-2026-12-11/README.md`.
 
 After that, use `/careermaxxr` in Claude Code.
 

@@ -47,7 +47,9 @@ No books? Skip this step. The skill works without them.
 ```bash
 cd ~/github/careermaxxr && bash setup.sh
 ```
-This takes about 5 minutes, plus about 10 more if books are present. The embedding model (about 400 MB) downloads once.
+It downloads the prebuilt core index from the GitHub release, so it takes about a minute, plus about 10 more if books are
+present. If no release matches the current data, it builds the index locally in about 5 minutes. The embedding model
+(about 400 MB) downloads once either way, because search needs it for queries.
 The script ends with "Done.". Read its step 4 line:
 - `linked …` or `skill link OK` → fine.
 - `NOTE: … already exists -> <other path>` → another copy is installed and `/careermaxxr` will keep using it. Tell the
