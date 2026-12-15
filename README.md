@@ -149,6 +149,8 @@ These steps were run once, by the author, with the copyrighted inputs present lo
 
 Rebuild order after changing canon inputs:
 `assemble_canon.py → index.py → link.py → enrich_canon.py → contents.py → quick_index.py → index.py`.
+`link.py`, `cluster.py` and `reconcile_input.py` read the atom vectors `data/atoms/*.npy`, which setup no longer makes: run
+`uv run build/embed.py` once before rebuilding the canon on a fresh clone.
 
 ## Licence
 
