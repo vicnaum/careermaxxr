@@ -4,7 +4,7 @@
 # ///
 """Optional book layer: chunk data/books/*.md into ~1,200-char passages (split on chapter/section headings and
 paragraphs, with "Book › Chapter" context and line numbers) and embed them for search.
-Writes data/index/books.npy and data/index/books.json. Skips quietly if data/books/ has no .md files.
+Writes data/index/books.npy and data/index/books.json; vectors come from the store (build/vectors.py). Skips quietly if data/books/ has no .md files.
 Usage: uv run build/index_books.py
 """
 import json, pathlib, re
@@ -69,10 +69,10 @@ for i, c in enumerate(chunks, 1):
     c["id"] = f"B{i:05d}"
 print(f"{len(books)} books -> {len(chunks)} passages")
 
-from sentence_transformers import SentenceTransformer
-model = SentenceTransformer("BAAI/bge-base-en-v1.5")
-X = model.encode([f"{c['book']}. {c['ctx']}. {c['text']}" for c in chunks], batch_size=64,
-                 normalize_embeddings=True, show_progress_bar=False)
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from vectors import embed  # unchanged passages and those from the books zip are not embedded again
+X = embed([f"{c['book']}. {c['ctx']}. {c['text']}" for c in chunks])
 out = root / "data/index"; out.mkdir(parents=True, exist_ok=True)
 np.save(out / "books.npy", X.astype(np.float32))
 (out / "books.json").write_text(json.dumps(chunks, ensure_ascii=False))

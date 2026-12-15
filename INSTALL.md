@@ -47,9 +47,9 @@ No books? Skip this step. The skill works without them.
 ```bash
 cd ~/github/careermaxxr && bash setup.sh
 ```
-It downloads the prebuilt core index from the GitHub release, so it takes about a minute, plus about 10 more if books are
-present. If no release matches the current data, it builds the index locally in about 5 minutes. The embedding model
-(about 400 MB) downloads once either way, because search needs it for queries.
+It downloads the prebuilt vectors from the GitHub release and embeds only texts changed since, so it takes about a minute.
+Books from the zip bring their vectors too; own ebooks take about 10 more minutes. The embedding model (about 400 MB)
+downloads once, because search needs it for queries.
 The script ends with "Done.". Read its step 4 line:
 - `linked …` or `skill link OK` → fine.
 - `NOTE: … already exists -> <other path>` → another copy is installed and `/careermaxxr` will keep using it. Tell the
@@ -60,7 +60,7 @@ The script ends with "Done.". Read its step 4 line:
 ```bash
 cd ~/github/careermaxxr && bash scripts/install_books.sh /path/to/careermaxxr-books.zip
 ```
-This copies the books and indexes them, about 10 minutes. It ends with "Book layer installed.".
+This copies the books and merges their vectors from the zip, so it takes a minute. It ends with "Book layer installed.".
 
 ## 5. Private memory folder
 

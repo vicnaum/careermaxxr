@@ -75,15 +75,15 @@ export CAREERMAXXR_HOME=~/somewhere/private   # optional; default ~/.careermaxxr
 ```
 
 `setup.sh` does three things:
-1. Downloads the prebuilt core index (`data/index/` plus the case and phrasing vectors) from the GitHub release whose
-   tag matches the current inputs (`scripts/fetch_index.sh`). If none matches, it embeds the cases and phrasings and
-   builds `data/index/` locally, which takes about 4 minutes.
-2. Indexes the books, if any are present. The book index is never published, because it holds book passages.
+1. Downloads the prebuilt vectors of the canon, cases and phrasings from the GitHub release
+   ([index-bge-base-v1](https://github.com/vicnaum/careermaxxr/releases/tag/index-bge-base-v1), `scripts/fetch_index.sh`)
+   and builds `data/index/`. Vectors are keyed by a hash of their text (`build/vectors.py`), so only texts changed since
+   the release are embedded; without the release everything is embedded locally in about 4 minutes.
+2. Indexes the books, if any are present. Book vectors are never published; the books zip brings them.
 3. Symlinks the repo to `~/.claude/skills/careermaxxr`.
 
-After changing the canon, cases or phrasings, publish a new core index: run `bash setup.sh`, then
-`bash scripts/fetch_index.sh --pack`, and create a release named by `bash scripts/fetch_index.sh --tag` with
-`.scratch/index-core.tar.gz` attached.
+After changing the canon, cases or phrasings, refresh the release (optional: setup works with an older one, it just
+embeds more): `uv run build/index.py --pack`, then the `gh` command it prints.
 
 The embedding model stays `bge-base-en-v1.5`. On 11 Dec 2026 it beat Qwen3-Embedding 0.6B and 4B and three rerankers
 on cost and quality: see `build/eval/model-comparison-2026-12-11/README.md`.
@@ -96,9 +96,10 @@ The skill works without the books, because the canon already distils every one o
 searchable passages from the original text, for when the exact wording or the author's full argument matters. Books
 are never committed. Install them on each machine in one of two ways:
 
-1. **The books zip (easiest, no tools needed).** On a machine that has the books, zip `data/books/*.md`
-   (for example as `careermaxxr-books.zip`). On the new machine run
-   `bash scripts/install_books.sh careermaxxr-books.zip`. It copies the books into `data/books/` and indexes them.
+1. **The books zip (easiest, no tools needed).** On a machine that has the books, run `python3 -I build/make_books_zip.py`:
+   it packs `data/books/*.md` with their vectors into `careermaxxr-books.zip`. On the new machine run
+   `bash scripts/install_books.sh careermaxxr-books.zip`. It copies the books into `data/books/` and merges the vectors, so
+   nothing is embedded again. Before or after `setup.sh`, either works.
 2. **Your own ebooks.** Put the files in `books-src/`, named as in `build/books.tsv` (column `source`), then run
    `bash setup.sh`. It converts each book with pandoc (epub), calibre (mobi) or tesseract (the scanned Minto). Books it
    can't convert, or can't find, are skipped with a message. On macOS:
@@ -142,12 +143,14 @@ These steps were run once, by the author, with the copyrighted inputs present lo
    - Audience tags were added.
    - Cross-domain duplicates were reconciled (`build/reconcile_input.py`), and `RECONCILIATION.md` was written.
    - `build/link.py` dedupes and links cases and phrasings.
-   - `build/enrich_canon.py` and `build/contents.py` finish the data.
+   - `build/enrich_canon.py`, `build/contents.py` and `build/quick_index.py` (the one-page `data/INDEX.md`) finish the data.
 8. **Build the search index and run the eval.** `build/index.py` builds the index. `build/eval/run.py` runs the eval: one
    raw query got about 0.55 hit@8, and multi-query fusion with a core boost about 0.9.
 
 Rebuild order after changing canon inputs:
-`assemble_canon.py → index.py → link.py → enrich_canon.py → contents.py → index.py`.
+`assemble_canon.py → index.py → link.py → enrich_canon.py → contents.py → quick_index.py → index.py`.
+`link.py`, `cluster.py` and `reconcile_input.py` read the atom vectors `data/atoms/*.npy`, which setup no longer makes: run
+`uv run build/embed.py` once before rebuilding the canon on a fresh clone.
 
 ## Licence
 
