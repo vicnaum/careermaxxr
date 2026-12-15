@@ -1,6 +1,7 @@
 #!/bin/bash
 # Install the optional book layer from a zip (or a folder) of converted books, then index it.
-# Accepts careermaxxr-books.zip (any layout: every *.md inside is used) or a folder containing *.md files.
+# Accepts careermaxxr-books.zip (any layout: every *.md inside is used; its vectors/ folder, if there, is merged into the
+# vector store, so nothing is embedded again) or a folder containing *.md files. Make the zip with: python3 -I build/make_books_zip.py
 # Usage: bash scripts/install_books.sh /path/to/careermaxxr-books.zip [--copy-only]
 #   --copy-only   just put the files in data/books/ (setup.sh will index them) — use when running setup.sh next
 set -e
@@ -13,6 +14,11 @@ if [ -d "$SRC" ]; then
 else
   # extract only the .md files, flattened, straight into data/books (no temp folder)
   unzip -joq "$SRC" '*.md' -x '__MACOSX/*' -d "$ROOT/data/books" 2>&1 | grep -v '^caution: excluded' || true
+  if unzip -l "$SRC" '*/vectors/keys.json' >/dev/null 2>&1; then
+    mkdir -p "$ROOT/data/index/import/books"
+    unzip -joq "$SRC" '*/vectors/vectors.npy' '*/vectors/keys.json' '*/vectors/meta.json' -d "$ROOT/data/index/import/books"
+    echo "the zip brings its vectors: they are merged, nothing is embedded again"
+  fi
 fi
 n=$(ls "$ROOT/data/books"/*.md 2>/dev/null | wc -l | tr -d ' ')
 [ "$n" -gt 0 ] || { echo "no .md files found in $SRC"; exit 1; }

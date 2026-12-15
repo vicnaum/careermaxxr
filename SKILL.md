@@ -26,6 +26,7 @@ Paths below are relative to the skill folder `~/.claude/skills/careermaxxr/` (a 
 | **Reconciliation** | 28 cross-source tensions (answer first vs build up; disagree-and-commit vs keep pushing; low profile vs make work seen; firm number vs concessions…) with the variable that decides and a test for choosing. | `data/canon/RECONCILIATION.md` |
 | **Cases** | 4,182 situations from the books and videos: what happened, the lesson, the mistake, the better move, a workplace translation for non-work stories; linked to canon ids. | `data/cases.jsonl` |
 | **Phrasings** | 5,198 lines worth stealing (or avoiding), by moment of use; linked to canon ids. | `data/phrasings.jsonl` |
+| **Index** | One page to read whole: core entries of every section, a case per section, the tensions. | `data/INDEX.md` |
 | **Navigation** | Domain map with core entries; one-line lists per domain; entries per situation (core first). | `data/CONTENTS.md`, `data/contents/D*.md`, `data/contents/situations/<tag>.md` |
 | **Books (optional, local only)** | Full text of the books as searchable passages, if installed on this machine. Never in the repo. | `data/books/*.md`, search group `books` (may not exist) |
 | **The user's own record** | Profile, people, past meetings, recurring patterns. Private, outside the repo. | `$CAREERMAXXR_HOME` (see "Personal layer") |
@@ -199,6 +200,12 @@ with a concrete practice. Update `patterns.md`.
 
 Do this in every mode.
 
+**Step 0 — Read the index whole.** `data/INDEX.md` is one page (about 14,000 tokens): the 28 tensions, every section of
+every domain with its core entries, and one case per section. Read all of it and mark what could fit. You see links a
+search can't: a story about a rival may carry the move for a skip-level. Index and search complete each other: the index
+shows what there is, the search finds what you wouldn't have looked for. Open the best finds of both with `show.py`
+(step 3). Skip it only for a trivial question.
+
 **Step 1 — Multi-query search.** Run the user's situation in their own words **plus 3–4 focused rephrasings**: the core
 situation; the user's own gap or mistake; the other side's dynamics; the next move. Use plain generic words
 ("pre-wire stakeholders before a contentious design review", "manager deflects promotion request"). Results from all
@@ -226,7 +233,7 @@ them.
 - `data/contents/situations/<tag>.md` — all entries for a situation, core first, grouped by the most relevant domains.
   Open it for prep and debrief of a recognisable situation (1on1-manager, promo-case, design-review…).
 - `data/contents/D*.md` — every entry of a domain, one line each, by section.
-- `data/CONTENTS.md` — the domain map with core entries.
+- `data/CONTENTS.md` — the domain map with core entries (`data/INDEX.md` holds the same plus tensions and cases).
 
 **Step 3 — Read what you'll use, fully.** For each entry you'll rely on, run `python3 -I scripts/show.py D7.002`. It
 prints the entry, its **linked cases** (headlines) and **lines** to use/avoid, **see-also** entries, the **tensions** it
